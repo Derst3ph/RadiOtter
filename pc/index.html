@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RadiOtter</title>
+<link rel="icon" href="logo.png">
+<style>
+:root{--intro:#dedcf9;--bg:#edefff;--fg:#14132b;--sub:#4f506b;--glass:rgba(255,255,255,.45);--edge:rgba(255,255,255,.95);--blob:.8;--dim:1}
+:root{scrollbar-color:rgba(127,127,160,.45) transparent}
+:root.dark{color-scheme:dark;--intro:#1d1b38;--bg:#000;--fg:#d2d0de;--sub:#9a97ae;--glass:rgba(255,255,255,.045);--edge:rgba(255,255,255,.11);--blob:.14;--dim:.62}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font:15px "Segoe UI",system-ui,sans-serif;overflow:hidden}
+.blob{position:fixed;width:60vmax;height:60vmax;border-radius:50%;opacity:var(--blob);filter:blur(70px);z-index:-1}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+button:focus-visible,li:focus-visible{outline:2px solid #6d5bff;outline-offset:2px}
+.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(22px) saturate(170%)}
+#app{display:grid;grid-template-columns:minmax(340px,1fr) minmax(300px,400px);gap:28px;height:100%;max-width:1080px;margin:0 auto;padding:24px}
+#left{display:flex;flex-direction:column;min-height:0;gap:18px}
+header{display:flex;align-items:center;gap:14px}
+#theme{display:flex;align-items:center;gap:8px;border-radius:22px;padding:9px 16px;font-weight:600;white-space:nowrap}
+h1{display:flex;flex:none}
+h1 img{height:38px}
+:root.dark h1 img{opacity:.8}
+#intro{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:10;background:var(--intro);transition:opacity .35s}
+#search{flex:1;min-width:0;border-radius:22px;padding:9px 16px;outline:none}
+.round{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;flex:none}
+.round:hover{background:var(--glass)}
+svg{width:22px;height:22px;fill:currentColor}
+nav{display:flex;border-radius:26px;padding:4px}
+nav button{flex:1;padding:9px;border-radius:22px;font-weight:600}
+.accent,nav button.on{background:linear-gradient(135deg,#6d5bff,#22a9f3);color:#fff;filter:brightness(var(--dim))}
+ul{list-style:none;overflow:auto;flex:1;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-content:start;padding:2px 8px 2px 2px}
+li{display:flex;align-items:center;gap:12px;border-radius:18px;padding:9px;cursor:pointer}
+li.on{border-color:#6d5bff;background:rgba(109,91,255,.22)}
+.name{flex:1;min-width:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-weight:600}
+.cover{width:50px;height:50px;border-radius:14px;flex:none;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#6d5bff,#22a9f3);color:#fff;font-weight:700;filter:brightness(var(--dim))}
+.cover img{width:100%;height:100%;object-fit:contain;background:#fff}
+#player{border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:26px;text-align:center;min-height:0}
+#big{width:min(100%,45vh);height:auto;aspect-ratio:1;border-radius:26px;font-size:64px}
+#title{font-size:24px;font-weight:700;overflow-wrap:anywhere}
+#sub{color:var(--sub);min-height:1.4em}
+#controls{display:flex;align-items:center;gap:22px}
+#controls svg{width:32px;height:32px}
+#play{width:84px;height:84px}
+#fav{display:flex;align-items:center;gap:8px;border-radius:22px;padding:9px 18px;font-weight:600;flex:none}
+#fav[hidden]{display:none}
+#genres{display:flex;flex-wrap:wrap;gap:8px}
+#genres[hidden]{display:none}
+#genres button{border-radius:18px;padding:6px 14px}
+#genres button.on{background:linear-gradient(135deg,#6d5bff,#22a9f3);color:#fff;filter:brightness(var(--dim))}
+#volume{width:70%;accent-color:#6d5bff}
+.empty{text-align:center;color:var(--sub);padding:40px}
+.empty button{display:inline-block;margin-top:14px;padding:10px 22px;border-radius:22px}
+@media(max-width:760px){#app{grid-template-columns:1fr;grid-template-rows:1fr auto}#player{gap:8px;padding:12px}#big,#volume,#sub{display:none}}
+</style>
+</head>
+<body>
+<div class="blob" style="background:#8b6cff;left:-20vmax;top:-25vmax"></div>
+<div class="blob" style="background:#22d3ee;right:-20vmax;top:0"></div>
+<div class="blob" style="background:#ff6fc2;left:-20vmax;bottom:-20vmax"></div>
+<div class="blob" style="background:#5b8cff;right:-10vmax;bottom:-30vmax"></div>
+
+<div id="app">
+  <div id="left">
+    <header>
+      <h1><img id="brand" src="logo-hell.png" alt="RadiOtter"></h1>
+      <input id="search" class="glass" type="search" autocomplete="off" spellcheck="false" placeholder="Sender suchen" aria-label="Sender suchen">
+      <button class="glass" id="theme"></button>
+    </header>
+    <nav class="glass">
+      <button data-tab="stations" class="on">Radiosender</button>
+      <button data-tab="favs">Favoriten</button>
+      <button data-tab="music">Meine Musik</button>
+    </nav>
+    <div id="genres" hidden></div>
+    <ul id="list"></ul>
+  </div>
+  <main id="player" class="glass">
+    <div class="cover" id="big">♪</div>
+    <div><div id="title">Wähle einen Sender</div><div id="sub"></div></div>
+    <button class="glass" id="fav" hidden></button>
+    <div id="controls">
+      <button class="round" id="prev" aria-label="Zurück"></button>
+      <button class="round accent" id="play" aria-label="Wiedergabe oder Pause"></button>
+      <button class="round" id="next" aria-label="Weiter"></button>
+    </div>
+    <input id="volume" type="range" min="0" max="1" step="0.01" aria-label="Lautstärke">
+  </main>
+</div>
+<audio id="audio"></audio>
+<video id="intro" playsinline></video>
+
+<script src="logos.js"></script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const audio = $("audio");
+const ICONS = {
+  play:'M8 5v14l11-7z', pause:'M6 5h4v14H6zm8 0h4v14h-4z', prev:'M6 6h2v12H6zm3.500 6 8.500 6V6z',
+  next:'M16 6h2v12h-2zM6 18l8.500-6L6 6z', star:'m12 17.3 6.200 3.700-1.600-7 5.400-4.700-7.200-.6L12 2 9.200 8.700 2 9.300l5.500 4.700L5.800 21z',
+  starOff:'m22 9.2-7.200-.6L12 2 9.200 8.600 2 9.200l5.500 4.800L5.800 21 12 17.300 18.200 21l-1.600-7zM12 15.400l-3.8 2.300 1-4.300-3.300-2.9 4.400-.4L12 6.100l1.700 4 4.400.4-3.300 2.900 1 4.300z',
+  sun:'M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM11 1h2v4h-2zm0 18h2v4h-2zM1 11h4v2H1zm18 0h4v2h-4zM4.200 5.600l1.400-1.400 2.900 2.800-1.500 1.500zm11.300 11.400 1.500-1.500 2.800 2.900-1.400 1.400zM4.200 18.400 7 15.500 8.500 17l-2.900 2.800zM15.500 7l2.900-2.800 1.400 1.400L17 8.500z',
+  moon:'M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.4A5.500 5.500 0 0 1 13.400 3.1C12.900 3 12.500 3 12 3z'
+};
+const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[n]}"/></svg>`;
+
+function load(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+const save = (key, value) => localStorage.setItem(key, JSON.stringify(value));
+
+let tab = "stations", stations = [], results = null, tracks = [], favs = load("favs", []);
+let queue = [], current = load("last", null), musicFolder = null, status = "Sender werden geladen …";
+
+// Theme
+let dark = load("dark", matchMedia("(prefers-color-scheme: dark)").matches);
+function applyTheme() {
+  document.documentElement.classList.toggle("dark", dark);
+  $("brand").src = dark ? "logo-dunkel.png" : "logo-hell.png";
+  $("theme").innerHTML = icon(dark ? "sun" : "moon") + (dark ? "Hell" : "Dunkel");
+}
+$("theme").onclick = () => { dark = !dark; save("dark", dark); applyTheme(); };
+
+// Stations from the free radio-browser.info directory
+const SERVERS = ["de1", "de2", "nl1", "at1"].map(s => `https://${s}.api.radio-browser.info/json/stations/`);
+async function api(path) {
+  for (const server of SERVERS) {
+    try {
+      const response = await fetch(server + path, { signal: AbortSignal.timeout(8000) });
+      if (response.ok) return (await response.json()).map(s => ({
+        id: s.stationuuid, name: s.name.trim(), url: s.url_resolved || s.url,
+        logo: s.favicon, home: s.homepage, clicks: s.clickcount, tags: (s.tags || "").split(",").length
+      }));
+    } catch { /* try the next server */ }
+  }
+  throw new Error("offline");
+}
+// Stations of the same broadcaster (website and first word) can lend each other a logo.
+const host = s => { try { return new URL(s.home).hostname.replace(/^www\./, ""); } catch { return ""; } };
+// Entries without a website are matched by the first two words of their name.
+const words = s => s.name.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const nameKey = s => { const w = words(s); return w.length > 1 && !(w[0] === "radio" && w[1] === "fm") ? w[0] + " " + w[1] : ""; };
+const nameDomains = new Map();
+function domainOf(s) {
+  if (host(s)) return host(s);
+  // Only if nearly all namesakes point to the same website.
+  const counts = [...(nameDomains.get(nameKey(s)) || [])].sort((a, b) => b[1] - a[1]);
+  const total = counts.reduce((sum, c) => sum + c[1], 0);
+  return counts.length && counts[0][1] >= total * 0.8 ? counts[0][0] : "";
+}
+const brand = s => domainOf(s) && domainOf(s) + "|" + words(s)[0];
+const siblings = new Map();
+function remember(list) {
+  for (const s of list) {
+    if (!host(s) || !nameKey(s)) continue;
+    const counts = nameDomains.get(nameKey(s)) || nameDomains.set(nameKey(s), new Map()).get(nameKey(s));
+    counts.set(host(s), (counts.get(host(s)) || 0) + 1);
+  }
+  for (const s of list) {
+    if (!s.logo || !brand(s)) continue;
+    const known = siblings.get(brand(s)) || siblings.set(brand(s), new Set()).get(brand(s));
+    if (known.size < 4) known.add(s.logo);
+  }
+  return list;
+}
+
+// Directory logos are often missing or dead, so several sources are tried one after the other.
+function logoSources(station) {
+  const domain = domainOf(station);
+  return [...new Set([
+    station.logo,
+    ...(siblings.get(brand(station)) || []),
+    typeof SITE_LOGOS === "object" ? SITE_LOGOS[domain] : "",
+    domain ? `https://icons.duckduckgo.com/ip3/${domain}.ico` : ""
+  ].filter(url => url && /^https?:/.test(url))
+   .map(url => url.startsWith("https://upload.wikimedia.org/") ? url.replace(/\/\d+px-/, "/500px-") : url))];
+}
+
+function cover(element, station) {
+  const initials = station.local ? "♪" : station.name.replace(/[^\p{L}\p{N} ]/gu, "").split(" ").filter(Boolean).slice(0, 2).map(w => w[0]).join("").toUpperCase();
+  element.textContent = initials || "♪";
+  if (station.local) return;
+  element.dataset.station = station.id;
+  const sources = logoSources(station);
+  const next = () => {
+    const url = sources.shift();
+    // The big cover may show another station by now.
+    if (!url || element.dataset.station !== station.id) return;
+    const image = new Image();
+    image.alt = "";
+    image.referrerPolicy = "no-referrer";
+    image.onload = () => { if (element.dataset.station === station.id) element.replaceChildren(image); };
+    image.onerror = next;
+    image.src = url;
+  };
+  next();
+}
+
+const isFav = id => favs.some(f => f.id === id);
+function toggleFav(station) {
+  favs = isFav(station.id) ? favs.filter(f => f.id !== station.id) : [...favs, station];
+  save("favs", favs);
+  render();
+  showPlayer();
+}
+
+function emptyRow(text, button, action) {
+  const row = document.createElement("div");
+  row.className = "empty";
+  row.textContent = text;
+  if (button) {
+    const b = document.createElement("button");
+    b.className = "accent";
+    b.textContent = button;
+    b.onclick = action;
+    row.append(document.createElement("br"), b);
+  }
+  return row;
+}
+
+function visible() {
+  const query = $("search").value.trim().toLowerCase();
+  if (tab === "stations") return query || genre ? (results || []) : stations;
+  const list = tab === "favs" ? favs : tracks;
+  return list.filter(s => s.name.toLowerCase().includes(query));
+}
+
+function render() {
+  const list = visible();
+  const items = list.map(station => {
+    const li = document.createElement("li");
+    li.className = "glass" + (current && current.id === station.id ? " on" : "");
+    li.tabIndex = 0;
+    const art = document.createElement("div");
+    art.className = "cover";
+    cover(art, station);
+    const name = document.createElement("span");
+    name.className = "name";
+    name.textContent = station.name;
+    li.append(art, name);
+    if (!station.local) {
+      const star = document.createElement("button");
+      star.className = "round";
+      star.innerHTML = icon(isFav(station.id) ? "star" : "starOff");
+      star.setAttribute("aria-label", isFav(station.id) ? "Aus Favoriten entfernen" : "Zu Favoriten");
+      star.onclick = e => { e.stopPropagation(); toggleFav(station); };
+      li.append(star);
+    }
+    li.onclick = () => { queue = list; play(station); };
+    li.onkeydown = e => { if (e.key === "Enter" && e.target === li) li.click(); };
+    return li;
+  });
+  if (tab === "music" && !tracks.length) {
+    items.push(musicFolder
+      ? emptyRow("Musikordner gemerkt. Windows fragt nach jedem Start einmal nach.", "Musik laden", reopenFolder)
+      : emptyRow("Wähle den Ordner mit deinen MP3s.", "Ordner wählen", chooseFolder));
+  } else if (!items.length) {
+    items.push(emptyRow(tab === "favs" ? "Tippe bei einem Sender auf den Stern." : status || "Keine Sender gefunden."));
+  }
+  if (tab === "music" && tracks.length) items.push(emptyRow("", "Anderen Ordner wählen", chooseFolder));
+  $("list").replaceChildren(...items);
+}
+
+function showPlayer() {
+  if (!current) return;
+  $("title").textContent = current.name;
+  $("fav").hidden = !!current.local;
+  const saved = isFav(current.id);
+  $("fav").innerHTML = icon(saved ? "star" : "starOff") + (saved ? "Favorit" : "Zu Favoriten");
+  $("fav").setAttribute("aria-pressed", saved);
+  cover($("big"), current);
+  const playing = !audio.paused;
+  $("play").innerHTML = icon(playing ? "pause" : "play");
+  if ("mediaSession" in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: current.name, artist: "RadiOtter" });
+    navigator.mediaSession.playbackState = playing ? "playing" : "paused";
+  }
+}
+
+let objectUrl = null;
+async function play(station) {
+  intro.pause();
+  current = station;
+  $("sub").textContent = "";
+  if (objectUrl) URL.revokeObjectURL(objectUrl);
+  objectUrl = null;
+  if (station.local) {
+    objectUrl = URL.createObjectURL(await station.file());
+    audio.src = objectUrl;
+  } else {
+    audio.src = station.url;
+    save("last", station);
+  }
+  audio.play().catch(e => { if (e.name !== "AbortError") $("sub").textContent = "Dieser Sender lässt sich gerade nicht abspielen."; });
+  showPlayer();
+  render();
+}
+function toggle() {
+  if (!current) { if (visible().length) { queue = visible(); play(queue[0]); } return; }
+  if (!audio.paused) { audio.pause(); return; }
+  // A paused stream restarts live; a local file continues where it stopped.
+  if (current.local && audio.src) audio.play(); else play(current);
+}
+function skip(step) {
+  if (!queue.length) queue = visible();
+  if (!queue.length) return;
+  const index = queue.findIndex(s => current && s.id === current.id);
+  play(queue[(index + step + queue.length) % queue.length]);
+}
+
+audio.onplaying = () => { $("sub").textContent = ""; showPlayer(); };
+audio.onpause = showPlayer;
+audio.onwaiting = () => { $("sub").textContent = "Verbinde …"; };
+audio.onerror = () => { $("sub").textContent = "Dieser Sender lässt sich gerade nicht abspielen."; showPlayer(); };
+audio.onended = () => { if (current && current.local) skip(1); };
+$("play").onclick = toggle;
+$("fav").onclick = () => toggleFav(current);
+$("prev").onclick = () => skip(-1);
+$("next").onclick = () => skip(1);
+$("volume").value = audio.volume = load("volume", 0.8);
+$("volume").oninput = e => { audio.volume = +e.target.value; save("volume", audio.volume); };
+if ("mediaSession" in navigator) {
+  navigator.mediaSession.setActionHandler("play", toggle);
+  navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+  navigator.mediaSession.setActionHandler("previoustrack", () => skip(-1));
+  navigator.mediaSession.setActionHandler("nexttrack", () => skip(1));
+}
+document.addEventListener("keydown", e => {
+  if (e.code === "Space" && !e.target.closest("input,button,li")) { e.preventDefault(); toggle(); }
+});
+
+// Own music: the chosen folder is remembered in IndexedDB.
+function store(mode, run) {
+  return new Promise((resolve, reject) => {
+    const open = indexedDB.open("radiotter", 1);
+    open.onupgradeneeded = () => open.result.createObjectStore("s");
+    open.onerror = () => reject(open.error);
+    open.onsuccess = () => {
+      const request = run(open.result.transaction("s", mode).objectStore("s"));
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+    };
+  });
+}
+const AUDIO = /\.(mp3|m4a|aac|flac|ogg|wav|opus)$/i;
+async function readFolder(folder, found) {
+  for await (const entry of folder.values()) {
+    if (entry.kind === "directory") await readFolder(entry, found);
+    else if (AUDIO.test(entry.name)) found.push({ id: "local_" + found.length, name: entry.name.replace(AUDIO, ""), local: true, file: () => entry.getFile() });
+  }
+  return found;
+}
+async function showFolder() {
+  tracks = (await readFolder(musicFolder, [])).sort((a, b) => a.name.localeCompare(b.name, "de"));
+  render();
+  if (!tracks.length) $("list").prepend(emptyRow("In diesem Ordner liegen keine Musikdateien."));
+}
+async function chooseFolder() {
+  try { musicFolder = await showDirectoryPicker({ id: "music", startIn: "music" }); }
+  catch { return; }
+  store("readwrite", s => s.put(musicFolder, "folder")).catch(() => {});
+  await showFolder();
+}
+async function reopenFolder() {
+  if (await musicFolder.requestPermission() === "granted") await showFolder();
+}
+
+document.querySelectorAll("nav button").forEach(button => button.onclick = () => {
+  tab = button.dataset.tab;
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b === button));
+  $("search").placeholder = tab === "stations" ? "Sender suchen" : "Suchen";
+  showGenres();
+  if (tab === "stations" && (genre || $("search").value.trim())) search(); else render();
+});
+
+// The genre filter works with and without a search word. The tags are how the station directory spells them.
+const GENRES = [["Rock", ["rock"]], ["Pop", ["pop"]], ["Techno", ["techno"]], ["Dance", ["dance"]], ["Schlager", ["schlager"]],
+  ["Hip-Hop", ["hip hop", "hiphop", "hip-hop"]], ["Oldies", ["oldies"]], ["Klassik", ["classical", "klassik"]], ["Jazz", ["jazz"]]];
+let genre = null;
+function showGenres() {
+  $("genres").hidden = tab !== "stations";
+}
+$("genres").replaceChildren(...GENRES.map(entry => {
+  const chip = document.createElement("button");
+  chip.className = "glass";
+  chip.textContent = entry[0];
+  chip.onclick = () => {
+    genre = genre === entry ? null : entry;
+    [...$("genres").children].forEach((c, i) => c.classList.toggle("on", GENRES[i] === genre));
+    search();
+  };
+  return chip;
+}));
+showGenres();
+
+// A genre alone lists German stations; together with a name, all countries.
+async function find(query) {
+  const rest = "order=clickcount&reverse=true&limit=100&hidebroken=true";
+  if (!genre) return api(`byname/${encodeURIComponent(query)}?${rest}`);
+  const where = query ? `name=${encodeURIComponent(query)}` : "countrycode=DE";
+  const name = query ? `name=${encodeURIComponent(query)}&` : "";
+  const language = new Intl.DisplayNames("en", { type: "language" }).of(navigator.language.split("-")[0]).toLowerCase();
+  // Stations listing dozens of genres only want to show up everywhere.
+  const byTag = async params => (await Promise.all(genre[1].map(tag => api(`search?tag=${encodeURIComponent(tag)}&${params}&${rest}`))))
+    .flat().filter(s => query || s.tags <= 10).sort((a, b) => b.clicks - a.clicks);
+  const [inLanguage, others] = await Promise.all([byTag(`${name}language=${language}`), byTag(where)]);
+  // First the ten most played stations in the listener's language, then the rest.
+  const top = [...new Map(inLanguage.map(s => [s.name.toLowerCase(), s])).values()].slice(0, 10);
+  return [...new Map([...top, ...others].map(s => [s.id, s])).values()];
+}
+
+let timer, searchRun = 0;
+$("search").oninput = search;
+function search() {
+  clearTimeout(timer);
+  showGenres();
+  const run = ++searchRun, query = $("search").value.trim();
+  results = null;
+  if (tab !== "stations" || !(query || genre)) { render(); return; }
+  results = null;
+  status = "Suche läuft …";
+  render();
+  timer = setTimeout(async () => {
+    let found = [];
+    try { found = remember(await find(query)); status = ""; }
+    catch { status = "Keine Verbindung zum Senderverzeichnis."; }
+    if (run !== searchRun) return;
+    results = found;
+    render();
+  }, 350);
+}
+
+const intro = $("intro");
+function closeIntro() {
+  intro.pause();
+  intro.style.opacity = 0;
+  setTimeout(() => intro.remove(), 400);
+}
+intro.src = dark ? "intro-dunkel.mp4" : "intro-hell.mp4";
+intro.onended = intro.onerror = intro.onclick = closeIntro;
+intro.play().catch(closeIntro);
+// Never let the intro block the app.
+setTimeout(closeIntro, 4000);
+
+$("prev").innerHTML = icon("prev");
+$("next").innerHTML = icon("next");
+$("play").innerHTML = icon("play");
+applyTheme();
+showPlayer();
+render();
+store("readonly", s => s.get("folder")).then(folder => { musicFolder = folder || null; render(); }).catch(() => {});
+api("bycountrycodeexact/DE?order=clickcount&reverse=true&limit=40&hidebroken=true")
+  .then(list => { stations = remember(list); status = ""; })
+  .catch(() => { status = "Keine Verbindung zum Senderverzeichnis."; })
+  .finally(render);
+</script>
+</body>
+</html>

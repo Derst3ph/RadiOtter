@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Nomi</string>
+    <string name="detail_tags">Teglar</string>
+    <string name="detail_country">Mamlakat</string>
+    <string name="detail_create_shortcut">Asosiy ekranga qoʻshish</string>
+    <string name="detail_language">Til</string>
+    <string name="detail_weblink">Veb havola</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Tinglash</string>
+    <string name="detail_pause">Pauza</string>
+    <string name="detail_stop">Toʻxtatish</string>
+    <string name="detail_share">Ulashish</string>
+    <string name="detail_play_in_AMARadio">RadiOtter-da tinglash</string>
+
+    <string name="action_links">Havolalar</string>
+    <string name="action_homepage">Bosh sahifa</string>
+    <string name="action_favorite">Saralangan</string>
+    <string name="action_starred_add">Saralanganlarga qoʻshish</string>
+    <string name="action_starred_remove">Saralanganlardan olib tashlash</string>
+
+    <string name="action_station_visit_website">Veb-saytga oʻtish</string>
+    <string name="action_station_copy_stream_url">Oqim URL-ni nusxalash</string>
+    <string name="action_station_share">Ulashish</string>
+
+    <string name="action_local">Mahalliy</string>
+    <string name="action_skip_to_next">Keyingi</string>
+    <string name="action_pause">Pauza</string>
+    <string name="action_skip_to_previous">Oldingi</string>
+    <string name="action_resume">Davom ettirish</string>
+    <string name="action_stop">Toʻxtatish</string>
+    <string name="action_search">Qidirish</string>
+    <string name="action_delete">Oʻchirish</string>
+    <string name="action_delete_history">Tarixni oʻchirish</string>
+    <string name="action_delete_favorites">Barcha saralanganlarni oʻchirish</string>
+    <string name="action_delete_stream_history">Treklar tarixini tozalash</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="action_top_click">Eng koʻp tinglangan</string>
+    <string name="action_toggle_view">Koʻrinishni oʻzgartirish</string>
+    <string name="action_top_vote">Eng koʻp ovoz olgan</string>
+    <string name="action_changed_lately">Yaqinda oʻzgartirilgan</string>
+    <string name="action_currently_playing">Hozir tinglanmoqda</string>
+    <string name="action_tags">Teglar</string>
+    <string name="action_countries">Mamlakatlar/Hududlar</string>
+    <string name="action_languages">Tillar</string>
+    <string name="action_edit">Tahrirlash</string>
+    <string name="action_copy_info">Maʻlumotni nusxalash</string>
+    <string name="action_rename_tab">Varaq nomini oʻzgartirish</string>
+    <string name="error_filter_name_required">Iltimos, avval ushbu filtr varagʻi uchun nom kiriting</string>
+    <string name="confirm_delete_filter_tab">Haqiqatan ham \"%1$s\" filtrini oʻchirmoqchimisiz?</string>
+    <string name="filter_empty_title">Oʻz radio stansiyalar tasmangizni yarating</string>
+    <string name="filter_empty_desc">Bir nechta mezonlarni birlashtirib, shaxsiy koʻrinish yarating. Qidiruvni quyidagilar orqali cheklashingiz mumkin:</string>
+    <string name="filter_empty_filter_by">Saralash turi:</string>
+    <string name="filter_empty_filter_desc">Mamlakat, Radio stansiya nomi, Teglar yoki Til</string>
+    <string name="filter_empty_sort_by">Tartiblash:</string>
+    <string name="filter_empty_sort_desc">Kliklar, Alifbo, Ovozlar yoki Oxirgi oʻzgarish</string>
+    <string name="filter_empty_hint">Ushbu koʻrinishni saqlash uchun yuqoridagi maydonga nom yozing!</string>
+    <string name="error_station_load">Radio stansiyaga ulanib boʻlmadi</string>
+    <string name="error_list_update">Radio-Browser serveriga ulanib boʻlmadi</string>
+
+    <string name="error_no_connection">Internet ulanishi mavjud emas</string>
+    <string name="warning_volume_zero">Ovoz darajasi nolga teng. Hech narsa eshitilmasligi mumkin.</string>
+
+    <string name="share_action">Radio stansiya havolasini ulashish…</string>
+
+    <string name="nav_item_stations">Radio stansiyalar</string>
+    <string name="nav_item_starred">Saralanganlar</string>
+    <string name="nav_item_history">Tarix</string>
+    <string name="nav_item_settings">Sozlamalar</string>
+
+    <string name="about_version">Versiya: %1$s</string>
+    <string name="detail_star">Saralanganlarga qoʻshish</string>
+    <string name="detail_unstar">Saralanganlardan olib tashlash</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Yuklanmoqda…</string>
+
+    <string name="sleep_timer" formatted="true">Uyqu taymeri: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Tanlangan vaqtdan soʻng tinglashni toʻxtatish</string>
+    <string name="sleep_timer_apply">Qoʻllash</string>
+    <string name="sleep_timer_clear">Oʻchirish</string>
+    <string name="nav_item_add_sleep">Uyqu taymeri</string>
+
+    <string name="nav_item_save_playlist">Saralanganlarni pleylist sifatida eksport qilish</string>
+    <string name="nav_item_load_playlist">Pleylistdan saralanganlarni import qilish</string>
+    <string name="nav_item_save_history_playlist">Tarixni pleylist sifatida eksport qilish</string>
+    <string name="confirm_overwrite_file">Faylni almashtirishni xohlaysizmi?</string>
+    <string name="dialog_hint_file_name">Fayl nomini kiriting</string>
+    <string name="error_empty_field">Bu maydon toʻldirilishi shart</string>
+    <string name="error_invalid_file_name">Fayl nomi notoʻgʻri</string>
+    <string name="label_button_cancel">Bekor qilish</string>
+    <string name="label_button_overwrite">Almashtirish</string>
+    <string name="notify_load_playlist_nok">%1$s&#47;%2$s dan import qilib boʻlmadi</string>
+    <string name="notify_load_playlist_now">%1$s&#47;%2$s dan import qilinmoqda, iltimos kuting.</string>
+    <string name="notify_load_playlist_ok">%2$s&#47;%3$s dan %1$d ta stansiya import qilindi</string>
+    <string name="notify_save_playlist_nok">%1$s&#47;%2$s ga eksport qilib boʻlmadi</string>
+    <string name="notify_save_playlist_now">%1$s&#47;%2$s ga eksport qilinmoqda, iltimos kuting.</string>
+    <string name="notify_save_playlist_ok">%1$s&#47;%2$s ga muvaffaqiyatli eksport qilindi</string>
+    <string name="notify_sync_list_deleted_entries">Roʻyxatdagi %2$d ta mahalliy stansiyadan %1$d tasi serverda mavjud emas deb belgilandi</string>
+
+    <string name="searchpreference_clear_history">Tarixni tozalash</string>
+    <string name="searchpreference_no_results">Natijalar yoʻq</string>
+    <string name="searchpreference_search">Qidirish…</string>
+    <string name="settings_appearance">Koʻrinish</string>
+    <string name="settings_theme_selection_title">Mavzu</string>
+    <string name="theme_light">Yorugʻ</string>
+    <string name="theme_dark">Qorongʻu</string>
+    <string name="theme_system">Tizimga mos</string>
+    <string name="settings_compact_style">Ixcham rejim</string>
+    <string name="settings_compact_style_desc_off">Katta piktogramma va radio stansiya maʻlumotlari</string>
+    <string name="settings_compact_style_desc_on">Kichik piktogramma va maʻlumotlarsiz</string>
+    <string name="settings_bottom_navigation">Pastki navigatsiya</string>
+    <string name="settings_ui_scale">UI masshtabi</string>
+    <string name="settings_language">Til</string>
+    <string name="ui_scale_compact">Ixcham</string>
+    <string name="ui_scale_standard">Tizim standarti</string>
+    <string name="ui_scale_large">Katta</string>
+    <string name="ui_scale_extra_large">Juda katta</string>
+
+    <string name="settings_interaction">Oʻzaro taʻsir</string>
+    <string name="settings_single_use_tags">Kam foydalaniladigan teglarni koʻrsatish</string>
+    <string name="settings_single_use_tags_desc_off">Kam foydalaniladigan teglar koʻrsatilmaydi</string>
+    <string name="settings_single_use_tags_desc_on">Kam foydalaniladigan teglar koʻrsatiladi</string>
+
+    <string name="settings_show_broken">Ishlamayotgan radio stansiyalar</string>
+    <string name="settings_show_broken_on">Ishlamayotgan radio stansiyalarni roʻyxatda koʻrsatish</string>
+    <string name="settings_show_broken_off">Ishlamayotgan radio stansiyalarni roʻyxatda koʻrsatmaslik</string>
+
+    <string name="settings_startup_behaviour">Boshlanish harakati</string>
+    <string name="action_grid_view">Toʻr koʻrinishi</string>
+    <string name="action_list_view">Roʻyxat koʻrinishi</string>
+
+    <string name="startup_action_title">Boshlanish harakati</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Barcha radio stansiyalarni koʻrsatish</string>
+    <string name="startup_show_favorites">Saralanganlarni koʻrsatish</string>
+    <string name="startup_show_history">Tarixni koʻrsatish</string>
+    <string name="startup_show_last_view">Oxirgi koʻrinish</string>
+
+    <string name="settings_load_icons">Radio stansiya piktogrammalarini koʻrsatish</string>
+    <string name="settings_load_icons_on">Piktogrammalar yuklab olinadi</string>
+    <string name="settings_load_icons_off">Piktogrammalar yuklab olinmaydi</string>
+
+    <string name="settings_auto_favorite">Avto-saralangan</string>
+    <string name="settings_auto_favorite_on">Tinglash vaqtida radio stansiyalarni avtomatik ravishda saralanganlarga qoʻshish</string>
+    <string name="settings_auto_favorite_off">Tinglash vaqtida radio stansiyalarni avtomatik ravishda saralanganlarga qoʻshmaslik</string>
+
+    <string name="settings_play">Pleyer</string>
+    <string name="settings_auto_play_on_startup">Avto-tinglash</string>
+    <string name="settings_auto_play_on_startup_on">Ilovaga kirganda oxirgi radio stansiyani tinglash</string>
+    <string name="settings_auto_play_on_startup_off">Ilovaga kirganda oxirgi radio stansiyani tinglamaslik</string>
+    <string name="settings_auto_off_on_startup">Avto-toʻxtatish</string>
+    <string name="settings_auto_off_on_startup_on">Avto-tinglash bilan avto-toʻxtatish taymeridan foydalanish</string>
+    <string name="settings_auto_off_on_startup_off">Avto-tinglash bilan avto-toʻxtatish taymeridan foydalanmaslik</string>
+    <string name="settings_auto_off_sleep_timer">Avto-toʻxtatish taymeri</string>
+    <string name="settings_auto_off_sleep_timer_desc">%1$s daqiqadan soʻng toʻxtatish</string>
+    <string name="settings_play_external">Tashqi pleyerni yoqish</string>
+    <string name="settings_play_external_desc_on">Radio stansiyalarni tashqi pleyerda tinglash</string>
+    <string name="settings_play_external_desc_off">Radio stansiyalarni RadiOtter-da tinglash</string>
+    <string name="settings_equalizer">Ekvalayzer</string>
+
+    <string name="settings_connectivity">Ulanish</string>
+    <string name="settings_connect_timeout">Ulanish kutish vaqti</string>
+    <string name="settings_read_timeout">Oʻqish kutish vaqti</string>
+    <string name="settings_resume_timeout">Davom ettirish kutish vaqti</string>
+    <string name="settings_retry_timeout">Qayta urinish kutish vaqti</string>
+    <string name="settings_retry_delay">Qayta ulanish kechikishi</string>
+    <string name="settings_proxy">Proksi</string>
+    <string name="settings_proxy_login">Foydalanuvchi nomi</string>
+    <string name="settings_proxy_password">Parol</string>
+    <string name="settings_proxy_action_test">Tekshirish</string>
+    <string name="settings_proxy_working">%s ga muvaffaqiyatli ulandi</string>
+    <string name="settings_proxy_not_working">%1$s ga ulanib boʻlmadi\n%2$s</string>
+    <string name="settings_proxy_invalid">Proksi uchun kiritilgan qiymatlar notoʻgʻri</string>
+    <string name="ignore_proxy_settings_invalid">Notoʻgʻri proksi sozlamalari eʼtiborga olinmadi</string>
+    <string name="settings_seconds_format">%d soniya</string>
+    <string name="settings_milliseconds_format">%d millisoniya</string>
+
+    <string name="settings_pause_when_noisy">Quloqchin uzilganda toʻxtatish</string>
+
+    <string name="settings_auto_resume_do_not_resume">Davom ettirmaslik</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Simli ulanishda davom ettirish</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Simli quloqchin ulanganda tinglashni davom ettirish</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Bluetooth ulanishda davom ettirish</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Bluetooth A2DP qurilmasi ulanganda tinglashni davom ettirish</string>
+
+    <string name="settings_auto_resume_on_any_connected">Har qanday ulanishda davom ettirish</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi yoʻqligi haqida ogohlantirish</string>
+    <string name="settings_warn_no_wifi_on">Wi-Fi ulanishisiz tinglaganda ogohlantirish</string>
+    <string name="settings_warn_no_wifi_off">Wi-Fi ulanishi boʻlmasa ham ogohlantirmaslik</string>
+
+    <string name="notify_pre_play">Ulanmoqda</string>
+    <string name="notify_play">Tinglanmoqda</string>
+    <string name="notify_paused">Toʻxtatib turildi</string>
+    <string name="notify_metered_connection">Pullik ulanish</string>
+
+    <string name="notify_starred">Radio stansiya saralanganlarga qoʻshildi</string>
+    <string name="notify_autostarred">Radio stansiya avtomatik ravishda saralanganlarga qoʻshildi</string>
+    <string name="notify_unstarred">Radio stansiya saralanganlardan olib tashlandi</string>
+    <string name="notify_deleted_favorites">Saralanganlar oʻchirildi</string>
+    <string name="notify_deleted_history">Tarix oʻchirildi</string>
+
+    <string name="notify_open_link_failure">Havolani ochish uchun ilova topilmadi</string>
+
+    <string name="notify_station_removed_from_list">1 tasi olib tashlandi</string>
+    <string name="action_station_removed_from_list_undo">QAYTARISH</string>
+
+    <string name="alert_delete_history">Haqiqatan ham tarixni oʻchirmoqchimisiz?</string>
+    <string name="alert_delete_favorites">Haqiqatan ham barcha saralanganlarni oʻchirmoqchimisiz?</string>
+    <string name="yes">Ha</string>
+    <string name="no">Yoʻq</string>
+
+    <string name="alert_select_player">Iltimos, pleyerni tanlang</string>
+    <string name="alert_select_player_name">Nomi</string>
+    <string name="hostname">Server manzili</string>
+    <string name="port">Tarmoq porti</string>
+
+    <string name="alert_press_back_to_exit">Chiqish uchun orqaga tugmasini yana bir marta bosing</string>
+
+    <string name="error_stream_url">Oqim URL manzili bilan muammo</string>
+    <string name="error_caching_stream">Oqim keshlanishi bilan muammo</string>
+    <string name="error_play_stream">Oqimni tinglab boʻlmadi</string>
+    <string name="error_stream_reconnect_timeout">Oqimga qayta ulanib boʻlmadi: vaqt tugadi</string>
+    <string name="warning_no_network_trying_resume">Internet aloqasi yoʻq. Aloqa tiklanganda davom ettirishga harakat qilinadi.</string>
+    <string name="giving_up_resume">Tinglashni davom ettirish harakati toʻxtatildi</string>
+
+    <string name="error_grant_audiofocus">Tizim tomonidan audio fokus ruxsati berilmadi</string>
+
+    <string name="error_no_equalizer_found">Ekvalayzer ilovasi topilmadi</string>
+
+    <string name="player_info_status">Holati:&#160;</string>
+    <string name="player_info_status_stopped">toʻxtatilgan</string>
+    <string name="player_info_status_playing">tinglanmoqda</string>
+    <string name="player_info_transferred">Oʻtkazilgan maʻlumot: %1$s</string>
+
+    <string name="tab_player_art">Albom rasmi</string>
+    <string name="tab_player_info">Maʻlumot</string>
+    <string name="tab_player_history">Treklar tarixi</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ISHLAMAYAPTI</string>
+    <string name="station_detail_deleted_on_server">OʻCHIRILGAN</string>
+
+    <string name="station_details_clicks">%1$d marta tinglangan</string>
+    <string name="station_details_votes">%1$d ovoz</string>
+
+    <string name="image_button_disable">Oʻchirish</string>
+    <string name="image_button_delete">Oʻchirish</string>
+    <string name="image_button_more">Koʻproq</string>
+    <string name="image_button_less">Kamroq</string>
+    <string name="image_button_repeat">Takrorlash</string>
+    <string name="image_button_dont_repeat">Takrorlamaslik</string>
+    <string name="icon_click_trend_decreasing">Ommabopligi kamaymoqda</string>
+    <string name="icon_click_trend_increasing">Ommabopligi ortmoqda</string>
+    <string name="icon_click_trend_stable">Ommabopligi barqaror</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Reklamasiz va Maxfiy</string>
+
+    <string name="action_play_in_external">Tashqi pleyerda tinglash</string>
+    <string name="action_choose_external_player">Tashqi pleyerni tanlash</string>
+
+    <string name="settings_disable_battery_optimization">Fonda ijro etish</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Boshqa</string>
+    <string name="settings_rate_app">RadiOtter-ni baholang</string>
+    <string name="settings_rate_app_summary">Agar dastur sizga yoqsa, iltimos Play Store-da fikr qoldiring!</string>
+    <string name="settings_rate_app_github">RadiOtter yoqyapsizmi?</string>
+    <string name="settings_rate_app_github_summary">GitHub\'da yulduz qoldiring! Bu boshqalarga ilovani topishga yordam beradi va kelajakdagi rivojlanishni qoʻllab-quvvatlaydi.</string>
+    <string name="settings_statistics">Statistika</string>
+    <string name="settings_about">RadiOtter haqida</string>
+
+    <string name="description_btn_skip_to_next">Keyingisiga oʻtish</string>
+    <string name="description_btn_skip_to_previous">Oldingisiga oʻtish</string>
+
+    <string-array name="weekdays">
+        <item>Y</item>
+        <item>D</item>
+        <item>S</item>
+        <item>Ch</item>
+        <item>P</item>
+        <item>J</item>
+        <item>Sh</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Oqim URL manzili muvaffaqiyatli nusxalandi</string>
+    <string name="notify_track_info_copied">Trek maʻlumoti muvaffaqiyatli nusxalandi</string>
+
+    <string-array name="actions_station_link">
+        <item>Veb-saytga oʻtish</item>
+        <item>Oqim URL-ni nusxalash</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Pullik ulanish aniqlandi</string>
+    <string name="alert_metered_connection_message">Pullik ulanish qoʻshimcha xarajatlarga olib kelishi mumkin, davom ettirish uchun \'OK\' tugmasini bosing.</string>
+    <string name="nav_item_statistics">Statistika</string>
+    <string name="nav_item_about">Haqida</string>
+    <string name="refresh">Yangilash</string>
+    <string name="action_filter">Filtr</string>
+    <string name="filter_country">Mamlakat</string>
+    <string name="filter_tag">Teg</string>
+    <string name="filter_language">Til</string>
+    <string name="filter_sort_by">Tartiblash</string>
+    <string name="filter_reverse">Teskari tartib</string>
+    <string name="filter_apply">Filtrni qoʻllash</string>
+    <string name="sort_name">Nomi</string>
+    <string name="sort_votes">Ovozlar</string>
+    <string name="sort_clicks">Kliklar</string>
+    <string name="sort_lastchange">Oxirgi oʻzgarish</string>
+    <string name="filter_select_country">Mamlakatni tanlang</string>
+    <string name="filter_select_language">Tilni tanlang</string>
+    <string name="filter_type_tag">Tegni kiriting…</string>
+    <string name="filter_tap_to_configure">Sozlash uchun bosing</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Radio stansiya logotipi</string>
+    <string name="accessibility_favorite_selected">Saralangan, tanlangan</string>
+    <string name="accessibility_favorite_not_selected">Saralangan, tanlanmagan</string>
+    <string name="accessibility_category_icon">Turkum belgisi</string>
+    <string name="accessibility_playing">Hozir ijro etilmoqda</string>
+    <string name="accessibility_menu">Menyuni ochish</string>
+    <string name="accessibility_search_back">Qidiruvni yopish</string>
+    <string name="accessibility_filter_reverse">Saralash tartibini oʻzgartirish</string>
+    <string name="accessibility_clear_text">Matnni tozalash</string>
+    <string name="accessibility_back">Orqaga</string>
+    <string name="accessibility_configure">Sozlash</string>
+    <string name="accessibility_close">Yopish</string>
+    <string name="accessibility_add_filter">Filtr qoʻshish</string>
+    <string name="accessibility_station_options">Radio stansiya variantlari</string>
+    <string name="not_applicable">mavjud emas</string>
+    <string name="accessibility_station_description">Stansiya: %1$s, Til: %2$s, Teglar: %3$s</string>
+
+    <string name="error_no_file_manager">Tizim fayl boshqaruvchisi topilmadi. Iltimos, fayl tadqiqotchisi oʻrnatilgan va yoqilganligiga ishonch hosil qiling.</string>
+    <string name="error_no_browser">Veb-brauzer topilmadi. Iltimos, ushbu havolani ochish uchun brauzerni oʻrnating.</string>
+    <string name="error_no_homepage">Bu radio stansiya uchun bosh sahifa mavjud emas</string>
+    <string name="label_custom">Oʻzingizniki</string>
+    <string name="action_add_custom">Shaxsiy radio stansiya qoʻshish</string>
+    <string name="station_name">Radio stansiya nomi</string>
+    <string name="stream_url">Strim URL</string>
+    <string name="favicon_url">Stansiya logotipi URL-i (Favicon)</string>
+    <string name="select_image">Rasmni tanlang</string>
+    <string name="error_invalid_url">Yaroqli URL manzilini kiriting</string>
+    <string name="action_save">Saqlash</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Pleyerni tezkor boshqarish</string>
+    <string name="widget_description_full">Pleyer va radio stansiyalar roʻyxati</string>
+
+    <string name="settings_auto_db_update">Fon maʻlumotlarini sinxronlash</string>
+    <string name="settings_auto_db_update_desc">Radio-Browser API orqali stansiya maʻlumotlar bazasini avtomatik yangilash (tavsiya etiladi).</string>
+    <string name="settings_station_click_counter">Radio stansiyani bosish hisoblagichi</string>
+    <string name="settings_station_click_counter_desc">Tinglash hodisalarini anonim ravishda almashish orqali Radio-Browser statistikalarini qoʻllab-quvvatlang.</string>
+
+    <string name="settings_remove_notification_on_stop">Toʻxtatilganda bildirishnomani olib tashlang</string>
+    <string name="settings_remove_notification_on_stop_desc">Tinglash toʻxtatilganda media bildirishnomasini avtomatik ravishda olib tashlang</string>
+    <string name="settings_auto_resume_audio_focus">Audio fokus yoʻqolganidan keyin davom eting</string>
+    <string name="settings_auto_resume_audio_focus_desc">Telefon qoʻngʻiroqlari, signallar yoki boshqa audio toʻxtashlardan keyin avtomatik ravishda oʻynatishni davom ettiring</string>
+
+    <string name="settings_backup_restore">Zahira nusxa va tiklash</string>
+    <string name="settings_export_backup">Toʻliq zahira nusxasini yaratish (ZIP)</string>
+    <string name="settings_export_backup_desc">Barcha saralanganlar, shaxsiy stansiyalar va belgilarni ZIP faylida saqlaydi</string>
+    <string name="settings_import_backup">Zahira nusxasini tiklash (ZIP)</string>
+    <string name="settings_import_backup_desc">ZIP faylidan saralanganlar va shaxsiy stansiyalarni tiklaydi</string>
+    <string name="backup_export_success">Zahira nusxasi muvaffaqiyatli saqlandi</string>
+    <string name="backup_export_error">Zahira nusxasini saqlab boʻlmadi</string>
+    <string name="backup_import_success">Zahira nusxasi muvaffaqiyatli tiklandi</string>
+    <string name="backup_import_error">Zahira nusxasini tiklab boʻlmadi</string>
+
+    <string name="database_summary_title">Mahalliy maʻlumotlar bazasi</string>
+    <string name="database_total_stations">Jami radio stansiyalar</string>
+    <string name="database_last_sync">Oxirgi yangilanish</string>
+    <string name="database_update_now">Maʻlumotlar bazasini hozir yangilash</string>
+    <string name="database_full_update">Maʻlumotlar bazasini yangilash</string>
+    <string name="database_syncing">Sinxronlanmoqda…</string>
+    <string name="database_downloading">Yuklab olinmoqda…</string>
+    <string name="database_stations_loaded">%1$s ta radio stansiya</string>
+    <string name="database_sync_channel_name">Radio stansiyalar maʻlumotlar bazasini sinxronlash</string>
+    <string name="database_sync_success">Stansiyalar maʻlumotlar bazasi yangilanishi muvaffaqiyatli yakunlandi</string>
+    <string name="database_error_no_connection">Internet ulanishi yoʻq</string>
+    <string name="database_error_no_space">Diskkda yetarli joy yoʻq</string>
+    <string name="database_error_failed">Maʻlumotlar bazasini yangilash amalga oshmadi</string>
+
+    <string name="settings_disable_battery_optimization_desc">Ekran oʻchirilganda ham tinglashni davom ettirish uchun batareya sarfini \'Unrestricted\' deb sozlang.</string>
+    <string name="battery_opt_open_settings">Sozlamalarni ochish</string>
+    <string name="battery_opt_later">Keyinroq</string>
+
+    <string name="cast_network_title">Cast qurilmalarini toping</string>
+    <string name="cast_network_reason">Wi-Fi orqali Cast karnaylari va televizorlarini topish va ularga ulanish uchun mahalliy tarmoqqa ruxsat bering. Ruxsat berilgandan so‘ng, qurilmani tanlash uchun Translatsiya tugmasini yana bosing.</string>
+    <string name="cast_network_denied">Mahalliy tarmoqqa kirish o\'chirilgan. Ilova sozlamalarida “Yaqin-atrofdagi” qurilmalarga ruxsat bering, so‘ng “Translatsiya” tugmasini yana bir marta bosing. Ushbu telefonda radio tinglash mavjud bo\'lib qoladi.</string>
+    <string name="cast_network_settings">Sozlamalarni oching</string>
+    <string name="cast_network_continue">Davom eting</string>
+
+    <string name="action_later">Keyinchalik</string>
+
+    <string name="action_open_file_location">Fayl joylashuvini oching</string>
+    <string name="action_record">Yozib olish</string>
+    <string name="tab_recordings">Yozuvlar</string>
+    <string name="chapters">Boblar</string>
+    <string name="error_cannot_open_file">Faylni ochib bo\'lmadi</string>
+    <string name="error_external_player_not_found">Hech qanday tashqi audio pleyer ilovasi topilmadi</string>
+    <string name="error_sharing">Ulashishda xatolik yuz berdi</string>
+
+    <string name="accessibility_reorder">Stantsiyani ko\'chirish</string>
+    <string name="action_stop_recording">Yozishni to‘xtatish</string>
+    <string name="filter_all">Barchasi</string>
+    <string name="filter_date">Sana</string>
+    <string name="filter_date_from">Dan</string>
+    <string name="filter_date_to">Gacha</string>
+    <string name="notify_recording_saved">Yozuv saqlandi</string>
+    <string name="timer_infinite">Cheksiz</string>
+    <string name="accessibility_maximize_player">Pleyerni kattalashtirish</string>
+    <string name="accessibility_minimize_player">Pleyerni kichraytirish</string>
+    <string name="accessibility_reorder_station">%1$s tartibini o‘zgartirish</string>
+    <string name="action_move_down">Pastga siljitish</string>
+    <string name="action_move_to_top">Eng yuqoriga o‘tkazish</string>
+    <string name="action_move_up">Yuqoriga siljitish</string>
+    <string name="action_pause_recording">Yozishni pauza qilish</string>
+    <string name="action_play_recording">Yozuvni ijro etish</string>
+    <string name="dialog_move_to_position_title">"%1$s" ni pozitsiyaga o‘tkazish</string>
+    <string name="label_current_position">(joriy)</string>
+    <string name="accessibility_filter_date_from">Sanadan: %1$s</string>
+    <string name="accessibility_filter_date_to">Sanagacha: %1$s</string>
+    <string name="accessibility_filter_station">Stansiya filtri: %1$s</string>
+    <string name="accessibility_playback_speed">Ijro tezligi %1$s</string>
+    <string name="accessibility_seek_slider">Ijro holati</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Ijro tezligini o‘zgartirish</string>
+    <string name="action_clear_date_filter">Sana filtrini tozalash</string>
+    <string name="action_clear_station_filter">Stansiya filtrini tozalash</string>
+    <string name="action_forward_15s">15 soniya oldinga</string>
+    <string name="action_reset_playback_speed">Ijro tezligini 1x ga tiklash</string>
+    <string name="action_rewind_15s">15 soniya orqaga</string>
+    <string name="action_scroll_to_top">Eng yuqoriga aylantirish</string>
+    <string name="dialog_replace_recording_message">Hozirda "%1$s" yozib olinmoqda. Joriy yozuvni to‘xtatib, saqlashni va "%2$s" yozishni boshlashni xohlaysizmi?</string>
+    <string name="dialog_replace_recording_title">Yozib olinmoqda</string>
+    <string name="filter_all_stations">Barcha stansiyalar</string>
+    <string name="filter_date_any">Istalgan sana</string>
+    <string name="accessibility_sleep_timer_active_remaining">Faol, %1$s qoldi</string>
+    <string name="accessibility_filter_playlist">Pleylist filtri: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s ni o‘chirish</string>
+    <string name="accessibility_playlist_edit_stations">%1$s ichidagi stansiyalarni tahrirlash</string>
+    <string name="accessibility_playlist_rename">%1$s nomini o‘zgartirish</string>
+    <string name="action_clear_playlist_filter">Pleylist filtrini tozalash</string>
+    <string name="action_manage_station_playlists">Pleylistga qo‘shish</string>
+    <string name="action_remove_from_playlist">"%1$s" dan olib tashlash</string>
+    <string name="action_scroll_to_bottom">Eng pastga aylantirish</string>
+    <string name="favorite_list_add_stations">Sevimlilarni qo‘shish</string>
+    <string name="favorite_list_all">Barchasi</string>
+    <string name="favorite_list_assign_title">Pleylistlarga qo‘shish</string>
+    <string name="favorite_list_create">Yangi pleylist</string>
+    <string name="favorite_list_delete_message">"%1$s" o‘chirilsinmi? Stansiyalaringiz Sevimlilarda saqlanib qoladi.</string>
+    <string name="favorite_list_delete_title">Pleylistni o‘chirish</string>
+    <string name="favorite_list_edit_stations">Stansiyalarni tahrirlash</string>
+    <string name="favorite_list_empty">Bu pleylist bo‘sh</string>
+    <string name="favorite_list_manage">Pleylistlarni boshqarish</string>
+    <string name="favorite_list_name_hint">Pleylist nomi</string>
+    <string name="favorite_list_none_yet">Hali pleylistlar yo‘q. Sevimlilaringizni tartibga solish uchun bittasini yarating.</string>
+    <string name="favorite_list_rename">Pleylist nomini o‘zgartirish</string>
+    <string name="action_reset">Tiklash</string>
+    <string name="action_station_gain">Stansiya ovoz balandligi</string>
+    <string name="cover_art_disabled_hint">Albom muqovasini qidirish o‘chirilgan. MusicBrainz yoki Apple Music orqali yoqish uchun bu yerga bosing.</string>
+    <string name="cover_art_enable_label">Albom muqovasini qidirishni yoqish</string>
+    <string name="cover_art_privacy_notice">Maxfiylik: Yoqilganda, muqova rasmini olish uchun joriy qo‘shiq metama’lumotlari (ijrochi, nom, albom) tanlangan tashqi xizmatga (MusicBrainz / Apple Music) yuboriladi. O‘chirilganda hech qanday ma’lumot yuborilmaydi.</string>
+    <string name="cover_art_provider_off">O‘chirilgan (faqat stansiya logotipi)</string>
+    <string name="eq_active_on_playback">Ijro boshlanganda sozlamalar qo‘llaniladi</string>
+    <string name="eq_enable">Ekvalayzerni yoqish</string>
+    <string name="eq_not_supported">Bu qurilmada ekvalayzer qo‘llab-quvvatlanmaydi</string>
+    <string name="eq_station_override">Ushbu stansiya uchun maxsus ekvalayzer</string>
+    <string name="eq_using_global">Global ekvalayzer faol</string>
+    <string name="fcast_connect">Ulanish</string>
+    <string name="fcast_connected_content_desc">FCast qurilmasiga ulangan</string>
+    <string name="fcast_connected_to">Ulangan (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s ga ulanmoqda…</string>
+    <string name="fcast_connection_failed">Ulanish amalga oshmadi: %1$s</string>
+    <string name="fcast_dialog_title">FCast qurilmalari</string>
+    <string name="fcast_disconnect">Uzish</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 yoki host:46899</string>
+    <string name="fcast_manual_connect_label">IP yoki xost nomi orqali ulanish</string>
+    <string name="fcast_manual_invalid">To‘g‘ri IP manzil yoki xost nomini kiriting</string>
+    <string name="fcast_no_devices_found">Tarmog‘ingizda FCast qabul qiluvchilar topilmadi.</string>
+    <string name="fcast_searching">FCast qabul qiluvchilar qidirilmoqda…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android fonda ijroni davom ettirish uchun media bildirishnomasini talab qiladi.</string>
+    <string name="settings_cast_backend">Translyatsiya protokoli (Casting)</string>
+    <string name="settings_cover_art_lookup">Onlayn albom muqovasini qidirish</string>
+    <string name="settings_volume_normalization">Ovoz balandligini normallashtirish</string>
+    <string name="settings_volume_normalization_desc">Radio stansiyalar o‘rtasida ovoz balandligini avtomatik muvozanatlash</string>
+    <string name="station_gain_desc">Ushbu stansiya uchun ovoz balandligini sozlash (avtomatik normallashtirish bilan yoki usiz ishlaydi)</string>
+    <string name="fcast_volume">Ovoz balandligi</string>
+    <string name="settings_android_auto_layout">Android Auto stansiya ko‘rinishi</string>
+    <string name="tab_player_cover">Muqova</string>
+    <string name="track_search_group_commercial">Tijoriy / Hisob yoki obuna</string>
+    <string name="track_search_group_free">Bepul / Kirishsiz</string>
+    <string name="track_search_group_open">Ochiq / Katalog ma\'lumotlar bazalari</string>
+    <string name="track_search_web">Veb-qidiruv</string>
+    <string name="accessibility_playlist_export">%1$s eksport qilish</string>
+    <string name="action_replace">Almashtirish</string>
+    <string name="favorite_list_export">Pleylistni eksport qilish</string>
+    <string name="favorite_list_import">Pleylistni import qilish</string>
+    <string name="favorite_list_import_copy">Nusxa sifatida import qilish</string>
+    <string name="favorite_list_import_exists_message">"%1$s" pleylist allaqachon mavjud. Uni almashtirmoqchimisiz yoki yangi nusxa sifatida import qilmoqchimisiz?</string>
+    <string name="favorite_list_import_exists_title">Pleylist allaqachon mavjud</string>
+    <string name="favorite_list_import_target_message">%1$d ta stansiya topildi. Barcha sevimlilarga yoki yangi pleylist sifatida import qilinsinmi?</string>
+    <string name="favorite_list_imported_default_name">Import qilingan pleylist</string>
+    <string name="notify_playlist_imported">"%1$s" import qilindi (%2$d ta stansiya)</string>
+    <string name="action_shuffle_play">Tasodifiy stansiyani ijro etish</string>
+    <string name="radio_browser_unreachable">radio-browser.info hozircha mavjud emas</string>
+    <string name="settings_show_scroll_buttons">Aylantirish navigatsiya tugmalari</string>
+    <string name="settings_show_scroll_buttons_desc">Pastki o‘ng navigatsiya panelida tez yuqoriga va pastga aylantirish tugmalarini ko‘rsatish</string>
+    <string name="settings_show_shuffle_button">Aralashtirish tugmasi</string>
+    <string name="settings_show_shuffle_button_desc">Pastki o‘ng navigatsiya panelida tasodifiy stansiyani ijro etish tugmasini ko‘rsatish</string>
+    <string name="accessibility_recording_status_open_details">Yozib olish tafsilotlarini ko‘rsatish</string>
+    <string name="action_schedule_recording">Yozishni rejalashtirish</string>
+    <string name="dialog_replace_recording_remaining_info">Joriy yozuv: %1$s</string>
+    <string name="recording_end_tomorrow">Ertaga, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Ertaga (%1$s), %2$s</string>
+    <string name="recording_ends_at">%1$s da tugaydi</string>
+    <string name="recording_ends_at_remaining">%1$s da tugaydi (%2$s qoldi)</string>
+    <string name="recording_failed">Yozib olish amalga oshmadi</string>
+    <string name="recording_failed_missed">Rejalashtirilgan vaqt o‘tib ketdi</string>
+    <string name="recording_remaining">%1$s qoldi</string>
+    <string name="recording_status_elapsed">O‘tgan vaqt: %1$s</string>
+    <string name="recording_status_ends_at">Tugash vaqti: %1$s</string>
+    <string name="recording_status_remaining">Qolgan vaqt: %1$s</string>
+    <string name="recording_status_size">Hajmi: %1$s</string>
+    <string name="recording_status_unlimited_detail">Qo‘lda to‘xtatilguncha</string>
+    <string name="recording_switching_notification">Rejalashtirilgan yozuv tayyorlanmoqda: %1$s</string>
+    <string name="schedule_recording_battery_message">Telefon qulflangan paytda batareyani optimallashtirish rejalashtirilgan yozuvlarni to‘xtatishi mumkin. Fonda ishonchli yozish uchun batareya sozlamalarida RadiOtter ni Cheklanmagan holatga sozlang.</string>
+    <string name="schedule_recording_battery_title">Orqa fonda batareya cheklovi faol</string>
+    <string name="schedule_recording_cancelled">Rejalashtirilgan yozuv bekor qilindi</string>
+    <string name="action_choose_station">Stansiyani tanlang</string>
+    <string name="label_duration_summary">Davomiyligi: %1$s</string>
+    <string name="label_end_time">Tugash vaqti</string>
+    <string name="schedule_recording_error_duration_long">Yozuv 24 soatdan oshmasligi kerak.</string>
+    <string name="schedule_recording_error_duration_short">Yozuv kamida 1 daqiqa davom etishi kerak.</string>
+    <string name="schedule_recording_error_failed">Yozuvni rejalashtirib bo‘lmadi.</string>
+    <string name="schedule_recording_error_no_station">Avval stansiyani tanlang.</string>
+    <string name="schedule_recording_error_past_time">Boshlanish vaqti kelajakda bo‘lishi kerak.</string>
+    <string name="schedule_recording_next_day_note">Keyingi kuni tugaydi (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Stansiya tanlanmagan</string>
+    <string name="schedule_recording_no_stations_available">Sevimli yoki so‘nggi stansiyalar mavjud emas. Avval stansiyani ijro eting yoki yulduzcha bering.</string>
+    <string name="schedule_recording_permission_message">Yozuvlarni aniq rejalashtirilgan vaqtda boshlash uchun tizim sozlamalarida RadiOtter uchun aniq signallarga ruxsat bering.</string>
+    <string name="schedule_recording_permission_title">Aniq signal ruxsati talab qilinadi</string>
+    <string name="schedule_recording_saved">Yozuv rejalashtirildi: %1$s (%2$s)</string>
+    <string name="label_start_time">Boshlanish vaqti</string>
+    <string name="label_station">Stansiya</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Soat siferblatiga o‘tish</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Klaviatura kiritishiga o‘tish</string>
+    <string name="schedule_recording_upcoming_title">Rejalashtirilgan yozuvlar</string>
+    <string name="accessibility_date_disabled_repeat">Takrorlash faol bo‘lgani sababli sana o‘chirilgan</string>
+    <string name="action_add_alarm">Signal qo‘shish</string>
+    <string name="action_alarm">Signal</string>
+    <string name="label_duration">Davomiyligi</string>
+    <string name="label_hours">Soat</string>
+    <string name="label_minutes">Daqiqa</string>
+    <string name="label_play_audio">Audioni ijro etish</string>
+    <string name="label_start_date">Boshlanish sanasi</string>
+    <string name="alarm_fallback_tone_message">Stansiyani ijro etib bo‘lmadi. Signal ohangi yangramoqda.</string>
+    <string name="settings_skip_queue_after_restart">Qayta ishga tushirilgandan keyin oldingi/keyingi</string>
+    <string name="settings_skip_queue_history">Ijro tarixi (klassik)</string>
+    <string name="settings_skip_queue_source">Stansiya ijro etilgan ro‘yxat</string>
+    <string name="action_audio_output">Ovoz chiqishi</string>
+    <string name="action_exit_fullscreen">To‘liq ekrandan chiqish</string>
+    <string name="action_fullscreen_cover">To‘liq ekran muqovasi</string>
+    <string name="action_open_in_new_window">Yangi oynada ochish</string>
+    <string name="audio_output_open_system_settings">Bluetooth va audio sozlamalari</string>
+    <string name="drc_mode_gentle">Muvozanatlashgan</string>
+    <string name="drc_mode_gentle_desc">Kundalik tinglash uchun o‘rtacha siqish</string>
+    <string name="drc_mode_night">Tungi rejim</string>
+    <string name="drc_mode_night_desc">Ovozning keskin ko‘tarilishiga qarshi kuchli siqish</string>
+    <string name="drc_mode_off">O‘chiq</string>
+    <string name="drc_mode_off_desc">To‘liq asl dinamik diapazon</string>
+    <string name="drc_not_supported">Bu qurilmada dinamik diapazonni siqish qo‘llab-quvvatlanmaydi</string>
+    <string name="drc_station_use_global">Global sozlamadan foydalanish</string>
+    <string name="drc_station_use_global_summary">Global: %1$s</string>
+    <string name="settings_drc_desc">Ovoz balandligining keskin sakrashlarini tekislaydi (mas. sokin dasturlardagi baland reklamalar)</string>
+    <string name="settings_drc_title">Dinamik diapazonni siqish</string>
+    <string name="label_high">Yuqori</string>
+    <string name="label_low">Past</string>
+    <string name="label_medium">O‘rta</string>
+    <string name="label_sensitivity">Sezuvchanlik</string>
+    <string name="settings_shake_title">Silkitish imo-ishorasi</string>
+    <string name="shake_action_next">Keyingi stansiya</string>
+    <string name="shake_action_next_desc">Joriy ro‘yxatdagi keyingi stansiyaga o‘tish</string>
+    <string name="shake_action_off">O‘chiq</string>
+    <string name="shake_action_random">Tasodifiy stansiya</string>
+    <string name="shake_action_random_desc">Tasodifiy stansiyani ijro etish (TalkBack bilan tez ko‘rishda ham foydali)</string>
+    <string name="shake_haptic_feedback">Haptik qayta aloqa</string>
+    <string name="shake_haptic_feedback_desc">Silkinish aniqlanganda qisqa tebranish</string>
+    <string name="shake_ignore_while_recording">Yozib olish paytida e\'tiborsiz qoldirish</string>
+    <string name="shake_ignore_while_recording_desc">Faol yozib olish vaqtida stansiya tasodifan o‘zgarishining oldini oladi</string>
+    <string name="shake_ignored_recording_active">Yozib olish paytida silkitish e\'tiborsiz qoldirildi</string>
+    <string name="shake_random_source_all_stations">Barcha stansiyalar</string>
+    <string name="shake_random_source_all_stations_desc">Har doim butun stansiyalar bazasidan tasodifiy tanlanadi</string>
+    <string name="shake_random_source_current_list">Joriy ro‘yxat</string>
+    <string name="shake_random_source_current_list_desc">Faol sevimlilar, pleylist, filtr, qidiruv yoki to‘liq bazadan tanlash</string>
+    <string name="shake_scope_background_short">Fon</string>
+    <string name="shake_section_action">Amal</string>
+    <string name="shake_section_options">Parametrlar</string>
+    <string name="shake_section_random_source">Tasodifiy stansiya manbasi</string>
+    <string name="shake_sensitivity_high_desc">Yengilroq silkitishga javob beradi</string>
+    <string name="shake_sensitivity_low_desc">Kuchliroq silkitishni talab qiladi</string>
+    <string name="shake_sensitivity_medium_desc">Muvozanatli silkinishni aniqlash</string>
+    <string name="shake_work_in_background">Fonda / ekran o‘chirilganda ham</string>
+    <string name="shake_work_in_background_desc">Faqat ijro davom etayotganda fonda faol</string>
+</resources>

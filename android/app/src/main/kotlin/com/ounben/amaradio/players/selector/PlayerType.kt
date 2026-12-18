@@ -1,0 +1,10 @@
+package com.ounben.amaradio.players.selector
+
+import android.os.Parcelable
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+enum class PlayerType(val value: Int) : Parcelable {
+    AMARadio(1),
+    EXTERNAL(2)
+}

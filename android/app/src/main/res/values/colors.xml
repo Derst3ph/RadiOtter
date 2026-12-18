@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Amaradio Brand Color (matches AmaradioAmber in Theme.kt) -->
+    <color name="amaradioAmber">#6D5BFF</color>
+
+    <!-- Light Mode (YouTube Inspired) -->
+    <color name="windowBackground">#FFFFFF</color>
+    <color name="colorPrimary">#FFFFFF</color> <!-- YouTube Light Toolbar is white -->
+    <color name="colorAccent">#FF9800</color>
+
+    <!-- Dark Mode (YouTube Inspired) -->
+    <color name="windowBackgroundDark">#0F0F0F</color>
+    <color name="colorPrimaryDark">#0F0F0F</color>
+    <color name="colorAccentDark">#FF9800</color>
+
+    <color name="textColorPrimary">#0F0F0F</color>
+    <color name="textColorPrimaryDark">#FFFFFF</color>
+
+    <color name="navigationBarColor">#000000</color>
+
+    <color name="colorTabUnderline">#FF9800</color>
+    <color name="colorTabUnderlineDark">#FF9800</color>
+
+    <color name="colorPlayerBackground">#F9F9F9</color>
+    <color name="colorPlayerBackgroundDark">#212121</color>
+    <color name="colorPlayerShadow">#E5E5E5</color>
+    <color name="colorPlayerShadowDark">#000000</color>
+
+    <color name="textColorSecondary">#606060</color>
+    <color name="textColorSecondaryDark">#AAAAAA</color>
+
+    <color name="tagBackgroundColor">#F2F2F2</color>
+    <color name="tagBackgroundColorDark">#212121</color>
+
+    <color name="menuTextColorSelected">#FF9800</color>
+    <color name="menuTextColorSelectedDark">#FF9800</color>
+    <color name="menuTextColorDefault">#0F0F0F</color>
+    <color name="menuTextColorDefaultDark">#FFFFFF</color>
+
+    <color name="menuBottomTextColorSelected">#FF9800</color>
+    <color name="menuBottomTextColorSelectedDark">#FF9800</color>
+    <color name="menuBottomTextColorDefault">#606060</color>
+    <color name="menuBottomTextColorDefaultDark">#AAAAAA</color>
+    <color name="menuBottomBackgroundColor">#FFFFFF</color>
+    <color name="menuBottomBackgroundColorDark">#0F0F0F</color>
+
+    <color name="iconsInItemBackgroundColor">#F9F9F9</color>
+    <color name="iconsInItemBackgroundColorDark">#212121</color>
+
+    <color name="snackBarButtonColor">#FF9800</color>
+    <color name="snackBarButtonColorDark">#FF9800</color>
+
+    <!-- Required by legacy styles/v21 -->
+    <color name="swipeDeleteIconColor">#FFFFFF</color>
+    <color name="swipeDeleteIconColorDark">#0F0F0F</color>
+    <color name="swipeDeleteBackgroundColor">#EE0000</color>
+    <color name="swipeDeleteBackgroundColorDark">#CC0000</color>
+</resources>

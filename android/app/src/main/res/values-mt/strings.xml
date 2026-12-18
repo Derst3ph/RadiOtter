@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Isem</string>
+    <string name="detail_tags">Tags</string>
+    <string name="detail_country">Pajjiż</string>
+    <string name="detail_create_shortcut">Żid mal-iskrin prinċipali</string>
+    <string name="detail_language">Lingwa</string>
+    <string name="detail_weblink">Weblink</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Iddoqq</string>
+    <string name="detail_pause">Pawża</string>
+    <string name="detail_stop">Waqqaf</string>
+    <string name="detail_share">Aqsam</string>
+    <string name="detail_play_in_AMARadio">Iddoqq fl-RadiOtter</string>
+
+    <string name="action_links">Links</string>
+    <string name="action_homepage">Homepage</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_starred_add">Żid mal-favoriti</string>
+    <string name="action_starred_remove">Neħħi mill-favoriti</string>
+
+    <string name="action_station_visit_website">Żur il-websajt</string>
+    <string name="action_station_copy_stream_url">Ikkopja l-URL tal-istream</string>
+    <string name="action_station_share">Aqsam</string>
+
+    <string name="action_local">Lokali</string>
+    <string name="action_skip_to_next">Li jmiss</string>
+    <string name="action_pause">Pawża</string>
+    <string name="action_skip_to_previous">Preċedenti</string>
+    <string name="action_resume">Kompli</string>
+    <string name="action_stop">Waqqaf</string>
+    <string name="action_search">Fittex</string>
+    <string name="action_delete">Ħassar</string>
+    <string name="action_delete_history">Ħassar l-istorja</string>
+    <string name="action_delete_favorites">Ħassar il-favoriti kollha</string>
+    <string name="action_delete_stream_history">Ikklerja l-istorja tad-diski</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Ikkanċella</string>
+    <string name="action_top_click">L-aktar ikklikkjati</string>
+    <string name="action_toggle_view">Aqleb il-veduta</string>
+    <string name="action_top_vote">L-aktar ivvutati</string>
+    <string name="action_changed_lately">Mibdula reċentement</string>
+    <string name="action_currently_playing">Qed idoqq bħalissa</string>
+    <string name="action_tags">Tags</string>
+    <string name="action_countries">Pajjiżi/Reġjuni</string>
+    <string name="action_languages">Lingwi</string>
+    <string name="action_edit">Editja</string>
+    <string name="action_copy_info">Ikkopja l-informazzjoni</string>
+    <string name="action_rename_tab">Semmi mill-ġdid it-tab</string>
+    <string name="error_filter_name_required">Jekk jogħġbok daħħal isem għal din it-tab tal-filtru l-ewwel</string>
+    <string name="confirm_delete_filter_tab">Żgur li trid tħassar il-filtru \"%1$s\"?</string>
+    <string name="filter_empty_title">Ibni l-lista tal-istazzjonijiet tar-radju tiegħek</string>
+    <string name="filter_empty_desc">Oħloq veduta personalizzata billi tgħaqqad diversi kriterji. Tista\' tnaqqas it-tfittxija tiegħek billi tuża:</string>
+    <string name="filter_empty_filter_by">Filtra skont</string>
+    <string name="filter_empty_filter_desc">Pajjiż, Isem tal-istazzjon tar-radju, Tags, jew Lingwa</string>
+    <string name="filter_empty_sort_by">Irranġa skont</string>
+    <string name="filter_empty_sort_desc">Klicks, Alfabet, Voti, jew l-Aħħar bidla</string>
+    <string name="filter_empty_hint">Ikteb isem fil-field t\'hawn fuq biex issalva din il-veduta!</string>
+    <string name="error_station_load">Ma setax isir kuntatt mal-istazzjon tar-radju</string>
+    <string name="error_list_update">Ma setax isir kuntatt mas-server ta\' Radio-Browser</string>
+
+    <string name="error_no_connection">M\'hemm l-ebda konnessjoni tal-internet disponibbli.</string>
+    <string name="warning_volume_zero">Il-volum qiegħed fuq żero. Jista\' jkun li ma tisma\' xejn.</string>
+
+    <string name="share_action">Aqsam il-link tal-istazzjon tar-radju ma\'…</string>
+
+    <string name="nav_item_stations">Stazzjonijiet tar-Radju</string>
+    <string name="nav_item_starred">Favoriti</string>
+    <string name="nav_item_history">Storja</string>
+    <string name="nav_item_settings">Settings</string>
+
+    <string name="about_version">Verżjoni: %1$s</string>
+    <string name="detail_star">Żid mal-favoriti</string>
+    <string name="detail_unstar">Neħħi mill-favoriti</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Qed jgħabbi…</string>
+
+    <string name="sleep_timer" formatted="true">Timer tal-irqad: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Waqqaf id-daqq wara l-minuta magħżula</string>
+    <string name="sleep_timer_apply">Applika</string>
+    <string name="sleep_timer_clear">Ikklerja</string>
+    <string name="nav_item_add_sleep">Timer tal-irqad</string>
+
+    <string name="nav_item_save_playlist">Esporta l-favoriti bħala playlist</string>
+    <string name="nav_item_load_playlist">Importa l-favoriti minn playlist</string>
+    <string name="nav_item_save_history_playlist">Esporta l-istorja bħala playlist</string>
+    <string name="confirm_overwrite_file">Tikteb fuq il-fajl?</string>
+    <string name="dialog_hint_file_name">Daħħal l-isem tal-fajl</string>
+    <string name="error_empty_field">Dan il-field huwa meħtieġ</string>
+    <string name="error_invalid_file_name">Isem tal-fajl invalidu</string>
+    <string name="label_button_cancel">Ikkanċella</string>
+    <string name="label_button_overwrite">Ikteb fuqu</string>
+    <string name="notify_load_playlist_nok">Ma setax jiġi importat minn %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Qed jiġi importat minn %1$s&#47;%2$s, jekk jogħġbok stenna.</string>
+    <string name="notify_load_playlist_ok">Ġew importati %1$d stazzjon minn %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Ma setax jiġi esportat lejn %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Qed jiġi esportat lejn %1$s&#47;%2$s, jekk jogħġbok stenna.</string>
+    <string name="notify_save_playlist_ok">Esportat lejn %1$s&#47;%2$s b\'suċċess</string>
+    <string name="notify_sync_list_deleted_entries">%1$d minn %2$d stazzjon lokali fil-lista huma mmarkati bħala mhux eżistenti fuq is-server</string>
+
+    <string name="searchpreference_clear_history">Ikklerja l-istorja</string>
+    <string name="searchpreference_no_results">L-ebda riżultat</string>
+    <string name="searchpreference_search">Fittex…</string>
+    <string name="settings_appearance">Apparenza</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Dawl</string>
+    <string name="theme_dark">Dlam</string>
+    <string name="theme_system">Segwi s-sistema</string>
+    <string name="settings_compact_style">Mod kompatt</string>
+    <string name="settings_compact_style_desc_off">Ikona kbira b\'dettalji tal-istazzjon tar-radju</string>
+    <string name="settings_compact_style_desc_on">Ikona żgħira mingħajr dettalji tal-istazzjon tar-radju</string>
+    <string name="settings_bottom_navigation">Navigazzjoni t\'isfel</string>
+    <string name="settings_ui_scale">Skalar tal-UI</string>
+    <string name="settings_language">Lingwa</string>
+    <string name="ui_scale_compact">Kompatt</string>
+    <string name="ui_scale_standard">Standard tas-sistema</string>
+    <string name="ui_scale_large">Kbir</string>
+    <string name="ui_scale_extra_large">Kbir ħafna</string>
+
+    <string name="settings_interaction">Interazzjoni</string>
+    <string name="settings_single_use_tags">Uri tags li rari jintużaw</string>
+    <string name="settings_single_use_tags_desc_off">Tags li rari jintużaw mhux se jintwerew</string>
+    <string name="settings_single_use_tags_desc_on">Tags li rari jintużaw se jintwerew</string>
+
+    <string name="settings_show_broken">Stazzjonijiet tar-radju li ma jaħdmux</string>
+    <string name="settings_show_broken_on">Uri stazzjonijiet tar-radju li ma jaħdmux fil-listi</string>
+    <string name="settings_show_broken_off">Turix stazzjonijiet tar-radju li ma jaħdmux fil-listi</string>
+
+    <string name="settings_startup_behaviour">Imġiba fil-bidu</string>
+    <string name="action_grid_view">Grid View</string>
+    <string name="action_list_view">List View</string>
+
+    <string name="startup_action_title">Azzjoni fil-bidu</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Uri l-istazzjonijiet tar-radju kollha</string>
+    <string name="startup_show_favorites">Uri l-favoriti</string>
+    <string name="startup_show_history">Uri l-istorja</string>
+    <string name="startup_show_last_view">L-aħħar veduta</string>
+
+    <string name="settings_load_icons">Uri l-ikoni tal-istazzjonijiet tar-radju</string>
+    <string name="settings_load_icons_on">L-ikoni se jitniżżlu</string>
+    <string name="settings_load_icons_off">L-ikoni mhux se jitniżżlu</string>
+
+    <string name="settings_auto_favorite">Auto-favoriti</string>
+    <string name="settings_auto_favorite_on">Żid stazzjonijiet tar-radju awtomatikament mal-favoriti meta ddoqqhom</string>
+    <string name="settings_auto_favorite_off">Tżidx stazzjonijiet tar-radju awtomatikament mal-favoriti meta ddoqqhom</string>
+
+    <string name="settings_play">Player</string>
+    <string name="settings_auto_play_on_startup">Auto-play</string>
+    <string name="settings_auto_play_on_startup_on">Iddoqq l-aħħar stazzjon tar-radju fil-bidu</string>
+    <string name="settings_auto_play_on_startup_off">Iddoqqx l-aħħar stazzjon tar-radju fil-bidu</string>
+    <string name="settings_auto_off_on_startup">Auto-stop</string>
+    <string name="settings_auto_off_on_startup_on">Uża timer tal-auto-stop mal-auto-play</string>
+    <string name="settings_auto_off_on_startup_off">Tużax timer tal-auto-stop mal-auto-play</string>
+    <string name="settings_auto_off_sleep_timer">Timer tal-auto-stop</string>
+    <string name="settings_auto_off_sleep_timer_desc">Waqqaf id-daqq wara %1$s minuta</string>
+    <string name="settings_play_external">Ippermetti player estern</string>
+    <string name="settings_play_external_desc_on">Iddoqq stazzjonijiet tar-radju b\'player estern</string>
+    <string name="settings_play_external_desc_off">Iddoqq stazzjonijiet tar-radju bl-RadiOtter</string>
+    <string name="settings_equalizer">Equalizer</string>
+
+    <string name="settings_connectivity">Konnettività</string>
+    <string name="settings_connect_timeout">Connection timeout</string>
+    <string name="settings_read_timeout">Read timeout</string>
+    <string name="settings_resume_timeout">Resume timeout</string>
+    <string name="settings_retry_timeout">Retry timeout</string>
+    <string name="settings_retry_delay">Dewmien fir-rikonnessjoni</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Username</string>
+    <string name="settings_proxy_password">Password</string>
+    <string name="settings_proxy_action_test">Test</string>
+    <string name="settings_proxy_working">Konness b\'suċċess ma\' %s</string>
+    <string name="settings_proxy_not_working">Falla milli jikkonnettja ma\' %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Il-valuri li pprovdejt għall-proxy mhumiex validi</string>
+    <string name="ignore_proxy_settings_invalid">L-invalid proxy settings ġew injorati</string>
+    <string name="settings_seconds_format">%d sekondi</string>
+    <string name="settings_milliseconds_format">%d millisekondi</string>
+
+    <string name="settings_pause_when_noisy">Pawża meta jinqalgħu l-headphones</string>
+
+    <string name="settings_auto_resume_do_not_resume">Tkomplix</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Kompli fuq konnessjoni bil-wajer</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Kompli d-daqq meta jiddaħħlu headphones bil-wajer</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Kompli fuq konnessjoni Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Kompli d-daqq meta jiddaħħal apparat Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Kompli fuq kwalunkwe konnessjoni</string>
+
+    <string name="settings_warn_no_wifi">Twissija ta\' nuqqas ta\' Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Twissi meta ddoqq mingħajr konnessjoni Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">L-ebda twissija meta m\'hemmx konnessjoni Wi-Fi</string>
+
+    <string name="notify_pre_play">Qed jikkonnettja</string>
+    <string name="notify_play">Qed iddoqq</string>
+    <string name="notify_paused">Fil-pawża</string>
+    <string name="notify_metered_connection">Konnessjoni mkejla</string>
+
+    <string name="notify_starred">L-istazzjon tar-radju ġie miżjud mal-favoriti</string>
+    <string name="notify_autostarred">L-istazzjon tar-radju ġie miżjud awtomatikament mal-favoriti</string>
+    <string name="notify_unstarred">L-istazzjon tar-radju tneħħa mill-favoriti</string>
+    <string name="notify_deleted_favorites">Il-favoriti tħassru</string>
+    <string name="notify_deleted_history">L-istorja tħassret</string>
+
+    <string name="notify_open_link_failure">Ma nstabet l-ebda applikazzjoni biex tiftaħ il-link</string>
+
+    <string name="notify_station_removed_from_list">1 Imneħħi</string>
+    <string name="action_station_removed_from_list_undo">REĠA\' LURA</string>
+
+    <string name="alert_delete_history">Trid tassew tħassar l-istorja?</string>
+    <string name="alert_delete_favorites">Trid tassew tħassar il-favoriti kollha?</string>
+    <string name="yes">Iva</string>
+    <string name="no">Le</string>
+
+    <string name="alert_select_player">Jekk jogħġbok agħżel player</string>
+    <string name="alert_select_player_name">Isem</string>
+    <string name="hostname">Indirizz tas-server</string>
+    <string name="port">Port tan-network</string>
+
+    <string name="alert_press_back_to_exit">Agħfas lura darba oħra biex toħroġ</string>
+
+    <string name="error_stream_url">Problema bil-URL tal-istream</string>
+    <string name="error_caching_stream">Problema bil-caching tal-istream</string>
+    <string name="error_play_stream">Mhux possibbli li jindaqq l-istream</string>
+    <string name="error_stream_reconnect_timeout">Mhux possibbli li ssir rikonnessjoni mal-istream: timeout</string>
+    <string name="warning_no_network_trying_resume">M\'hemmx konnessjoni tan-network. Qed nippruvaw inkomplu meta tiġi l-konnessjoni.</string>
+    <string name="giving_up_resume">Qed nieqfu nippruvaw inkomplu d-daqq</string>
+
+    <string name="error_grant_audiofocus">It-talba għall-audio focus ma ġietx milqugħa mis-sistema</string>
+
+    <string name="error_no_equalizer_found">Ma nstabet l-ebda app tal-equalizer</string>
+
+    <string name="player_info_status">Status:&#160;</string>
+    <string name="player_info_status_stopped">waqaf</string>
+    <string name="player_info_status_playing">qed iddoqq</string>
+    <string name="player_info_transferred">Data trasferita: %1$s</string>
+
+    <string name="tab_player_art">Album art</string>
+    <string name="tab_player_info">Informazzjoni</string>
+    <string name="tab_player_history">Storja tad-diski</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">MA JAĦDIMX</string>
+    <string name="station_detail_deleted_on_server">IMĦASSAR</string>
+
+    <string name="station_details_clicks">%1$d klicks</string>
+    <string name="station_details_votes">%1$d voti</string>
+
+    <string name="image_button_disable">Iddiżattiva</string>
+    <string name="image_button_delete">Ħassar</string>
+    <string name="image_button_more">Aktar</string>
+    <string name="image_button_less">Inqas</string>
+    <string name="image_button_repeat">Irrepeti</string>
+    <string name="image_button_dont_repeat">Tirrepetix</string>
+    <string name="icon_click_trend_decreasing">Popolarità qed tonqos</string>
+    <string name="icon_click_trend_increasing">Popolarità qed tiżdied</string>
+    <string name="icon_click_trend_stable">Popolarità stabbli</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Ħieles mir-reklami u Privat</string>
+
+    <string name="action_play_in_external">Iddoqq f\'player estern</string>
+    <string name="action_choose_external_player">Agħżel player estern</string>
+
+    <string name="settings_disable_battery_optimization">Daqq fl-isfond</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Oħrajn</string>
+    <string name="settings_rate_app">Ikklassifika RadiOtter</string>
+    <string name="settings_rate_app_summary">Jekk tħobb l-app, jekk jogħġbok ħalli reviżjoni fuq il-Play Store!</string>
+    <string name="settings_rate_app_github">Jgħoġbok RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Ħalli stilla fuq GitHub! Jgħin lill-oħrajn jiskopru l-app u jappoġġja l-iżvilupp futur.</string>
+    <string name="settings_statistics">Statistika</string>
+    <string name="settings_about">Dwar l-RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Aqbeż għal li jmiss</string>
+    <string name="description_btn_skip_to_previous">Aqbeż għal ta\' qabel</string>
+
+    <string-array name="weekdays">
+        <item>Ħ</item>
+        <item>T</item>
+        <item>T</item>
+        <item>E</item>
+        <item>Ħ</item>
+        <item>Ġ</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL tal-istream ġie kkupjat b\'suċċess</string>
+    <string name="notify_track_info_copied">L-informazzjoni tad-diska ġiet ikkupjata b\'suċċess</string>
+
+    <string-array name="actions_station_link">
+        <item>Żur il-websajt</item>
+        <item>Ikkopja l-URL tal-istream</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Instabet konnessjoni mkejla</string>
+    <string name="alert_metered_connection_message">Konnessjoni mkejla tista\' ġġib spejjeż addizzjonali, agħfas \'OK\' biex tkompli.</string>
+    <string name="nav_item_statistics">Statistika</string>
+    <string name="nav_item_about">Dwar</string>
+    <string name="refresh">Aġġorna</string>
+    <string name="action_filter">Filtru</string>
+    <string name="filter_country">Pajjiż</string>
+    <string name="filter_tag">Tag</string>
+    <string name="filter_language">Lingwa</string>
+    <string name="filter_sort_by">Irranġa skont</string>
+    <string name="filter_reverse">Ordni bil-maqlub</string>
+    <string name="filter_apply">Applika l-filtru</string>
+    <string name="sort_name">Isem</string>
+    <string name="sort_votes">Voti</string>
+    <string name="sort_clicks">Klicks</string>
+    <string name="sort_lastchange">L-aħħar bidla</string>
+    <string name="filter_select_country">Agħżel il-pajjiż</string>
+    <string name="filter_select_language">Agħżel il-lingwa</string>
+    <string name="filter_type_tag">Ikteb tag…</string>
+    <string name="filter_tap_to_configure">Tektek biex tikkonfigura</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logo tal-istazzjon tar-radju</string>
+    <string name="accessibility_favorite_selected">Favorit, magħżul</string>
+    <string name="accessibility_favorite_not_selected">Favorit, mhux magħżul</string>
+    <string name="accessibility_category_icon">Ikona tal-kategorija</string>
+    <string name="accessibility_playing">Qed jindaqq bħalissa</string>
+    <string name="accessibility_menu">Iftaħ il-menu</string>
+    <string name="accessibility_search_back">Agħlaq it-tfittxija</string>
+    <string name="accessibility_filter_reverse">Aqleb l-ordni tal-għażla</string>
+    <string name="accessibility_clear_text">Ikklerja t-test</string>
+    <string name="accessibility_back">Lura</string>
+    <string name="accessibility_configure">Ikkonfigura</string>
+    <string name="accessibility_close">Agħlaq</string>
+    <string name="accessibility_add_filter">Żid filtru</string>
+    <string name="accessibility_station_options">Għażliet tal-istazzjon tar-radju</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Istazzjon: %1$s, Lingwa: %2$s, Tags: %3$s</string>
+
+    <string name="error_no_file_manager">Ma setgħetx issib maniġer tal-fajls tas-sistema. Jekk jogħġbok kun żgur li explorer tal-fajls huwa installat u attivat.</string>
+    <string name="error_no_browser">Ma setgħetx issib web browser. Jekk jogħġbok installa browser biex tiftaħ din il-link.</string>
+    <string name="error_no_homepage">L-ebda homepage disponibbli għal dan l-istazzjon tar-radju</string>
+    <string name="label_custom">Personalizzati</string>
+    <string name="action_add_custom">Żid stazzjon tar-radju personalizzat</string>
+    <string name="station_name">Isem tal-Istazzjon tar-radju</string>
+    <string name="stream_url">Stream URL</string>
+    <string name="favicon_url">URL tal-logo tal-istazzjon (Favicon)</string>
+    <string name="select_image">Agħżel Image</string>
+    <string name="error_invalid_url">Jekk jogħġbok daħħal URL validu</string>
+    <string name="action_save">Insalva</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Kontrolli mgħaġġla tal-player</string>
+    <string name="widget_description_full">Player u lista tal-istazzjonijiet tar-radju</string>
+
+    <string name="settings_auto_db_update">Sinkronizzazzjoni tad-Data ta\' Sfond</string>
+    <string name="settings_auto_db_update_desc">Aġġorna awtomatikament id-database tal-istazzjonijiet tar-radju permezz tal-API ta\' Radio-Browser (rakkomandat).</string>
+    <string name="settings_station_click_counter">Counter tal-klicks tal-istazzjonijiet tar-radju</string>
+    <string name="settings_station_click_counter_desc">Appoġġa l-istatistika ta\' Radio-Browser billi taqsam b\'mod anonimu avvenimenti tad-daqq.</string>
+
+    <string name="settings_remove_notification_on_stop">Neħħi n-notifika meta jieqaf id-daqq</string>
+    <string name="settings_remove_notification_on_stop_desc">Tiċħad awtomatikament in-notifika tal-midja meta d-daqq jieqaf</string>
+    <string name="settings_auto_resume_audio_focus">Ibda wara t-telf tal-fokus tal-awdjo</string>
+    <string name="settings_auto_resume_audio_focus_desc">Ibda awtomatikament id-daqq wara telefonati, allarmi, jew waqfiet awdjo oħra</string>
+
+    <string name="settings_backup_restore">Backup u rkupru</string>
+    <string name="settings_export_backup">Oħloq backup sħiħ (ZIP)</string>
+    <string name="settings_export_backup_desc">Issalva l-favoriti, l-istazzjonijiet personalizzati u l-ikoni kollha f\'fajl ZIP</string>
+    <string name="settings_import_backup">Irrestawra backup (ZIP)</string>
+    <string name="settings_import_backup_desc">Jirrestawra l-favoriti u l-istazzjonijiet personalizzati minn fajl backup ZIP</string>
+    <string name="backup_export_success">Il-backup ġie ffrankat b\'suċċess</string>
+    <string name="backup_export_error">Naqas milli jsalva l-backup</string>
+    <string name="backup_import_success">Il-backup ġie rrestawrat b\'suċċess</string>
+    <string name="backup_import_error">Naqas milli jirrestawra l-backup</string>
+
+    <string name="database_summary_title">Database lokali</string>
+    <string name="database_total_stations">Total ta\' stazzjonijiet tar-radju</string>
+    <string name="database_last_sync">L-aħħar aġġornament</string>
+    <string name="database_update_now">Aġġorna d-database issa</string>
+    <string name="database_full_update">Aġġorna d-database</string>
+    <string name="database_syncing">Qed jissinkronizza…</string>
+    <string name="database_downloading">Qed iniżżel…</string>
+    <string name="database_stations_loaded">%1$s stazzjon tar-radju</string>
+    <string name="database_sync_channel_name">Sinkronizzazzjoni tad-database tal-istazzjonijiet tar-radju</string>
+    <string name="database_sync_success">L-aġġornament tad-database tal-istazzjonijiet tlesta b\'suċċess</string>
+    <string name="database_error_no_connection">M\'hemmx konnessjoni tal-internet</string>
+    <string name="database_error_no_space">M\'hemmx biżżejjed spazju fuq id-disk</string>
+    <string name="database_error_failed">L-aġġornament tad-database falla</string>
+
+    <string name="settings_disable_battery_optimization_desc">Biex tkompli ddoqq meta l-iskrin ikun mitfi, issettja l-użu tal-batterija għal \'Unrestricted\'.</string>
+    <string name="battery_opt_open_settings">Iftaħ is-settings</string>
+    <string name="battery_opt_later">Aktar tard</string>
+
+    <string name="cast_network_title">Sib apparat Cast</string>
+    <string name="cast_network_reason">Ħalli aċċess għan-netwerk lokali biex issib u tikkonnettja mal-kelliema Cast u t-televiżjonijiet fuq il-Wi-Fi tiegħek. Wara li tippermetti l-aċċess, tektek Cast mill-ġdid biex tagħżel apparat.</string>
+    <string name="cast_network_denied">L-aċċess għan-netwerk lokali huwa diżattivat. Ħalli l-apparati Nearby fis-settings tal-app, imbagħad tektek Cast mill-ġdid. Daqq tar-radju fuq dan it-telefon jibqa\' disponibbli.</string>
+    <string name="cast_network_settings">Iftaħ is-settings</string>
+    <string name="cast_network_continue">Kompli</string>
+
+    <string name="action_later">Aktar tard</string>
+
+    <string name="action_open_file_location">Iftaħ il-post tal-fajl</string>
+    <string name="action_record">Rekord</string>
+    <string name="tab_recordings">Reġistrazzjonijiet</string>
+    <string name="chapters">Kapitli</string>
+    <string name="error_cannot_open_file">Ma jistax jiftaħ il-fajl</string>
+    <string name="error_external_player_not_found">Ma nstabet l-ebda app tal-awdjo player estern</string>
+    <string name="error_sharing">Qsim ta\' żbalji</string>
+
+    <string name="accessibility_reorder">Ċaqlaq stazzjon</string>
+    <string name="action_stop_recording">Waqqaf ir-reġistrazzjoni</string>
+    <string name="filter_all">Kollha</string>
+    <string name="filter_date">Data</string>
+    <string name="filter_date_from">Minn</string>
+    <string name="filter_date_to">Sa</string>
+    <string name="notify_recording_saved">Ir-reġistrazzjoni ġiet salvata</string>
+    <string name="timer_infinite">Illimitat</string>
+    <string name="accessibility_maximize_player">Immassimizza l-plejer</string>
+    <string name="accessibility_minimize_player">Imminimizza l-plejer</string>
+    <string name="accessibility_reorder_station">Irranġa mill-ġdid %1$s</string>
+    <string name="action_move_down">Mexxi \'l isfel</string>
+    <string name="action_move_to_top">Mexxi fil-quċċata</string>
+    <string name="action_move_up">Mexxi \'l fuq</string>
+    <string name="action_pause_recording">Issospendi r-reġistrazzjoni</string>
+    <string name="action_play_recording">Ilgħab ir-reġistrazzjoni</string>
+    <string name="dialog_move_to_position_title">Mexxi "%1$s" għall-pożizzjoni</string>
+    <string name="label_current_position">(attwali)</string>
+    <string name="accessibility_filter_date_from">Mid-data: %1$s</string>
+    <string name="accessibility_filter_date_to">Sad-data: %1$s</string>
+    <string name="accessibility_filter_station">Filtru tal-istazzjon: %1$s</string>
+    <string name="accessibility_playback_speed">Veloċità tal-plejbek %1$s</string>
+    <string name="accessibility_seek_slider">Pożizzjoni tal-plejbek</string>
+    <string name="accessibility_time_position">%1$s minn %2$s</string>
+    <string name="action_change_playback_speed">Ibdel il-veloċità tal-plejbek</string>
+    <string name="action_clear_date_filter">Neħħi l-filtru tad-data</string>
+    <string name="action_clear_station_filter">Neħħi l-filtru tal-istazzjon</string>
+    <string name="action_forward_15s">Quddiem 15-il sekonda</string>
+    <string name="action_reset_playback_speed">Irrisettja l-veloċità tal-plejbek għal 1x</string>
+    <string name="action_rewind_15s">Lura 15-il sekonda</string>
+    <string name="action_scroll_to_top">Skrollja fil-quċċata</string>
+    <string name="dialog_replace_recording_message">"%1$s" qed jiġi rreġistrat bħalissa. Trid twaqqaf u ssalva r-reġistrazzjoni attwali u tibda tirreġistra "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Reġistrazzjoni għaddejja</string>
+    <string name="filter_all_stations">L-istazzjonijiet kollha</string>
+    <string name="filter_date_any">Kwalunkwe data</string>
+    <string name="accessibility_sleep_timer_active_remaining">Attiv, fadal %1$s</string>
+    <string name="accessibility_filter_playlist">Filtru tal-playlist: %1$s</string>
+    <string name="accessibility_playlist_delete">Ħassar %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Editja l-istazzjonijiet f\'%1$s</string>
+    <string name="accessibility_playlist_rename">Semmi mill-ġdid %1$s</string>
+    <string name="action_clear_playlist_filter">Neħħi l-filtru tal-playlist</string>
+    <string name="action_manage_station_playlists">Żid mal-playlist</string>
+    <string name="action_remove_from_playlist">Neħħi minn "%1$s"</string>
+    <string name="action_scroll_to_bottom">Skrollja sal-qiegħ</string>
+    <string name="favorite_list_add_stations">Żid favoriti</string>
+    <string name="favorite_list_all">Kollha</string>
+    <string name="favorite_list_assign_title">Żid mal-playlists</string>
+    <string name="favorite_list_create">Playlist ġdida</string>
+    <string name="favorite_list_delete_message">Tħassar "%1$s"? L-istazzjonijiet tiegħek jibqgħu fil-Favoriti.</string>
+    <string name="favorite_list_delete_title">Ħassar playlist</string>
+    <string name="favorite_list_edit_stations">Editja l-istazzjonijiet</string>
+    <string name="favorite_list_empty">Din il-playlist hija vojta</string>
+    <string name="favorite_list_manage">Immaniġġja l-playlists</string>
+    <string name="favorite_list_name_hint">Isem il-playlist</string>
+    <string name="favorite_list_none_yet">Għad m\'hemmx playlists. Oħloq waħda biex torganizza l-favoriti tiegħek.</string>
+    <string name="favorite_list_rename">Semmi mill-ġdid il-playlist</string>
+    <string name="action_reset">Irrisettja</string>
+    <string name="action_station_gain">Volum tal-istazzjon</string>
+    <string name="cover_art_disabled_hint">It-tfittxija tal-qoxra tal-album hija mitfija. Tektek hawn biex tattivaha b\'MusicBrainz jew Apple Music.</string>
+    <string name="cover_art_enable_label">Attiva t-tfittxija tal-qoxra tal-album</string>
+    <string name="cover_art_privacy_notice">Privatezza: Meta attivata, il-metadejta tal-kanzunetta attwali (artist, titlu, album) tintbagħat lis-servizz estern magħżul (MusicBrainz / Apple Music) biex tinġieb il-qoxra. Meta mitfija, ma tintbagħat l-ebda metadejta.</string>
+    <string name="cover_art_provider_off">Mitfi (logo tal-istazzjon biss)</string>
+    <string name="eq_active_on_playback">Is-settings japplikaw meta jibda l-plejbek</string>
+    <string name="eq_enable">Attiva l-equalizer</string>
+    <string name="eq_not_supported">L-equalizer mhux appoġġjat fuq dan l-apparat</string>
+    <string name="eq_station_override">Equalizer personalizzat għal dan l-istazzjon</string>
+    <string name="eq_using_global">Equalizer globali attiv</string>
+    <string name="fcast_connect">Qabbad</string>
+    <string name="fcast_connected_content_desc">Konness ma\' apparat FCast</string>
+    <string name="fcast_connected_to">Konness (%1$s)</string>
+    <string name="fcast_connecting_to">Qed jaqbad ma\' %1$s…</string>
+    <string name="fcast_connection_failed">Il-konnessjoni falliet: %1$s</string>
+    <string name="fcast_dialog_title">Apparati FCast</string>
+    <string name="fcast_disconnect">Skonnettja</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 jew host:46899</string>
+    <string name="fcast_manual_connect_label">Qabbad permezz ta\' IP jew hostname</string>
+    <string name="fcast_manual_invalid">Daħħal indirizz IP jew hostname validu</string>
+    <string name="fcast_no_devices_found">Ma nstab l-ebda riċevitur FCast fuq in-netwerk tiegħek.</string>
+    <string name="fcast_searching">Qed ifittex riċevituri FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android jeħtieġ in-notifika tal-midja biex ikompli l-plejbek fl-isfond.</string>
+    <string name="settings_cast_backend">Protokoll ta\' xandir (Casting)</string>
+    <string name="settings_cover_art_lookup">Tfittxija onlajn tal-qoxra tal-album</string>
+    <string name="settings_volume_normalization">Normalizzazzjoni tal-volum</string>
+    <string name="settings_volume_normalization_desc">Ibbilanċja awtomatikament il-volum bejn l-istazzjonijiet tar-radju</string>
+    <string name="station_gain_desc">Aġġusta l-volum għal dan l-istazzjon (jaħdem bi jew mingħajr normalizzazzjoni awtomatika)</string>
+    <string name="fcast_volume">Volum</string>
+    <string name="settings_android_auto_layout">Dehra tal-istazzjon fuq Android Auto</string>
+    <string name="tab_player_cover">Qoxra</string>
+    <string name="track_search_group_commercial">Kummerċjali / Kont jew abbonament</string>
+    <string name="track_search_group_free">B\'xejn / Mingħajr login</string>
+    <string name="track_search_group_open">Miftuħa / Databases tal-katalgu</string>
+    <string name="track_search_web">Tfittxija fuq il-web</string>
+    <string name="accessibility_playlist_export">Esporta %1$s</string>
+    <string name="action_replace">Ibdel</string>
+    <string name="favorite_list_export">Esporta playlist</string>
+    <string name="favorite_list_import">Importa playlist</string>
+    <string name="favorite_list_import_copy">Importa bħala kopja</string>
+    <string name="favorite_list_import_exists_message">Il-playlist "%1$s" diġà teżisti. Trid tissostitwiha jew timportaha bħala kopja ġdida?</string>
+    <string name="favorite_list_import_exists_title">Playlist diġà teżisti</string>
+    <string name="favorite_list_import_target_message">Nstabu %1$d stazzjonijiet. Importa fil-Favourites kollha jew bħala playlist ġdida?</string>
+    <string name="favorite_list_imported_default_name">Playlist importata</string>
+    <string name="notify_playlist_imported">"%1$s" importata (%2$d stazzjonijiet)</string>
+    <string name="action_shuffle_play">Daqq stazzjon każwali</string>
+    <string name="radio_browser_unreachable">radio-browser.info bħalissa ma jistax jintlaħaq</string>
+    <string name="settings_show_scroll_buttons">Buttuni tan-navigazzjoni tal-iscroll</string>
+    <string name="settings_show_scroll_buttons_desc">Uri buttuni għal scroll malajr \'il fuq u \'l isfel fil-bar tan-navigazzjoni t\'isfel fuq il-lemin</string>
+    <string name="settings_show_shuffle_button">Buttuna shuffle</string>
+    <string name="settings_show_shuffle_button_desc">Uri l-buttuna tal-plejbek ta\' stazzjon każwali fil-bar tan-navigazzjoni t\'isfel fuq il-lemin</string>
+    <string name="accessibility_recording_status_open_details">Uri d-dettalji tar-reġistrazzjoni</string>
+    <string name="action_schedule_recording">Skeda reġistrazzjoni</string>
+    <string name="dialog_replace_recording_remaining_info">Reġistrazzjoni kurrenti: %1$s</string>
+    <string name="recording_end_tomorrow">Għada, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Għada (%1$s), %2$s</string>
+    <string name="recording_ends_at">Tispiċċa fil-%1$s</string>
+    <string name="recording_ends_at_remaining">Tispiċċa fil-%1$s (%2$s fadal)</string>
+    <string name="recording_failed">Ir-reġistrazzjoni falliet</string>
+    <string name="recording_failed_missed">Il-ħin skedat għadda</string>
+    <string name="recording_remaining">%1$s fadal</string>
+    <string name="recording_status_elapsed">Ħin mgħoddi: %1$s</string>
+    <string name="recording_status_ends_at">Tispiċċa fil-: %1$s</string>
+    <string name="recording_status_remaining">Fadal: %1$s</string>
+    <string name="recording_status_size">Daqs: %1$s</string>
+    <string name="recording_status_unlimited_detail">Sakemm titwaqqaf manwalment</string>
+    <string name="recording_switching_notification">Qed tiġi ppreparata reġistrazzjoni skedata: %1$s</string>
+    <string name="schedule_recording_battery_message">L-ottimizzazzjoni tal-batterija tista\' twaqqaf reġistrazzjonijiet skedati waqt li t-telefon ikun imsakkar. Issettja RadiOtter għal Mhux ristrett fis-settings tal-batterija għal reġistrazzjoni affidabbli fl-isfond.</string>
+    <string name="schedule_recording_battery_title">Restrizzjoni tal-batterija fl-isfond attiva</string>
+    <string name="schedule_recording_cancelled">Reġistrazzjoni skedata kkanċellata</string>
+    <string name="action_choose_station">Agħżel stazzjon</string>
+    <string name="label_duration_summary">Tul: %1$s</string>
+    <string name="label_end_time">Ħin tat-tmiem</string>
+    <string name="schedule_recording_error_duration_long">Ir-reġistrazzjoni ma tistax taqbeż l-24 siegħa.</string>
+    <string name="schedule_recording_error_duration_short">Ir-reġistrazzjoni trid tkun twila mill-inqas minuta.</string>
+    <string name="schedule_recording_error_failed">Ma setgħetx tiġi skedata r-reġistrazzjoni.</string>
+    <string name="schedule_recording_error_no_station">Jekk jogħġbok agħżel stazzjon l-ewwel.</string>
+    <string name="schedule_recording_error_past_time">Il-ħin tal-bidu jrid ikun fil-futur.</string>
+    <string name="schedule_recording_next_day_note">Tispiċċa l-għada (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">L-ebda stazzjon magħżul</string>
+    <string name="schedule_recording_no_stations_available">M\'hemm l-ebda stazzjon favorit jew riċenti disponibbli. Iddoqq jew agħti stilla lil stazzjon l-ewwel.</string>
+    <string name="schedule_recording_permission_message">Biex tibda r-reġistrazzjonijiet fil-ħin eżatt skedat, ħalli allarmi eżatti għal RadiOtter fis-settings tas-sistema.</string>
+    <string name="schedule_recording_permission_title">Meħtieġ permess ta\' allarm eżatt</string>
+    <string name="schedule_recording_saved">Reġistrazzjoni skedata: %1$s (%2$s)</string>
+    <string name="label_start_time">Ħin tal-bidu</string>
+    <string name="label_station">Stazzjon</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Aqleb għall-arloġġ</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Aqleb għad-dħul mit-tastiera</string>
+    <string name="schedule_recording_upcoming_title">Reġistrazzjonijiet skedati</string>
+    <string name="accessibility_date_disabled_repeat">Id-data hija diżattivata minħabba li r-repetizzjoni hija attiva</string>
+    <string name="action_add_alarm">Żid allarm</string>
+    <string name="action_alarm">Allarm</string>
+    <string name="label_duration">Tul</string>
+    <string name="label_hours">Sigħat</string>
+    <string name="label_minutes">Minuti</string>
+    <string name="label_play_audio">Iddoqq l-awdjo</string>
+    <string name="label_start_date">Data tal-bidu</string>
+    <string name="alarm_fallback_tone_message">Ma setgħetx tindaqq l-istazzjon. Qed jindaqq it-ton tal-allarm.</string>
+    <string name="settings_skip_queue_after_restart">Preċedenti/li jmiss wara l-bidu mill-ġdid</string>
+    <string name="settings_skip_queue_history">Storja tal-daqq (klassika)</string>
+    <string name="settings_skip_queue_source">Lista minn fejn indaqq l-istazzjon</string>
+    <string name="action_audio_output">Output tal-awdjo</string>
+    <string name="action_exit_fullscreen">Oħroġ mill-iskrin sħiħ</string>
+    <string name="action_fullscreen_cover">Qoxra fuq skrin sħiħ</string>
+    <string name="action_open_in_new_window">Iftaħ f\'tieqa ġdida</string>
+    <string name="audio_output_open_system_settings">Settings tal-Bluetooth u tal-awdjo</string>
+    <string name="drc_mode_gentle">Ibbilanċjat</string>
+    <string name="drc_mode_gentle_desc">Kompressjoni moderata għas-smigħ ta\' kuljum</string>
+    <string name="drc_mode_night">Modalità bil-lejl</string>
+    <string name="drc_mode_night_desc">Kompressjoni qawwija kontra żidiet f\'daqqa fil-volum</string>
+    <string name="drc_mode_off">Mitfi</string>
+    <string name="drc_mode_off_desc">Firxa dinamika oriġinali sħiħa</string>
+    <string name="drc_not_supported">Il-kompressjoni tal-firxa dinamika mhix appoġġata fuq dan l-apparat</string>
+    <string name="drc_station_use_global">Uża l-issettjar globali</string>
+    <string name="drc_station_use_global_summary">Globali: %1$s</string>
+    <string name="settings_drc_desc">Ittaffi żidiet f\'daqqa fil-volum (eż. reklami qawwija waqt programmi kwieti)</string>
+    <string name="settings_drc_title">Kompressjoni tal-firxa dinamika</string>
+    <string name="label_high">Għoli</string>
+    <string name="label_low">Baxx</string>
+    <string name="label_medium">Medju</string>
+    <string name="label_sensitivity">Sensittività</string>
+    <string name="settings_shake_title">Ġest ta\' ħawwad</string>
+    <string name="shake_action_next">Stazzjon li jmiss</string>
+    <string name="shake_action_next_desc">Aqbeż għall-istazzjon li jmiss fil-lista kurrenti</string>
+    <string name="shake_action_off">Mitfi</string>
+    <string name="shake_action_random">Stazzjon każwali</string>
+    <string name="shake_action_random_desc">Iddoqq stazzjon każwali (utli wkoll għal ibbrawżjar veloċi b\'TalkBack)</string>
+    <string name="shake_haptic_feedback">Feedback aptiku</string>
+    <string name="shake_haptic_feedback_desc">Vibrazzjoni qasira meta tiġi skoperta ħawwda</string>
+    <string name="shake_ignore_while_recording">Injora waqt ir-reġistrazzjoni</string>
+    <string name="shake_ignore_while_recording_desc">Jipprevjeni bidliet aċċidentali fl-istazzjon waqt reġistrazzjoni attiva</string>
+    <string name="shake_ignored_recording_active">Ħawwad injorat waqt ir-reġistrazzjoni</string>
+    <string name="shake_random_source_all_stations">L-istazzjonijiet kollha</string>
+    <string name="shake_random_source_all_stations_desc">Dejjem agħżel bl-addoċċ mid-database kollu tal-istazzjonijiet</string>
+    <string name="shake_random_source_current_list">Lista kurrenti</string>
+    <string name="shake_random_source_current_list_desc">Agħżel minn favoriti attivi, playlist, filtru, tfittxija jew database sħiħ</string>
+    <string name="shake_scope_background_short">Sfond</string>
+    <string name="shake_section_action">Azzjoni</string>
+    <string name="shake_section_options">Għażliet</string>
+    <string name="shake_section_random_source">Sors ta\' stazzjon każwali</string>
+    <string name="shake_sensitivity_high_desc">Jirrispondi għal ħawwda aktar ħafifa</string>
+    <string name="shake_sensitivity_low_desc">Jeħtieġ ħawwda aktar soda</string>
+    <string name="shake_sensitivity_medium_desc">Sejbien ibbilanċjat ta\' ħawwad</string>
+    <string name="shake_work_in_background">Ukoll fl-isfond / bl-iskrin mitfi</string>
+    <string name="shake_work_in_background_desc">Attiv fl-isfond biss waqt li tkun qed issir ir-riproduzzjoni</string>
+</resources>

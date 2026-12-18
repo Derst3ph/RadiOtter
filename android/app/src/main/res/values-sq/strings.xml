@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Emri</string>
+    <string name="detail_tags">Etiketat</string>
+    <string name="detail_country">Shteti</string>
+    <string name="detail_create_shortcut">Shto në ekranin kryesor</string>
+    <string name="detail_language">Gjuha</string>
+    <string name="detail_weblink">Linku i uebit</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Luaj</string>
+    <string name="detail_pause">Pauzë</string>
+    <string name="detail_stop">Ndalo</string>
+    <string name="detail_share">Shpërndaj</string>
+    <string name="detail_play_in_AMARadio">Luaj në RadiOtter</string>
+
+    <string name="action_links">Linqe</string>
+    <string name="action_homepage">Faqja kryesore</string>
+    <string name="action_favorite">I preferuar</string>
+    <string name="action_starred_add">Shto te të preferuarat</string>
+    <string name="action_starred_remove">Hiq nga të preferuarat</string>
+
+    <string name="action_station_visit_website">Vizito faqen e internetit</string>
+    <string name="action_station_copy_stream_url">Kopjo URL-në e transmetimit</string>
+    <string name="action_station_share">Shpërndaj</string>
+
+    <string name="action_local">Lokal</string>
+    <string name="action_skip_to_next">Tjetri</string>
+    <string name="action_pause">Pauzë</string>
+    <string name="action_skip_to_previous">Paraprak</string>
+    <string name="action_resume">Vazhdo</string>
+    <string name="action_stop">Ndalo</string>
+    <string name="action_search">Kërko</string>
+    <string name="action_delete">Fshij</string>
+    <string name="action_delete_history">Fshij historinë</string>
+    <string name="action_delete_favorites">Fshij të gjitha të preferuarat</string>
+    <string name="action_delete_stream_history">Pastro historinë e këngëve</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Anulo</string>
+    <string name="action_top_click">Më të klikuarat</string>
+    <string name="action_toggle_view">Ndrysho pamjen</string>
+    <string name="action_top_vote">Më të votuarat</string>
+    <string name="action_changed_lately">Ndryshuar së fundmi</string>
+    <string name="action_currently_playing">Duke luajtur</string>
+    <string name="action_tags">Etiketat</string>
+    <string name="action_countries">Shtetet/Rajonet</string>
+    <string name="action_languages">Gjuhët</string>
+    <string name="action_edit">Ndrysho</string>
+    <string name="action_copy_info">Kopjo informacionin</string>
+    <string name="action_rename_tab">Riemëro skedën</string>
+    <string name="error_filter_name_required">Ju lutemi shkruani një emër për këtë skedë filtri së pari</string>
+    <string name="confirm_delete_filter_tab">A jeni të sigurt që dëshironi të fshini filtrin \"%1$s\"?</string>
+    <string name="filter_empty_title">Ndërtoni furnizimin tuaj të personalizuar të stacioneve radiofonike</string>
+    <string name="filter_empty_desc">Krijoni një pamje të personalizuar duke kombinuar disa kritere. Ju mund të ngushtoni kërkimin tuaj duke përdorur:</string>
+    <string name="filter_empty_filter_by">Filtro sipas</string>
+    <string name="filter_empty_filter_desc">Shtetit, Emrit të stacionit radiofonik, Etiketave ose Gjuhës</string>
+    <string name="filter_empty_sort_by">Rendit sipas</string>
+    <string name="filter_empty_sort_desc">Klikimeve, Alfabetit, Votave ose Ndryshimit të fundit</string>
+    <string name="filter_empty_hint">Shkruani një emër në fushën më sipër për të ruajtur këtë pamje!</string>
+    <string name="error_station_load">Nuk mund të lidhej me stacionin radiofonik</string>
+    <string name="error_list_update">Nuk mund të lidhej me serverin e Radio-Browser</string>
+
+    <string name="error_no_connection">Nuk ka lidhje interneti të disponueshme.</string>
+    <string name="warning_volume_zero">Vëllimi është në zero. Mund të mos dëgjoni asgjë.</string>
+
+    <string name="share_action">Shpërndaj linkun e stacionit radiofonik me…</string>
+
+    <string name="nav_item_stations">Stacionet Radiofonike</string>
+    <string name="nav_item_starred">Të preferuarat</string>
+    <string name="nav_item_history">Historia</string>
+    <string name="nav_item_settings">Cilësimet</string>
+
+    <string name="about_version">Versioni: %1$s</string>
+    <string name="detail_star">Shto te të preferuarat</string>
+    <string name="detail_unstar">Hiq nga të preferuarat</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Duke u ngarkuar…</string>
+
+    <string name="sleep_timer" formatted="true">Kohëmatësi i gjumit: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Ndalo luajtjen pas minutës së zgjedhur</string>
+    <string name="sleep_timer_apply">Apliko</string>
+    <string name="sleep_timer_clear">Pastro</string>
+    <string name="nav_item_add_sleep">Kohëmatësi i gjumit</string>
+
+    <string name="nav_item_save_playlist">Eksporto të preferuarat si listë dëgjimi</string>
+    <string name="nav_item_load_playlist">Importo të preferuarat nga lista e dëgjimit</string>
+    <string name="nav_item_save_history_playlist">Eksporto historinë si listë dëgjimi</string>
+    <string name="confirm_overwrite_file">Të mbishkruhet skedari?</string>
+    <string name="dialog_hint_file_name">Shkruani emrin e skedarit</string>
+    <string name="error_empty_field">Kjo fushë kërkohet</string>
+    <string name="error_invalid_file_name">Emër skedari i pavlefshëm</string>
+    <string name="label_button_cancel">Anulo</string>
+    <string name="label_button_overwrite">Mbishkruaj</string>
+    <string name="notify_load_playlist_nok">Nuk mund të importohej nga %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Duke importuar nga %1$s&#47;%2$s, ju lutem prisni.</string>
+    <string name="notify_load_playlist_ok">U importuan %1$d stacione nga %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Nuk mund të eksportohej në %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Duke eksportuar në %1$s&#47;%2$s, ju lutem prisni.</string>
+    <string name="notify_save_playlist_ok">Eksportimi në %1$s&#47;%2$s u krye me sukses</string>
+    <string name="notify_sync_list_deleted_entries">%1$d nga %2$d stacione lokale në listë u shënuan si jo-ekzistente në server</string>
+
+    <string name="searchpreference_clear_history">Pastro historinë</string>
+    <string name="searchpreference_no_results">Nuk u gjet asnjë rezultat</string>
+    <string name="searchpreference_search">Kërko…</string>
+    <string name="settings_appearance">Pamja</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">E hapur</string>
+    <string name="theme_dark">E errët</string>
+    <string name="theme_system">Sipas sistemit</string>
+    <string name="settings_compact_style">Mënyra kompakte</string>
+    <string name="settings_compact_style_desc_off">Ikonë e madhe me detajet e stacionit radiofonik</string>
+    <string name="settings_compact_style_desc_on">Ikonë e vogël pa detajet e stacionit radiofonik</string>
+    <string name="settings_bottom_navigation">Navigimi në fund</string>
+    <string name="settings_ui_scale">Shkallëzimi i UI</string>
+    <string name="settings_language">Gjuha</string>
+    <string name="ui_scale_compact">Kompakt</string>
+    <string name="ui_scale_standard">Standardi i Sistemit</string>
+    <string name="ui_scale_large">I madh</string>
+    <string name="ui_scale_extra_large">Shumë i madh</string>
+
+    <string name="settings_interaction">Bashkëveprimi</string>
+    <string name="settings_single_use_tags">Shfaq etiketat e përdorura rrallë</string>
+    <string name="settings_single_use_tags_desc_off">Etiketat e përdorura rrallë nuk do të shfaqen</string>
+    <string name="settings_single_use_tags_desc_on">Etiketat e përdorura rrallë do të shfaqen</string>
+
+    <string name="settings_show_broken">Stacionet radiofonike të prishura</string>
+    <string name="settings_show_broken_on">Shfaq stacionet radiofonike të prishura në lista</string>
+    <string name="settings_show_broken_off">Mos shfaq stacionet radiofonike të prishura në lista</string>
+
+    <string name="settings_startup_behaviour">Sjellja në Fillim</string>
+    <string name="action_grid_view">Pamja me rrjetë</string>
+    <string name="action_list_view">Pamja me listë</string>
+
+    <string name="startup_action_title">Veprimi në fillim</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Shfaq të gjitha stacionet radiofonike</string>
+    <string name="startup_show_favorites">Shfaq të preferuarat</string>
+    <string name="startup_show_history">Shfaq historinë</string>
+    <string name="startup_show_last_view">Pamja e fundit</string>
+
+    <string name="settings_load_icons">Shfaq ikonat e stacioneve radiofonike</string>
+    <string name="settings_load_icons_on">Ikonat do të shkarkohen</string>
+    <string name="settings_load_icons_off">Ikonat nuk do të shkarkohen</string>
+
+    <string name="settings_auto_favorite">Auto-preferuarat</string>
+    <string name="settings_auto_favorite_on">Shto stacionet radiofonike automatikisht te të preferuarat kur luhen</string>
+    <string name="settings_auto_favorite_off">Mos shto stacionet radiofonike automatikisht te të preferuarat kur luhen</string>
+
+    <string name="settings_play">Luajtësi</string>
+    <string name="settings_auto_play_on_startup">Auto-luaj</string>
+    <string name="settings_auto_play_on_startup_on">Luaj stacionin radiofonik të fundit në fillim</string>
+    <string name="settings_auto_play_on_startup_off">Mos luaj stacionin radiofonik të fundit në fillim</string>
+    <string name="settings_auto_off_on_startup">Auto-ndalo</string>
+    <string name="settings_auto_off_on_startup_on">Përdor kohëmatësin e auto-ndalimit me auto-luajtjen</string>
+    <string name="settings_auto_off_on_startup_off">Mos përdor kohëmatësin e auto-ndalimit me auto-luajtjen</string>
+    <string name="settings_auto_off_sleep_timer">Kohëmatësi i auto-ndalimit</string>
+    <string name="settings_auto_off_sleep_timer_desc">Ndalo luajtjen pas %1$s minutash</string>
+    <string name="settings_play_external">Aktivizo luajtësin e jashtëm</string>
+    <string name="settings_play_external_desc_on">Luaj stacionet radiofonike me luajtës të jashtëm</string>
+    <string name="settings_play_external_desc_off">Luaj stacionet radiofonike me RadiOtter</string>
+    <string name="settings_equalizer">Ekualizuesi</string>
+
+    <string name="settings_connectivity">Lidhshmëria</string>
+    <string name="settings_connect_timeout">Koha e pritjes së lidhjes</string>
+    <string name="settings_read_timeout">Koha e pritjes së leximit</string>
+    <string name="settings_resume_timeout">Koha e pritjes së rinisjes</string>
+    <string name="settings_retry_timeout">Koha e pritjes së riprovës</string>
+    <string name="settings_retry_delay">Vonesa e rilidhjes</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Emri i përdoruesit</string>
+    <string name="settings_proxy_password">Fjalëkalimi</string>
+    <string name="settings_proxy_action_test">Test</string>
+    <string name="settings_proxy_working">U lidh me sukses në %s</string>
+    <string name="settings_proxy_not_working">Dështoi lidhja me %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Vlerat që keni dhënë për proxy-n janë të pavlefshme</string>
+    <string name="ignore_proxy_settings_invalid">U shpërfillën cilësimet e pavlefshme të proxy-t</string>
+    <string name="settings_seconds_format">%d sekonda</string>
+    <string name="settings_milliseconds_format">%d milisekonda</string>
+
+    <string name="settings_pause_when_noisy">Ndalo kur hiqen kufjet</string>
+
+    <string name="settings_auto_resume_do_not_resume">Mos vazhdo</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Vazhdo në lidhje me tel</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Vazhdo riprodhimin kur futen kufjet me tel</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Vazhdo në lidhje Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Vazhdo riprodhimin kur lidhet pajisja Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Vazhdo në çdo lidhje</string>
+
+    <string name="settings_warn_no_wifi">Paralajmërim pa Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Paralajmëro kur luhet pa lidhje Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Pa paralajmërim kur nuk ka lidhje Wi-Fi</string>
+
+    <string name="notify_pre_play">Duke u lidhur</string>
+    <string name="notify_play">Duke luajtur</string>
+    <string name="notify_paused">Në pauzë</string>
+    <string name="notify_metered_connection">Lidhje me matje</string>
+
+    <string name="notify_starred">Stacioni radiofonik u shtua te të preferuarat</string>
+    <string name="notify_autostarred">Stacioni radiofonik u shtua automatikisht te të preferuarat</string>
+    <string name="notify_unstarred">Stacioni radiofonik u hoq nga të preferuarat</string>
+    <string name="notify_deleted_favorites">Të preferuarat u fshinë</string>
+    <string name="notify_deleted_history">Historia u fshi</string>
+
+    <string name="notify_open_link_failure">Nuk u gjet asnjë aplikacion për të hapur linkun</string>
+
+    <string name="notify_station_removed_from_list">1 i hequr</string>
+    <string name="action_station_removed_from_list_undo">ZMBRAPS</string>
+
+    <string name="alert_delete_history">A dëshironi vërtet të fshini historinë?</string>
+    <string name="alert_delete_favorites">A dëshironi vërtet të fshini të gjitha të preferuarat?</string>
+    <string name="yes">Po</string>
+    <string name="no">Jo</string>
+
+    <string name="alert_select_player">Ju lutemi zgjidhni një luajtës</string>
+    <string name="alert_select_player_name">Emri</string>
+    <string name="hostname">Adresa e serverit</string>
+    <string name="port">Porta e rrjetit</string>
+
+    <string name="alert_press_back_to_exit">Shtypni mbrapa edhe një herë për të dalë</string>
+
+    <string name="error_stream_url">Problem me URL-në e transmetimit</string>
+    <string name="error_caching_stream">Problem me caching e transmetimit</string>
+    <string name="error_play_stream">Nuk mund të luhej transmetimi</string>
+    <string name="error_stream_reconnect_timeout">Nuk mund të rilidhej me transmetimin: mbaroi koha</string>
+    <string name="warning_no_network_trying_resume">Nuk ka lidhje rrjeti. Duke u përpjekur të rifillojë kur të kthehet lidhja.</string>
+    <string name="giving_up_resume">Duke hequr dorë nga përpjekja për të rifilluar riprodhimin</string>
+
+    <string name="error_grant_audiofocus">Kërkesa për audio focus nuk u miratua nga sistemi</string>
+
+    <string name="error_no_equalizer_found">Nuk u gjet asnjë aplikacion ekualizues</string>
+
+    <string name="player_info_status">Statusi:&#160;</string>
+    <string name="player_info_status_stopped">ndaluar</string>
+    <string name="player_info_status_playing">duke luajtur</string>
+    <string name="player_info_transferred">Të dhënat e transferuara: %1$s</string>
+
+    <string name="tab_player_art">Kopertina</string>
+    <string name="tab_player_info">Informacione</string>
+    <string name="tab_player_history">Historia e këngëve</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">I PRISHUR</string>
+    <string name="station_detail_deleted_on_server">I FSHIRË</string>
+
+    <string name="station_details_clicks">%1$d klikime</string>
+    <string name="station_details_votes">%1$d vota</string>
+
+    <string name="image_button_disable">Çaktivizo</string>
+    <string name="image_button_delete">Fshij</string>
+    <string name="image_button_more">Më shumë</string>
+    <string name="image_button_less">Më pak</string>
+    <string name="image_button_repeat">Përsërit</string>
+    <string name="image_button_dont_repeat">Mos përsërit</string>
+    <string name="icon_click_trend_decreasing">Popullariteti në rënie</string>
+    <string name="icon_click_trend_increasing">Popullariteti në rritje</string>
+    <string name="icon_click_trend_stable">Popullaritet stabil</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% pa reklama &amp; privat</string>
+
+    <string name="action_play_in_external">Luaj në luajtës të jashtëm</string>
+    <string name="action_choose_external_player">Zgjidh luajtësin e jashtëm</string>
+
+    <string name="settings_disable_battery_optimization">Luajtja në sfond</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Të tjera</string>
+    <string name="settings_rate_app">Vlerëso RadiOtter</string>
+    <string name="settings_rate_app_summary">Nëse ju pëlqen aplikacioni, ju lutemi lini një rishikim në Play Store!</string>
+    <string name="settings_rate_app_github">Të pëlqen RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Lini një yll në GitHub! Ai i ndihmon të tjerët të zbulojnë aplikacionin dhe mbështet zhvillimin e ardhshëm.</string>
+    <string name="settings_statistics">Statistikat</string>
+    <string name="settings_about">Rreth RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Kalo te tjetri</string>
+    <string name="description_btn_skip_to_previous">Kalo te parapraku</string>
+
+    <string-array name="weekdays">
+        <item>D</item>
+        <item>H</item>
+        <item>M</item>
+        <item>M</item>
+        <item>E</item>
+        <item>P</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL-ja e transmetimit u kopjua me sukses</string>
+    <string name="notify_track_info_copied">Informacioni i këngës u kopjua me sukses</string>
+
+    <string-array name="actions_station_link">
+        <item>Vizito faqen e internetit</item>
+        <item>Kopjo URL-në e transmetimit</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">U detektua lidhje me matje</string>
+    <string name="alert_metered_connection_message">Lidhja me matje mund të shkaktojë kosto shtesë, shtypni \'OK\' për të vazhduar.</string>
+    <string name="nav_item_statistics">Statistikat</string>
+    <string name="nav_item_about">Rreth nesh</string>
+    <string name="refresh">Rifresko</string>
+    <string name="action_filter">Filtro</string>
+    <string name="filter_country">Shteti</string>
+    <string name="filter_tag">Etiketa</string>
+    <string name="filter_language">Gjuha</string>
+    <string name="filter_sort_by">Rendit sipas</string>
+    <string name="filter_reverse">Renditja e kundërt</string>
+    <string name="filter_apply">Apliko filtrin</string>
+    <string name="sort_name">Emri</string>
+    <string name="sort_votes">Votat</string>
+    <string name="sort_clicks">Klikimet</string>
+    <string name="sort_lastchange">Ndryshimi i fundit</string>
+    <string name="filter_select_country">Zgjidh shtetin</string>
+    <string name="filter_select_language">Zgjidh gjuhën</string>
+    <string name="filter_type_tag">Shkruani etiketën…</string>
+    <string name="filter_tap_to_configure">Prekni për të konfiguruar</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logotipa e stacionit radiofonik</string>
+    <string name="accessibility_favorite_selected">E preferuar, e zgjedhur</string>
+    <string name="accessibility_favorite_not_selected">E preferuar, e pazgjedhur</string>
+    <string name="accessibility_category_icon">Ikona e kategorisë</string>
+    <string name="accessibility_playing">Duke u luajtur aktualisht</string>
+    <string name="accessibility_menu">Hap menunë</string>
+    <string name="accessibility_search_back">Mbyll kërkimin</string>
+    <string name="accessibility_filter_reverse">Përmbys renditjen</string>
+    <string name="accessibility_clear_text">Pastro tekstin</string>
+    <string name="accessibility_back">Mbrapa</string>
+    <string name="accessibility_configure">Konfiguro</string>
+    <string name="accessibility_close">Mbyll</string>
+    <string name="accessibility_add_filter">Shto filtër</string>
+    <string name="accessibility_station_options">Opsionet e stacionit radiofonik</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Stacioni: %1$s, Gjuha: %2$s, Etiketat: %3$s</string>
+
+    <string name="error_no_file_manager">Nuk mund të gjente një menaxher skedari të sistemit. Sigurohuni që një eksplorues skedari të jetë i instaluar dhe aktivizuar.</string>
+    <string name="error_no_browser">Nuk mund të gjente një shfletues uebi. Ju lutemi instaloni një shfletues për të hapur këtë lidhje.</string>
+    <string name="error_no_homepage">Nuk ka faqe kryesore të disponueshme për këtë stacion radiofonik</string>
+    <string name="label_custom">Të personalizuara</string>
+    <string name="action_add_custom">Shto stacion radiofonik të personalizuar</string>
+    <string name="station_name">Emri i stacionit radiofonik</string>
+    <string name="stream_url">URL-ja e transmetimit</string>
+    <string name="favicon_url">URL e logos së stacionit (Favicon)</string>
+    <string name="select_image">Zgjidhni imazhin</string>
+    <string name="error_invalid_url">Ju lutemi shkruani një URL të vlefshme</string>
+    <string name="action_save">Ruaj</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Kontrolle të shpejta të luajtësit</string>
+    <string name="widget_description_full">Lexuesi dhe lista e stacioneve radiofonike</string>
+
+    <string name="settings_auto_db_update">Sinkronizimi i të dhënave në sfond</string>
+    <string name="settings_auto_db_update_desc">Përditëso automatikisht bazën e të dhënave të stacionit nëpërmjet API-së së Radio-Browser (rekomandohet).</string>
+    <string name="settings_station_click_counter">Numëruesi i klikimeve të stacionit radiofonik</string>
+    <string name="settings_station_click_counter_desc">Mbështetni statistikat e Radio-Browser duke ndarë në mënyrë anonime ngjarjet e dëgjimit.</string>
+
+    <string name="settings_remove_notification_on_stop">Hiq njoftimin kur ndalohet</string>
+    <string name="settings_remove_notification_on_stop_desc">Hiq automatikisht njoftimin e medias kur dëgjimi ndalohet</string>
+    <string name="settings_auto_resume_audio_focus">Rifilloni pas humbjes së fokusit audio</string>
+    <string name="settings_auto_resume_audio_focus_desc">Rifilloni automatikisht riprodhimin pas telefonatave, alarmeve ose ndalimeve të tjera audio</string>
+
+    <string name="settings_backup_restore">Ruajtja dhe rikthimi</string>
+    <string name="settings_export_backup">Krijo kopje të plotë ruajtjeje (ZIP)</string>
+    <string name="settings_export_backup_desc">Ruan të gjitha të preferuarat, stacionet e personalizuara dhe ikonat në një skedar ZIP</string>
+    <string name="settings_import_backup">Rikthe kopjen e ruajtur (ZIP)</string>
+    <string name="settings_import_backup_desc">Rikthen të preferuarat dhe stacionet e personalizuara nga një skedar ZIP</string>
+    <string name="backup_export_success">Kopja e ruajtur u ruajt me sukses</string>
+    <string name="backup_export_error">Ruajtja e kopjes dështoi</string>
+    <string name="backup_import_success">Rikthimi i kopjes u krye me sukses</string>
+    <string name="backup_import_error">Rikthimi i kopjes dështoi</string>
+
+    <string name="database_summary_title">Baza e të dhënave lokale</string>
+    <string name="database_total_stations">Gjithsej stacione radiofonike</string>
+    <string name="database_last_sync">Përditësimi i fundit</string>
+    <string name="database_update_now">Përditëso bazën e të dhënave tani</string>
+    <string name="database_full_update">Përditëso bazën e të dhënave</string>
+    <string name="database_syncing">Duke u sinkronizuar…</string>
+    <string name="database_downloading">Duke u shkarkuar…</string>
+    <string name="database_stations_loaded">%1$s stacione radiofonike</string>
+    <string name="database_sync_channel_name">Sinkronizimi i bazës së të dhënave të stacioneve radiofonike</string>
+    <string name="database_sync_success">Përditësimi i bazës së të dhënave të stacioneve u përfundua me sukses</string>
+    <string name="database_error_no_connection">Nuk ka lidhje interneti</string>
+    <string name="database_error_no_space">Hapësirë e pamjaftueshme në disk</string>
+    <string name="database_error_failed">Përditësimi i bazës së të dhënave dështoi</string>
+
+    <string name="settings_disable_battery_optimization_desc">Për të vazhduar dëgjimin kur ekrani është i fikur, vendosni përdorimin e baterisë në \'Pa kufizime\'.</string>
+    <string name="battery_opt_open_settings">Hap cilësimet</string>
+    <string name="battery_opt_later">Më vonë</string>
+
+    <string name="cast_network_title">Gjeni pajisjet e Cast</string>
+    <string name="cast_network_reason">Lejo qasjen në rrjetin lokal për të gjetur dhe lidhur me altoparlantët dhe televizorët Cast në Wi-Fi. Pasi të keni lejuar aksesin, trokitni sërish Transmeto për të zgjedhur një pajisje.</string>
+    <string name="cast_network_denied">Qasja në rrjetin lokal është çaktivizuar. Lejo pajisjet në afërsi te cilësimet e aplikacionit dhe më pas trokit sërish Transmeto. Riprodhimi i radios në këtë telefon mbetet i disponueshëm.</string>
+    <string name="cast_network_settings">Hap cilësimet</string>
+    <string name="cast_network_continue">Vazhdoni</string>
+
+    <string name="action_later">Më vonë</string>
+
+    <string name="action_open_file_location">Hap vendndodhjen e skedarit</string>
+    <string name="action_record">Regjistro</string>
+    <string name="tab_recordings">Regjistrimet</string>
+    <string name="chapters">Kapitujt</string>
+    <string name="error_cannot_open_file">Skedari nuk mund të hapet</string>
+    <string name="error_external_player_not_found">Nuk u gjet asnjë aplikacion i jashtëm i riprodhuesit audio</string>
+    <string name="error_sharing">Gabim në ndarjen</string>
+
+    <string name="accessibility_reorder">Zhvendos stacionin</string>
+    <string name="action_stop_recording">Ndalo regjistrimin</string>
+    <string name="filter_all">Të gjitha</string>
+    <string name="filter_date">Data</string>
+    <string name="filter_date_from">Nga</string>
+    <string name="filter_date_to">Deri më</string>
+    <string name="notify_recording_saved">Regjistrimi u ruajt</string>
+    <string name="timer_infinite">E pakufizuar</string>
+    <string name="accessibility_maximize_player">Maksimizo luajtësin</string>
+    <string name="accessibility_minimize_player">Minimizo luajtësin</string>
+    <string name="accessibility_reorder_station">Rirendit %1$s</string>
+    <string name="action_move_down">Lëviz poshtë</string>
+    <string name="action_move_to_top">Lëviz në krye</string>
+    <string name="action_move_up">Lëviz lart</string>
+    <string name="action_pause_recording">Vendos regjistrimin në pauzë</string>
+    <string name="action_play_recording">Luaj regjistrimin</string>
+    <string name="dialog_move_to_position_title">Zhvendos "%1$s" në pozicion</string>
+    <string name="label_current_position">(aktual)</string>
+    <string name="accessibility_filter_date_from">Nga data: %1$s</string>
+    <string name="accessibility_filter_date_to">Deri më datën: %1$s</string>
+    <string name="accessibility_filter_station">Filtri i stacionit: %1$s</string>
+    <string name="accessibility_playback_speed">Shpejtësia e luajtjes %1$s</string>
+    <string name="accessibility_seek_slider">Pozicioni i luajtjes</string>
+    <string name="accessibility_time_position">%1$s nga %2$s</string>
+    <string name="action_change_playback_speed">Ndrysho shpejtësinë e luajtjes</string>
+    <string name="action_clear_date_filter">Pastro filtrin e datës</string>
+    <string name="action_clear_station_filter">Pastro filtrin e stacionit</string>
+    <string name="action_forward_15s">Përpara 15 sekonda</string>
+    <string name="action_reset_playback_speed">Rivendos shpejtësinë e luajtjes në 1x</string>
+    <string name="action_rewind_15s">Prapa 15 sekonda</string>
+    <string name="action_scroll_to_top">Lëviz në krye</string>
+    <string name="dialog_replace_recording_message">"%1$s" po regjistrohet aktualisht. Dëshiron të ndalosh dhe të ruash regjistrimin aktual dhe të fillosh regjistrimin e "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Regjistrimi në vazhdim</string>
+    <string name="filter_all_stations">Të gjitha stacionet</string>
+    <string name="filter_date_any">Çdo datë</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktiv, mbeten %1$s</string>
+    <string name="accessibility_filter_playlist">Filtri i listës së luajtjes: %1$s</string>
+    <string name="accessibility_playlist_delete">Fshi %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Ndrysho stacionet te %1$s</string>
+    <string name="accessibility_playlist_rename">Riemërto %1$s</string>
+    <string name="action_clear_playlist_filter">Pastro filtrin e listës së luajtjes</string>
+    <string name="action_manage_station_playlists">Shto në listën e luajtjes</string>
+    <string name="action_remove_from_playlist">Hiq nga "%1$s"</string>
+    <string name="action_scroll_to_bottom">Lëviz në fund</string>
+    <string name="favorite_list_add_stations">Shto të preferuarat</string>
+    <string name="favorite_list_all">Të gjitha</string>
+    <string name="favorite_list_assign_title">Shto në listat e luajtjes</string>
+    <string name="favorite_list_create">Listë e re luajtjeje</string>
+    <string name="favorite_list_delete_message">Të fshihet "%1$s"? Stacionet tuaja do të mbeten te Të preferuarat.</string>
+    <string name="favorite_list_delete_title">Fshi listën e luajtjes</string>
+    <string name="favorite_list_edit_stations">Ndrysho stacionet</string>
+    <string name="favorite_list_empty">Kjo listë luajtjeje është bosh</string>
+    <string name="favorite_list_manage">Menaxho listat e luajtjes</string>
+    <string name="favorite_list_name_hint">Emri i listës së luajtjes</string>
+    <string name="favorite_list_none_yet">Nuk ka ende lista luajtjeje. Krijoni një për të organizuar të preferuarat tuaja.</string>
+    <string name="favorite_list_rename">Riemërto listën e luajtjes</string>
+    <string name="action_reset">Rivendos</string>
+    <string name="action_station_gain">Volumi i stacionit</string>
+    <string name="cover_art_disabled_hint">Kërkimi i kopertinave të albumeve është çaktivizuar. Prek këtu për ta aktivizuar me MusicBrainz ose Apple Music.</string>
+    <string name="cover_art_enable_label">Aktivizo kërkimin e kopertinave</string>
+    <string name="cover_art_privacy_notice">Privatësia: Kur aktivizohet, metadatat e këngës aktuale (artisti, titulli, albumi) dërgohen te shërbimi i jashtëm i zgjedhur (MusicBrainz / Apple Music) për të marrë kopertinën. Kur çaktivizohet, nuk dërgohen të dhëna.</string>
+    <string name="cover_art_provider_off">Joaktiv (vetëm logoja e stacionit)</string>
+    <string name="eq_active_on_playback">Cilësimet do të zbatohen kur të fillojë luajtja</string>
+    <string name="eq_enable">Aktivizo ekualizatorin</string>
+    <string name="eq_not_supported">Ekualizatori nuk mbështetet në këtë pajisje</string>
+    <string name="eq_station_override">Ekualizator i personalizuar për këtë stacion</string>
+    <string name="eq_using_global">Po përdoret ekualizatori global</string>
+    <string name="fcast_connect">Lidhu</string>
+    <string name="fcast_connected_content_desc">Lidhur me pajisjen FCast</string>
+    <string name="fcast_connected_to">Lidhur (%1$s)</string>
+    <string name="fcast_connecting_to">Po lidhet me %1$s…</string>
+    <string name="fcast_connection_failed">Lidhja dështoi: %1$s</string>
+    <string name="fcast_dialog_title">Pajisjet FCast</string>
+    <string name="fcast_disconnect">Shkëputu</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ose host:46899</string>
+    <string name="fcast_manual_connect_label">Lidhu me IP ose emër hosti</string>
+    <string name="fcast_manual_invalid">Vendos një adresë IP ose emër hosti të vlefshëm</string>
+    <string name="fcast_no_devices_found">Nuk u gjet asnjë marrës FCast në rrjetin tuaj.</string>
+    <string name="fcast_searching">Po kërkon marrës FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android kërkon njoftimin e medias për të rifilluar luajtjen në sfond.</string>
+    <string name="settings_cast_backend">Protokolli i transmetimit (Casting)</string>
+    <string name="settings_cover_art_lookup">Kërkim online i kopertinave</string>
+    <string name="settings_volume_normalization">Normalizimi i volumit</string>
+    <string name="settings_volume_normalization_desc">Balancon automatikisht volumin midis stacioneve radiofonike</string>
+    <string name="station_gain_desc">Rregullo volumin për këtë stacion (punon me ose pa normalizim automatik)</string>
+    <string name="fcast_volume">Volumi</string>
+    <string name="settings_android_auto_layout">Pamja e stacionit në Android Auto</string>
+    <string name="tab_player_cover">Kopertina</string>
+    <string name="track_search_group_commercial">Komerciale / Llogari ose abonim</string>
+    <string name="track_search_group_free">Falas / Pa hyrje</string>
+    <string name="track_search_group_open">Të hapura / Bazat e të dhënave të katalogut</string>
+    <string name="track_search_web">Kërkim në ueb</string>
+    <string name="accessibility_playlist_export">Eksporto %1$s</string>
+    <string name="action_replace">Zëvendëso</string>
+    <string name="favorite_list_export">Eksporto listën e luajtjes</string>
+    <string name="favorite_list_import">Importo listën e luajtjes</string>
+    <string name="favorite_list_import_copy">Importo si kopje</string>
+    <string name="favorite_list_import_exists_message">Lista e luajtjes "%1$s" ekziston tashmë. Dëshiron ta zëvendësosh apo ta importosh si kopje të re?</string>
+    <string name="favorite_list_import_exists_title">Lista e luajtjes ekziston tashmë</string>
+    <string name="favorite_list_import_target_message">U gjetën %1$d stacione. Të importohen te Të gjitha të preferuarat apo si listë e re luajtjeje?</string>
+    <string name="favorite_list_imported_default_name">Listë e importuar luajtjeje</string>
+    <string name="notify_playlist_imported">U importua "%1$s" (%2$d stacione)</string>
+    <string name="action_shuffle_play">Luaj stacion të rastësishëm</string>
+    <string name="radio_browser_unreachable">radio-browser.info nuk mund të arrihet për momentin</string>
+    <string name="settings_show_scroll_buttons">Butona navigimi për lëvizje</string>
+    <string name="settings_show_scroll_buttons_desc">Shfaq butonat për lëvizje të shpejtë lart e poshtë në shiritin e navigimit poshtë djathtas</string>
+    <string name="settings_show_shuffle_button">Butoni i rastësishëm</string>
+    <string name="settings_show_shuffle_button_desc">Shfaq butonin për riprodhim të stacionit të rastësishëm në shiritin e navigimit poshtë djathtas</string>
+    <string name="accessibility_recording_status_open_details">Shfaq detajet e regjistrimit</string>
+    <string name="action_schedule_recording">Programo regjistrimin</string>
+    <string name="dialog_replace_recording_remaining_info">Regjistrimi aktual: %1$s</string>
+    <string name="recording_end_tomorrow">Nesër, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Nesër (%1$s), %2$s</string>
+    <string name="recording_ends_at">Përfundon në %1$s</string>
+    <string name="recording_ends_at_remaining">Përfundon në %1$s (%2$s mbetur)</string>
+    <string name="recording_failed">Regjistrimi dështoi</string>
+    <string name="recording_failed_missed">Ora e planifikuar humbi</string>
+    <string name="recording_remaining">%1$s mbetur</string>
+    <string name="recording_status_elapsed">Ka kaluar: %1$s</string>
+    <string name="recording_status_ends_at">Përfundon në: %1$s</string>
+    <string name="recording_status_remaining">Mbetur: %1$s</string>
+    <string name="recording_status_size">Madhësia: %1$s</string>
+    <string name="recording_status_unlimited_detail">Derisa të ndalet manualisht</string>
+    <string name="recording_switching_notification">Po përgatitet regjistrimi i planifikuar: %1$s</string>
+    <string name="schedule_recording_battery_message">Optimizimi i baterisë mund të ndalojë regjistrimet e planifikuara kur telefoni është i kyçur. Cakto RadiOtter si Pa kufizime te cilësimet e baterisë për regjistrim të besueshëm në sfond.</string>
+    <string name="schedule_recording_battery_title">Kufizimi i baterisë në sfond aktiv</string>
+    <string name="schedule_recording_cancelled">Regjistrimi i planifikuar u anulua</string>
+    <string name="action_choose_station">Zgjidh stacionin</string>
+    <string name="label_duration_summary">Kohëzgjatja: %1$s</string>
+    <string name="label_end_time">Ora e përfundimit</string>
+    <string name="schedule_recording_error_duration_long">Regjistrimi nuk mund të kalojë 24 orë.</string>
+    <string name="schedule_recording_error_duration_short">Regjistrimi duhet të jetë të paktën 1 minutë i gjatë.</string>
+    <string name="schedule_recording_error_failed">Regjistrimi nuk mund të planifikohej.</string>
+    <string name="schedule_recording_error_no_station">Zgjidhni së pari një stacion.</string>
+    <string name="schedule_recording_error_past_time">Ora e fillimit duhet të jetë në të ardhmen.</string>
+    <string name="schedule_recording_next_day_note">Përfundon ditën tjetër (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Nuk është zgjedhur asnjë stacion</string>
+    <string name="schedule_recording_no_stations_available">Nuk ka stacione të preferuara ose të fundit. Luaj ose shëno me yll një stacion së pari.</string>
+    <string name="schedule_recording_permission_message">Për të nisur regjistrimet në orën e saktë të planifikuar, lejo alarmet e sakta për RadiOtter te cilësimet e sistemit.</string>
+    <string name="schedule_recording_permission_title">Kërkohet leje për alarme të sakta</string>
+    <string name="schedule_recording_saved">Regjistrimi u planifikua: %1$s (%2$s)</string>
+    <string name="label_start_time">Ora e fillimit</string>
+    <string name="label_station">Stacioni</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Kalo te numëratori i orës</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Kalo te hyrja me tastierë</string>
+    <string name="schedule_recording_upcoming_title">Regjistrime të planifikuara</string>
+    <string name="accessibility_date_disabled_repeat">Data është çaktivizuar sepse përsëritja është aktive</string>
+    <string name="action_add_alarm">Shto alarm</string>
+    <string name="action_alarm">Alarm</string>
+    <string name="label_duration">Kohëzgjatja</string>
+    <string name="label_hours">Orë</string>
+    <string name="label_minutes">Minuta</string>
+    <string name="label_play_audio">Luaj audion</string>
+    <string name="label_start_date">Data e fillimit</string>
+    <string name="alarm_fallback_tone_message">Stacioni nuk mund të luhej. Po luhet toni i alarmit.</string>
+    <string name="settings_skip_queue_after_restart">E mëparshme/tjetra pas rinisjes</string>
+    <string name="settings_skip_queue_history">Historia e luajtjes (klasike)</string>
+    <string name="settings_skip_queue_source">Lista nga e cila u luajt stacioni</string>
+    <string name="action_audio_output">Dalja e audios</string>
+    <string name="action_exit_fullscreen">Dil nga ekrani i plotë</string>
+    <string name="action_fullscreen_cover">Kopertina në ekran të plotë</string>
+    <string name="action_open_in_new_window">Hap në dritare të re</string>
+    <string name="audio_output_open_system_settings">Cilësimet e Bluetooth-it dhe audios</string>
+    <string name="drc_mode_gentle">I ekuilibruar</string>
+    <string name="drc_mode_gentle_desc">Kompresim i moderuar për dëgjim të përditshëm</string>
+    <string name="drc_mode_night">Modaliteti i natës</string>
+    <string name="drc_mode_night_desc">Kompresim i fortë kundër rritjeve të papritura të zërit</string>
+    <string name="drc_mode_off">Fikur</string>
+    <string name="drc_mode_off_desc">Gama e plotë dinamike origjinale</string>
+    <string name="drc_not_supported">Kompresimi i gamës dinamike nuk mbështetet në këtë pajisje</string>
+    <string name="drc_station_use_global">Përdor cilësimin global</string>
+    <string name="drc_station_use_global_summary">Global: %1$s</string>
+    <string name="settings_drc_desc">Zbut rritjet e papritura të volumit (p.sh. reklama me zë të lartë gjatë emisioneve të qeta)</string>
+    <string name="settings_drc_title">Kompresimi i gamës dinamike</string>
+    <string name="label_high">E lartë</string>
+    <string name="label_low">E ulët</string>
+    <string name="label_medium">E mesme</string>
+    <string name="label_sensitivity">Ndjeshmëria</string>
+    <string name="settings_shake_title">Gjesti i tundjes</string>
+    <string name="shake_action_next">Stacioni tjetër</string>
+    <string name="shake_action_next_desc">Kalo te stacioni tjetër në listën aktuale</string>
+    <string name="shake_action_off">Fikur</string>
+    <string name="shake_action_random">Stacion i rastësishëm</string>
+    <string name="shake_action_random_desc">Luaj një stacion të rastësishëm (i dobishëm edhe për shfletim të shpejtë me TalkBack)</string>
+    <string name="shake_haptic_feedback">Reagim haptik</string>
+    <string name="shake_haptic_feedback_desc">Dridhje e shkurtër kur zbulohet tundje</string>
+    <string name="shake_ignore_while_recording">Injoro gjatë regjistrimit</string>
+    <string name="shake_ignore_while_recording_desc">Parandalon ndërrimin e pavullnetshëm të stacionit gjatë një regjistrimi aktiv</string>
+    <string name="shake_ignored_recording_active">Tundja u shpërfill gjatë regjistrimit</string>
+    <string name="shake_random_source_all_stations">Të gjitha stacionet</string>
+    <string name="shake_random_source_all_stations_desc">Zgjidh gjithmonë rastësisht nga e gjithë baza e të dhënave të stacioneve</string>
+    <string name="shake_random_source_current_list">Lista aktuale</string>
+    <string name="shake_random_source_current_list_desc">Zgjidh nga të preferuarat aktive, lista e luajtjes, filtri, kërkimi ose baza e plotë</string>
+    <string name="shake_scope_background_short">Sfondi</string>
+    <string name="shake_section_action">Veprimi</string>
+    <string name="shake_section_options">Opsionet</string>
+    <string name="shake_section_random_source">Burimi i stacionit të rastësishëm</string>
+    <string name="shake_sensitivity_high_desc">Reagon ndaj një tundjeje më të butë</string>
+    <string name="shake_sensitivity_low_desc">Kërkon një tundje më të fortë</string>
+    <string name="shake_sensitivity_medium_desc">Zbulim i balancuar i tundjes</string>
+    <string name="shake_work_in_background">Edhe në sfond / me ekran të fikur</string>
+    <string name="shake_work_in_background_desc">Aktiv në sfond vetëm kur riprodhimi është në punë</string>
+</resources>

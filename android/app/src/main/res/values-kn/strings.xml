@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">ಹೆಸರು</string>
+    <string name="detail_tags">ಟ್ಯಾಗ್‌ಗಳು</string>
+    <string name="detail_country">ದೇಶ</string>
+    <string name="detail_create_shortcut">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string name="detail_language">ಭಾಷೆ</string>
+    <string name="detail_weblink">ವೆಬ್ ಲಿಂಕ್</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="detail_pause">ವಿರಾಮ</string>
+    <string name="detail_stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="detail_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="detail_play_in_AMARadio">RadiOtter ನಲ್ಲಿ ಪ್ಲೇ ಮಾಡಿ</string>
+
+    <string name="action_links">ಲಿಂಕ್‌ಗಳು</string>
+    <string name="action_homepage">ಮುಖಪುಟ</string>
+    <string name="action_favorite">ನೆಚ್ಚಿನದು</string>
+    <string name="action_starred_add">ನೆಚ್ಚಿನದಕ್ಕೆ ಸೇರಿಸಿ</string>
+    <string name="action_starred_remove">ನೆಚ್ಚಿನದರಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+
+    <string name="action_station_visit_website">ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ</string>
+    <string name="action_station_copy_stream_url">ಸ್ಟ್ರೀಮ್ URL ಕಾಪಿ ಮಾಡಿ</string>
+    <string name="action_station_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+
+    <string name="action_local">ಸ್ಥಳೀಯ</string>
+    <string name="action_skip_to_next">ಮುಂದಿನದು</string>
+    <string name="action_pause">ವಿರಾಮ</string>
+    <string name="action_skip_to_previous">ಹಿಂದಿನದು</string>
+    <string name="action_resume">ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="action_stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="action_search">ಹುಡುಕಿ</string>
+    <string name="action_delete">ಅಳಿಸಿ</string>
+    <string name="action_delete_history">ಇತಿಹಾಸ ಅಳಿಸಿ</string>
+    <string name="action_delete_favorites">ಎಲ್ಲಾ ನೆಚ್ಚಿನದನ್ನು ಅಳಿಸಿ</string>
+    <string name="action_delete_stream_history">ಹಾಡಿನ ಇತಿಹಾಸ ಅಳಿಸಿ</string>
+    <string name="action_ok">ಸರಿ</string>
+    <string name="action_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="action_top_click">ಹೆಚ್ಚು ಕ್ಲಿಕ್ ಮಾಡಿದವು</string>
+    <string name="action_toggle_view">ನೋಟ ಬದಲಾಯಿಸಿ</string>
+    <string name="action_top_vote">ಹೆಚ್ಚು ಮತ ಪಡೆದವು</string>
+    <string name="action_changed_lately">ಇತ್ತೀಚಿನ ಬದಲಾವಣೆಗಳು</string>
+    <string name="action_currently_playing">ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ</string>
+    <string name="action_tags">ಟ್ಯಾಗ್‌ಗಳು</string>
+    <string name="action_countries">ದೇಶಗಳು/ಪ್ರದೇಶಗಳು</string>
+    <string name="action_languages">ಭಾಷೆಗಳು</string>
+    <string name="action_edit">ಸಂಪಾದಿಸಿ</string>
+    <string name="action_copy_info">ಮಾಹಿತಿ ಕಾಪಿ ಮಾಡಿ</string>
+    <string name="action_rename_tab">ಟ್ಯಾಬ್ ಹೆಸರು ಬದಲಾಯಿಸಿ</string>
+    <string name="error_filter_name_required">ದಯವಿಟ್ಟು ಮೊದಲು ಈ ಫಿಲ್ಟರ್ ಟ್ಯಾಬ್‌ಗೆ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="confirm_delete_filter_tab">ನೀವು ಖಂಡಿತವಾಗಿ \"%1$s\" ಫಿಲ್ಟರ್ ಅನ್ನು ಅಳಿಸಲು ಬಯಸುವಿರಾ?</string>
+    <string name="filter_empty_title">ನಿಮ್ಮ ಸ್ವಂತ ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಫೀಡ್ ಅನ್ನು ನಿರ್ಮಿಸಿ</string>
+    <string name="filter_empty_desc">ಹಲವಾರು ಮಾನದಂಡಗಳನ್ನು ಸಂಯೋಜಿಸುವ ಮೂಲಕ ವೈಯಕ್ತೀಕರಿಸಿದ ನೋಟವನ್ನು ರಚಿಸಿ. ಇವುಗಳನ್ನು ಬಳಸಿಕೊಂಡು ನೀವು ನಿಮ್ಮ ಹುಡುಕಾಟವನ್ನು ಕಿರಿದಾಗಿಸಬಹುದು:</string>
+    <string name="filter_empty_filter_by">ಇದರಿಂದ ಫಿಲ್ಟರ್ ಮಾಡಿ:</string>
+    <string name="filter_empty_filter_desc">ದೇಶ, ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಹೆಸರು, ಟ್ಯಾಗ್‌ಗಳು ಅಥವಾ ಭಾಷೆ</string>
+    <string name="filter_empty_sort_by">ಇದರಿಂದ ವಿಂಗಡಿಸಿ:</string>
+    <string name="filter_empty_sort_desc">ಕ್ಲಿಕ್‌ಗಳು, ವರ್ಣಮಾಲೆ, ಮತಗಳು ಅಥವಾ ಕೊನೆಯ ಬದಲಾವಣೆ</string>
+    <string name="filter_empty_hint">ಈ ನೋಟವನ್ನು ಉಳಿಸಲು ಮೇಲಿನ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ!</string>
+    <string name="error_station_load">ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="error_list_update">Radio-Browser ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+
+    <string name="error_no_connection">ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="warning_volume_zero">ವಾಲ್ಯೂಮ್ ಶೂನ್ಯದಲ್ಲಿದೆ. ನಿಮಗೆ ಏನೂ ಕೇಳಿಸದಿರಬಹುದು.</string>
+
+    <string name="share_action">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಲಿಂಕ್ ಅನ್ನು ಇವರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ…</string>
+
+    <string name="nav_item_stations">ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳು</string>
+    <string name="nav_item_starred">ನೆಚ್ಚಿನವುಗಳು</string>
+    <string name="nav_item_history">ಇತಿಹಾಸ</string>
+    <string name="nav_item_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+
+    <string name="about_version">ಆವೃತ್ತಿ: %1$s</string>
+    <string name="detail_star">ನೆಚ್ಚಿನದಕ್ಕೆ ಸೇರಿಸಿ</string>
+    <string name="detail_unstar">ನೆಚ್ಚಿನದರಿಂದ ಅಳಿಸಿ</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+
+    <string name="sleep_timer" formatted="true">ಸ್ಲೀಪ್ ಟೈಮರ್: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">ಆಯ್ದ ನಿಮಿಷದ ನಂತರ ಪ್ಲೇ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string name="sleep_timer_apply">ಅನ್ವಯಿಸಿ</string>
+    <string name="sleep_timer_clear">ಅಳಿಸಿ</string>
+    <string name="nav_item_add_sleep">ಸ್ಲೀಪ್ ಟೈಮರ್</string>
+
+    <string name="nav_item_save_playlist">ನೆಚ್ಚಿನವುಗಳನ್ನು ಪ್ಲೇಲಿಸ್ಟ್ ಆಗಿ ರಫ್ತು ಮಾಡಿ</string>
+    <string name="nav_item_load_playlist">ಪ್ಲೇಲಿಸ್ಟ್‌‌ನಿಂದ ನೆಚ್ಚಿನವುಗಳನ್ನು ಆಮದು ಮಾಡಿ</string>
+    <string name="nav_item_save_history_playlist">ಇತಿಹಾಸವನ್ನು ಪ್ಲೇಲಿಸ್ಟ್ ಆಗಿ ರಫ್ತು ಮಾಡಿ</string>
+    <string name="confirm_overwrite_file">ಫೈಲ್ ಅನ್ನು ಓವರ್‌ರೈಟ್ ಮಾಡುವುದೇ?</string>
+    <string name="dialog_hint_file_name">ಫೈಲ್ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="error_empty_field">ಈ ಕ್ಷೇತ್ರವು ಕಡ್ಡಾಯವಾಗಿದೆ</string>
+    <string name="error_invalid_file_name">ಅಮಾನ್ಯ ಫೈಲ್ ಹೆಸರು</string>
+    <string name="label_button_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="label_button_overwrite">ಓವರ್‌ರೈಟ್</string>
+    <string name="notify_load_playlist_nok">%1$s&#47;%2$s ನಿಂದ ಆಮದು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="notify_load_playlist_now">%1$s&#47;%2$s ನಿಂದ ಆಮದು ಮಾಡಲಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ.</string>
+    <string name="notify_load_playlist_ok">%2$s&#47;%3$s ನಿಂದ %1$d ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ</string>
+    <string name="notify_save_playlist_nok">%1$s&#47;%2$s ಗೆ ರಫ್ತು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="notify_save_playlist_now">%1$s&#47;%2$s ಗೆ ರಫ್ತು ಮಾಡಲಾಗುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಕಾಯಿರಿ.</string>
+    <string name="notify_save_playlist_ok">%1$s&#47;%2$s ಗೆ ಯಶಸ್ವಿಯಾಗಿ ರಫ್ತು ಮಾಡಲಾಗಿದೆ</string>
+    <string name="notify_sync_list_deleted_entries">ಪಟ್ಟಿಯಲ್ಲಿರುವ %2$d ಸ್ಥಳೀಯ ಸ್ಟೇಷನ್‌ಗಳಲ್ಲಿ %1$d ಸರ್ವರ್‌ನಲ್ಲಿ ಇಲ್ಲ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ</string>
+
+    <string name="searchpreference_clear_history">ಇತಿಹಾಸ ಅಳಿಸಿ</string>
+    <string name="searchpreference_no_results">ಯಾವುದೇ ಫಲಿತಾಂಶಗಳಿಲ್ಲ</string>
+    <string name="searchpreference_search">ಹುಡುಕಿ…</string>
+    <string name="settings_appearance">ನೋಟ</string>
+    <string name="settings_theme_selection_title">ಥೀಮ್</string>
+    <string name="theme_light">ಬೆಳಕು</string>
+    <string name="theme_dark">ಕತ್ತಲೆ</string>
+    <string name="theme_system">ಸಿಸ್ಟಮ್ ಅನುಸರಿಸಿ</string>
+    <string name="settings_compact_style">ಕಾಂಪ್ಯಾಕ್ಟ್ ಮೋಡ್</string>
+    <string name="settings_compact_style_desc_off">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ವಿವರಗಳೊಂದಿಗೆ ದೊಡ್ಡ ಐಕಾನ್</string>
+    <string name="settings_compact_style_desc_on">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ವಿವರಗಳಿಲ್ಲದೆ ಸಣ್ಣ ಐಕಾನ್</string>
+    <string name="settings_bottom_navigation">ಕೆಳಗಿನ ನ್ಯಾವಿಗೇಷನ್</string>
+    <string name="settings_ui_scale">UI ಸ್ಕೇಲಿಂಗ್</string>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="ui_scale_compact">ಕಾಂಪ್ಯಾಕ್ಟ್</string>
+    <string name="ui_scale_standard">ಸಿಸ್ಟಮ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್</string>
+    <string name="ui_scale_large">ದೊಡ್ಡದು</string>
+    <string name="ui_scale_extra_large">ತುಂಬಾ ದೊಡ್ಡದು</string>
+
+    <string name="settings_interaction">ಸಂವಹನ</string>
+    <string name="settings_single_use_tags">ಅಪರೂಪವಾಗಿ ಬಳಸುವ ಟ್ಯಾಗ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="settings_single_use_tags_desc_off">ಅಪರೂಪವಾಗಿ ಬಳಸುವ ಟ್ಯಾಗ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ</string>
+    <string name="settings_single_use_tags_desc_on">ಅಪರೂಪವಾಗಿ ಬಳಸುವ ಟ್ಯಾಗ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದು</string>
+
+    <string name="settings_show_broken">ಕೆಲಸ ಮಾಡದ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳು</string>
+    <string name="settings_show_broken_on">ಪಟ್ಟಿಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡದ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="settings_show_broken_off">ಪಟ್ಟಿಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡದ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ತೋರಿಸಬೇಡಿ</string>
+
+    <string name="settings_startup_behaviour">ಪ್ರಾರಂಭದ ನಡವಳಿಕೆ</string>
+    <string name="action_grid_view">ಗ್ರಿಡ್ ನೋಟ</string>
+    <string name="action_list_view">ಪಟ್ಟಿ ನೋಟ</string>
+
+    <string name="startup_action_title">ಪ್ರಾರಂಭದ ಕ್ರಿಯೆ</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">ಎಲ್ಲಾ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="startup_show_favorites">ನೆಚ್ಚಿನವುಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="startup_show_history">ಇತಿಹಾಸ ತೋರಿಸಿ</string>
+    <string name="startup_show_last_view">ಕೊನೆಯ ನೋಟ</string>
+
+    <string name="settings_load_icons">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಐಕಾನ್ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="settings_load_icons_on">ಐಕಾನ್ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುವುದು</string>
+    <string name="settings_load_icons_off">ಐಕಾನ್ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ</string>
+
+    <string name="settings_auto_favorite">ಸ್ವಯಂಚಾಲಿತ ನೆಚ್ಚಿನದು</string>
+    <string name="settings_auto_favorite_on">ಪ್ಲೇ ಮಾಡುವಾಗ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನೆಚ್ಚಿನದಕ್ಕೆ ಸೇರಿಸಿ</string>
+    <string name="settings_auto_favorite_off">ಪ್ಲೇ ಮಾಡುವಾಗ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನೆಚ್ಚಿನದಕ್ಕೆ ಸೇರಿಸಬೇಡಿ</string>
+
+    <string name="settings_play">ಪ್ಲೇಯರ್</string>
+    <string name="settings_auto_play_on_startup">ಸ್ವಯಂಚಾಲಿತ ಪ್ಲೇ</string>
+    <string name="settings_auto_play_on_startup_on">ಪ್ರಾರಂಭದಲ್ಲಿ ಕೊನೆಯ ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಅನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="settings_auto_play_on_startup_off">ಪ್ರಾರಂಭದಲ್ಲಿ ಕೊನೆಯ ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಅನ್ನು ಪ್ಲೇ ಮಾಡಬೇಡಿ</string>
+    <string name="settings_auto_off_on_startup">ಸ್ವಯಂಚಾಲಿತ ನಿಲುಗಡೆ</string>
+    <string name="settings_auto_off_on_startup_on">ಸ್ವಯಂಚಾಲಿತ ಪ್ಲೇಯೊಂದಿಗೆ ಆಟೋ-ಸ್ಟಾಪ್ ಟೈಮರ್ ಬಳಸಿ</string>
+    <string name="settings_auto_off_on_startup_off">ಸ್ವಯಂಚಾಲಿತ ಪ್ಲೇಯೊಂದಿಗೆ ಆಟೋ-ಸ್ಟಾಪ್ ಟೈಮರ್ ಬಳಸಬೇಡಿ</string>
+    <string name="settings_auto_off_sleep_timer">ಆಟೋ-ಸ್ಟಾಪ್ ಟೈಮರ್</string>
+    <string name="settings_auto_off_sleep_timer_desc">%1$s ನಿಮಿಷಗಳ ನಂತರ ಪ್ಲೇ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string name="settings_play_external">ಬಾಹ್ಯ ಪ್ಲೇಯರ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="settings_play_external_desc_on">ಬಾಹ್ಯ ಪ್ಲೇಯರ್ ಮೂಲಕ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="settings_play_external_desc_off">RadiOtter ಮೂಲಕ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="settings_equalizer">ಈಕ್ವಲೈಜರ್</string>
+
+    <string name="settings_connectivity">ಸಂಪರ್ಕ</string>
+    <string name="settings_connect_timeout">ಸಂಪರ್ಕದ ಸಮಯ ಮಿತಿ</string>
+    <string name="settings_read_timeout">ಓದುವ ಸಮಯ ಮಿತಿ</string>
+    <string name="settings_resume_timeout">ಮತ್ತೆ ಪ್ರಾರಂಭಿಸುವ ಸಮಯ ಮಿತಿ</string>
+    <string name="settings_retry_timeout">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುವ ಸಮಯ ಮಿತಿ</string>
+    <string name="settings_retry_delay">ಮರುಸಂಪರ್ಕದ ವಿಳಂಬ</string>
+    <string name="settings_proxy">ಪ್ರಾಕ್ಸಿ</string>
+    <string name="settings_proxy_login">ಬಳಕೆದಾರ ಹೆಸರು</string>
+    <string name="settings_proxy_password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="settings_proxy_action_test">ಪರೀಕ್ಷಿಸಿ</string>
+    <string name="settings_proxy_working">%s ಗೆ ಯಶಸ್ವಿಯಾಗಿ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ</string>
+    <string name="settings_proxy_not_working">%1$s ಗೆ ಸಂಪರ್ಕಿಸಲು ವಿಫಲವಾಗಿದೆ\n%2$s</string>
+    <string name="settings_proxy_invalid">ನೀವು ಪ್ರಾಕ್ಸಿಗಾಗಿ ಒದಗಿಸಿದ ಮೌಲ್ಯಗಳು ಅಮಾನ್ಯವಾಗಿವೆ</string>
+    <string name="ignore_proxy_settings_invalid">ಅಮಾನ್ಯ ಪ್ರಾಕ್ಸಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಲಾಗಿದೆ</string>
+    <string name="settings_seconds_format">%d ಸೆಕೆಂಡುಗಳು</string>
+    <string name="settings_milliseconds_format">%d ಮಿಲಿಸೆಕೆಂಡುಗಳು</string>
+
+    <string name="settings_pause_when_noisy">ಹೆಡ್‌ಸೆಟ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಾಗ ವಿರಾಮಗೊಳಿಸಿ</string>
+
+    <string name="settings_auto_resume_do_not_resume">ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಬೇಡಿ</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">ವೈರ್ಡ್ ಸಂಪರ್ಕದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">ವೈರ್ಡ್ ಹೆಡ್‌ಸೆಟ್ ಪ್ಲಗ್-ಇನ್ ಮಾಡಿದಾಗ ಪ್ಲೇಬ್ಯಾಕ್ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">ಬ್ಲೂಟೂತ್ ಸಂಪರ್ಕದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">ಬ್ಲೂಟೂತ್ A2DP ಸಾಧನ ಸಂಪರ್ಕಗೊಂಡಾಗ ಪ್ಲೇಬ್ಯಾಕ್ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ</string>
+
+    <string name="settings_auto_resume_on_any_connected">ಯಾವುದೇ ಸಂಪರ್ಕದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಿ</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi ಇಲ್ಲದಿದ್ದರೆ ಎಚ್ಚರಿಕೆ</string>
+    <string name="settings_warn_no_wifi_on">Wi-Fi ಸಂಪರ್ಕವಿಲ್ಲದೆ ಪ್ಲೇ ಮಾಡುವಾಗ ಎಚ್ಚರಿಸಿ</string>
+    <string name="settings_warn_no_wifi_off">Wi-Fi ಸಂಪರ್ಕವಿಲ್ಲದಿದ್ದರೂ ಎಚ್ಚರಿಸಬೇಡಿ</string>
+
+    <string name="notify_pre_play">ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="notify_play">ಪ್ಲೇ ಆಗುತ್ತಿದೆ</string>
+    <string name="notify_paused">ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="notify_metered_connection">ಮೀಟರ್ಡ್ ಸಂಪರ್ಕ</string>
+
+    <string name="notify_starred">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಅನ್ನು ನೆಚ್ಚಿನದಕ್ಕೆ ಸೇರಿಸಲಾಗಿದೆ</string>
+    <string name="notify_autostarred">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನೆಚ್ಚಿನದಕ್ಕೆ ಸೇರಿಸಲಾಗಿದೆ</string>
+    <string name="notify_unstarred">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಅನ್ನು ನೆಚ್ಚಿನದರಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ</string>
+    <string name="notify_deleted_favorites">ನೆಚ್ಚಿನವುಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="notify_deleted_history">ಇತಿಹಾಸವನ್ನು ಅಳಿಸಲಾಗಿದೆ</string>
+
+    <string name="notify_open_link_failure">ಲಿಂಕ್ ತೆರೆಯಲು ಯಾವುದೇ ಅಪ್ಲಿಕೇಶನ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
+
+    <string name="notify_station_removed_from_list">1 ತೆಗೆದುಹಾಕಲಾಗಿದೆ</string>
+    <string name="action_station_removed_from_list_undo">ರದ್ದುಗೊಳಿಸಿ (Undo)</string>
+
+    <string name="alert_delete_history">ನೀವು ನಿಜವಾಗಿಯೂ ಇತಿಹಾಸವನ್ನು ಅಳಿಸಲು ಬಯಸುವಿರಾ?</string>
+    <string name="alert_delete_favorites">ನೀವು ನಿಜವಾಗಿಯೂ ಎಲ್ಲಾ ನೆಚ್ಚಿನವುಗಳನ್ನು ಅಳಿಸಲು ಬಯಸುವಿರಾ?</string>
+    <string name="yes">ಹೌದು</string>
+    <string name="no">ಇಲ್ಲ</string>
+
+    <string name="alert_select_player">ದಯವಿಟ್ಟು ಪ್ಲೇಯರ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="alert_select_player_name">ಹೆಸರು</string>
+    <string name="hostname">ಸರ್ವರ್ ವಿಳಾಸ</string>
+    <string name="port">ನೆಟ್‌ವರ್ಕ್ ಪೋರ್ಟ್</string>
+
+    <string name="alert_press_back_to_exit">ನಿಷ್ಕ್ರಮಿಸಲು ಮತ್ತೊಮ್ಮೆ ಬ್ಯಾಕ್ ಒತ್ತಿರಿ</string>
+
+    <string name="error_stream_url">ಸ್ಟ್ರೀಮ್ URL ಸಮಸ್ಯೆ</string>
+    <string name="error_caching_stream">ಸ್ಟ್ರೀಮ್ ಕ್ಯಾಶಿಂಗ್ ಸಮಸ್ಯೆ</string>
+    <string name="error_play_stream">ಸ್ಟ್ರೀಮ್ ಅನ್ನು ಪ್ಲೇ ಮಾಡಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ</string>
+    <string name="error_stream_reconnect_timeout">ಸ್ಟ್ರೀಮ್‌ಗೆ ಮರುಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ: ಸಮಯ ಮೀರಿದೆ</string>
+    <string name="warning_no_network_trying_resume">ನೆಟ್‌ವರ್ಕ್ ಸಂಪರ್ಕವಿಲ್ಲ. ಸಂಪರ್ಕ ಮರಳಿದಾಗ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸಲು ಪ್ರಯತ್ನಿಸಲಾಗುತ್ತಿದೆ.</string>
+    <string name="giving_up_resume">ಪ್ಲೇಬ್ಯಾಕ್ ಮತ್ತೆ ಪ್ರಾರಂಭಿಸುವ ಪ್ರಯತ್ನವನ್ನು ಕೈಬಿಡಲಾಗುತ್ತಿದೆ</string>
+
+    <string name="error_grant_audiofocus">ಸಿಸ್ಟಮ್‌ನಿಂದ ಆಡಿಯೋ ಫೋಕಸ್ ಅನುಮತಿ ದೊರೆಯಲಿಲ್ಲ</string>
+
+    <string name="error_no_equalizer_found">ಯಾವುದೇ ಈಕ್ವಲೈಜರ್ ಆ್ಯಪ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
+
+    <string name="player_info_status">ಸ್ಥಿತಿ:&#160;</string>
+    <string name="player_info_status_stopped">ನಿಲ್ಲಿಸಲಾಗಿದೆ</string>
+    <string name="player_info_status_playing">ಪ್ಲೇ ಆಗುತ್ತಿದೆ</string>
+    <string name="player_info_transferred">ವರ್ಗಾಯಿಸಲಾದ ಡೇಟಾ: %1$s</string>
+
+    <string name="tab_player_art">ಆಲ್ಬಮ್ ಆರ್ಟ್</string>
+    <string name="tab_player_info">ಮಾಹಿತಿ</string>
+    <string name="tab_player_history">ಹಾಡಿನ ಇತಿಹಾಸ</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ</string>
+    <string name="station_detail_deleted_on_server">ಅಳಿಸಲಾಗಿದೆ</string>
+
+    <string name="station_details_clicks">%1$d ಕ್ಲಿಕ್‌ಗಳು</string>
+    <string name="station_details_votes">%1$d ಮತಗಳು</string>
+
+    <string name="image_button_disable">ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="image_button_delete">ಅಳಿಸಿ</string>
+    <string name="image_button_more">ಇನ್ನಷ್ಟು</string>
+    <string name="image_button_less">ಕಡಿಮೆ</string>
+    <string name="image_button_repeat">ಪುನರಾವರ್ತಿಸಿ</string>
+    <string name="image_button_dont_repeat">ಪುನರಾವರ್ತಿಸಬೇಡಿ</string>
+    <string name="icon_click_trend_decreasing">ಜನಪ್ರಿಯತೆ ಕಡಿಮೆಯಾಗುತ್ತಿದೆ</string>
+    <string name="icon_click_trend_increasing">ಜನಪ್ರಿಯತೆ ಹೆಚ್ಚುತ್ತಿದೆ</string>
+    <string name="icon_click_trend_stable">ಜನಪ್ರಿಯತೆ ಸ್ಥಿರವಾಗಿದೆ</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% ಜಾಹೀರಾತು ಮುಕ್ತ ಮತ್ತು ಗೌಪ್ಯ</string>
+
+    <string name="action_play_in_external">ಬಾಹ್ಯ ಪ್ಲೇಯರ್‌ನಲ್ಲಿ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="action_choose_external_player">ಬಾಹ್ಯ ಪ್ಲೇಯರ್ ಆಯ್ಕೆಮಾಡಿ</string>
+
+    <string name="settings_disable_battery_optimization">ಹಿನ್ನೆಲೆ ಪ್ಲೇಬ್ಯಾಕ್</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">ಇತರ</string>
+    <string name="settings_rate_app">RadiOtter ಅನ್ನು ರೇಟ್ ಮಾಡಿ</string>
+    <string name="settings_rate_app_summary">ನೀವು ಅಪ್ಲಿಕೇಶನ್ ಇಷ್ಟಪಟ್ಟರೆ, ದಯವಿಟ್ಟು ಪ್ಲೇ ಸ್ಟೋರ್‌ನಲ್ಲಿ ವಿಮರ್ಶೆಯನ್ನು ನೀಡಿ!</string>
+    <string name="settings_rate_app_github">RadiOtter ಅನ್ನು ಆನಂದಿಸುತ್ತಿರುವಿರಾ?</string>
+    <string name="settings_rate_app_github_summary">GitHub ನಲ್ಲಿ ನಕ್ಷತ್ರವನ್ನು ಬಿಡಿ! ಇದು ಇತರರಿಗೆ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಅನ್ವೇಷಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ ಮತ್ತು ಭವಿಷ್ಯದ ಅಭಿವೃದ್ಧಿಯನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.</string>
+    <string name="settings_statistics">ಅಂಕಿಅಂಶಗಳು</string>
+    <string name="settings_about">RadiOtter ಬಗ್ಗೆ</string>
+
+    <string name="description_btn_skip_to_next">ಮುಂದಿನದಕ್ಕೆ ಹೋಗಿ</string>
+    <string name="description_btn_skip_to_previous">ಹಿಂದಿನದಕ್ಕೆ ಹೋಗಿ</string>
+
+    <string-array name="weekdays">
+        <item>ರ</item>
+        <item>ಸೋ</item>
+        <item>ಮಂ</item>
+        <item>ಬು</item>
+        <item>ಗು</item>
+        <item>ಶು</item>
+        <item>ಶ</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">ಸ್ಟ್ರೀಮ್ URL ಯಶಸ್ವಿಯಾಗಿ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="notify_track_info_copied">ಹಾಡಿನ ಮಾಹಿತಿ ಯಶಸ್ವಿಯಾಗಿ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ</string>
+
+    <string-array name="actions_station_link">
+        <item>ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ</item>
+        <item>ಸ್ಟ್ರೀಮ್ URL ಕಾಪಿ ಮಾಡಿ</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">ಮೀಟರ್ಡ್ ಸಂಪರ್ಕ ಪತ್ತೆಯಾಗಿದೆ</string>
+    <string name="alert_metered_connection_message">ಮೀಟರ್ಡ್ ಸಂಪರ್ಕದಿಂದ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕಗಳು ಉಂಟಾಗಬಹುದು, ಮುಂದುವರಿಯಲು \'ಸರಿ\' ಒತ್ತಿರಿ.</string>
+    <string name="nav_item_statistics">ಅಂಕಿಅಂಶಗಳು</string>
+    <string name="nav_item_about">ಬಗ್ಗೆ</string>
+    <string name="refresh">ರಿಫ್ರೆಶ್</string>
+    <string name="action_filter">ಫಿಲ್ಟರ್</string>
+    <string name="filter_country">ದೇಶ</string>
+    <string name="filter_tag">ಟ್ಯಾಗ್</string>
+    <string name="filter_language">ಭಾಷೆ</string>
+    <string name="filter_sort_by">ಇದರಿಂದ ವಿಂಗಡಿಸಿ</string>
+    <string name="filter_reverse">ವಿಲೋಮ ಕ್ರಮ</string>
+    <string name="filter_apply">ಫಿಲ್ಟರ್ ಅನ್ವಯಿಸಿ</string>
+    <string name="sort_name">ಹೆಸರು</string>
+    <string name="sort_votes">ಮತಗಳು</string>
+    <string name="sort_clicks">ಕ್ಲಿಕ್‌ಗಳು</string>
+    <string name="sort_lastchange">ಕೊನೆಯ ಬದಲಾವಣೆ</string>
+    <string name="filter_select_country">ದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="filter_select_language">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="filter_type_tag">ಟ್ಯಾಗ್ ಟೈಪ್ ಮಾಡಿ…</string>
+    <string name="filter_tap_to_configure">ಕಾನ್ಫಿಗರ್ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಲೋಗೋ</string>
+    <string name="accessibility_favorite_selected">ಮೆಚ್ಚಿನವು, ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="accessibility_favorite_not_selected">ಮೆಚ್ಚಿನವು, ಆಯ್ಕೆ ಮಾಡಲಾಗಿಲ್ಲ</string>
+    <string name="accessibility_category_icon">ವರ್ಗ ಐಕಾನ್</string>
+    <string name="accessibility_playing">ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ</string>
+    <string name="accessibility_menu">ಮೆನು ತೆರೆಯಿರಿ</string>
+    <string name="accessibility_search_back">ಹುಡುಕಾಟವನ್ನು ಮುಚ್ಚಿ</string>
+    <string name="accessibility_filter_reverse">ಕ್ರಮವನ್ನು ಹಿಂತಿರುಗಿಸಿ</string>
+    <string name="accessibility_clear_text">ಪಠ್ಯವನ್ನು ಅಳಿಸಿ</string>
+    <string name="accessibility_back">ಹಿಂದೆ</string>
+    <string name="accessibility_configure">ಸಂರಚಿಸಿ</string>
+    <string name="accessibility_close">ಮುಚ್ಚಿ</string>
+    <string name="accessibility_add_filter">ಫಿಲ್ಟರ್ ಸೇರಿಸಿ</string>
+    <string name="accessibility_station_options">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಆಯ್ಕೆಗಳು</string>
+    <string name="not_applicable">ಅನ್ವಯಿಸುವುದಿಲ್ಲ</string>
+    <string name="accessibility_station_description">ಸ್ಟೇಷನ್: %1$s, ಭಾಷೆ: %2$s, ಟ್ಯಾಗ್‌ಗಳು: %3$s</string>
+
+    <string name="error_no_file_manager">ಸಿಸ್ಟಮ್ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ ಅನ್ನು ಕಂಡುಹಿಡಿಯಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಫೈಲ್ ಎಕ್ಸ್‌ಪ್ಲೋರರ್ ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ ಮತ್ತು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="error_no_browser">ವೆಬ್ ಬ್ರೌಸರ್ ಹುಡುಕಲಾಗಲಿಲ್ಲ. ಈ ಲಿಂಕ್ ಅನ್ನು ತೆರೆಯಲು ದಯವಿಟ್ಟು ಬ್ರೌಸರ್ ಅನ್ನು ಸ್ಥಾಪಿಸಿ.</string>
+    <string name="error_no_homepage">ಈ ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗೆ ಯಾವುದೇ ಮುಖಪುಟ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="label_custom">ಕಸ್ಟಮ್</string>
+    <string name="action_add_custom">ಕಸ್ಟಮ್ ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಸೇರಿಸಿ</string>
+    <string name="station_name">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಹೆಸರು</string>
+    <string name="stream_url">ಸ್ಟ್ರೀಮ್ URL</string>
+    <string name="favicon_url">ಸ್ಟೇಷನ್ ಲೋಗೋ URL (Favicon)</string>
+    <string name="select_image">ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="error_invalid_url">ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ URL ಅನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="action_save">ಉಳಿಸಿ</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">ತ್ವರಿತ ಪ್ಲೇಯರ್ ನಿಯಂತ್ರಣಗಳು</string>
+    <string name="widget_description_full">ಪ್ಲೇಯರ್ ಮತ್ತು ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳ ಪಟ್ಟಿ</string>
+
+    <string name="settings_auto_db_update">ಹಿನ್ನೆಲೆ ಡೇಟಾ ಸಿಂಕ್</string>
+    <string name="settings_auto_db_update_desc">Radio-Browser API ಮೂಲಕ ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಡೇಟಾಬೇಸ್ ಅನ್ನು ಸ್ವಯಂ-ನವೀಕರಿಸಿ (ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ).</string>
+    <string name="settings_station_click_counter">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಕ್ಲಿಕ್ ಕೌಂಟರ್</string>
+    <string name="settings_station_click_counter_desc">ಪ್ಲೇಬ್ಯಾಕ್ ಈವೆಂಟ್‌ಗಳನ್ನು ಅನಾಮಧೇಯವಾಗಿ ಹಂಚಿಕೊಳ್ಳುವ ಮೂಲಕ Radio-Browser ಅಂಕಿಅಂಶಗಳನ್ನು ಬೆಂಬಲಿಸಿ.</string>
+
+    <string name="settings_remove_notification_on_stop">ನಿಲ್ಲಿಸಿದಾಗ ಅಧಿಸೂಚನೆಯನ್ನು ತೆಗೆದುಹಾಕಿ</string>
+    <string name="settings_remove_notification_on_stop_desc">ಪ್ಲೇಬ್ಯಾಕ್ ನಿಲ್ಲಿಸಿದಾಗ ಮಾಧ್ಯಮ ಅಧಿಸೂಚನೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="settings_auto_resume_audio_focus">ಆಡಿಯೊ ಫೋಕಸ್ ನಷ್ಟದ ನಂತರ ಪುನರಾರಂಭಿಸಿ</string>
+    <string name="settings_auto_resume_audio_focus_desc">ಫೋನ್ ಕರೆಗಳು, ಅಲಾರಾಂಗಳು ಅಥವಾ ಇತರ ಆಡಿಯೊ ಸ್ಟಾಪ್‌ಗಳ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪ್ಲೇಬ್ಯಾಕ್ ಅನ್ನು ಪುನರಾರಂಭಿಸಿ</string>
+
+    <string name="settings_backup_restore">ಬ್ಯಾಕಪ್ ಮತ್ತು ರಿಸ್ಟೋರ್</string>
+    <string name="settings_export_backup">ಸಂಪೂರ್ಣ ಬ್ಯಾಕಪ್ ರಚಿಸಿ (ZIP)</string>
+    <string name="settings_export_backup_desc">ಎಲ್ಲಾ ನೆಚ್ಚಿನವುಗಳನ್ನು, ಕಸ್ಟಮ್ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ಮತ್ತು ಐಕಾನ್‌ಗಳನ್ನು ZIP ಫೈಲ್‌ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ</string>
+    <string name="settings_import_backup">ಬ್ಯಾಕಪ್ ರಿಸ್ಟೋರ್ ಮಾಡಿ (ZIP)</string>
+    <string name="settings_import_backup_desc">ZIP ಬ್ಯಾಕಪ್ ಫೈಲ್‌ನಿಂದ ನೆಚ್ಚಿನವುಗಳನ್ನು ಮತ್ತು ಕಸ್ಟಮ್ ಸ್ಟೇಷನ್‌ಗಳನ್ನು ರಿಸ್ಟೋರ್ ಮಾಡುತ್ತದೆ</string>
+    <string name="backup_export_success">ಬ್ಯಾಕಪ್ ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="backup_export_error">ಬ್ಯಾಕಪ್ ಉಳಿಸಲು ವಿಫಲವಾಗಿದೆ</string>
+    <string name="backup_import_success">ಬ್ಯಾಕಪ್ ಯಶಸ್ವಿಯಾಗಿ ರಿಸ್ಟೋರ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="backup_import_error">ಬ್ಯಾಕಪ್ ರಿಸ್ಟೋರ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ</string>
+
+    <string name="database_summary_title">ಸ್ಥಳೀಯ ಡೇಟಾಬೇಸ್</string>
+    <string name="database_total_stations">ಒಟ್ಟು ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳು</string>
+    <string name="database_last_sync">ಕೊನೆಯ ನವೀಕರಣ</string>
+    <string name="database_update_now">ಡೇಟಾಬೇಸ್ ಈಗ ನವೀಕರಿಸಿ</string>
+    <string name="database_full_update">ಡೇಟಾಬೇಸ್ ನವೀಕರಿಸಿ</string>
+    <string name="database_syncing">ಸಿಂಕ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="database_downloading">ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="database_stations_loaded">%1$s ರೇಡಿಯೋ ಸ್ಟೇಷನ್‌ಗಳು</string>
+    <string name="database_sync_channel_name">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಡೇಟಾಬೇಸ್ ಸಿಂಕ್ರೊನೈಸೇಶನ್</string>
+    <string name="database_sync_success">ಸ್ಟೇಷನ್ ಡೇಟಾಬೇಸ್ ನವೀಕರಣ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿದೆ</string>
+    <string name="database_error_no_connection">ಯಾವುದೇ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲ</string>
+    <string name="database_error_no_space">ಸಾಕಷ್ಟು ಡಿಸ್ಕ್ ಸ್ಥಳಾವಕಾಶವಿಲ್ಲ</string>
+    <string name="database_error_failed">ಡೇಟಾಬೇಸ್ ನವೀಕರಣ ವಿಫಲವಾಗಿದೆ</string>
+
+    <string name="settings_disable_battery_optimization_desc">ಸ್ಕ್ರೀನ್ ಆಫ್ ಆಗಿದ್ದಾಗಲೂ ಪ್ಲೇಬ್ಯಾಕ್ ಮುಂದುವರಿಸಲು ಬ್ಯಾಟರಿ ಬಳಕೆಯನ್ನು \'Unrestricted\' ಗೆ ಹೊಂದಿಸಿ.</string>
+    <string name="battery_opt_open_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="battery_opt_later">ನಂತರ</string>
+
+    <string name="cast_network_title">ಬಿತ್ತರಿಸುವ ಸಾಧನಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="cast_network_reason">ನಿಮ್ಮ Wi-Fi ನಲ್ಲಿ ಬಿತ್ತರಿಸುವ ಸ್ಪೀಕರ್‌ಗಳು ಮತ್ತು ಟಿವಿಗಳನ್ನು ಹುಡುಕಲು ಮತ್ತು ಸಂಪರ್ಕಿಸಲು ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ. ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿದ ನಂತರ, ಸಾಧನವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಮತ್ತೊಮ್ಮೆ ಬಿತ್ತರಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="cast_network_denied">ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್ ಪ್ರವೇಶವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ. ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಹತ್ತಿರದ ಸಾಧನಗಳನ್ನು ಅನುಮತಿಸಿ, ನಂತರ ಮತ್ತೆ ಬಿತ್ತರಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ. ಈ ಫೋನ್‌ನಲ್ಲಿ ರೇಡಿಯೋ ಪ್ಲೇಬ್ಯಾಕ್ ಲಭ್ಯವಿರುತ್ತದೆ.</string>
+    <string name="cast_network_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="cast_network_continue">ಮುಂದುವರಿಸಿ</string>
+
+    <string name="action_later">ನಂತರ</string>
+
+    <string name="action_open_file_location">ಫೈಲ್ ಸ್ಥಳವನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="action_record">ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string name="tab_recordings">ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು</string>
+    <string name="chapters">ಅಧ್ಯಾಯಗಳು</string>
+    <string name="error_cannot_open_file">ಫೈಲ್ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <string name="error_external_player_not_found">ಯಾವುದೇ ಬಾಹ್ಯ ಆಡಿಯೊ ಪ್ಲೇಯರ್ ಅಪ್ಲಿಕೇಶನ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="error_sharing">ಹಂಚಿಕೆ ದೋಷ</string>
+
+    <string name="accessibility_reorder">ರೇಡಿಯೋ ಸ್ಟೇಷನ್ ಸರಿಸಿ</string>
+    <string name="action_stop_recording">ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ</string>
+    <string name="filter_all">ಎಲ್ಲಾ</string>
+    <string name="filter_date">ದಿನಾಂಕ</string>
+    <string name="filter_date_from">ಇಂದ</string>
+    <string name="filter_date_to">ವರೆಗೆ</string>
+    <string name="notify_recording_saved">ರೆಕಾರ್ಡಿಂಗ್ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="timer_infinite">ಅನಿಯಮಿತ</string>
+    <string name="accessibility_maximize_player">ಪ್ಲೇಯರ್ ದೊಡ್ಡದಾಗಿಸಿ</string>
+    <string name="accessibility_minimize_player">ಪ್ಲೇಯರ್ ಚಿಕ್ಕದಾಗಿಸಿ</string>
+    <string name="accessibility_reorder_station">%1$s ಮರುಕ್ರಮಗೊಳಿಸಿ</string>
+    <string name="action_move_down">ಕೆಳಗೆ ಸರಿಸಿ</string>
+    <string name="action_move_to_top">ಮೇಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="action_move_up">ಮೇಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="action_pause_recording">ರೆಕಾರ್ಡಿಂಗ್ ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="action_play_recording">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="dialog_move_to_position_title">"%1$s" ಅನ್ನು ಸ್ಥಾನಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="label_current_position">(ಪ್ರಸ್ತುತ)</string>
+    <string name="accessibility_filter_date_from">ದಿನಾಂಕದಿಂದ: %1$s</string>
+    <string name="accessibility_filter_date_to">ದಿನಾಂಕದವರೆಗೆ: %1$s</string>
+    <string name="accessibility_filter_station">ನಿಲ್ದಾಣದ ಫಿಲ್ಟರ್: %1$s</string>
+    <string name="accessibility_playback_speed">ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ %1$s</string>
+    <string name="accessibility_seek_slider">ಪ್ಲೇಬ್ಯಾಕ್ ಸ್ಥಾನ</string>
+    <string name="accessibility_time_position">%2$s ರಲ್ಲಿ %1$s</string>
+    <string name="action_change_playback_speed">ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ ಬದಲಾಯಿಸಿ</string>
+    <string name="action_clear_date_filter">ದಿನಾಂಕ ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="action_clear_station_filter">ನಿಲ್ದಾಣದ ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="action_forward_15s">15 ಸೆಕೆಂಡು ಮುಂದಕ್ಕೆ</string>
+    <string name="action_reset_playback_speed">ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗವನ್ನು 1x ಗೆ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="action_rewind_15s">15 ಸೆಕೆಂಡು ಹಿಂದಕ್ಕೆ</string>
+    <string name="action_scroll_to_top">ಮೇಲಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ</string>
+    <string name="dialog_replace_recording_message">"%1$s" ಪ್ರಸ್ತುತ ರೆಕಾರ್ಡ್ ಆಗುತ್ತಿದೆ. ಪ್ರಸ್ತುತ ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ ಉಳಿಸಿ ಮತ್ತು "%2$s" ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು ಬಯಸುವಿರಾ?</string>
+    <string name="dialog_replace_recording_title">ರೆಕಾರ್ಡಿಂಗ್ ನಡೆಯುತ್ತಿದೆ</string>
+    <string name="filter_all_stations">ಎಲ್ಲಾ ನಿಲ್ದಾಣಗಳು</string>
+    <string name="filter_date_any">ಯಾವುದೇ ದಿನಾಂಕ</string>
+    <string name="accessibility_sleep_timer_active_remaining">ಸಕ್ರಿಯ, %1$s ಉಳಿದಿದೆ</string>
+    <string name="accessibility_filter_playlist">ಪ್ಲೇಪಟ್ಟಿ ಫಿಲ್ಟರ್: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s ಅಳಿಸಿ</string>
+    <string name="accessibility_playlist_edit_stations">%1$s ನಲ್ಲಿ ನಿಲ್ದಾಣಗಳನ್ನು ಸಂಪಾದಿಸಿ</string>
+    <string name="accessibility_playlist_rename">%1$s ಮರುಹೆಸರಿಸಿ</string>
+    <string name="action_clear_playlist_filter">ಪ್ಲೇಪಟ್ಟಿ ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="action_manage_station_playlists">ಪ್ಲೇಪಟ್ಟಿಗೆ ಸೇರಿಸಿ</string>
+    <string name="action_remove_from_playlist">"%1$s" ನಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="action_scroll_to_bottom">ಕೆಳಕ್ಕೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ</string>
+    <string name="favorite_list_add_stations">ಮೆಚ್ಚಿನವುಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="favorite_list_all">ಎಲ್ಲಾ</string>
+    <string name="favorite_list_assign_title">ಪ್ಲೇಪಟ್ಟಿಗಳಿಗೆ ಸೇರಿಸಿ</string>
+    <string name="favorite_list_create">ಹೊಸ ಪ್ಲೇಪಟ್ಟಿ</string>
+    <string name="favorite_list_delete_message">"%1$s" ಅಳಿಸುವುದೇ? ನಿಮ್ಮ ನಿಲ್ದಾಣಗಳು ಮೆಚ್ಚಿನವುಗಳಲ್ಲಿ ಉಳಿಯುತ್ತವೆ.</string>
+    <string name="favorite_list_delete_title">ಪ್ಲೇಪಟ್ಟಿ ಅಳಿಸಿ</string>
+    <string name="favorite_list_edit_stations">ನಿಲ್ದಾಣಗಳನ್ನು ಸಂಪಾದಿಸಿ</string>
+    <string name="favorite_list_empty">ಈ ಪ್ಲೇಪಟ್ಟಿ ಖಾಲಿಯಾಗಿದೆ</string>
+    <string name="favorite_list_manage">ಪ್ಲೇಪಟ್ಟಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="favorite_list_name_hint">ಪ್ಲೇಪಟ್ಟಿ ಹೆಸರು</string>
+    <string name="favorite_list_none_yet">ಇನ್ನೂ ಯಾವುದೇ ಪ್ಲೇಪಟ್ಟಿಗಳಿಲ್ಲ. ನಿಮ್ಮ ಮೆಚ್ಚಿನವುಗಳನ್ನು ಸಂಘಟಿಸಲು ಒಂದನ್ನು ರಚಿಸಿ.</string>
+    <string name="favorite_list_rename">ಪ್ಲೇಪಟ್ಟಿ ಮರುಹೆಸರಿಸಿ</string>
+    <string name="action_reset">ಮರುಹೊಂದಿಸಿ</string>
+    <string name="action_station_gain">ನಿಲ್ದಾಣದ ಧ್ವನಿ ಮಟ್ಟ</string>
+    <string name="cover_art_disabled_hint">ಆಲ್ಬಮ್ ಕವರ್ ಹುಡುಕಾಟ ಆಫ್ ಆಗಿದೆ. MusicBrainz ಅಥವಾ Apple Music ಬಳಸಿ ಸಕ್ರಿಯಗೊಳಿಸಲು ಇಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="cover_art_enable_label">ಆಲ್ಬಮ್ ಕವರ್ ಹುಡುಕಾಟ ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="cover_art_privacy_notice">ಗೌಪ್ಯತೆ: ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ, ಕವರ್ ಚಿತ್ರವನ್ನು ಪಡೆಯಲು ಪ್ರಸ್ತುತ ಹಾಡಿನ ಮೆಟಾಡೇಟಾವನ್ನು (ಕಲಾವಿದ, ಶೀರ್ಷಿಕೆ, ಆಲ್ಬಮ್) ಆಯ್ಕೆಮಾಡಿದ ಬಾಹ್ಯ ಸೇವೆಗೆ (MusicBrainz / Apple Music) ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಆಫ್ ಮಾಡಿದಾಗ ಯಾವುದೇ ಮೆಟಾಡೇಟಾ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="cover_art_provider_off">ಆಫ್ (ನಿಲ್ದಾಣದ ಲೋಗೋ ಮಾತ್ರ)</string>
+    <string name="eq_active_on_playback">ಪ್ಲೇಬ್ಯಾಕ್ ಪ್ರಾರಂಭವಾದಾಗ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅನ್ವಯಿಸುತ್ತವೆ</string>
+    <string name="eq_enable">ಈಕ್ವಲೈಜರ್ ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="eq_not_supported">ಈ ಸಾಧನದಲ್ಲಿ ಈಕ್ವಲೈಜರ್ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="eq_station_override">ಈ ನಿಲ್ದಾಣಕ್ಕಾಗಿ ಕಸ್ಟಮ್ ಈಕ್ವಲೈಜರ್</string>
+    <string name="eq_using_global">ಜಾಗತಿಕ ಈಕ್ವಲೈಜರ್ ಬಳಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="fcast_connect">ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="fcast_connected_content_desc">FCast ಸಾಧನಕ್ಕೆ ಸಂಪರ್ಕಗೊಂಡಿದೆ</string>
+    <string name="fcast_connected_to">ಸಂಪರ್ಕಗೊಂಡಿದೆ (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s ಗೆ ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="fcast_connection_failed">ಸಂಪರ್ಕ ವಿಫಲವಾಗಿದೆ: %1$s</string>
+    <string name="fcast_dialog_title">FCast ಸಾಧನಗಳು</string>
+    <string name="fcast_disconnect">ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ಅಥವಾ host:46899</string>
+    <string name="fcast_manual_connect_label">IP ಅಥವಾ ಹೋಸ್ಟ್ ಹೆಸರಿನ ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="fcast_manual_invalid">ಮಾನ್ಯವಾದ IP ವಿಳಾಸ ಅಥವಾ ಹೋಸ್ಟ್ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="fcast_no_devices_found">ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಯಾವುದೇ FCast ರಿಸೀವರ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ.</string>
+    <string name="fcast_searching">FCast ರಿಸೀವರ್‌ಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಪ್ಲೇಬ್ಯಾಕ್ ಮುಂದುವರಿಸಲು Android ಗೆ ಮಾಧ್ಯಮ ಅಧಿಸೂಚನೆ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="settings_cast_backend">ಕಾಸ್ಟಿಂಗ್ ಪ್ರೋಟೋಕಾಲ್</string>
+    <string name="settings_cover_art_lookup">ಆನ್‌ಲೈನ್ ಆಲ್ಬಮ್ ಕವರ್ ಹುಡುಕಾಟ</string>
+    <string name="settings_volume_normalization">ಧ್ವನಿ ಸಾಮಾನ್ಯೀಕರಣ</string>
+    <string name="settings_volume_normalization_desc">ರೇಡಿಯೊ ನಿಲ್ದಾಣಗಳ ನಡುವೆ ಧ್ವನಿ ಮಟ್ಟವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಮತೋಲನಗೊಳಿಸಿ</string>
+    <string name="station_gain_desc">ಈ ನಿಲ್ದಾಣದ ಧ್ವನಿ ಮಟ್ಟವನ್ನು ಹೊಂದಿಸಿ (ಸ್ವಯಂ ಸಾಮಾನ್ಯೀಕರಣದೊಂದಿಗೆ ಅಥವಾ ಇಲ್ಲದೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ)</string>
+    <string name="fcast_volume">ಧ್ವನಿ ಮಟ್ಟ</string>
+    <string name="settings_android_auto_layout">Android Auto ನಿಲ್ದಾಣದ ನೋಟ</string>
+    <string name="tab_player_cover">ಕವರ್</string>
+    <string name="track_search_group_commercial">ವಾಣಿಜ್ಯ / ಖಾತೆ ಅಥವಾ ಚಂದಾದಾರಿಕೆ</string>
+    <string name="track_search_group_free">ಉಚಿತ / ಲಾಗಿನ್ ಇಲ್ಲದೆ</string>
+    <string name="track_search_group_open">ತೆರೆದ / ಕ್ಯಾಟಲಾಗ್ ಡೇಟಾಬೇಸ್‌ಗಳು</string>
+    <string name="track_search_web">ವೆಬ್ ಹುಡುಕಾಟ</string>
+    <string name="accessibility_playlist_export">%1$s ರಫ್ತು ಮಾಡಿ</string>
+    <string name="action_replace">ಬದಲಾಯಿಸಿ</string>
+    <string name="favorite_list_export">ಪ್ಲೇಪಟ್ಟಿ ರಫ್ತು ಮಾಡಿ</string>
+    <string name="favorite_list_import">ಪ್ಲೇಪಟ್ಟಿ ಆಮದು ಮಾಡಿ</string>
+    <string name="favorite_list_import_copy">ಪ್ರತಿಯಾಗಿ ಆಮದು ಮಾಡಿ</string>
+    <string name="favorite_list_import_exists_message">"%1$s" ಪ್ಲೇಪಟ್ಟಿ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ಅದನ್ನು ಬದಲಾಯಿಸಲು ಅಥವಾ ಹೊಸ ಪ್ರತಿಯಾಗಿ ಆಮದು ಮಾಡಲು ಬಯಸುವಿರಾ?</string>
+    <string name="favorite_list_import_exists_title">ಪ್ಲೇಪಟ್ಟಿ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ</string>
+    <string name="favorite_list_import_target_message">%1$d ನಿಲ್ದಾಣಗಳು ಕಂಡುಬಂದಿವೆ. ಎಲ್ಲಾ ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಅಥವಾ ಹೊಸ ಪ್ಲೇಪಟ್ಟಿಯಾಗಿ ಆಮದು ಮಾಡಬೇಕೇ?</string>
+    <string name="favorite_list_imported_default_name">ಆಮದು ಮಾಡಿದ ಪ್ಲೇಪಟ್ಟಿ</string>
+    <string name="notify_playlist_imported">"%1$s" ಆಮದು ಮಾಡಲಾಗಿದೆ (%2$d ನಿಲ್ದಾಣಗಳು)</string>
+    <string name="action_shuffle_play">ಯಾದೃಚ್ಛಿಕ ನಿಲ್ದಾಣ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="radio_browser_unreachable">radio-browser.info ಪ್ರಸ್ತುತ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <string name="settings_show_scroll_buttons">ಸ್ಕ್ರೋಲ್ ನ್ಯಾವಿಗೇಷನ್ ಬಟನ್‌ಗಳು</string>
+    <string name="settings_show_scroll_buttons_desc">ಕೆಳಗಿನ ಬಲ ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್‌ನಲ್ಲಿ ತ್ವರಿತ ಮೇಲಕ್ಕೆ ಮತ್ತು ಕೆಳಕ್ಕೆ ಸ್ಕ್ರೋಲ್ ಬಟನ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="settings_show_shuffle_button">ಷಫಲ್ ಬಟನ್</string>
+    <string name="settings_show_shuffle_button_desc">ಕೆಳಗಿನ ಬಲ ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್‌ನಲ್ಲಿ ಯಾದೃಚ್ಛಿಕ ನಿಲ್ದಾಣ ಪ್ಲೇಬ್ಯಾಕ್ ಬಟನ್ ತೋರಿಸಿ</string>
+    <string name="accessibility_recording_status_open_details">ರೆಕಾರ್ಡಿಂಗ್ ವಿವರಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="action_schedule_recording">ರೆಕಾರ್ಡಿಂಗ್ ಶೆಡ್ಯೂಲ್ ಮಾಡಿ</string>
+    <string name="dialog_replace_recording_remaining_info">ಪ್ರಸ್ತುತ ರೆಕಾರ್ಡಿಂಗ್: %1$s</string>
+    <string name="recording_end_tomorrow">ನಾಳೆ, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">ನಾಳೆ (%1$s), %2$s</string>
+    <string name="recording_ends_at">%1$s ಕ್ಕೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ</string>
+    <string name="recording_ends_at_remaining">%1$s ಕ್ಕೆ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ (%2$s ಬಾಕಿ ಇದೆ)</string>
+    <string name="recording_failed">ರೆಕಾರ್ಡಿಂಗ್ ವಿಫಲವಾಗಿದೆ</string>
+    <string name="recording_failed_missed">ನಿಗದಿತ ಸಮಯ ತಪ್ಪಿಹೋಗಿದೆ</string>
+    <string name="recording_remaining">%1$s ಬಾಕಿ ಇದೆ</string>
+    <string name="recording_status_elapsed">ಕಳೆದ ಸಮಯ: %1$s</string>
+    <string name="recording_status_ends_at">ಕೊನೆಗೊಳ್ಳುವ ಸಮಯ: %1$s</string>
+    <string name="recording_status_remaining">ಬಾಕಿ: %1$s</string>
+    <string name="recording_status_size">ಗಾತ್ರ: %1$s</string>
+    <string name="recording_status_unlimited_detail">ಹಸ್ತಚಾಲಿತವಾಗಿ ನಿಲ್ಲಿಸುವವರೆಗೆ</string>
+    <string name="recording_switching_notification">ಶೆಡ್ಯೂಲ್ ಮಾಡಿದ ರೆಕಾರ್ಡಿಂಗ್ ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ: %1$s</string>
+    <string name="schedule_recording_battery_message">ಫೋನ್ ಲಾಕ್ ಆಗಿರುವಾಗ ಬ್ಯಾಟರಿ ಆಪ್ಟಿಮೈಸೇಶನ್ ಶೆಡ್ಯೂಲ್ ಮಾಡಿದ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಬಹುದು. ವಿಶ್ವಾಸಾರ್ಹ ಹಿನ್ನೆಲೆ ರೆಕಾರ್ಡಿಂಗ್‌ಗಾಗಿ ಬ್ಯಾಟರಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ RadiOtter ಅನ್ನು ನಿರ್ಬಂಧರಹಿತ (Unrestricted) ಗೆ ಹೊಂದಿಸಿ.</string>
+    <string name="schedule_recording_battery_title">ಹಿನ್ನೆಲೆ ಬ್ಯಾಟರಿ ನಿರ್ಬಂಧ ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="schedule_recording_cancelled">ಶೆಡ್ಯೂಲ್ ಮಾಡಿದ ರೆಕಾರ್ಡಿಂಗ್ ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string name="action_choose_station">ನಿಲ್ದಾಣವನ್ನು ಆರಿಸಿ</string>
+    <string name="label_duration_summary">ಅವಧಿ: %1$s</string>
+    <string name="label_end_time">ಅಂತಿಮ ಸಮಯ</string>
+    <string name="schedule_recording_error_duration_long">ರೆಕಾರ್ಡಿಂಗ್ 24 ಗಂಟೆಗಳನ್ನು ಮೀರಬಾರದು.</string>
+    <string name="schedule_recording_error_duration_short">ರೆಕಾರ್ಡಿಂಗ್ ಕನಿಷ್ಠ 1 ನಿಮಿಷ ಇರಬೇಕು.</string>
+    <string name="schedule_recording_error_failed">ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಶೆಡ್ಯೂಲ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string name="schedule_recording_error_no_station">ದಯವಿಟ್ಟು ಮೊದಲು ನಿಲ್ದಾಣವನ್ನು ಆರಿಸಿ.</string>
+    <string name="schedule_recording_error_past_time">ಪ್ರಾರಂಭದ ಸಮಯವು ಭವಿಷ್ಯದಲ್ಲಿರಬೇಕು.</string>
+    <string name="schedule_recording_next_day_note">ಮರುದಿನ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">ಯಾವುದೇ ನಿಲ್ದಾಣವನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿಲ್ಲ</string>
+    <string name="schedule_recording_no_stations_available">ಯಾವುದೇ ಮೆಚ್ಚಿನ ಅಥವಾ ಇತ್ತೀಚಿನ ನಿಲ್ದಾಣಗಳು ಲಭ್ಯವಿಲ್ಲ. ಮೊದಲು ನಿಲ್ದಾಣವನ್ನು ಪ್ಲೇ ಮಾಡಿ ಅಥವಾ ನಕ್ಷತ್ರ ಗುರುತು ನೀಡಿ.</string>
+    <string name="schedule_recording_permission_message">ನಿಖರವಾದ ನಿಗದಿತ ಸಮಯದಲ್ಲಿ ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು, ಸಿಸ್ಟಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ RadiOtter ಗೆ ನಿಖರ ಅಲಾರಮ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ.</string>
+    <string name="schedule_recording_permission_title">ನಿಖರ ಅಲಾರಮ್ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="schedule_recording_saved">ರೆಕಾರ್ಡಿಂಗ್ ಶೆಡ್ಯೂಲ್ ಆಗಿದೆ: %1$s (%2$s)</string>
+    <string name="label_start_time">ಪ್ರಾರಂಭದ ಸಮಯ</string>
+    <string name="label_station">ನಿಲ್ದಾಣ</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">ಗಡಿಯಾರ ಡಯಲ್‌ಗೆ ಬದಲಿಸಿ</string>
+    <string name="schedule_recording_time_picker_switch_to_input">ಕೀಬೋರ್ಡ್ ಇನ್‌ಪುಟ್‌ಗೆ ಬದಲಿಸಿ</string>
+    <string name="schedule_recording_upcoming_title">ಶೆಡ್ಯೂಲ್ ಮಾಡಿದ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳು</string>
+    <string name="accessibility_date_disabled_repeat">ಪುನರಾವರ್ತನೆ ಸಕ್ರಿಯವಾಗಿರುವುದರಿಂದ ದಿನಾಂಕ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿದೆ</string>
+    <string name="action_add_alarm">ಅಲಾರಂ ಸೇರಿಸಿ</string>
+    <string name="action_alarm">ಅಲಾರಂ</string>
+    <string name="label_duration">ಅವಧಿ</string>
+    <string name="label_hours">ಗಂಟೆಗಳು</string>
+    <string name="label_minutes">ನಿಮಿಷಗಳು</string>
+    <string name="label_play_audio">ಆಡಿಯೋ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="label_start_date">ಪ್ರಾರಂಭದ ದಿನಾಂಕ</string>
+    <string name="alarm_fallback_tone_message">ನಿಲ್ದಾಣವನ್ನು ಪ್ಲೇ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಅಲಾರಂ ಟೋನ್ ಪ್ಲೇ ಆಗುತ್ತಿದೆ.</string>
+    <string name="settings_skip_queue_after_restart">ಮರುಪ್ರಾರಂಭಿಸಿದ ನಂತರ ಹಿಂದಿನ/ಮುಂದಿನ</string>
+    <string name="settings_skip_queue_history">ಪ್ಲೇಬ್ಯಾಕ್ ಇತಿಹಾಸ (ಕ್ಲಾಸಿಕ್)</string>
+    <string name="settings_skip_queue_source">ನಿಲ್ದಾಣವನ್ನು ಪ್ಲೇ ಮಾಡಲಾದ ಪಟ್ಟಿ</string>
+    <string name="action_audio_output">ಆಡಿಯೊ ಔಟ್‌ಪುಟ್</string>
+    <string name="action_exit_fullscreen">ಪೂರ್ಣಪರದೆಯಿಂದ ನಿರ್ಗಮಿಸಿ</string>
+    <string name="action_fullscreen_cover">ಪೂರ್ಣಪರದೆ ಕವರ್</string>
+    <string name="action_open_in_new_window">ಹೊಸ ವಿಂಡೋದಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+    <string name="audio_output_open_system_settings">Bluetooth ಮತ್ತು ಆಡಿಯೊ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="drc_mode_gentle">ಸಮತೋಲಿತ</string>
+    <string name="drc_mode_gentle_desc">ದೈನಂದಿನ ಆಲಿಸುವಿಕೆಗೆ ಮಧ್ಯಮ ಸಂಕೋಚನ</string>
+    <string name="drc_mode_night">ರಾತ್ರಿ ಮೋಡ್</string>
+    <string name="drc_mode_night_desc">ಹಠಾತ್ ಜೋರಾದ ಏರಿಳಿತಗಳ ವಿರುದ್ಧ ಬಲವಾದ ಸಂಕೋಚನ</string>
+    <string name="drc_mode_off">ಆಫ್</string>
+    <string name="drc_mode_off_desc">ಪೂರ್ಣ ಮೂಲ ಡೈನಾಮಿಕ್ ಶ್ರೇಣಿ</string>
+    <string name="drc_not_supported">ಈ ಸಾಧನದಲ್ಲಿ ಡೈನಾಮಿಕ್ ರೇಂಜ್ ಕಂಪ್ರೆಷನ್ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ</string>
+    <string name="drc_station_use_global">ಜಾಗತಿಕ ಸೆಟ್ಟಿಂಗ್ ಬಳಸಿ</string>
+    <string name="drc_station_use_global_summary">ಜಾಗತಿಕ: %1$s</string>
+    <string name="settings_drc_desc">ಹಠಾತ್ ವಾಲ್ಯೂಮ್ ಏರಿಳಿತಗಳನ್ನು ಮೃದುಗೊಳಿಸಿ (ಉದಾ. ಶಾಂತ ಕಾರ್ಯಕ್ರಮಗಳ ಸಮಯದಲ್ಲಿ ಜೋರಾದ ಜಾಹೀರಾತುಗಳು)</string>
+    <string name="settings_drc_title">ಡೈನಾಮಿಕ್ ರೇಂಜ್ ಕಂಪ್ರೆಷನ್</string>
+    <string name="label_high">ಹೆಚ್ಚು</string>
+    <string name="label_low">ಕಡಿಮೆ</string>
+    <string name="label_medium">ಮಧ್ಯಮ</string>
+    <string name="label_sensitivity">ಸೂಕ್ಷ್ಮತೆ</string>
+    <string name="settings_shake_title">ಅಲುಗಾಡುವ ಗೆಸ್ಚರ್</string>
+    <string name="shake_action_next">ಮುಂದಿನ ನಿಲ್ದಾಣ</string>
+    <string name="shake_action_next_desc">ಪ್ರಸ್ತುತ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಮುಂದಿನ ನಿಲ್ದಾಣಕ್ಕೆ ಹೋಗಿ</string>
+    <string name="shake_action_off">ಆಫ್</string>
+    <string name="shake_action_random">ಯಾದೃಚ್ಛಿಕ ನಿಲ್ದಾಣ</string>
+    <string name="shake_action_random_desc">ಯಾದೃಚ್ಛಿಕ ನಿಲ್ದಾಣವನ್ನು ಪ್ಲೇ ಮಾಡಿ (TalkBack ನೊಂದಿಗೆ ವೇಗದ ಬ್ರೌಸಿಂಗ್‌ಗೂ ಉಪಯುಕ್ತ)</string>
+    <string name="shake_haptic_feedback">ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="shake_haptic_feedback_desc">ಅಲುಗಾಟ ಪತ್ತೆಯಾದಾಗ ಸಣ್ಣ ಕಂಪನ</string>
+    <string name="shake_ignore_while_recording">ರೆಕಾರ್ಡ್ ಮಾಡುವಾಗ ನಿರ್ಲಕ್ಷಿಸಿ</string>
+    <string name="shake_ignore_while_recording_desc">ಸಕ್ರಿಯ ರೆಕಾರ್ಡಿಂಗ್ ಸಮಯದಲ್ಲಿ ಆಕಸ್ಮಿಕ ನಿಲ್ದಾಣ ಬದಲಾವಣೆಗಳನ್ನು ತಡೆಯಿರಿ</string>
+    <string name="shake_ignored_recording_active">ರೆಕಾರ್ಡ್ ಮಾಡುವಾಗ ಅಲುಗಾಟವನ್ನು ನಿರ್ಲಕ್ಷಿಸಲಾಗಿದೆ</string>
+    <string name="shake_random_source_all_stations">ಎಲ್ಲಾ ನಿಲ್ದಾಣಗಳು</string>
+    <string name="shake_random_source_all_stations_desc">ಯಾವಾಗಲೂ ಸಂಪೂರ್ಣ ನಿಲ್ದಾಣ ಡೇಟಾಬೇಸ್‌ನಿಂದ ಯಾದೃಚ್ಛಿಕವಾಗಿ ಆರಿಸಿ</string>
+    <string name="shake_random_source_current_list">ಪ್ರಸ್ತುತ ಪಟ್ಟಿ</string>
+    <string name="shake_random_source_current_list_desc">ಸಕ್ರಿಯ ಮೆಚ್ಚಿನವುಗಳು, ಪ್ಲೇಪಟ್ಟಿ, ಫಿಲ್ಟರ್, ಹುಡುಕಾಟ ಅಥವಾ ಪೂರ್ಣ ಡೇಟಾಬೇಸ್‌ನಿಂದ ಆರಿಸಿ</string>
+    <string name="shake_scope_background_short">ಹಿನ್ನೆಲೆ</string>
+    <string name="shake_section_action">ಕ್ರಿಯೆ</string>
+    <string name="shake_section_options">ಆಯ್ಕೆಗಳು</string>
+    <string name="shake_section_random_source">ಯಾದೃಚ್ಛಿಕ ನಿಲ್ದಾಣ ಮೂಲ</string>
+    <string name="shake_sensitivity_high_desc">ಮೃದುವಾದ ಅಲುಗಾಟಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ</string>
+    <string name="shake_sensitivity_low_desc">ಹೆಚ್ಚು ದೃಢವಾದ ಅಲುಗಾಟ ಅಗತ್ಯವಿದೆ</string>
+    <string name="shake_sensitivity_medium_desc">ಸಮತೋಲಿತ ಅಲುಗಾಟ ಪತ್ತೆ</string>
+    <string name="shake_work_in_background">ಹಿನ್ನೆಲೆಯಲ್ಲಿ / ಸ್ಕ್ರೀನ್ ಆಫ್ ಇದ್ದಾಗಲೂ</string>
+    <string name="shake_work_in_background_desc">ಪ್ಲೇಬ್ಯಾಕ್ ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ಮಾತ್ರ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಸಕ್ರಿಯ</string>
+</resources>

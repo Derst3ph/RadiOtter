@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accent colours Android Auto may use for its controls. -->
+    <style name="CarTheme" parent="android:Theme.Material">
+        <item name="android:colorPrimary">#FF261A5C</item>
+        <item name="android:colorPrimaryDark">#FF0B0920</item>
+        <item name="android:colorAccent">#FFFFB81C</item>
+    </style>
+</resources>

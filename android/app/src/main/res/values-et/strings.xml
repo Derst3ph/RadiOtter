@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Nimi</string>
+    <string name="detail_tags">Sildid</string>
+    <string name="detail_country">Riik</string>
+    <string name="detail_create_shortcut">Lisa avakuvale</string>
+    <string name="detail_language">Keel</string>
+    <string name="detail_weblink">Veebilink</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Esita</string>
+    <string name="detail_pause">Paus</string>
+    <string name="detail_stop">Peata</string>
+    <string name="detail_share">Jaga</string>
+    <string name="detail_play_in_AMARadio">Esita RadiOtters</string>
+
+    <string name="action_links">Lingid</string>
+    <string name="action_homepage">Koduleht</string>
+    <string name="action_favorite">Lemmik</string>
+    <string name="action_starred_add">Lisa lemmikutesse</string>
+    <string name="action_starred_remove">Eemalda lemmikutest</string>
+
+    <string name="action_station_visit_website">Külasta veebisaiti</string>
+    <string name="action_station_copy_stream_url">Kopeeri voo URL</string>
+    <string name="action_station_share">Jaga</string>
+
+    <string name="action_local">Kohalik</string>
+    <string name="action_skip_to_next">Järgmine</string>
+    <string name="action_pause">Paus</string>
+    <string name="action_skip_to_previous">Eelmine</string>
+    <string name="action_resume">Jätka</string>
+    <string name="action_stop">Peata</string>
+    <string name="action_search">Otsi</string>
+    <string name="action_delete">Kustuta</string>
+    <string name="action_delete_history">Kustuta ajalugu</string>
+    <string name="action_delete_favorites">Kustuta kõik lemmikud</string>
+    <string name="action_delete_stream_history">Tühjenda lugude ajalugu</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Tühista</string>
+    <string name="action_top_click">Populaarsed klikid</string>
+    <string name="action_toggle_view">Muuda vaadet</string>
+    <string name="action_top_vote">Enim hääli saanud</string>
+    <string name="action_changed_lately">Viimati muudetud</string>
+    <string name="action_currently_playing">Hetkel mängib</string>
+    <string name="action_tags">Sildid</string>
+    <string name="action_countries">Riigid/Regioonid</string>
+    <string name="action_languages">Keeled</string>
+    <string name="action_edit">Muuda</string>
+    <string name="action_copy_info">Kopeeri info</string>
+    <string name="action_rename_tab">Muuda vahelehe nime</string>
+    <string name="error_filter_name_required">Palun sisestage esmalt selle filtri vahelehe nimi</string>
+    <string name="confirm_delete_filter_tab">Kas olete kindel, et soovite filtri \"%1$s\" kustutada?</string>
+    <string name="filter_empty_title">Loo oma kohandatud raadiojaamade voog</string>
+    <string name="filter_empty_desc">Loo personaliseeritud vaade, kombineerides mitmeid kriteeriume. Saate otsingut kitsendada järgmiselt:</string>
+    <string name="filter_empty_filter_by">Filtreeri</string>
+    <string name="filter_empty_filter_desc">Riik, raadiojaama nimi, sildid või keel</string>
+    <string name="filter_empty_sort_by">Sorteeri</string>
+    <string name="filter_empty_sort_desc">Klikid, tähestik, hääled või viimane muudatus</string>
+    <string name="filter_empty_hint">Selle vaate salvestamiseks sisestage nimi ülalolevasse välja!</string>
+    <string name="error_station_load">Raadiojaamaga ei õnnestunud ühendust saada</string>
+    <string name="error_list_update">Radio-Browseri serveriga ei õnnestunud ühendust saada</string>
+
+    <string name="error_no_connection">Interneti-ühendus puudub</string>
+    <string name="warning_volume_zero">Helitugevus on nullis. Te ei pruugi midagi kuulda.</string>
+
+    <string name="share_action">Jaga raadiojaama linki…</string>
+
+    <string name="nav_item_stations">Raadiojaamad</string>
+    <string name="nav_item_starred">Lemmikud</string>
+    <string name="nav_item_history">Ajalugu</string>
+    <string name="nav_item_settings">Seaded</string>
+
+    <string name="about_version">Versioon: %1$s</string>
+    <string name="detail_star">Lisa lemmikutesse</string>
+    <string name="detail_unstar">Eemalda lemmikutest</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Laadimine…</string>
+
+    <string name="sleep_timer" formatted="true">Unetaimer: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Peata esitus valitud minuti pärast</string>
+    <string name="sleep_timer_apply">Rakenda</string>
+    <string name="sleep_timer_clear">Tühjenda</string>
+    <string name="nav_item_add_sleep">Unetaimer</string>
+
+    <string name="nav_item_save_playlist">Ekspordi lemmikud esitusloendina</string>
+    <string name="nav_item_load_playlist">Impordi lemmikud esitusloendist</string>
+    <string name="nav_item_save_history_playlist">Ekspordi ajalugu esitusloendina</string>
+    <string name="confirm_overwrite_file">Kas kirjutada fail üle?</string>
+    <string name="dialog_hint_file_name">Sisesta faili nimi</string>
+    <string name="error_empty_field">See väli on kohustuslik</string>
+    <string name="error_invalid_file_name">Vigane faili nimi</string>
+    <string name="label_button_cancel">Tühista</string>
+    <string name="label_button_overwrite">Kirjuta üle</string>
+    <string name="notify_load_playlist_nok">Esitusloendi importimine ebaõnnestus</string>
+    <string name="notify_load_playlist_now">Esitusloendi importimine, palun oodake…</string>
+    <string name="notify_load_playlist_ok">%1$d jaama imporditud</string>
+    <string name="notify_save_playlist_nok">Esitusloendi eksportimine ebaõnnestus</string>
+    <string name="notify_save_playlist_now">Esitusloendi eksportimine, palun oodake…</string>
+    <string name="notify_save_playlist_ok">Esitusloend edukalt eksporditud</string>
+    <string name="notify_sync_list_deleted_entries">%1$d %2$d-st kohalikust jaamast nimekirjas on serveris märgitud olematuks</string>
+
+    <string name="searchpreference_clear_history">Tühjenda ajalugu</string>
+    <string name="searchpreference_no_results">Tulemusi ei leitud</string>
+    <string name="searchpreference_search">Otsi…</string>
+    <string name="settings_appearance">Välimus</string>
+    <string name="settings_theme_selection_title">Teema</string>
+    <string name="theme_light">Hele</string>
+    <string name="theme_dark">Tume</string>
+    <string name="theme_system">Süsteemi järgi</string>
+    <string name="settings_compact_style">Kompaktsusrežiim</string>
+    <string name="settings_compact_style_desc_off">Suur ikoon raadiojaama üksikasjadega</string>
+    <string name="settings_compact_style_desc_on">Väike ikoon ilma raadiojaama üksikasjadeta</string>
+    <string name="settings_bottom_navigation">Alumine navigatsioon</string>
+    <string name="settings_ui_scale">UI skaleerimine</string>
+    <string name="settings_language">Keel</string>
+    <string name="ui_scale_compact">Kompaktne</string>
+    <string name="ui_scale_standard">Süsteemi standard</string>
+    <string name="ui_scale_large">Suur</string>
+    <string name="ui_scale_extra_large">Väga suur</string>
+
+    <string name="settings_interaction">Interaktsioon</string>
+    <string name="settings_single_use_tags">Näita harva kasutatavaid silte</string>
+    <string name="settings_single_use_tags_desc_off">Harva kasutatavaid silte ei näidata</string>
+    <string name="settings_single_use_tags_desc_on">Harva kasutatavaid silte näidatakse</string>
+
+    <string name="settings_show_broken">Defektsed raadiojaamad</string>
+    <string name="settings_show_broken_on">Näita defektseid raadiojaamu loendites</string>
+    <string name="settings_show_broken_off">Ära näita defektseid raadiojaamu loendites</string>
+
+    <string name="settings_startup_behaviour">Käivitumine</string>
+    <string name="action_grid_view">Ruudustikvaade</string>
+    <string name="action_list_view">Loendivaade</string>
+
+    <string name="startup_action_title">Käivitamise tegevus</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Näita kõiki raadiojaamu</string>
+    <string name="startup_show_favorites">Näita lemmikuid</string>
+    <string name="startup_show_history">Näita ajalugu</string>
+    <string name="startup_show_last_view">Viimane vaade</string>
+
+    <string name="settings_load_icons">Näita raadiojaamade ikoone</string>
+    <string name="settings_load_icons_on">Ikoonid laetakse alla</string>
+    <string name="settings_load_icons_off">Ikoone ei laeta alla</string>
+
+    <string name="settings_auto_favorite">Automaatne lemmikuks lisamine</string>
+    <string name="settings_auto_favorite_on">Lisa raadiojaamad mängimisel automaatselt lemmikutesse</string>
+    <string name="settings_auto_favorite_off">Ära lisa raadiojaamu mängimisel automaatselt lemmikutesse</string>
+
+    <string name="settings_play">Mängija</string>
+    <string name="settings_auto_play_on_startup">Automaatne esitus</string>
+    <string name="settings_auto_play_on_startup_on">Esita käivitamisel viimast raadiojaama</string>
+    <string name="settings_auto_play_on_startup_off">Ära esita käivitamisel viimast raadiojaama</string>
+    <string name="settings_auto_off_on_startup">Automaatne peatamine</string>
+    <string name="settings_auto_off_on_startup_on">Kasuta automaatse peatamise taimerit koos automaatse esitusega</string>
+    <string name="settings_auto_off_on_startup_off">Ära kasuta automaatse peatamise taimerit koos automaatse esitusega</string>
+    <string name="settings_auto_off_sleep_timer">Automaatse peatamise taimer</string>
+    <string name="settings_auto_off_sleep_timer_desc">Peata esitus %1$s minuti pärast</string>
+    <string name="settings_play_external">Luba väline mängija</string>
+    <string name="settings_play_external_desc_on">Esita raadiojaamu välise mängijaga</string>
+    <string name="settings_play_external_desc_off">Esita raadiojaamu RadiOtterga</string>
+    <string name="settings_equalizer">Ekvalaiser</string>
+
+    <string name="settings_connectivity">Ühenduvus</string>
+    <string name="settings_connect_timeout">Ühenduse aegumine</string>
+    <string name="settings_read_timeout">Lugemise aegumine</string>
+    <string name="settings_resume_timeout">Jätkamise aegumine</string>
+    <string name="settings_retry_timeout">Uuesti proovimise aegumine</string>
+    <string name="settings_retry_delay">Uuesti ühendamise viivitus</string>
+    <string name="settings_proxy">Proksi</string>
+    <string name="settings_proxy_login">Kasutajanimi</string>
+    <string name="settings_proxy_password">Parool</string>
+    <string name="settings_proxy_action_test">Testi</string>
+    <string name="settings_proxy_working">Ühendus %s-ga õnnestus</string>
+    <string name="settings_proxy_not_working">Ühendus %1$s-ga ebaõnnestus\n%2$s</string>
+    <string name="settings_proxy_invalid">Proksi andmed on vigased</string>
+    <string name="ignore_proxy_settings_invalid">Vigaseid proksi seadeid ignoreeriti</string>
+    <string name="settings_seconds_format">%d sekundit</string>
+    <string name="settings_milliseconds_format">%d millisekundit</string>
+
+    <string name="settings_auto_db_update">Taustaandmete sünkroonimine</string>
+    <string name="settings_auto_db_update_desc">Raadiojaamade andmebaasi automaatne värskendamine Radio-Browser API kaudu (soovitatav).</string>
+
+    <string name="settings_station_click_counter">Raadiojaama klikiloendur</string>
+    <string name="settings_station_click_counter_desc">Toetage Radio-Browseri statistikat, jagades taasesitussündmusi anonüümselt.</string>
+
+    <string name="settings_pause_when_noisy">Paus kõrvaklappide eemaldamisel</string>
+
+    <string name="settings_auto_resume_do_not_resume">Ära jätka</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Jätka juhtme ühendamisel</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Jätka esitust juhtmeühendusega kõrvaklappide ühendamisel</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Jätka Bluetoothi ühendamisel</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Jätka esitust Bluetooth A2DP seadme ühendamisel</string>
+
+    <string name="settings_auto_resume_on_any_connected">Jätka mis tahes ühenduse puhul</string>
+
+    <string name="settings_warn_no_wifi">Hoiatus ilma Wi-Fita</string>
+    <string name="settings_warn_no_wifi_on">Hoiata, kui esitatakse ilma Wi-Fi ühenduseta</string>
+    <string name="settings_warn_no_wifi_off">Ära hoiata, kui Wi-Fi ühendust pole</string>
+
+    <string name="notify_pre_play">Ühendamine</string>
+    <string name="notify_play">Esitamine</string>
+    <string name="notify_paused">Pausil</string>
+    <string name="notify_metered_connection">Mõõdetud ühendus</string>
+
+    <string name="notify_starred">Raadiojaam lisati lemmikutesse</string>
+    <string name="notify_autostarred">Raadiojaam lisati automaatselt lemmikutesse</string>
+    <string name="notify_unstarred">Raadiojaam eemaldati lemmikutest</string>
+    <string name="notify_deleted_favorites">Lemmikud on kustutatud</string>
+    <string name="notify_deleted_history">Ajalugu on kustutatud</string>
+
+    <string name="notify_open_link_failure">Lingi avamiseks ei leitud sobivat rakendust</string>
+
+    <string name="notify_station_removed_from_list">1 eemaldatud</string>
+    <string name="action_station_removed_from_list_undo">VÕTA TAGASI</string>
+
+    <string name="alert_delete_history">Kas soovite tõesti ajaloo kustutada?</string>
+    <string name="alert_delete_favorites">Kas soovite tõesti kõik lemmikud kustutada?</string>
+    <string name="yes">Jah</string>
+    <string name="no">Ei</string>
+
+    <string name="alert_select_player">Palun vali mängija</string>
+    <string name="alert_select_player_name">Nimi</string>
+    <string name="hostname">Serveri aadress</string>
+    <string name="port">Võrguport</string>
+
+    <string name="alert_press_back_to_exit">Väljumiseks vajutage veel kord tagasi</string>
+
+    <string name="error_stream_url">Voo URL-i probleem</string>
+    <string name="error_caching_stream">Voo puhverdamise probleem</string>
+    <string name="error_play_stream">Vood ei õnnestu mängida</string>
+    <string name="error_stream_reconnect_timeout">Voo uuesti ühendamine ebaõnnestus: aegumine</string>
+    <string name="warning_no_network_trying_resume">Võrguühendus puudub. Proovitakse jätkata, kui ühendus taastub.</string>
+    <string name="giving_up_resume">Loobutakse esituse jätkamise katsest</string>
+
+    <string name="error_grant_audiofocus">Süsteem ei andnud helifookust</string>
+
+    <string name="error_no_equalizer_found">Ekvalaiseri rakendust ei leitud</string>
+
+    <string name="player_info_status">Olek:&#160;</string>
+    <string name="player_info_status_stopped">peatatud</string>
+    <string name="player_info_status_playing">mängib</string>
+    <string name="player_info_transferred">Ülekantud andmed: %1$s</string>
+
+    <string name="tab_player_art">Albumi kaas</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Lugude ajalugu</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">DEFEKTNE</string>
+    <string name="station_detail_deleted_on_server">KUSTUTATUD</string>
+
+    <string name="station_details_clicks">%1$d klikki</string>
+    <string name="station_details_votes">%1$d häält</string>
+
+    <string name="image_button_disable">Lülita välja</string>
+    <string name="image_button_delete">Kustuta</string>
+    <string name="image_button_more">Rohkem</string>
+    <string name="image_button_less">Vähem</string>
+    <string name="image_button_repeat">Korda</string>
+    <string name="image_button_dont_repeat">Ära korda</string>
+    <string name="icon_click_trend_decreasing">Populaarsus langeb</string>
+    <string name="icon_click_trend_increasing">Populaarsus kasvab</string>
+    <string name="icon_click_trend_stable">Populaarsus on stabiilne</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% reklaamivaba ja privaatne</string>
+
+    <string name="action_play_in_external">Mängi välises mängijas</string>
+    <string name="action_choose_external_player">Vali väline mängija</string>
+
+    <string name="settings_disable_battery_optimization">Taustal taasesitus</string>
+    <string name="settings_disable_battery_optimization_desc">Taasesituse jätkamiseks väljalülitatud ekraaniga määrake aku kasutus valikule \'Piiranguteta\'.</string>
+    <string name="battery_opt_open_settings">Ava seaded</string>
+    <string name="battery_opt_later">Hiljem</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Muu</string>
+    <string name="settings_rate_app">Hinda RadiOtter</string>
+    <string name="settings_rate_app_summary">Kui teile rakendus meeldib, jätke palun arvustus Play Store\'is!</string>
+    <string name="settings_rate_app_github">Kas teile meeldib RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Jäta GitHubi tärn! See aitab teistel rakendust avastada ja toetab edasist arengut.</string>
+    <string name="settings_statistics">Statistika</string>
+    <string name="settings_about">RadiOtter teave</string>
+
+    <string name="description_btn_skip_to_next">Järgmisele hüppamine</string>
+    <string name="description_btn_skip_to_previous">Eelmisele hüppamine</string>
+
+    <string-array name="weekdays">
+        <item>P</item>
+        <item>E</item>
+        <item>T</item>
+        <item>K</item>
+        <item>N</item>
+        <item>R</item>
+        <item>L</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Voo URL kopeeritud</string>
+    <string name="notify_track_info_copied">Loo info kopeeritud</string>
+
+    <string-array name="actions_station_link">
+        <item>Külasta veebisaiti</item>
+        <item>Kopeeri voo URL</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Tuvastati mõõdetud ühendus</string>
+    <string name="alert_metered_connection_message">Mõõdetud ühendus võib kaasa tuua lisakulusid, jätkamiseks vajutage \'OK\'.</string>
+    <string name="nav_item_statistics">Statistika</string>
+    <string name="nav_item_about">Teave</string>
+    <string name="refresh">Värskenda</string>
+    <string name="action_filter">Filter</string>
+    <string name="filter_country">Riik</string>
+    <string name="filter_tag">Silt</string>
+    <string name="filter_language">Keel</string>
+    <string name="filter_sort_by">Sorteeri</string>
+    <string name="filter_reverse">Vastupidine järjekord</string>
+    <string name="filter_apply">Rakenda filter</string>
+    <string name="sort_name">Nimi</string>
+    <string name="sort_votes">Hääled</string>
+    <string name="sort_clicks">Klikid</string>
+    <string name="sort_lastchange">Viimane muudatus</string>
+    <string name="filter_select_country">Vali riik</string>
+    <string name="filter_select_language">Vali keel</string>
+    <string name="filter_type_tag">Trüki silt…</string>
+    <string name="filter_tap_to_configure">Puuduta seadistamiseks</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Raadiojaama logo</string>
+    <string name="accessibility_favorite_selected">Lemmik, valitud</string>
+    <string name="accessibility_favorite_not_selected">Lemmik, valimata</string>
+    <string name="accessibility_category_icon">Kategooria ikoon</string>
+    <string name="accessibility_playing">Praegu mängib</string>
+    <string name="accessibility_menu">Ava menüü</string>
+    <string name="accessibility_search_back">Sulge otsing</string>
+    <string name="accessibility_filter_reverse">Pööra sorteerimisjärjekord</string>
+    <string name="accessibility_clear_text">Tühjenda tekst</string>
+    <string name="accessibility_back">Tagasi</string>
+    <string name="accessibility_configure">Seadista</string>
+    <string name="accessibility_close">Sulge</string>
+    <string name="accessibility_add_filter">Lisa filter</string>
+    <string name="accessibility_station_options">Raadiojaama valikud</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Jaam: %1$s, Keel: %2$s, Sildid: %3$s</string>
+
+    <string name="error_no_file_manager">Süsteemi failihaldurit ei leitud. Veenduge, et failiuurija oleks installitud ja lubatud.</string>
+    <string name="error_no_browser">Veebibrauserit ei leitud. Selle lingi avamiseks installige brauser.</string>
+    <string name="error_no_homepage">Selle jaama jaoks pole kodulehte saadaval</string>
+    <string name="label_custom">Kohandatud</string>
+    <string name="action_add_custom">Lisa kohandatud raadiojaam</string>
+    <string name="station_name">Raadiojaama nimi</string>
+    <string name="stream_url">Voo URL</string>
+    <string name="favicon_url">Jaama logo URL (Favicon)</string>
+    <string name="select_image">Valige Pilt</string>
+    <string name="error_invalid_url">Sisestage kehtiv URL</string>
+    <string name="action_save">Salvesta</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Kiire mängija juhtnupud</string>
+    <string name="widget_description_full">Mängija ja raadiojaamade loend</string>
+
+    <string name="settings_remove_notification_on_stop">Eemaldage märguanne peatamisel</string>
+    <string name="settings_remove_notification_on_stop_desc">Lülitage meediumiteatis automaatselt välja, kui taasesitus peatatakse</string>
+    <string name="settings_auto_resume_audio_focus">Jätkake pärast heli fookuse kadumist</string>
+    <string name="settings_auto_resume_audio_focus_desc">Jätkake taasesitust automaatselt pärast telefonikõnesid, äratusi või muu heli peatamist</string>
+
+    <string name="settings_backup_restore">Varundamine ja taastamine</string>
+    <string name="settings_export_backup">Loo täielik varukoopia (ZIP)</string>
+    <string name="settings_export_backup_desc">Salvestab kõik lemmikud, kohandatud jaamad ja ikoonid ühte ZIP-faili</string>
+    <string name="settings_import_backup">Taasta varukoopia (ZIP)</string>
+    <string name="settings_import_backup_desc">Taastab lemmikud ja kohandatud jaamad ZIP-varufailist</string>
+    <string name="backup_export_success">Varukoopia salvestatud</string>
+    <string name="backup_export_error">Varukoopia salvestamine ebaõnnestus</string>
+    <string name="backup_import_success">Varukoopia taastatud</string>
+    <string name="backup_import_error">Varukoopia taastamine ebaõnnestus</string>
+
+    <string name="database_summary_title">Kohalik andmebaas</string>
+    <string name="database_total_stations">Raadiojaamu kokku</string>
+    <string name="database_last_sync">Viimane värskendus</string>
+    <string name="database_update_now">Värskenda andmebaasi kohe</string>
+    <string name="database_full_update">Värskenda andmebaasi</string>
+    <string name="database_syncing">Sünkroonimine…</string>
+    <string name="database_downloading">Allalaadimine…</string>
+    <string name="database_stations_loaded">%1$s raadiojaama</string>
+    <string name="database_sync_channel_name">Raadiojaamade andmebaasi sünkroonimine</string>
+    <string name="database_sync_success">Andmebaasi värskendamine lõpetati edukalt</string>
+    <string name="database_error_no_connection">Interneti-ühendus puudub</string>
+    <string name="database_error_no_space">Kettaruumi pole piisavalt</string>
+    <string name="database_error_failed">Andmebaasi värskendamine ebaõnnestus</string>
+
+    <string name="cast_network_title">Otsige üles Cast-seadmed</string>
+    <string name="cast_network_reason">Lubage juurdepääs kohalikule võrgule, et leida WiFi kaudu ülekande kõlarid ja telerid ning nendega ühenduse luua. Pärast juurdepääsu lubamist puudutage seadme valimiseks uuesti ülekandmist.</string>
+    <string name="cast_network_denied">Juurdepääs kohalikule võrgule on keelatud. Lubage rakenduse seadetes Läheduses olevad seadmed, seejärel puudutage uuesti ülekandmist. Raadio taasesitus selles telefonis on endiselt saadaval.</string>
+    <string name="cast_network_settings">Ava seaded</string>
+    <string name="cast_network_continue">Jätka</string>
+
+    <string name="action_later">Hiljem</string>
+
+    <string name="action_open_file_location">Ava faili asukoht</string>
+    <string name="action_record">Salvestus</string>
+    <string name="tab_recordings">Salvestised</string>
+    <string name="chapters">Peatükid</string>
+    <string name="error_cannot_open_file">Faili ei saa avada</string>
+    <string name="error_external_player_not_found">Välist helipleieri rakendust ei leitud</string>
+    <string name="error_sharing">Viga jagamisel</string>
+
+    <string name="accessibility_reorder">Liiguta jaam</string>
+    <string name="action_stop_recording">Peata salvestamine</string>
+    <string name="filter_all">Kõik</string>
+    <string name="filter_date">Kuupäev</string>
+    <string name="filter_date_from">Alates</string>
+    <string name="filter_date_to">Kuni</string>
+    <string name="notify_recording_saved">Salvestus salvestatud</string>
+    <string name="timer_infinite">Piiramatu</string>
+    <string name="accessibility_maximize_player">Maksimeeri pleier</string>
+    <string name="accessibility_minimize_player">Minimeeri pleier</string>
+    <string name="accessibility_reorder_station">Muuda %1$s järjekorda</string>
+    <string name="action_move_down">Liiguta alla</string>
+    <string name="action_move_to_top">Liiguta üles</string>
+    <string name="action_move_up">Liiguta ülespoole</string>
+    <string name="action_pause_recording">Peata salvestamine</string>
+    <string name="action_play_recording">Esita salvestus</string>
+    <string name="dialog_move_to_position_title">Teisalda "%1$s" asukohta</string>
+    <string name="label_current_position">(praegune)</string>
+    <string name="accessibility_filter_date_from">Alates kuupäevast: %1$s</string>
+    <string name="accessibility_filter_date_to">Kuni kuupäevani: %1$s</string>
+    <string name="accessibility_filter_station">Jaama filter: %1$s</string>
+    <string name="accessibility_playback_speed">Taasesituse kiirus %1$s</string>
+    <string name="accessibility_seek_slider">Taasesituse asukoht</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Muuda taasesituse kiirust</string>
+    <string name="action_clear_date_filter">Tühjenda kuupäevafilter</string>
+    <string name="action_clear_station_filter">Tühjenda jaamafilter</string>
+    <string name="action_forward_15s">15 sekundit edasi</string>
+    <string name="action_reset_playback_speed">Lähtesta taasesituse kiirus 1x peale</string>
+    <string name="action_rewind_15s">15 sekundit tagasi</string>
+    <string name="action_scroll_to_top">Keri üles</string>
+    <string name="dialog_replace_recording_message">"%1$s" salvestamine on pooleli. Kas soovite praeguse salvestuse peatada ja salvestada ning alustada "%2$s" salvestamist?</string>
+    <string name="dialog_replace_recording_title">Salvestamine on pooleli</string>
+    <string name="filter_all_stations">Kõik jaamad</string>
+    <string name="filter_date_any">Mis tahes kuupäev</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktiivne, %1$s jäänud</string>
+    <string name="accessibility_filter_playlist">Esitusloendi filter: %1$s</string>
+    <string name="accessibility_playlist_delete">Kustuta %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Muuda jaamu loendis %1$s</string>
+    <string name="accessibility_playlist_rename">Nimeta %1$s ümber</string>
+    <string name="action_clear_playlist_filter">Tühjenda esitusloendi filter</string>
+    <string name="action_manage_station_playlists">Lisa esitusloendisse</string>
+    <string name="action_remove_from_playlist">Eemalda loendist "%1$s"</string>
+    <string name="action_scroll_to_bottom">Keri alla</string>
+    <string name="favorite_list_add_stations">Lisa lemmikuid</string>
+    <string name="favorite_list_all">Kõik</string>
+    <string name="favorite_list_assign_title">Lisa esitusloenditesse</string>
+    <string name="favorite_list_create">Uus esitusloend</string>
+    <string name="favorite_list_delete_message">Kas kustutada "%1$s"? Teie jaamad jäävad lemmikute hulka.</string>
+    <string name="favorite_list_delete_title">Kustuta esitusloend</string>
+    <string name="favorite_list_edit_stations">Muuda jaamu</string>
+    <string name="favorite_list_empty">See esitusloend on tühi</string>
+    <string name="favorite_list_manage">Halda esitusloendeid</string>
+    <string name="favorite_list_name_hint">Esitusloendi nimi</string>
+    <string name="favorite_list_none_yet">Esitusloendeid pole veel. Looge üks oma lemmikute korrastamiseks.</string>
+    <string name="favorite_list_rename">Nimeta esitusloend ümber</string>
+    <string name="action_reset">Lähtesta</string>
+    <string name="action_station_gain">Jaama helitugevus</string>
+    <string name="cover_art_disabled_hint">Albumikaane otsing on välja lülitatud. Puuduta siin, et see MusicBrainzi või iTunesi abil lubada.</string>
+    <string name="cover_art_enable_label">Luba albumikaane otsing</string>
+    <string name="cover_art_privacy_notice">Privaatsus: kui see on lubatud, saadetakse praeguse loo metaandmed (esitaja, pealkiri, album) kaanepildi toomiseks valitud välisteenusele (MusicBrainz / Apple Music). Kui see on välja lülitatud, ei saadeta loo metaandmeid.</string>
+    <string name="cover_art_provider_off">Väljas (ainult jaama logo)</string>
+    <string name="eq_active_on_playback">Seaded rakenduvad taasesituse alustamisel</string>
+    <string name="eq_enable">Luba ekvalaiser</string>
+    <string name="eq_not_supported">See seade ei toeta ekvalaiserit</string>
+    <string name="eq_station_override">Selle jaama kohandatud ekvalaiser</string>
+    <string name="eq_using_global">Kasutusel on globaalne ekvalaiser</string>
+    <string name="fcast_connect">Ühenda</string>
+    <string name="fcast_connected_content_desc">Ühendatud FCast-seadmega</string>
+    <string name="fcast_connected_to">Ühendatud (%1$s)</string>
+    <string name="fcast_connecting_to">Ühendamine seadmega %1$s…</string>
+    <string name="fcast_connection_failed">Ühendus ebaõnnestus: %1$s</string>
+    <string name="fcast_dialog_title">FCast-seadmed</string>
+    <string name="fcast_disconnect">Katkesta ühendus</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 või host:46899</string>
+    <string name="fcast_manual_connect_label">Ühenda IP või hostinime abil</string>
+    <string name="fcast_manual_invalid">Sisesta kehtiv IP-aadress või hostinimi</string>
+    <string name="fcast_no_devices_found">Sinu võrgust ei leitud ühtegi FCast-vastuvõtjat.</string>
+    <string name="fcast_searching">FCast-vastuvõtjate otsimine…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android nõuab taustal taasesituse jätkamiseks meediamärguannet.</string>
+    <string name="settings_cast_backend">Edastusprotokoll (Casting)</string>
+    <string name="settings_cover_art_lookup">Albumikaane veebipõhine otsing</string>
+    <string name="settings_volume_normalization">Helitugevuse normaliseerimine</string>
+    <string name="settings_volume_normalization_desc">Tasakaalusta helitugevust automaatselt raadiojaamade vahel</string>
+    <string name="station_gain_desc">Reguleeri selle jaama helitugevust (töötab automaatse normaliseerimisega või ilma)</string>
+    <string name="fcast_volume">Helitugevus</string>
+    <string name="settings_android_auto_layout">Android Auto jaamavaade</string>
+    <string name="tab_player_cover">Kaanepilt</string>
+    <string name="track_search_group_commercial">Kommerts / Konto või tellimus</string>
+    <string name="track_search_group_free">Tasuta / Sisselogimiseta</string>
+    <string name="track_search_group_open">Avatud / Kataloogi andmebaasid</string>
+    <string name="track_search_web">Veebiotsing</string>
+    <string name="accessibility_playlist_export">Ekspordi %1$s</string>
+    <string name="action_replace">Asenda</string>
+    <string name="favorite_list_export">Ekspordi esitusloend</string>
+    <string name="favorite_list_import">Impordi esitusloend</string>
+    <string name="favorite_list_import_copy">Impordi koopiana</string>
+    <string name="favorite_list_import_exists_message">Esitusloend "%1$s" on juba olemas. Kas soovid selle asendada või uue koopiana importida?</string>
+    <string name="favorite_list_import_exists_title">Esitusloend on juba olemas</string>
+    <string name="favorite_list_import_target_message">Leiti %1$d jaama. Kas importida jaotisse Kõik lemmikud või uue esitusloendina?</string>
+    <string name="favorite_list_imported_default_name">Imporditud esitusloend</string>
+    <string name="notify_playlist_imported">Imporditi "%1$s" (%2$d jaama)</string>
+    <string name="action_shuffle_play">Esita juhuslik jaam</string>
+    <string name="radio_browser_unreachable">radio-browser.info pole praegu kättesaadav</string>
+    <string name="settings_show_scroll_buttons">Kerimise navigeerimisnupud</string>
+    <string name="settings_show_scroll_buttons_desc">Kuva all paremal asuval navigeerimisribal kiire üles- ja allakerimise nupud</string>
+    <string name="settings_show_shuffle_button">Juhusesituse nupp</string>
+    <string name="settings_show_shuffle_button_desc">Kuva all paremal asuval navigeerimisribal juhusliku jaama esitamise nupp</string>
+    <string name="accessibility_recording_status_open_details">Kuva salvestuse üksikasjad</string>
+    <string name="action_schedule_recording">Ajasta salvestus</string>
+    <string name="dialog_replace_recording_remaining_info">Praegune salvestus: %1$s</string>
+    <string name="recording_end_tomorrow">Homme, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Homme (%1$s), %2$s</string>
+    <string name="recording_ends_at">Lõpeb kell %1$s</string>
+    <string name="recording_ends_at_remaining">Lõpeb kell %1$s (%2$s jäänud)</string>
+    <string name="recording_failed">Salvestamine ebaõnnestus</string>
+    <string name="recording_failed_missed">Ajastatud aeg jäi vahele</string>
+    <string name="recording_remaining">%1$s jäänud</string>
+    <string name="recording_status_elapsed">Kulunud: %1$s</string>
+    <string name="recording_status_ends_at">Lõpeb kell: %1$s</string>
+    <string name="recording_status_remaining">Jäänud: %1$s</string>
+    <string name="recording_status_size">Suurus: %1$s</string>
+    <string name="recording_status_unlimited_detail">Kuni käsitsi peatamiseni</string>
+    <string name="recording_switching_notification">Ajastatud salvestuse ettevalmistamine: %1$s</string>
+    <string name="schedule_recording_battery_message">Aku optimeerimine võib lukustatud telefoni korral ajastatud salvestused peatada. Usaldusväärseks taustasalvestuseks määra RadiOtter akuseadetes olekusse Piiramatu.</string>
+    <string name="schedule_recording_battery_title">Taustaaku piirang on aktiivne</string>
+    <string name="schedule_recording_cancelled">Ajastatud salvestus tühistati</string>
+    <string name="action_choose_station">Vali jaam</string>
+    <string name="label_duration_summary">Kestus: %1$s</string>
+    <string name="label_end_time">Lõppaeg</string>
+    <string name="schedule_recording_error_duration_long">Salvestus ei tohi ületada 24 tundi.</string>
+    <string name="schedule_recording_error_duration_short">Salvestus peab olema vähemalt 1 minut pikk.</string>
+    <string name="schedule_recording_error_failed">Salvestust ei saanud ajastada.</string>
+    <string name="schedule_recording_error_no_station">Vali esmalt jaam.</string>
+    <string name="schedule_recording_error_past_time">Algusaeg peab olema tulevikus.</string>
+    <string name="schedule_recording_next_day_note">Lõpeb järgmisel päeval (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Jaama pole valitud</string>
+    <string name="schedule_recording_no_stations_available">Lemmik- ega hiljutisi jaamu pole saadaval. Esita või tärnista jaam esmalt.</string>
+    <string name="schedule_recording_permission_message">Salvestuste täpsel ajastatud ajal alustamiseks luba süsteemiseadetes RadiOtter jaoks täpsed äratused.</string>
+    <string name="schedule_recording_permission_title">Vajalik on täpse äratuse luba</string>
+    <string name="schedule_recording_saved">Salvestus ajastatud: %1$s (%2$s)</string>
+    <string name="label_start_time">Algusaeg</string>
+    <string name="label_station">Jaam</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Lülitu kellakuvale</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Lülitu klaviatuurisisendile</string>
+    <string name="schedule_recording_upcoming_title">Ajastatud salvestused</string>
+    <string name="accessibility_date_disabled_repeat">Kuupäev on keelatud, kuna kordus on aktiivne</string>
+    <string name="action_add_alarm">Lisa äratus</string>
+    <string name="action_alarm">Äratus</string>
+    <string name="label_duration">Kestus</string>
+    <string name="label_hours">Tunnid</string>
+    <string name="label_minutes">Minutid</string>
+    <string name="label_play_audio">Esita heli</string>
+    <string name="label_start_date">Alguskuupäev</string>
+    <string name="alarm_fallback_tone_message">Jaama ei saanud esitada. Kõlab äratuse toon.</string>
+    <string name="settings_skip_queue_after_restart">Eelmine/järgmine pärast taaskäivitamist</string>
+    <string name="settings_skip_queue_history">Taasesituse ajalugu (klassikaline)</string>
+    <string name="settings_skip_queue_source">Loend, kust jaama esitati</string>
+    <string name="action_audio_output">Heliväljund</string>
+    <string name="action_exit_fullscreen">Välju täisekraanilt</string>
+    <string name="action_fullscreen_cover">Täisekraani kaanepilt</string>
+    <string name="action_open_in_new_window">Ava uues aknas</string>
+    <string name="audio_output_open_system_settings">Bluetoothi ja heli seaded</string>
+    <string name="drc_mode_gentle">Tasakaalustatud</string>
+    <string name="drc_mode_gentle_desc">Mõõdukas tihendus igapäevaseks kuulamiseks</string>
+    <string name="drc_mode_night">Öörežiim</string>
+    <string name="drc_mode_night_desc">Tugev tihendus ootamatute valjude hüpete vastu</string>
+    <string name="drc_mode_off">Väljas</string>
+    <string name="drc_mode_off_desc">Täielik originaalne dünaamiline ulatus</string>
+    <string name="drc_not_supported">See seade ei toeta dünaamilise ulatuse tihendamist</string>
+    <string name="drc_station_use_global">Kasuta globaalset seadistust</string>
+    <string name="drc_station_use_global_summary">Globaalne: %1$s</string>
+    <string name="settings_drc_desc">Silub äkilisi helitugevuse hüppeid (nt valjud reklaamid vaiksete saadete ajal)</string>
+    <string name="settings_drc_title">Dünaamilise ulatuse tihendamine</string>
+    <string name="label_high">Kõrge</string>
+    <string name="label_low">Madal</string>
+    <string name="label_medium">Keskmine</string>
+    <string name="label_sensitivity">Tundlikkus</string>
+    <string name="settings_shake_title">Raputamisliigutus</string>
+    <string name="shake_action_next">Järgmine jaam</string>
+    <string name="shake_action_next_desc">Liigu praeguses loendis järgmise jaama juurde</string>
+    <string name="shake_action_off">Väljas</string>
+    <string name="shake_action_random">Juhuslik jaam</string>
+    <string name="shake_action_random_desc">Esita juhuslik jaam (abiks ka TalkBackiga kiirel sirvimisel)</string>
+    <string name="shake_haptic_feedback">Haptiline tagasiside</string>
+    <string name="shake_haptic_feedback_desc">Lühike vibratsioon raputuse tuvastamisel</string>
+    <string name="shake_ignore_while_recording">Ignoreeri salvestamise ajal</string>
+    <string name="shake_ignore_while_recording_desc">Vältige juhuslikke jaamavahetusi aktiivse salvestamise ajal</string>
+    <string name="shake_ignored_recording_active">Raputust eirati salvestamise ajal</string>
+    <string name="shake_random_source_all_stations">Kõik jaamad</string>
+    <string name="shake_random_source_all_stations_desc">Valige alati juhuslikult kogu jaamade andmebaasist</string>
+    <string name="shake_random_source_current_list">Praegune loend</string>
+    <string name="shake_random_source_current_list_desc">Valige aktiivsete lemmikute, esitusloendi, filtri, otsingu või täieliku andmebaasi seast</string>
+    <string name="shake_scope_background_short">Taust</string>
+    <string name="shake_section_action">Toiming</string>
+    <string name="shake_section_options">Valikud</string>
+    <string name="shake_section_random_source">Juhusliku jaama allikas</string>
+    <string name="shake_sensitivity_high_desc">Reageerib õrnemale raputusele</string>
+    <string name="shake_sensitivity_low_desc">Nõuab tugevamat raputamist</string>
+    <string name="shake_sensitivity_medium_desc">Tasakaalustatud raputuse tuvastamine</string>
+    <string name="shake_work_in_background">Ka taustal / väljalülitatud ekraaniga</string>
+    <string name="shake_work_in_background_desc">Aktiivne taustal ainult taasesituse ajal</string>
+</resources>

@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Nume</string>
+    <string name="detail_tags">Etichete</string>
+    <string name="detail_country">Țară</string>
+    <string name="detail_create_shortcut">Adaugă pe ecranul principal</string>
+    <string name="detail_language">Limbă</string>
+    <string name="detail_weblink">Weblink</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Redare</string>
+    <string name="detail_pause">Pauză</string>
+    <string name="detail_stop">Stop</string>
+    <string name="detail_share">Partajare</string>
+    <string name="detail_play_in_AMARadio">Redare în RadiOtter</string>
+
+    <string name="action_links">Link-uri</string>
+    <string name="action_homepage">Pagina de pornire</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_starred_add">Adaugă la favorite</string>
+    <string name="action_starred_remove">Elimină din favorite</string>
+
+    <string name="action_station_visit_website">Vizitează site-ul web</string>
+    <string name="action_station_copy_stream_url">Copiază URL-ul fluxului</string>
+    <string name="action_station_share">Partajează</string>
+
+    <string name="action_local">Local</string>
+    <string name="action_skip_to_next">Următorul</string>
+    <string name="action_pause">Pauză</string>
+    <string name="action_skip_to_previous">Anteriorul</string>
+    <string name="action_resume">Reluare</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_search">Căutare</string>
+    <string name="action_delete">Șterge</string>
+    <string name="action_delete_history">Șterge istoricul</string>
+    <string name="action_delete_favorites">Șterge toate favoritele</string>
+    <string name="action_delete_stream_history">Șterge istoricul pieselor</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Anulează</string>
+    <string name="action_top_click">Cele mai accesate</string>
+    <string name="action_toggle_view">Schimbă vizualizarea</string>
+    <string name="action_top_vote">Cele mai votate</string>
+    <string name="action_changed_lately">Modificate recent</string>
+    <string name="action_currently_playing">Redare acum</string>
+    <string name="action_tags">Etichete</string>
+    <string name="action_countries">Țări/Regiuni</string>
+    <string name="action_languages">Limbi</string>
+    <string name="action_edit">Editează</string>
+    <string name="action_copy_info">Copiază informațiile</string>
+    <string name="action_rename_tab">Redenumește fila</string>
+    <string name="error_filter_name_required">Vă rugăm să introduceți mai întâi un nume pentru această filă de filtru</string>
+    <string name="confirm_delete_filter_tab">Sigur doriți să ștergeți filtrul \"%1$s\"?</string>
+    <string name="filter_empty_title">Construiește-ți propriul flux de posturi radio</string>
+    <string name="filter_empty_desc">Creează o vizualizare personalizată combinând mai multe criterii. Poți restrânge căutarea folosind:</string>
+    <string name="filter_empty_filter_by">Filtrează după</string>
+    <string name="filter_empty_filter_desc">Țară, Nume post radio, Etichete sau Limbă</string>
+    <string name="filter_empty_sort_by">Sortează după</string>
+    <string name="filter_empty_sort_desc">Accesări, Alfabet, Voturi sau Ultima modificare</string>
+    <string name="filter_empty_hint">Introdu un nume în câmpul de mai sus pentru a salva această vizualizare!</string>
+    <string name="error_station_load">Nu s-a putut conecta la postul radio</string>
+    <string name="error_list_update">Nu s-a putut conecta la serverul Radio-Browser</string>
+
+    <string name="error_no_connection">Nu există nicio conexiune la internet disponibilă</string>
+    <string name="warning_volume_zero">Volumul este la zero. S-ar putea să nu auzi nimic.</string>
+
+    <string name="share_action">Partajează link-ul postului radio cu…</string>
+
+    <string name="nav_item_stations">Posturi radio</string>
+    <string name="nav_item_starred">Favorite</string>
+    <string name="nav_item_history">Istoric</string>
+    <string name="nav_item_settings">Setări</string>
+
+    <string name="about_version">Versiune: %1$s</string>
+    <string name="detail_star">Adaugă la favorite</string>
+    <string name="detail_unstar">Elimină din favorite</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Se încarcă…</string>
+
+    <string name="sleep_timer" formatted="true">Temporizator somn: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Oprește redarea după minutul selectat</string>
+    <string name="sleep_timer_apply">Aplică</string>
+    <string name="sleep_timer_clear">Șterge</string>
+    <string name="nav_item_add_sleep">Temporizator somn</string>
+
+    <string name="nav_item_save_playlist">Exportă favoritele ca listă de redare</string>
+    <string name="nav_item_load_playlist">Importă favoritele din lista de redare</string>
+    <string name="nav_item_save_history_playlist">Exportă istoricul ca listă de redare</string>
+    <string name="confirm_overwrite_file">Suprascrieți fișierul?</string>
+    <string name="dialog_hint_file_name">Introduceți numele fișierului</string>
+    <string name="error_empty_field">Acest câmp este obligatoriu</string>
+    <string name="error_invalid_file_name">Nume de fișier nevalid</string>
+    <string name="label_button_cancel">Anulează</string>
+    <string name="label_button_overwrite">Suprascrie</string>
+    <string name="notify_load_playlist_nok">Nu s-a putut importa din %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Se importă din %1$s&#47;%2$s, vă rugăm așteptați.</string>
+    <string name="notify_load_playlist_ok">S-au importat %1$d posturi din %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Nu s-a putut exporta în %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Se exportă în %1$s&#47;%2$s, vă rugăm așteptați.</string>
+    <string name="notify_save_playlist_ok">Exportat în %1$s&#47;%2$s cu succes</string>
+    <string name="notify_sync_list_deleted_entries">%1$d din %2$d posturi locale din listă sunt marcate ca inexistente pe server</string>
+
+    <string name="searchpreference_clear_history">Șterge istoricul</string>
+    <string name="searchpreference_no_results">Niciun rezultat</string>
+    <string name="searchpreference_search">Căutare…</string>
+    <string name="settings_appearance">Aspect</string>
+    <string name="settings_theme_selection_title">Temă</string>
+    <string name="theme_light">Luminoasă</string>
+    <string name="theme_dark">Întunecată</string>
+    <string name="theme_system">Urmează sistemul</string>
+    <string name="settings_compact_style">Mod compact</string>
+    <string name="settings_compact_style_desc_off">Pictogramă mare cu detaliile postului radio</string>
+    <string name="settings_compact_style_desc_on">Pictogramă mică fără detaliile postului radio</string>
+    <string name="settings_bottom_navigation">Navigare jos</string>
+    <string name="settings_ui_scale">Scalare interfață</string>
+    <string name="settings_language">Limbă</string>
+    <string name="ui_scale_compact">Compact</string>
+    <string name="ui_scale_standard">Standard sistem</string>
+    <string name="ui_scale_large">Mare</string>
+    <string name="ui_scale_extra_large">Foarte mare</string>
+
+    <string name="settings_interaction">Interacțiune</string>
+    <string name="settings_single_use_tags">Afișează etichetele rar utilizate</string>
+    <string name="settings_single_use_tags_desc_off">Etichetele rar utilizate nu vor fi afișate</string>
+    <string name="settings_single_use_tags_desc_on">Etichetele rar utilizate vor fi afișate</string>
+
+    <string name="settings_show_broken">Posturi radio nefuncționale</string>
+    <string name="settings_show_broken_on">Afișează posturile radio nefuncționale în liste</string>
+    <string name="settings_show_broken_off">Nu afișa posturile radio nefuncționale în liste</string>
+
+    <string name="settings_startup_behaviour">Comportament pornire</string>
+    <string name="action_grid_view">Vizualizare grilă</string>
+    <string name="action_list_view">Vizualizare listă</string>
+
+    <string name="startup_action_title">Acțiune pornire</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Afișează toate posturile radio</string>
+    <string name="startup_show_favorites">Afișează favoritele</string>
+    <string name="startup_show_history">Afișează istoricul</string>
+    <string name="startup_show_last_view">Ultima vizualizare</string>
+
+    <string name="settings_load_icons">Afișează pictogramele posturilor radio</string>
+    <string name="settings_load_icons_on">Pictogramele vor fi descărcate</string>
+    <string name="settings_load_icons_off">Pictogramele nu vor fi descărcate</string>
+
+    <string name="settings_auto_favorite">Auto-favorite</string>
+    <string name="settings_auto_favorite_on">Adaugă posturile radio automat la favorite în timpul redării</string>
+    <string name="settings_auto_favorite_off">Nu adăuga posturile radio automat la favorite în timpul redării</string>
+
+    <string name="settings_play">Player</string>
+    <string name="settings_auto_play_on_startup">Redare automată</string>
+    <string name="settings_auto_play_on_startup_on">Redă ultimul post radio la pornire</string>
+    <string name="settings_auto_play_on_startup_off">Nu reda ultimul post radio la pornire</string>
+    <string name="settings_auto_off_on_startup">Oprire automată</string>
+    <string name="settings_auto_off_on_startup_on">Folosește temporizatorul de oprire automată cu redarea automată</string>
+    <string name="settings_auto_off_on_startup_off">Nu folosi temporizatorul de oprire automată cu redarea automată</string>
+    <string name="settings_auto_off_sleep_timer">Temporizator oprire automată</string>
+    <string name="settings_auto_off_sleep_timer_desc">Oprește redarea după %1$s minute</string>
+    <string name="settings_play_external">Activează player extern</string>
+    <string name="settings_play_external_desc_on">Redă posturile radio cu player extern</string>
+    <string name="settings_play_external_desc_off">Redă posturile radio cu RadiOtter</string>
+    <string name="settings_equalizer">Egalizator</string>
+
+    <string name="settings_connectivity">Conectivitate</string>
+    <string name="settings_connect_timeout">Timp expirare conectare</string>
+    <string name="settings_read_timeout">Timp expirare citire</string>
+    <string name="settings_resume_timeout">Timp expirare reluare</string>
+    <string name="settings_retry_timeout">Timp expirare reîncercare</string>
+    <string name="settings_retry_delay">Întârziere reconectare</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Nume utilizator</string>
+    <string name="settings_proxy_password">Parolă</string>
+    <string name="settings_proxy_action_test">Test</string>
+    <string name="settings_proxy_working">Conectat cu succes la %s</string>
+    <string name="settings_proxy_not_working">Nu s-a putut conecta la %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Valorile furnizate pentru proxy sunt nevalide</string>
+    <string name="ignore_proxy_settings_invalid">S-au ignorat setările proxy nevalide</string>
+    <string name="settings_seconds_format">%d secunde</string>
+    <string name="settings_milliseconds_format">%d milisecunde</string>
+
+    <string name="settings_pause_when_noisy">Pauză la deconectarea căștilor</string>
+
+    <string name="settings_auto_resume_do_not_resume">Nu relua</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Reluare la conexiunea prin cablu</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Reluare redare la conectarea căștilor prin cablu</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Reluare la conexiunea Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Reluare redare la conectarea unui dispozitiv Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Reluare la orice conexiune</string>
+
+    <string name="settings_warn_no_wifi">Avertizare lipsă Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Avertizează când redarea se face fără conexiune Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Fără avertizare când nu există conexiune Wi-Fi</string>
+
+    <string name="notify_pre_play">Se conectează</string>
+    <string name="notify_play">Redare</string>
+    <string name="notify_paused">Pauză</string>
+    <string name="notify_metered_connection">Conexiune contorizată</string>
+
+    <string name="notify_starred">Postul radio a fost adăugat la favorite</string>
+    <string name="notify_autostarred">Postul radio a fost adăugat automat la favorite</string>
+    <string name="notify_unstarred">Postul radio a fost eliminat din favorite</string>
+    <string name="notify_deleted_favorites">Favoritele au fost șterse</string>
+    <string name="notify_deleted_history">Istoricul a fost șters</string>
+
+    <string name="notify_open_link_failure">Nu s-a găsit nicio aplicație pentru a deschide link-ul</string>
+
+    <string name="notify_station_removed_from_list">1 Eliminat</string>
+    <string name="action_station_removed_from_list_undo">ANULEAZĂ</string>
+
+    <string name="alert_delete_history">Doriți cu adevărat să ștergeți istoricul?</string>
+    <string name="alert_delete_favorites">Doriți cu adevărat să ștergeți toate favoritele?</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+
+    <string name="alert_select_player">Vă rugăm să selectați un player</string>
+    <string name="alert_select_player_name">Nume</string>
+    <string name="hostname">Adresă server</string>
+    <string name="port">Port rețea</string>
+
+    <string name="alert_press_back_to_exit">Apăsați înapoi încă o dată pentru a ieși</string>
+
+    <string name="error_stream_url">Problemă URL flux</string>
+    <string name="error_caching_stream">Problemă cache flux</string>
+    <string name="error_play_stream">Nu s-a putut reda fluxul</string>
+    <string name="error_stream_reconnect_timeout">Nu s-a putut reconecta la flux: timp expirat</string>
+    <string name="warning_no_network_trying_resume">Nicio conexiune la rețea. Se încearcă reluarea când conexiunea revine.</string>
+    <string name="giving_up_resume">Se renunță la încercarea de a relua redarea</string>
+
+    <string name="error_grant_audiofocus">Cererea de focalizare audio nu a fost acordată de sistem</string>
+
+    <string name="error_no_equalizer_found">Nu s-a găsit nicio aplicație de egalizator</string>
+
+    <string name="player_info_status">Stare:&#160;</string>
+    <string name="player_info_status_stopped">oprit</string>
+    <string name="player_info_status_playing">redare</string>
+    <string name="player_info_transferred">Date transferate: %1$s</string>
+
+    <string name="tab_player_art">Copertă album</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Istoric piese</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">DEFECT</string>
+    <string name="station_detail_deleted_on_server">ȘTERS</string>
+
+    <string name="station_details_clicks">%1$d accesări</string>
+    <string name="station_details_votes">%1$d voturi</string>
+
+    <string name="image_button_disable">Dezactivează</string>
+    <string name="image_button_delete">Șterge</string>
+    <string name="image_button_more">Mai mult</string>
+    <string name="image_button_less">Mai puțin</string>
+    <string name="image_button_repeat">Repetă</string>
+    <string name="image_button_dont_repeat">Nu repeta</string>
+    <string name="icon_click_trend_decreasing">Popularitate în scădere</string>
+    <string name="icon_click_trend_increasing">Popularitate în creștere</string>
+    <string name="icon_click_trend_stable">Popularitate stabilă</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% fără reclame și privat</string>
+
+    <string name="action_play_in_external">Redare în player extern</string>
+    <string name="action_choose_external_player">Alege player extern</string>
+
+    <string name="settings_disable_battery_optimization">Redare în fundal</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Altele</string>
+    <string name="settings_rate_app">Evaluează RadiOtter</string>
+    <string name="settings_rate_app_summary">Dacă vă place aplicația, vă rugăm să lăsați o recenzie în Play Store!</string>
+    <string name="settings_rate_app_github">Vă bucurați de RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Lăsați o stea pe GitHub! Îi ajută pe alții să descopere aplicația și sprijină dezvoltarea viitoare.</string>
+    <string name="settings_statistics">Statistici</string>
+    <string name="settings_about">Despre RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Sari la următorul</string>
+    <string name="description_btn_skip_to_previous">Sari la anteriorul</string>
+
+    <string-array name="weekdays">
+        <item>D</item>
+        <item>L</item>
+        <item>M</item>
+        <item>M</item>
+        <item>J</item>
+        <item>V</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL flux copiat cu succes</string>
+    <string name="notify_track_info_copied">Info piesă copiată cu succes</string>
+
+    <string-array name="actions_station_link">
+        <item>Vizitează site-ul web</item>
+        <item>Copiază URL-ul fluxului</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Conexiune contorizată detectată</string>
+    <string name="alert_metered_connection_message">Conexiunea contorizată poate genera costuri suplimentare, apăsați \'OK\' pentru a continua.</string>
+    <string name="nav_item_statistics">Statistici</string>
+    <string name="nav_item_about">Despre</string>
+    <string name="refresh">Reîmprospătare</string>
+    <string name="action_filter">Filtru</string>
+    <string name="filter_country">Țară</string>
+    <string name="filter_tag">Etichetă</string>
+    <string name="filter_language">Limbă</string>
+    <string name="filter_sort_by">Sortează după</string>
+    <string name="filter_reverse">Ordine inversă</string>
+    <string name="filter_apply">Aplică filtrul</string>
+    <string name="sort_name">Nume</string>
+    <string name="sort_votes">Voturi</string>
+    <string name="sort_clicks">Accesări</string>
+    <string name="sort_lastchange">Ultima modificare</string>
+    <string name="filter_select_country">Selectați țara</string>
+    <string name="filter_select_language">Selectați limba</string>
+    <string name="filter_type_tag">Introduceți eticheta…</string>
+    <string name="filter_tap_to_configure">Atingeți pentru a configura</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logoul postului radio</string>
+    <string name="accessibility_favorite_selected">Favorit, selectat</string>
+    <string name="accessibility_favorite_not_selected">Favorit, neselectat</string>
+    <string name="accessibility_category_icon">Pictogramă categorie</string>
+    <string name="accessibility_playing">În curs de redare</string>
+    <string name="accessibility_menu">Deschide meniul</string>
+    <string name="accessibility_search_back">Închide căutarea</string>
+    <string name="accessibility_filter_reverse">Inversează ordinea de sortare</string>
+    <string name="accessibility_clear_text">Șterge textul</string>
+    <string name="accessibility_back">Înapoi</string>
+    <string name="accessibility_configure">Configurare</string>
+    <string name="accessibility_close">Închide</string>
+    <string name="accessibility_add_filter">Adaugă filtru</string>
+    <string name="accessibility_station_options">Opțiuni post radio</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">Post: %1$s, Limbă: %2$s, Etichete: %3$s</string>
+
+    <string name="error_no_file_manager">Nu s-a putut găsi un manager de fișiere de sistem. Asigurați-vă că este instalat și activat un explorator de fișiere.</string>
+    <string name="error_no_browser">Nu s-a putut găsi un browser web. Vă rugăm să instalați un browser pentru a deschide acest link.</string>
+    <string name="error_no_homepage">Nicio pagină de pornire disponibilă pentru acest post radio</string>
+    <string name="label_custom">Personalizate</string>
+    <string name="action_add_custom">Adăugați post radio personalizat</string>
+    <string name="station_name">Numele postului radio</string>
+    <string name="stream_url">Adresa URL a fluxului</string>
+    <string name="favicon_url">URL logo post (Favicon)</string>
+    <string name="select_image">Selectați Imagine</string>
+    <string name="error_invalid_url">Vă rugăm să introduceți o adresă URL validă</string>
+    <string name="action_save">Salvează</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Comenzi rapide ale playerului</string>
+    <string name="widget_description_full">Player și listă de posturi radio</string>
+
+    <string name="settings_auto_db_update">Sincronizarea datelor de fundal</string>
+    <string name="settings_auto_db_update_desc">Actualizare automată a bazei de date a posturilor radio prin API-ul Radio-Browser (recomandat).</string>
+    <string name="settings_station_click_counter">Contor de clicuri ale postului radio</string>
+    <string name="settings_station_click_counter_desc">Sprijină statisticile Radio-Browser prin partajarea anonimă a evenimentelor de redare.</string>
+
+    <string name="settings_remove_notification_on_stop">Eliminați notificarea la oprire</string>
+    <string name="settings_remove_notification_on_stop_desc">Închideți automat notificarea media când redarea este oprită</string>
+    <string name="settings_auto_resume_audio_focus">Reluați după pierderea focalizării audio</string>
+    <string name="settings_auto_resume_audio_focus_desc">Reluați automat redarea după apeluri telefonice, alarme sau alte opriri audio</string>
+
+    <string name="settings_backup_restore">Copiere de rezervă și restaurare</string>
+    <string name="settings_export_backup">Creează copie de rezervă completă (ZIP)</string>
+    <string name="settings_export_backup_desc">Salvează toate favoritele, posturile personalizate și pictogramele într-un fișier ZIP</string>
+    <string name="settings_import_backup">Restaurează copia de rezervă (ZIP)</string>
+    <string name="settings_import_backup_desc">Restaurează favoritele și posturile personalizate dintr-un fișier de rezervă ZIP</string>
+    <string name="backup_export_success">Copia de rezervă a fost salvată cu succes</string>
+    <string name="backup_export_error">Salvarea copiei de rezervă a eșuat</string>
+    <string name="backup_import_success">Copia de rezervă a fost restaurată cu succes</string>
+    <string name="backup_import_error">Restaurarea copiei de rezervă a eșuat</string>
+
+    <string name="database_summary_title">Bază de date locală</string>
+    <string name="database_total_stations">Total posturi radio</string>
+    <string name="database_last_sync">Ultima actualizare</string>
+    <string name="database_update_now">Actualizează baza de date acum</string>
+    <string name="database_full_update">Actualizează baza de date</string>
+    <string name="database_syncing">Se sincronizează…</string>
+    <string name="database_downloading">Se descarcă…</string>
+    <string name="database_stations_loaded">%1$s posturi radio</string>
+    <string name="database_sync_channel_name">Sincronizarea bazei de date a posturilor radio</string>
+    <string name="database_sync_success">Actualizarea bazei de date a fost finalizată cu succes</string>
+    <string name="database_error_no_connection">Fără conexiune la internet</string>
+    <string name="database_error_no_space">Spațiu insuficient pe disc</string>
+    <string name="database_error_failed">Actualizarea bazei de date a eșuat</string>
+
+    <string name="settings_disable_battery_optimization_desc">Pentru a continua redarea când ecranul este oprit, setați utilizarea bateriei la \'Fără restricții\'.</string>
+    <string name="battery_opt_open_settings">Deschide setările</string>
+    <string name="battery_opt_later">Mai târziu</string>
+
+    <string name="cast_network_title">Caută dispozitive Cast</string>
+    <string name="cast_network_reason">Permite accesul la rețeaua locală pentru a găsi și conecta difuzoare și televizoare Cast din rețeaua Wi-Fi. După acordarea accesului, apasă din nou Cast pentru a alege un dispozitiv.</string>
+    <string name="cast_network_denied">Accesul la rețeaua locală este dezactivat. Permite accesul la Dispozitive din apropiere în setările aplicației, apoi apasă din nou Cast. Radioul poate reda în continuare pe telefon.</string>
+    <string name="cast_network_settings">Deschide setările</string>
+    <string name="cast_network_continue">Continuă</string>
+
+    <string name="action_later">Mai târziu</string>
+
+    <string name="action_open_file_location">Deschideți locația fișierului</string>
+    <string name="action_record">Înregistra</string>
+    <string name="tab_recordings">Înregistrări</string>
+    <string name="chapters">Capitole</string>
+    <string name="error_cannot_open_file">Nu se poate deschide fișierul</string>
+    <string name="error_external_player_not_found">Nu a fost găsită nicio aplicație de player audio extern</string>
+    <string name="error_sharing">Eroare la partajare</string>
+
+    <string name="accessibility_reorder">Mutați stația</string>
+    <string name="action_stop_recording">Oprește înregistrarea</string>
+    <string name="filter_all">Toate</string>
+    <string name="filter_date">Dată</string>
+    <string name="filter_date_from">De la</string>
+    <string name="filter_date_to">Până la</string>
+    <string name="notify_recording_saved">Înregistrare salvată</string>
+    <string name="timer_infinite">Nelimitat</string>
+    <string name="accessibility_maximize_player">Maximizează playerul</string>
+    <string name="accessibility_minimize_player">Minimizează playerul</string>
+    <string name="accessibility_reorder_station">Reordonează %1$s</string>
+    <string name="action_move_down">Mută în jos</string>
+    <string name="action_move_to_top">Mută sus de tot</string>
+    <string name="action_move_up">Mută în sus</string>
+    <string name="action_pause_recording">Pune înregistrarea pe pauză</string>
+    <string name="action_play_recording">Redă înregistrarea</string>
+    <string name="dialog_move_to_position_title">Mută "%1$s" pe poziția</string>
+    <string name="label_current_position">(actuală)</string>
+    <string name="accessibility_filter_date_from">De la data: %1$s</string>
+    <string name="accessibility_filter_date_to">Până la data: %1$s</string>
+    <string name="accessibility_filter_station">Filtru post: %1$s</string>
+    <string name="accessibility_playback_speed">Viteză de redare %1$s</string>
+    <string name="accessibility_seek_slider">Poziție de redare</string>
+    <string name="accessibility_time_position">%1$s din %2$s</string>
+    <string name="action_change_playback_speed">Schimbă viteza de redare</string>
+    <string name="action_clear_date_filter">Șterge filtrul de dată</string>
+    <string name="action_clear_station_filter">Șterge filtrul de post</string>
+    <string name="action_forward_15s">Înainte cu 15 secunde</string>
+    <string name="action_reset_playback_speed">Resetează viteza de redare la 1x</string>
+    <string name="action_rewind_15s">Înapoi cu 15 secunde</string>
+    <string name="action_scroll_to_top">Derulează sus de tot</string>
+    <string name="dialog_replace_recording_message">"%1$s" se înregistrează în prezent. Doriți să opriți și să salvați înregistrarea curentă și să începeți înregistrarea "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Înregistrare în curs</string>
+    <string name="filter_all_stations">Toate posturile</string>
+    <string name="filter_date_any">Orice dată</string>
+    <string name="accessibility_sleep_timer_active_remaining">Activ, %1$s rămas</string>
+    <string name="accessibility_filter_playlist">Filtru playlist: %1$s</string>
+    <string name="accessibility_playlist_delete">Șterge %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Editează posturile din %1$s</string>
+    <string name="accessibility_playlist_rename">Redenumește %1$s</string>
+    <string name="action_clear_playlist_filter">Șterge filtrul de playlist</string>
+    <string name="action_manage_station_playlists">Adaugă în playlist</string>
+    <string name="action_remove_from_playlist">Elimină din "%1$s"</string>
+    <string name="action_scroll_to_bottom">Derulează până jos</string>
+    <string name="favorite_list_add_stations">Adaugă favorite</string>
+    <string name="favorite_list_all">Toate</string>
+    <string name="favorite_list_assign_title">Adaugă în playlisturi</string>
+    <string name="favorite_list_create">Playlist nou</string>
+    <string name="favorite_list_delete_message">Ștergeți "%1$s"? Posturile dvs. vor rămâne la Favorite.</string>
+    <string name="favorite_list_delete_title">Șterge playlistul</string>
+    <string name="favorite_list_edit_stations">Editează posturile</string>
+    <string name="favorite_list_empty">Acest playlist este gol</string>
+    <string name="favorite_list_manage">Gestionează playlisturile</string>
+    <string name="favorite_list_name_hint">Numele playlistului</string>
+    <string name="favorite_list_none_yet">Încă nu există playlisturi. Creați unul pentru a vă organiza favoritele.</string>
+    <string name="favorite_list_rename">Redenumește playlistul</string>
+    <string name="action_reset">Resetează</string>
+    <string name="action_station_gain">Volum post</string>
+    <string name="cover_art_disabled_hint">Căutarea copertelor de album este dezactivată. Atinge aici pentru a o activa prin MusicBrainz sau Apple Music.</string>
+    <string name="cover_art_enable_label">Activează căutarea copertelor de album</string>
+    <string name="cover_art_privacy_notice">Confidențialitate: când este activată, metadatele piesei curente (artist, titlu, album) sunt trimise serviciului extern selectat (MusicBrainz / Apple Music) pentru a descărca coperta. Când este dezactivată, nu se trimit date.</string>
+    <string name="cover_art_provider_off">Dezactivat (doar logo post)</string>
+    <string name="eq_active_on_playback">Setările se vor aplica la începerea redării</string>
+    <string name="eq_enable">Activează egalizatorul</string>
+    <string name="eq_not_supported">Egalizatorul nu este acceptat pe acest dispozitiv</string>
+    <string name="eq_station_override">Egalizator personalizat pentru acest post</string>
+    <string name="eq_using_global">Egalizator global activ</string>
+    <string name="fcast_connect">Conectare</string>
+    <string name="fcast_connected_content_desc">Conectat la dispozitivul FCast</string>
+    <string name="fcast_connected_to">Conectat (%1$s)</string>
+    <string name="fcast_connecting_to">Se conectează la %1$s…</string>
+    <string name="fcast_connection_failed">Conexiune eșuată: %1$s</string>
+    <string name="fcast_dialog_title">Dispozitive FCast</string>
+    <string name="fcast_disconnect">Deconectare</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 sau host:46899</string>
+    <string name="fcast_manual_connect_label">Conectare prin IP sau nume gazdă</string>
+    <string name="fcast_manual_invalid">Introdu o adresă IP sau un nume de gazdă valid</string>
+    <string name="fcast_no_devices_found">Nu s-au găsit receptoare FCast în rețeaua ta.</string>
+    <string name="fcast_searching">Se caută receptoare FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android necesită notificarea media pentru a relua redarea în fundal.</string>
+    <string name="settings_cast_backend">Protocol de redare (Casting)</string>
+    <string name="settings_cover_art_lookup">Căutare online coperte de album</string>
+    <string name="settings_volume_normalization">Normalizare volum</string>
+    <string name="settings_volume_normalization_desc">Echilibrează automat volumul între posturile de radio</string>
+    <string name="station_gain_desc">Ajustează volumul pentru acest post (funcționează cu sau fără normalizare automată)</string>
+    <string name="fcast_volume">Volum</string>
+    <string name="settings_android_auto_layout">Vizualizare post Android Auto</string>
+    <string name="tab_player_cover">Copertă</string>
+    <string name="track_search_group_commercial">Comercial / Cont sau abonament</string>
+    <string name="track_search_group_free">Gratuit / Fără autentificare</string>
+    <string name="track_search_group_open">Deschise / Baze de date catalog</string>
+    <string name="track_search_web">Căutare web</string>
+    <string name="accessibility_playlist_export">Exportă %1$s</string>
+    <string name="action_replace">Înlocuiește</string>
+    <string name="favorite_list_export">Exportă playlistul</string>
+    <string name="favorite_list_import">Importă playlistul</string>
+    <string name="favorite_list_import_copy">Importă ca o copie</string>
+    <string name="favorite_list_import_exists_message">Playlistul "%1$s" există deja. Vrei să îl înlocuiești sau să îl imporți ca pe o copie nouă?</string>
+    <string name="favorite_list_import_exists_title">Playlistul există deja</string>
+    <string name="favorite_list_import_target_message">S-au găsit %1$d posturi. Importi în Toate favoritele sau ca un playlist nou?</string>
+    <string name="favorite_list_imported_default_name">Playlist importat</string>
+    <string name="notify_playlist_imported">S-a importat "%1$s" (%2$d posturi)</string>
+    <string name="action_shuffle_play">Redă un post aleatoriu</string>
+    <string name="radio_browser_unreachable">radio-browser.info este indisponibil momentan</string>
+    <string name="settings_show_scroll_buttons">Butoane de navigare prin derulare</string>
+    <string name="settings_show_scroll_buttons_desc">Afișează butoane pentru derulare rapidă în sus și în jos în bara de navigare din dreapta jos</string>
+    <string name="settings_show_shuffle_button">Buton de amestecare</string>
+    <string name="settings_show_shuffle_button_desc">Afișează butonul de redare aleatorie a posturilor în bara de navigare din dreapta jos</string>
+    <string name="accessibility_recording_status_open_details">Afișează detaliile înregistrării</string>
+    <string name="action_schedule_recording">Programează înregistrarea</string>
+    <string name="dialog_replace_recording_remaining_info">Înregistrare curentă: %1$s</string>
+    <string name="recording_end_tomorrow">Mâine, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Mâine (%1$s), %2$s</string>
+    <string name="recording_ends_at">Se termină la %1$s</string>
+    <string name="recording_ends_at_remaining">Se termină la %1$s (%2$s rămas)</string>
+    <string name="recording_failed">Înregistrarea a eșuat</string>
+    <string name="recording_failed_missed">Ora programată a fost ratată</string>
+    <string name="recording_remaining">%1$s rămas</string>
+    <string name="recording_status_elapsed">Timp scurs: %1$s</string>
+    <string name="recording_status_ends_at">Se termină la: %1$s</string>
+    <string name="recording_status_remaining">Timp rămas: %1$s</string>
+    <string name="recording_status_size">Dimensiune: %1$s</string>
+    <string name="recording_status_unlimited_detail">Până la oprirea manuală</string>
+    <string name="recording_switching_notification">Se pregătește înregistrarea programată: %1$s</string>
+    <string name="schedule_recording_battery_message">Optimizarea bateriei poate opri înregistrările programate cât timp telefonul este blocat. Setează RadiOtter la Fără restricții în setările bateriei pentru înregistrare fiabilă în fundal.</string>
+    <string name="schedule_recording_battery_title">Restricție de baterie în fundal activă</string>
+    <string name="schedule_recording_cancelled">Înregistrare programată anulată</string>
+    <string name="action_choose_station">Alege postul</string>
+    <string name="label_duration_summary">Durată: %1$s</string>
+    <string name="label_end_time">Ora de încheiere</string>
+    <string name="schedule_recording_error_duration_long">Înregistrarea nu poate depăși 24 de ore.</string>
+    <string name="schedule_recording_error_duration_short">Înregistrarea trebuie să dureze cel puțin 1 minut.</string>
+    <string name="schedule_recording_error_failed">Înregistrarea nu a putut fi programată.</string>
+    <string name="schedule_recording_error_no_station">Selectează mai întâi un post.</string>
+    <string name="schedule_recording_error_past_time">Ora de începere trebuie să fie în viitor.</string>
+    <string name="schedule_recording_next_day_note">Se termină în ziua următoare (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Niciun post selectat</string>
+    <string name="schedule_recording_no_stations_available">Nu există posturi favorite sau recente disponibile. Redă sau marchează mai întâi un post.</string>
+    <string name="schedule_recording_permission_message">Pentru a porni înregistrările la ora exactă programată, permite alarmele exacte pentru RadiOtter în setările sistemului.</string>
+    <string name="schedule_recording_permission_title">Este necesară permisiunea pentru alarme exacte</string>
+    <string name="schedule_recording_saved">Înregistrare programată: %1$s (%2$s)</string>
+    <string name="label_start_time">Ora de începere</string>
+    <string name="label_station">Post</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Comută la cadranul ceasului</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Comută la introducerea de la tastatură</string>
+    <string name="schedule_recording_upcoming_title">Înregistrări programate</string>
+    <string name="accessibility_date_disabled_repeat">Data este dezactivată deoarece repetarea este activă</string>
+    <string name="action_add_alarm">Adaugă alarmă</string>
+    <string name="action_alarm">Alarmă</string>
+    <string name="label_duration">Durată</string>
+    <string name="label_hours">Ore</string>
+    <string name="label_minutes">Minute</string>
+    <string name="label_play_audio">Redă audio</string>
+    <string name="label_start_date">Data de începere</string>
+    <string name="alarm_fallback_tone_message">Nu s-a putut reda postul. Se redă tonul de alarmă.</string>
+    <string name="settings_skip_queue_after_restart">Anterior/următor după repornire</string>
+    <string name="settings_skip_queue_history">Istoric redare (clasic)</string>
+    <string name="settings_skip_queue_source">Lista din care a fost redat postul</string>
+    <string name="action_audio_output">Ieșire audio</string>
+    <string name="action_exit_fullscreen">Ieșiți din ecranul complet</string>
+    <string name="action_fullscreen_cover">Copertă pe ecran complet</string>
+    <string name="action_open_in_new_window">Deschide într-o fereastră nouă</string>
+    <string name="audio_output_open_system_settings">Setări Bluetooth și audio</string>
+    <string name="drc_mode_gentle">Echilibrat</string>
+    <string name="drc_mode_gentle_desc">Compresie moderată pentru ascultarea zilnică</string>
+    <string name="drc_mode_night">Mod nocturn</string>
+    <string name="drc_mode_night_desc">Compresie puternică împotriva salturilor bruște de volum</string>
+    <string name="drc_mode_off">Oprit</string>
+    <string name="drc_mode_off_desc">Interval dinamic original complet</string>
+    <string name="drc_not_supported">Compresia intervalului dinamic nu este acceptată pe acest dispozitiv</string>
+    <string name="drc_station_use_global">Folosește setarea globală</string>
+    <string name="drc_station_use_global_summary">Global: %1$s</string>
+    <string name="settings_drc_desc">Atenuează salturile bruște de volum (de ex. reclame puternice în timpul emisiunilor liniștite)</string>
+    <string name="settings_drc_title">Compresie interval dinamic</string>
+    <string name="label_high">Ridicată</string>
+    <string name="label_low">Scăzută</string>
+    <string name="label_medium">Medie</string>
+    <string name="label_sensitivity">Sensibilitate</string>
+    <string name="settings_shake_title">Gest de scuturare</string>
+    <string name="shake_action_next">Postul următor</string>
+    <string name="shake_action_next_desc">Treci la următorul post din lista curentă</string>
+    <string name="shake_action_off">Oprit</string>
+    <string name="shake_action_random">Post aleatoriu</string>
+    <string name="shake_action_random_desc">Redă un post aleatoriu (util și pentru navigare rapidă cu TalkBack)</string>
+    <string name="shake_haptic_feedback">Feedback haptic</string>
+    <string name="shake_haptic_feedback_desc">Vibrație scurtă la detectarea scuturării</string>
+    <string name="shake_ignore_while_recording">Ignoră în timpul înregistrării</string>
+    <string name="shake_ignore_while_recording_desc">Previne schimbările accidentale de post în timpul unei înregistrări active</string>
+    <string name="shake_ignored_recording_active">Scuturare ignorată în timpul înregistrării</string>
+    <string name="shake_random_source_all_stations">Toate posturile</string>
+    <string name="shake_random_source_all_stations_desc">Alege mereu aleatoriu din întreaga bază de date de posturi</string>
+    <string name="shake_random_source_current_list">Lista curentă</string>
+    <string name="shake_random_source_current_list_desc">Alege dintre favorite active, playlist, filtru, căutare sau baza de date completă</string>
+    <string name="shake_scope_background_short">Fundal</string>
+    <string name="shake_section_action">Acțiune</string>
+    <string name="shake_section_options">Opțiuni</string>
+    <string name="shake_section_random_source">Sursă post aleatoriu</string>
+    <string name="shake_sensitivity_high_desc">Răspunde la o scuturare mai ușoară</string>
+    <string name="shake_sensitivity_low_desc">Necesită o scuturare mai fermă</string>
+    <string name="shake_sensitivity_medium_desc">Detectare echilibrată a scuturării</string>
+    <string name="shake_work_in_background">Și în fundal / cu ecranul oprit</string>
+    <string name="shake_work_in_background_desc">Activ în fundal doar cât timp rulează redarea</string>
+</resources>

@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">ឈ្មោះ</string>
+    <string name="detail_tags">ស្លាក</string>
+    <string name="detail_country">ប្រទេស</string>
+    <string name="detail_create_shortcut">បន្ថែមទៅអេក្រង់ដើម</string>
+    <string name="detail_language">ភាសា</string>
+    <string name="detail_weblink">តំណភ្ជាប់បណ្ដាញ</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">ចាក់</string>
+    <string name="detail_pause">ផ្អាក</string>
+    <string name="detail_stop">បញ្ឈប់</string>
+    <string name="detail_share">ចែករំលែក</string>
+    <string name="detail_play_in_AMARadio">ចាក់ក្នុង RadiOtter</string>
+
+    <string name="action_links">តំណភ្ជាប់</string>
+    <string name="action_homepage">ទំព័រដើម</string>
+    <string name="action_favorite">សំណព្វ</string>
+    <string name="action_starred_add">បន្ថែមទៅសំណព្វ</string>
+    <string name="action_starred_remove">លុបចេញពីសំណព្វ</string>
+
+    <string name="action_station_visit_website">ចូលមើលគេហទំព័រ</string>
+    <string name="action_station_copy_stream_url">ចម្លង URL ស្ទ្រីម</string>
+    <string name="action_station_share">ចែករំលែក</string>
+
+    <string name="action_local">ក្នុងម៉ាស៊ីន</string>
+    <string name="action_skip_to_next">បន្ទាប់</string>
+    <string name="action_pause">ផ្អាក</string>
+    <string name="action_skip_to_previous">មុន</string>
+    <string name="action_resume">បន្ត</string>
+    <string name="action_stop">បញ្ឈប់</string>
+    <string name="action_search">ស្វែងរក</string>
+    <string name="action_delete">លុប</string>
+    <string name="action_delete_history">លុបប្រវត្តិ</string>
+    <string name="action_delete_favorites">លុបសំណព្វទាំងអស់</string>
+    <string name="action_delete_stream_history">សម្អាតប្រវត្តិបទចម្រៀង</string>
+    <string name="action_ok">យល់ព្រម</string>
+    <string name="action_cancel">បោះបង់</string>
+    <string name="action_top_click">ចុចច្រើនបំផុត</string>
+    <string name="action_toggle_view">ប្តូរទិដ្ឋភាព</string>
+    <string name="action_top_vote">បោះឆ្នោតច្រើនបំផុត</string>
+    <string name="action_changed_lately">ផ្លាស់ប្តូរថ្មីៗ</string>
+    <string name="action_currently_playing">កំពុងចាក់</string>
+    <string name="action_tags">ស្លាក</string>
+    <string name="action_countries">ប្រទេស/តំបន់</string>
+    <string name="action_languages">ភាសា</string>
+    <string name="action_edit">កែសម្រួល</string>
+    <string name="action_copy_info">ចម្លងព័ត៌មាន</string>
+    <string name="action_rename_tab">ប្តូរឈ្មោះផ្ទាំង</string>
+    <string name="error_filter_name_required">សូមបញ្ចូលឈ្មោះសម្រាប់ផ្ទាំងចម្រោះនេះជាមុនសិន</string>
+    <string name="confirm_delete_filter_tab">តើអ្នកប្រាកដថាចង់លុបការចម្រោះ \"%1$s\" មែនទេ?</string>
+    <string name="filter_empty_title">បង្កើតបញ្ជីស្ថានីយវិទ្យុផ្ទាល់ខ្លួនរបស់អ្នក</string>
+    <string name="filter_empty_desc">បង្កើតទិដ្ឋភាពផ្ទាល់ខ្លួនដោយបញ្ចូលលក្ខខណ្ឌច្រើន។ អ្នកអាចបង្រួមការស្វែងរកដោយប្រើ៖</string>
+    <string name="filter_empty_filter_by">ចម្រោះតាម</string>
+    <string name="filter_empty_filter_desc">ប្រទេស, ឈ្មោះស្ថានីយវិទ្យុ, ស្លាក ឬភាសា</string>
+    <string name="filter_empty_sort_by">តម្រៀបតាម</string>
+    <string name="filter_empty_sort_desc">ការចុច, អក្ខរក្រម, ការបោះឆ្នោត ឬការផ្លាស់ប្តូរចុងក្រោយ</string>
+    <string name="filter_empty_hint">វាយឈ្មោះក្នុងប្រអប់ខាងលើដើម្បីរក្សាទុកទិដ្ឋភាពនេះ!</string>
+    <string name="error_station_load">មិនអាចភ្ជាប់ទៅស្ថានីយវិទ្យុបានទេ</string>
+    <string name="error_list_update">មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេ Radio-Browser បានទេ</string>
+
+    <string name="error_no_connection">មិនមានការភ្ជាប់អ៊ីនធឺណិតទេ។</string>
+    <string name="warning_volume_zero">កម្រិតសំឡេងគឺសូន្យ។ អ្នកប្រហែលជាមិនឮអ្វីទាំងអស់។</string>
+
+    <string name="share_action">ចែករំលែកតំណស្ថានីយវិទ្យុទៅកាន់…</string>
+
+    <string name="nav_item_stations">ស្ថានីយវិទ្យុ</string>
+    <string name="nav_item_starred">សំណព្វ</string>
+    <string name="nav_item_history">ប្រវត្តិ</string>
+    <string name="nav_item_settings">ការកំណត់</string>
+
+    <string name="about_version">កំណែ៖ %1$s</string>
+    <string name="detail_star">បន្ថែមទៅសំណព្វ</string>
+    <string name="detail_unstar">លុបចេញពីសំណព្វ</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">កំពុងផ្ទុក…</string>
+
+    <string name="sleep_timer" formatted="true">កម្មវិធីកំណត់ម៉ោងគេង៖ %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">បញ្ឈប់ការចាក់បន្ទាប់ពីនាទីដែលបានជ្រើសរើស</string>
+    <string name="sleep_timer_apply">អនុវត្ត</string>
+    <string name="sleep_timer_clear">សម្អាត</string>
+    <string name="nav_item_add_sleep">កម្មវិធីកំណត់ម៉ោងគេង</string>
+
+    <string name="nav_item_save_playlist">នាំចេញសំណព្វជាបញ្ជីចាក់</string>
+    <string name="nav_item_load_playlist">នាំចូលសំណព្វពីបញ្ជីចាក់</string>
+    <string name="nav_item_save_history_playlist">នាំចេញប្រវត្តិជាបញ្ជីចាក់</string>
+    <string name="confirm_overwrite_file">សរសេរជាន់លើឯកសារ?</string>
+    <string name="dialog_hint_file_name">បញ្ចូលឈ្មោះឯកសារ</string>
+    <string name="error_empty_field">វាលនេះតម្រូវឱ្យបំពេញ</string>
+    <string name="error_invalid_file_name">ឈ្មោះឯកសារមិនត្រឹមត្រូវ</string>
+    <string name="label_button_cancel">បោះបង់</string>
+    <string name="label_button_overwrite">សរសេរជាន់លើ</string>
+    <string name="notify_load_playlist_nok">មិនអាចនាំចូលបញ្ជីចាក់បានទេ</string>
+    <string name="notify_load_playlist_now">កំពុងនាំចូលពី %1$s&#47;%2$s សូមរង់ចាំ។</string>
+    <string name="notify_load_playlist_ok">បាននាំចូល %1$d ស្ថានីយ៍</string>
+    <string name="notify_save_playlist_nok">មិនអាចនាំចេញបញ្ជីចាក់បានទេ</string>
+    <string name="notify_save_playlist_now">កំពុងនាំចេញទៅ %1$s&#47;%2$s សូមរង់ចាំ។</string>
+    <string name="notify_save_playlist_ok">បាននាំចេញបញ្ជីចាក់ដោយជោគជ័យ</string>
+    <string name="notify_sync_list_deleted_entries">%1$d ក្នុងចំណោម %2$d ស្ថានីយ៍ក្នុងម៉ាស៊ីនត្រូវបានសម្គាល់ថាមិនមាននៅលើម៉ាស៊ីនមេ</string>
+
+    <string name="searchpreference_clear_history">សម្អាតប្រវត្តិ</string>
+    <string name="searchpreference_no_results">គ្មានលទ្ធផល</string>
+    <string name="searchpreference_search">ស្វែងរក…</string>
+    <string name="settings_appearance">រូបរាង</string>
+    <string name="settings_theme_selection_title">រូបរាង</string>
+    <string name="theme_light">ភ្លឺ</string>
+    <string name="theme_dark">ងងឹត</string>
+    <string name="theme_system">តាមប្រព័ន្ធ</string>
+    <string name="settings_compact_style">របៀបបង្រួម</string>
+    <string name="settings_compact_style_desc_off">រូបតំណាងធំជាមួយព័ត៌មានលម្អិតនៃស្ថានីយវិទ្យុ</string>
+    <string name="settings_compact_style_desc_on">រូបតំណាងតូចគ្មានព័ត៌មានលម្អិតនៃស្ថានីយវិទ្យុ</string>
+    <string name="settings_bottom_navigation">ការរុករកខាងក្រោម</string>
+    <string name="settings_ui_scale">មាត្រដ្ឋាន UI</string>
+    <string name="settings_language">ភាសា</string>
+    <string name="ui_scale_compact">តូច</string>
+    <string name="ui_scale_standard">ស្តង់ដារប្រព័ន្ធ</string>
+    <string name="ui_scale_large">ធំ</string>
+    <string name="ui_scale_extra_large">ធំបំផុត</string>
+
+    <string name="settings_interaction">អន្តរកម្ម</string>
+    <string name="settings_single_use_tags">បង្ហាញស្លាកដែលកម្រប្រើ</string>
+    <string name="settings_single_use_tags_desc_off">ស្លាកដែលកម្រប្រើនឹងមិនត្រូវបានបង្ហាញទេ</string>
+    <string name="settings_single_use_tags_desc_on">ស្លាកដែលកម្រប្រើនឹងត្រូវបានបង្ហាញ</string>
+
+    <string name="settings_show_broken">ស្ថានីយវិទ្យុដែលខូច</string>
+    <string name="settings_show_broken_on">បង្ហាញស្ថានីយវិទ្យុដែលខូចក្នុងបញ្ជី</string>
+    <string name="settings_show_broken_off">មិនបង្ហាញស្ថានីយវិទ្យុដែលខូចក្នុងបញ្ជី</string>
+
+    <string name="settings_startup_behaviour">សកម្មភាពពេលចាប់ផ្តើម</string>
+    <string name="action_grid_view">ទិដ្ឋភាពក្រឡា</string>
+    <string name="action_list_view">ទិដ្ឋភាពបញ្ជី</string>
+
+    <string name="startup_action_title">សកម្មភាពចាប់ផ្តើម</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">បង្ហាញស្ថានីយវិទ្យុទាំងអស់</string>
+    <string name="startup_show_favorites">បង្ហាញសំណព្វ</string>
+    <string name="startup_show_history">បង្ហាញប្រវត្តិ</string>
+    <string name="startup_show_last_view">ទិដ្ឋភាពចុងក្រោយ</string>
+
+    <string name="settings_load_icons">បង្ហាញរូបតំណាងស្ថានីយវិទ្យុ</string>
+    <string name="settings_load_icons_on">រូបតំណាងនឹងត្រូវបានទាញយក</string>
+    <string name="settings_load_icons_off">រូបតំណាងនឹងមិនត្រូវបានទាញយកទេ</string>
+
+    <string name="settings_auto_favorite">សំណព្វស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_favorite_on">បន្ថែមស្ថានីយវិទ្យុទៅសំណព្វដោយស្វ័យប្រវត្តិពេលចាក់</string>
+    <string name="settings_auto_favorite_off">មិនបន្ថែមស្ថានីយវិទ្យុទៅសំណព្វដោយស្វ័យប្រវត្តិពេលចាក់</string>
+
+    <string name="settings_play">កម្មវិធីចាក់</string>
+    <string name="settings_auto_play_on_startup">ចាក់ស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_play_on_startup_on">ចាក់ស្ថានីយវិទ្យុចុងក្រោយពេលបើកកម្មវិធី</string>
+    <string name="settings_auto_play_on_startup_off">មិនចាក់ស្ថានីយវិទ្យុចុងក្រោយពេលបើកកម្មវិធី</string>
+    <string name="settings_auto_off_on_startup">បញ្ឈប់ស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_off_on_startup_on">ប្រើម៉ោងបញ្ឈប់ស្វ័យប្រវត្តិជាមួយការចាក់ស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_off_on_startup_off">មិនប្រើម៉ោងបញ្ឈប់ស្វ័យប្រវត្តិជាមួយការចាក់ស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_off_sleep_timer">ម៉ោងបញ្ឈប់ស្វ័យប្រវត្តិ</string>
+    <string name="settings_auto_off_sleep_timer_desc">បញ្ឈប់ការចាក់បន្ទាប់ពី %1$s នាទី</string>
+    <string name="settings_play_external">បើកកម្មវិធីចាក់ខាងក្រៅ</string>
+    <string name="settings_play_external_desc_on">ចាក់ស្ថានីយវិទ្យុជាមួយកម្មវិធីចាក់ខាងក្រៅ</string>
+    <string name="settings_play_external_desc_off">ចាក់ស្ថានីយវិទ្យុជាមួយ RadiOtter</string>
+    <string name="settings_equalizer">Equalizer</string>
+
+    <string name="settings_connectivity">ការភ្ជាប់</string>
+    <string name="settings_connect_timeout">អស់ពេលតភ្ជាប់</string>
+    <string name="settings_read_timeout">អស់ពេលអាន</string>
+    <string name="settings_resume_timeout">អស់ពេលបន្ត</string>
+    <string name="settings_retry_timeout">អស់ពេលព្យាយាមម្តងទៀត</string>
+    <string name="settings_retry_delay">ពន្យារពេលតភ្ជាប់ឡើងវិញ</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">ឈ្មោះអ្នកប្រើ</string>
+    <string name="settings_proxy_password">លេខសម្ងាត់</string>
+    <string name="settings_proxy_action_test">សាកល្បង</string>
+    <string name="settings_proxy_working">ភ្ជាប់ទៅ %s បានជោគជ័យ</string>
+    <string name="settings_proxy_not_working">បរាជ័យក្នុងការភ្ជាប់ទៅ %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">តម្លៃដែលអ្នកបានផ្តល់សម្រាប់ proxy គឺមិនត្រឹមត្រូវ</string>
+    <string name="ignore_proxy_settings_invalid">មិនអើពើការកំណត់ proxy ដែលមិនត្រឹមត្រូវ</string>
+    <string name="settings_seconds_format">%d វិនាទី</string>
+    <string name="settings_milliseconds_format">%d មិល្លីវិនាទី</string>
+
+    <string name="settings_pause_when_noisy">ផ្អាកពេលដកកាស</string>
+
+    <string name="settings_auto_resume_do_not_resume">មិនបន្ត</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">បន្តពេលដោតខ្សែ</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">បន្តការចាក់ឡើងវិញពេលដោតកាសខ្សែ</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">បន្តពេលភ្ជាប់ Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">បន្តការចាក់ឡើងវិញពេលភ្ជាប់ឧបករណ៍ Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">បន្តពេលមានការភ្ជាប់ណាមួយ</string>
+
+    <string name="settings_warn_no_wifi">ការព្រមានពេលគ្មាន Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">ព្រមានពេលចាក់ដោយគ្មានការភ្ជាប់ Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">មិនព្រមានពេលគ្មានការភ្ជាប់ Wi-Fi</string>
+
+    <string name="notify_pre_play">កំពុងតភ្ជាប់</string>
+    <string name="notify_play">កំពុងចាក់</string>
+    <string name="notify_paused">បានផ្អាក</string>
+    <string name="notify_metered_connection">ការភ្ជាប់ដែលមានការគិតថ្លៃ</string>
+
+    <string name="notify_starred">ស្ថានីយវិទ្យុត្រូវបានបន្ថែមទៅសំណព្វ</string>
+    <string name="notify_autostarred">ស្ថានីយវិទ្យុត្រូវបានបន្ថែមទៅសំណព្វដោយស្វ័យប្រវត្តិ</string>
+    <string name="notify_unstarred">ស្ថានីយវិទ្យុត្រូវបានលុបចេញពីសំណព្វ</string>
+    <string name="notify_deleted_favorites">សំណព្វត្រូវបានលុប</string>
+    <string name="notify_deleted_history">ប្រវត្តិត្រូវបានលុប</string>
+
+    <string name="notify_open_link_failure">រកមិនឃើញកម្មវិធីដើម្បីបើកតំណទេ</string>
+
+    <string name="notify_station_removed_from_list">បានលុប ១</string>
+    <string name="action_station_removed_from_list_undo">មិនធ្វើវិញ</string>
+
+    <string name="alert_delete_history">តើអ្នកពិតជាចង់លុបប្រវត្តិមែនទេ?</string>
+    <string name="alert_delete_favorites">តើអ្នកពិតជាចង់លុបសំណព្វទាំងអស់មែនទេ?</string>
+    <string name="yes">បាទ/ចាស</string>
+    <string name="no">ទេ</string>
+
+    <string name="alert_select_player">សូមជ្រើសរើសកម្មវិធីចាក់</string>
+    <string name="alert_select_player_name">ឈ្មោះ</string>
+    <string name="hostname">អាសយដ្ឋានម៉ាស៊ីនមេ</string>
+    <string name="port">ច្រកបណ្តាញ</string>
+
+    <string name="alert_press_back_to_exit">ចុចថយក្រោយម្តងទៀតដើម្បីចាកចេញ</string>
+
+    <string name="error_stream_url">បញ្ហា URL ស្ទ្រីម</string>
+    <string name="error_caching_stream">បញ្ហាការផ្ទុកបណ្តោះអាសន្នស្ទ្រីម</string>
+    <string name="error_play_stream">មិនអាចចាក់ស្ទ្រីមបានទេ</string>
+    <string name="error_stream_reconnect_timeout">មិនអាចតភ្ជាប់ទៅស្ទ្រីមឡើងវិញបានទេ៖ អស់ពេល</string>
+    <string name="warning_no_network_trying_resume">គ្មានការភ្ជាប់បណ្តាញ។ កំពុងព្យាយាមបន្តពេលមានបណ្តាញវិញ។</string>
+    <string name="giving_up_resume">បោះបង់ការព្យាយามបន្តការចាក់ឡើងវិញ</string>
+
+    <string name="error_grant_audiofocus">ប្រព័ន្ធមិនបានផ្តល់សិទ្ធិ Audio Focus ទេ</string>
+
+    <string name="error_no_equalizer_found">រកមិនឃើញកម្មវិធី equalizer ទេ</string>
+
+    <string name="player_info_status">ស្ថានភាព៖&#160;</string>
+    <string name="player_info_status_stopped">បញ្ឈប់</string>
+    <string name="player_info_status_playing">កំពុងចាក់</string>
+    <string name="player_info_transferred">ទិន្នន័យដែលបានផ្ទេរ៖ %1$s</string>
+
+    <string name="tab_player_art">រូបភាពអាល់ប៊ុម</string>
+    <string name="tab_player_info">ព័ត៌មាន</string>
+    <string name="tab_player_history">ប្រវត្តិបទចម្រៀង</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ខូច</string>
+    <string name="station_detail_deleted_on_server">បានលុប</string>
+
+    <string name="station_details_clicks">ចុច %1$d ដង</string>
+    <string name="station_details_votes">បោះឆ្នោត %1$d</string>
+
+    <string name="image_button_disable">បិទ</string>
+    <string name="image_button_delete">លុប</string>
+    <string name="image_button_more">ច្រើនទៀត</string>
+    <string name="image_button_less">តិចជាង</string>
+    <string name="image_button_repeat">សារឡើងវិញ</string>
+    <string name="image_button_dont_repeat">មិនសារឡើងវិញ</string>
+    <string name="icon_click_trend_decreasing">ប្រជាប្រិយភាពថយចុះ</string>
+    <string name="icon_click_trend_increasing">ប្រជាប្រិយភាពកើនឡើង</string>
+    <string name="icon_click_trend_stable">ប្រជាប្រិយភាពថេរ</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">គ្មានការផ្សាយពាណិជ្ជកម្ម ១០០% និងឯកជនភាព</string>
+
+    <string name="action_play_in_external">ចាក់ក្នុងកម្មវិធីចាក់ខាងក្រៅ</string>
+    <string name="action_choose_external_player">ជ្រើសរើសកម្មវិធីចាក់ខាងក្រៅ</string>
+
+    <string name="settings_disable_battery_optimization">ការចាក់នៅផ្ទៃខាងក្រោយ</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">ផ្សេងៗ</string>
+    <string name="settings_rate_app">វាយតម្លៃ RadiOtter</string>
+    <string name="settings_rate_app_summary">ប្រសិនបើអ្នកចូលចិត្តកម្មវិធីនេះ សូមផ្តល់មតិយោបល់នៅលើ Play Store!</string>
+    <string name="settings_rate_app_github">រីករាយជាមួយ RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">ទុកផ្កាយនៅលើ GitHub! វាជួយឱ្យអ្នកដទៃរកឃើញកម្មវិធី និងគាំទ្រការអភិវឌ្ឍន៍នាពេលអនាគត។</string>
+    <string name="settings_statistics">ស្ថិតិ</string>
+    <string name="settings_about">អំពី RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">រំលងទៅមុខ</string>
+    <string name="description_btn_skip_to_previous">រំលងទៅក្រោយ</string>
+
+    <string-array name="weekdays">
+        <item>អា</item>
+        <item>ច</item>
+        <item>អ</item>
+        <item>ព</item>
+        <item>ព្រ</item>
+        <item>សុ</item>
+        <item>ស</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">ចម្លង URL ស្ទ្រីមបានជោគជ័យ</string>
+    <string name="notify_track_info_copied">ចម្លងព័ត៌មានបទចម្រៀងបានជោគជ័យ</string>
+
+    <string-array name="actions_station_link">
+        <item>ចូលមើលគេហទំព័រ</item>
+        <item>ចម្លង URL ស្ទ្រីម</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">រកឃើញការភ្ជាប់ដែលមានការគិតថ្លៃ</string>
+    <string name="alert_metered_connection_message">ការភ្ជាប់ដែលមានការគិតថ្លៃអាចមានតម្លៃបន្ថែម សូមចុច \'យល់ព្រម\' ដើម្បីបន្ត។</string>
+    <string name="nav_item_statistics">ស្ថិតិ</string>
+    <string name="nav_item_about">អំពី</string>
+    <string name="refresh">ផ្ទុកឡើងវិញ</string>
+    <string name="action_filter">ចម្រោះ</string>
+    <string name="filter_country">ប្រទេស</string>
+    <string name="filter_tag">ស្លាក</string>
+    <string name="filter_language">ភាសា</string>
+    <string name="filter_sort_by">តម្រៀបតាម</string>
+    <string name="filter_reverse">លំដាប់បញ្ច្រាស</string>
+    <string name="filter_apply">អនុវត្តការចម្រោះ</string>
+    <string name="sort_name">ឈ្មោះ</string>
+    <string name="sort_votes">ការបោះឆ្នោត</string>
+    <string name="sort_clicks">ការចុច</string>
+    <string name="sort_lastchange">ការផ្លាស់ប្តូរចុងក្រោយ</string>
+    <string name="filter_select_country">ជ្រើសរើសប្រទេស</string>
+    <string name="filter_select_language">ជ្រើសរើសភាសា</string>
+    <string name="filter_type_tag">វាយស្លាក…</string>
+    <string name="filter_tap_to_configure">ប៉ះដើម្បីកំណត់រចនាសម្ព័ន្ធ</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">ឡូហ្គោស្ថានីយវិទ្យុ</string>
+    <string name="accessibility_favorite_selected">សំណព្វ, បានជ្រើសរើស</string>
+    <string name="accessibility_favorite_not_selected">សំណព្វ, មិនបានជ្រើសរើស</string>
+    <string name="accessibility_category_icon">រូបតំណាងប្រភេទ</string>
+    <string name="accessibility_playing">កំពុងចាក់</string>
+    <string name="accessibility_menu">បើកម៉ឺនុយ</string>
+    <string name="accessibility_search_back">បិទការស្វែងរក</string>
+    <string name="accessibility_filter_reverse">ត្រឡប់លំដាប់តម្រៀប</string>
+    <string name="accessibility_clear_text">សម្អាតអត្ថបទ</string>
+    <string name="accessibility_back">ថយក្រោយ</string>
+    <string name="accessibility_configure">កំណត់រចនាសម្ព័ន្ធ</string>
+    <string name="accessibility_close">បិទ</string>
+    <string name="accessibility_add_filter">បន្ថែមតម្រង</string>
+    <string name="accessibility_station_options">ជម្រើសស្ថានីយវិទ្យុ</string>
+    <string name="not_applicable">មិនមាន</string>
+    <string name="accessibility_station_description">ស្ថានីយ៖ %1$s, ភាសា៖ %2$s, ស្លាក៖ %3$s</string>
+
+    <string name="error_no_file_manager">មិនអាចស្វែងរកកម្មវិធីគ្រប់គ្រងឯកសារប្រព័ន្ធបានទេ។ សូមប្រាកដថាកម្មវិធីរុករកឯកសារត្រូវបានដំឡើង និងបើកដំណើរការ។</string>
+    <string name="error_no_browser">មិនអាចស្វែងរកកម្មវិធីរុករកតាមអ៊ីនធឺណិតបានទេ។ សូមដំឡើងកម្មវិធីរុករកតាមអ៊ីនធឺណិត ដើម្បីបើកតំណនេះ។</string>
+    <string name="error_no_homepage">មិនមានគេហទំព័រសម្រាប់ស្ថានីយវិទ្យុប្រព័ន្ធនេះទេ។</string>
+    <string name="label_custom">ផ្ទាល់ខ្លួន</string>
+    <string name="action_add_custom">បន្ថែមស្ថានីយវិទ្យុផ្ទាល់ខ្លួន</string>
+    <string name="station_name">ឈ្មោះស្ថានីយវិទ្យុ</string>
+    <string name="stream_url">URL ស្ទ្រីម</string>
+    <string name="favicon_url">URL ឡូហ្គោស្ថានីយ (Favicon)</string>
+    <string name="select_image">ជ្រើសរើសរូបភាព</string>
+    <string name="error_invalid_url">សូមបញ្ចូល URL ត្រឹមត្រូវ</string>
+    <string name="action_save">រក្សាទុក</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">ការបញ្ជាកម្មវិធីចាក់រហ័ស</string>
+    <string name="widget_description_full">កម្មវិធីចាក់ និងបញ្ជីស្ថានីយវិទ្យុ</string>
+
+    <string name="settings_auto_db_update">សមកាលកម្មទិន្នន័យផ្ទៃខាងក្រោយ</string>
+    <string name="settings_auto_db_update_desc">ធ្វើបច្ចុប្បន្នភាពមូលដ្ឋានទិន្នន័យស្ថានីយដោយស្វ័យប្រវត្តិតាមរយៈ Radio-Browser API (បានណែនាំ)۔</string>
+    <string name="settings_station_click_counter">រាប់ចំនួនចុចស្ថានីយវិទ្យុ</string>
+    <string name="settings_station_click_counter_desc">គាំទ្រស្ថិតិរបស់ Radio-Browser ដោយចែករំលែកព្រឹត្តិការណ៍ចាក់ដោយអនាមិក។</string>
+
+    <string name="settings_remove_notification_on_stop">លុបការជូនដំណឹងនៅពេលបញ្ឈប់</string>
+    <string name="settings_remove_notification_on_stop_desc">លុបការជូនដំណឹងប្រព័ន្ធផ្សព្វផ្សាយដោយស្វ័យប្រវត្តិ នៅពេលដែលការចាក់ត្រូវបានបញ្ឈប់</string>
+    <string name="settings_auto_resume_audio_focus">បន្តបន្ទាប់ពីបាត់បង់ការផ្តោតអារម្មណ៍សំឡេង</string>
+    <string name="settings_auto_resume_audio_focus_desc">បន្តការចាក់សារថ្មីដោយស្វ័យប្រវត្តិបន្ទាប់ពីការហៅទូរសព្ទ សំឡេងរោទិ៍ ឬសំឡេងផ្សេងទៀតឈប់</string>
+
+    <string name="settings_backup_restore">ការបម្រុងទុក និងការស្តារឡើងវិញ</string>
+    <string name="settings_export_backup">បង្កើតការបម្រុងទុកពេញលេញ (ZIP)</string>
+    <string name="settings_export_backup_desc">រក្សាទុកសំណព្វ ស្ថានីយផ្ទាល់ខ្លួន និងរូបតំណាងទាំងអស់ទៅក្នុងឯកសារ ZIP</string>
+    <string name="settings_import_backup">ស្តារការបម្រុងទុក (ZIP)</string>
+    <string name="settings_import_backup_desc">ស្តារសំណព្វ និងស្ថានីយផ្ទាល់ខ្លួនពីឯកសារបម្រុងទុក ZIP</string>
+    <string name="backup_export_success">រក្សាទុកការបម្រុងទុកដោយជោគជ័យ</string>
+    <string name="backup_export_error">បរាជ័យក្នុងការរក្សាទុកការបម្រុងទុក</string>
+    <string name="backup_import_success">ស្តារការបម្រុងទុកដោយជោគជ័យ</string>
+    <string name="backup_import_error">បរាជ័យក្នុងការស្តារការបម្រុងទុក</string>
+
+    <string name="database_summary_title">មូលដ្ឋានទិន្នន័យក្នុងម៉ាស៊ីន</string>
+    <string name="database_total_stations">ស្ថានីយវិទ្យុសរុប</string>
+    <string name="database_last_sync">ការធ្វើបច្ចុប្បន្នភាពចុងក្រោយ</string>
+    <string name="database_update_now">ធ្វើបច្ចុប្បន្នភាពមូលដ្ឋានទិន្នន័យឥឡូវនេះ</string>
+    <string name="database_full_update">ធ្វើបច្ចុប្បន្នភាពមូលដ្ឋានទិន្នន័យ</string>
+    <string name="database_syncing">កំពុងធ្វើសមកាលកម្ម…</string>
+    <string name="database_downloading">កំពុងទាញយក…</string>
+    <string name="database_stations_loaded">%1$s ស្ថានីយវិទ្យុ</string>
+    <string name="database_sync_channel_name">ការធ្វើសមកាលកម្មមូលដ្ឋានទិន្នន័យស្ថានីយវិទ្យុ</string>
+    <string name="database_sync_success">បានធ្វើបច្ចុប្បន្នភាពមូលដ្ឋានទិន្នន័យស្ថានីយដោយជោគជ័យ</string>
+    <string name="database_error_no_connection">គ្មានការភ្ជាប់អ៊ីនធឺណិត</string>
+    <string name="database_error_no_space">គ្មានទំហំផ្ទុកទំនេរគ្រប់គ្រាន់</string>
+    <string name="database_error_failed">បរាជ័យក្នុងការធ្វើបច្ចុប្បន្នភាពមូលដ្ឋានទិន្នន័យ</string>
+
+    <string name="settings_disable_battery_optimization_desc">ដើម្បីបន្តការចាក់នៅពេលបិទអេក្រង់ សូមកំណត់ការប្រើប្រាស់ថ្មទៅ \'មិនកំណត់\' (Unrestricted)۔</string>
+    <string name="battery_opt_open_settings">បើកការកំណត់</string>
+    <string name="battery_opt_later">ពេលក្រោយ</string>
+
+    <string name="cast_network_title">ស្វែងរកឧបករណ៍ខាស</string>
+    <string name="cast_network_reason">អនុញ្ញាតឱ្យចូលប្រើបណ្តាញមូលដ្ឋានដើម្បីស្វែងរក និងភ្ជាប់ទៅឧបករណ៍បំពងសំឡេង Cast និងទូរទស្សន៍នៅលើ Wi-Fi របស់អ្នក។ បន្ទាប់ពីអនុញ្ញាតឱ្យចូលប្រើ សូមចុចខាសម្តងទៀត ដើម្បីជ្រើសរើសឧបករណ៍។</string>
+    <string name="cast_network_denied">ការចូលប្រើបណ្តាញមូលដ្ឋានត្រូវបានបិទ។ អនុញ្ញាតឱ្យឧបករណ៍នៅក្បែរនៅក្នុងការកំណត់កម្មវិធី បន្ទាប់មកចុចខាសម្តងទៀត។ ការចាក់សារថ្មីវិទ្យុនៅលើទូរស័ព្ទនេះនៅតែមាន។</string>
+    <string name="cast_network_settings">បើកការកំណត់</string>
+    <string name="cast_network_continue">បន្ត</string>
+
+    <string name="action_later">ពេលក្រោយ</string>
+
+    <string name="action_open_file_location">បើកទីតាំងឯកសារ</string>
+    <string name="action_record">កត់ត្រា</string>
+    <string name="tab_recordings">ការកត់ត្រា</string>
+    <string name="chapters">ជំពូក</string>
+    <string name="error_cannot_open_file">មិនអាចបើកឯកសារបានទេ</string>
+    <string name="error_external_player_not_found">រកមិនឃើញកម្មវិធីចាក់អូឌីយ៉ូខាងក្រៅទេ</string>
+    <string name="error_sharing">កំហុសក្នុងការចែករំលែក</string>
+
+    <string name="accessibility_reorder">ផ្លាស់ទីស្ថានីយ៍</string>
+    <string name="action_stop_recording">បញ្ឈប់ការថត</string>
+    <string name="filter_all">ទាំងអស់</string>
+    <string name="filter_date">កាលបរិច្ឆេទ</string>
+    <string name="filter_date_from">ចាប់ពី</string>
+    <string name="filter_date_to">ដល់</string>
+    <string name="notify_recording_saved">បានរក្សាទុកការថត</string>
+    <string name="timer_infinite">គ្មានដែនកំណត់</string>
+    <string name="accessibility_maximize_player">ពង្រីកកម្មវិធីចាក់</string>
+    <string name="accessibility_minimize_player">បង្រួមកម្មវិធីចាក់</string>
+    <string name="accessibility_reorder_station">រៀបចំលំដាប់ %1$s ឡើងវិញ</string>
+    <string name="action_move_down">ផ្លាស់ទីចុះក្រោម</string>
+    <string name="action_move_to_top">ផ្លាស់ទីទៅកំពូល</string>
+    <string name="action_move_up">ផ្លាស់ទីឡើងលើ</string>
+    <string name="action_pause_recording">ផ្អាកការថត</string>
+    <string name="action_play_recording">ចាក់ការថត</string>
+    <string name="dialog_move_to_position_title">ផ្លាស់ទី "%1$s" ទៅទីតាំង</string>
+    <string name="label_current_position">(បច្ចុប្បន្ន)</string>
+    <string name="accessibility_filter_date_from">ចាប់ពីកាលបរិច្ឆេទ៖ %1$s</string>
+    <string name="accessibility_filter_date_to">ដល់កាលបរិច្ឆេទ៖ %1$s</string>
+    <string name="accessibility_filter_station">តម្រងស្ថានីយ៖ %1$s</string>
+    <string name="accessibility_playback_speed">ល្បឿនចាក់ %1$s</string>
+    <string name="accessibility_seek_slider">ទីតាំងចាក់</string>
+    <string name="accessibility_time_position">%1$s នៃ %2$s</string>
+    <string name="action_change_playback_speed">ប្តូរល្បឿនចាក់</string>
+    <string name="action_clear_date_filter">សម្អាតតម្រងកាលបរិច្ឆេទ</string>
+    <string name="action_clear_station_filter">សម្អាតតម្រងស្ថានីយ</string>
+    <string name="action_forward_15s">ទៅមុខ 15 វិនាទី</string>
+    <string name="action_reset_playback_speed">កំណត់ល្បឿនចាក់ឡើងវិញទៅ 1x</string>
+    <string name="action_rewind_15s">ថយក្រោយ 15 វិនាទី</string>
+    <string name="action_scroll_to_top">រំកិលទៅកំពូល</string>
+    <string name="dialog_replace_recording_message">"%1$s" កំពុងត្រូវបានថត។ តើអ្នកចង់បញ្ឈប់ និងរក្សាទុកការថតបច្ចុប្បន្ន ហើយចាប់ផ្តើមថត "%2$s" ទេ?</string>
+    <string name="dialog_replace_recording_title">កំពុងថត</string>
+    <string name="filter_all_stations">គ្រប់ស្ថានីយ</string>
+    <string name="filter_date_any">កាលបរិច្ឆេទណាមួយ</string>
+    <string name="accessibility_sleep_timer_active_remaining">សកម្ម នៅសល់ %1$s</string>
+    <string name="accessibility_filter_playlist">តម្រងបញ្ជីចាក់៖ %1$s</string>
+    <string name="accessibility_playlist_delete">លុប %1$s</string>
+    <string name="accessibility_playlist_edit_stations">កែសម្រួលស្ថានីយក្នុង %1$s</string>
+    <string name="accessibility_playlist_rename">ប្តូរឈ្មោះ %1$s</string>
+    <string name="action_clear_playlist_filter">សម្អាតតម្រងបញ្ជីចាក់</string>
+    <string name="action_manage_station_playlists">បន្ថែមទៅបញ្ជីចាក់</string>
+    <string name="action_remove_from_playlist">ដកចេញពី "%1$s"</string>
+    <string name="action_scroll_to_bottom">រំកិលទៅបាត</string>
+    <string name="favorite_list_add_stations">បន្ថែមចំណូលចិត្ត</string>
+    <string name="favorite_list_all">ទាំងអស់</string>
+    <string name="favorite_list_assign_title">បន្ថែមទៅបញ្ជីចាក់</string>
+    <string name="favorite_list_create">បញ្ជីចាក់ថ្មី</string>
+    <string name="favorite_list_delete_message">លុប "%1$s" ឬ? ស្ថានីយរបស់អ្នកនឹងនៅតែមានក្នុងចំណូលចិត្ត។</string>
+    <string name="favorite_list_delete_title">លុបបញ្ជីចាក់</string>
+    <string name="favorite_list_edit_stations">កែសម្រួលស្ថានីយ</string>
+    <string name="favorite_list_empty">បញ្ជីចាក់នេះទទេ</string>
+    <string name="favorite_list_manage">គ្រប់គ្រងបញ្ជីចាក់</string>
+    <string name="favorite_list_name_hint">ឈ្មោះបញ្ជីចាក់</string>
+    <string name="favorite_list_none_yet">មិនទាន់មានបញ្ជីចាក់នៅឡើយទេ។ បង្កើតមួយដើម្បីរៀបចំចំណូលចិត្តរបស់អ្នក។</string>
+    <string name="favorite_list_rename">ប្តូរឈ្មោះបញ្ជីចាក់</string>
+    <string name="action_reset">កំណត់ឡើងវិញ</string>
+    <string name="action_station_gain">កម្រិតសំឡេងស្ថានីយ</string>
+    <string name="cover_art_disabled_hint">ការស្វែងរកគម្របអាល់ប៊ុមត្រូវបានបិទ។ ចុចទីនេះដើម្បីបើកដោយប្រើ MusicBrainz ឬ Apple Music ។</string>
+    <string name="cover_art_enable_label">បើកការស្វែងរកគម្របអាល់ប៊ុម</string>
+    <string name="cover_art_privacy_notice">ភាពឯកជន៖ នៅពេលបើក ទិន្នន័យមេតាបទចម្រៀងបច្ចុប្បន្ន (សិល្បករ ចំណងជើង អាល់ប៊ុម) ត្រូវបានផ្ញើទៅសេវាខាងក្រៅដែលបានជ្រើសរើស (MusicBrainz / Apple Music) ដើម្បីទាញយកគម្រប។ នៅពេលបិទ មិនមានការផ្ញើទិន្នន័យមេតាទេ។</string>
+    <string name="cover_art_provider_off">បិទ (តែរូបសញ្ញាស្ថានីយ)</string>
+    <string name="eq_active_on_playback">ការកំណត់នឹងអនុវត្តនៅពេលការចាក់ចាប់ផ្តើម</string>
+    <string name="eq_enable">បើក Equalizer</string>
+    <string name="eq_not_supported">ឧបករណ៍នេះមិនគាំទ្រ Equalizer ទេ</string>
+    <string name="eq_station_override">Equalizer ផ្ទាល់ខ្លួនសម្រាប់ស្ថានីយនេះ</string>
+    <string name="eq_using_global">កំពុងប្រើ Equalizer សកល</string>
+    <string name="fcast_connect">ភ្ជាប់</string>
+    <string name="fcast_connected_content_desc">បានភ្ជាប់ទៅឧបករណ៍ FCast</string>
+    <string name="fcast_connected_to">បានភ្ជាប់ (%1$s)</string>
+    <string name="fcast_connecting_to">កំពុងភ្ជាប់ទៅ %1$s…</string>
+    <string name="fcast_connection_failed">ការភ្ជាប់បានបរាជ័យ៖ %1$s</string>
+    <string name="fcast_dialog_title">ឧបករណ៍ FCast</string>
+    <string name="fcast_disconnect">ផ្តាច់</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ឬ host:46899</string>
+    <string name="fcast_manual_connect_label">ភ្ជាប់តាម IP ឬឈ្មោះម៉ាស៊ីន</string>
+    <string name="fcast_manual_invalid">បញ្ចូលអាសយដ្ឋាន IP ឬឈ្មោះម៉ាស៊ីនត្រឹមត្រូវ</string>
+    <string name="fcast_no_devices_found">រកមិនឃើញឧបករណ៍ទទួល FCast លើបណ្តាញរបស់អ្នកទេ។</string>
+    <string name="fcast_searching">កំពុងស្វែងរកឧបករណ៍ទទួល FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android ត្រូវការការជូនដំណឹងមេឌៀដើម្បីបន្តការចាក់នៅផ្ទៃខាងក្រោយ។</string>
+    <string name="settings_cast_backend">ពិធីការបញ្ជូន (Casting)</string>
+    <string name="settings_cover_art_lookup">ស្វែងរកគម្របអាល់ប៊ុមអនឡាញ</string>
+    <string name="settings_volume_normalization">ការធ្វើឱ្យកម្រិតសំឡេងស្មើគ្នា</string>
+    <string name="settings_volume_normalization_desc">តុល្យភាពកម្រិតសំឡេងដោយស្វ័យប្រវត្តិរវាងស្ថានីយវិទ្យុ</string>
+    <string name="station_gain_desc">កែតម្រូវកម្រិតសំឡេងសម្រាប់ស្ថានីយនេះ (ដំណើរការជាមួយ ឬគ្មានការធ្វើឱ្យស្មើគ្នាដោយស្វ័យប្រវត្តិ)</string>
+    <string name="fcast_volume">កម្រិតសំឡេង</string>
+    <string name="settings_android_auto_layout">ទិដ្ឋភាពស្ថានីយ Android Auto</string>
+    <string name="tab_player_cover">គម្រប</string>
+    <string name="track_search_group_commercial">ពាណិជ្ជកម្ម / គណនី ឬការជាវ</string>
+    <string name="track_search_group_free">ឥតគិតថ្លៃ / គ្មានការចូល</string>
+    <string name="track_search_group_open">បើកចំហ / មូលដ្ឋានទិន្នន័យកាតាឡុក</string>
+    <string name="track_search_web">ស្វែងរកលើបណ្តាញ</string>
+    <string name="accessibility_playlist_export">នាំចេញ %1$s</string>
+    <string name="action_replace">ជំនួស</string>
+    <string name="favorite_list_export">នាំចេញបញ្ជីចាក់</string>
+    <string name="favorite_list_import">នាំចូលបញ្ជីចាក់</string>
+    <string name="favorite_list_import_copy">នាំចូលជាច្បាប់ចម្លង</string>
+    <string name="favorite_list_import_exists_message">បញ្ជីចាក់ "%1$s" មានរួចហើយ។ តើអ្នកចង់ជំនួសវា ឬនាំចូលជាច្បាប់ចម្លងថ្មី?</string>
+    <string name="favorite_list_import_exists_title">បញ្ជីចាក់មានរួចហើយ</string>
+    <string name="favorite_list_import_target_message">រកឃើញស្ថានីយ %1$d ។ នាំចូលទៅក្នុងចំណូលចិត្តទាំងអស់ ឬជាបញ្ជីចាក់ថ្មី?</string>
+    <string name="favorite_list_imported_default_name">បញ្ជីចាក់ដែលបាននាំចូល</string>
+    <string name="notify_playlist_imported">បាននាំចូល "%1$s" (ស្ថានីយ %2$d)</string>
+    <string name="action_shuffle_play">ចាក់ស្ថានីយចៃដន្យ</string>
+    <string name="radio_browser_unreachable">មិនអាចទាក់ទង radio-browser.info បានទេនៅពេលនេះ</string>
+    <string name="settings_show_scroll_buttons">ប៊ូតុងរុករករមូរ</string>
+    <string name="settings_show_scroll_buttons_desc">បង្ហាញប៊ូតុងរមូរឡើងលើ និងចុះក្រោមរហ័សនៅក្នុងរបាររុករកខាងស្តាំក្រោម</string>
+    <string name="settings_show_shuffle_button">ប៊ូតុងសាប់</string>
+    <string name="settings_show_shuffle_button_desc">បង្ហាញប៊ូតុងចាក់ស្ថានីយចៃដន្យនៅក្នុងរបាររុករកខាងស្តាំក្រោម</string>
+    <string name="accessibility_recording_status_open_details">បង្ហាញព័ត៌មានលម្អិតនៃការថត</string>
+    <string name="action_schedule_recording">កាលវិភាគថត</string>
+    <string name="dialog_replace_recording_remaining_info">ការថតបច្ចុប្បន្ន៖ %1$s</string>
+    <string name="recording_end_tomorrow">ថ្ងៃស្អែក, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">ថ្ងៃស្អែក (%1$s), %2$s</string>
+    <string name="recording_ends_at">បញ្ចប់នៅម៉ោង %1$s</string>
+    <string name="recording_ends_at_remaining">បញ្ចប់នៅម៉ោង %1$s (នៅសល់ %2$s)</string>
+    <string name="recording_failed">ការថតបានបរាជ័យ</string>
+    <string name="recording_failed_missed">ខកខានពេលវេលាដែលបានកំណត់</string>
+    <string name="recording_remaining">នៅសល់ %1$s</string>
+    <string name="recording_status_elapsed">បានកន្លងផុត៖ %1$s</string>
+    <string name="recording_status_ends_at">បញ្ចប់នៅម៉ោង៖ %1$s</string>
+    <string name="recording_status_remaining">នៅសល់៖ %1$s</string>
+    <string name="recording_status_size">ទំហំ៖ %1$s</string>
+    <string name="recording_status_unlimited_detail">រហូតដល់បញ្ឈប់ដោយដៃ</string>
+    <string name="recording_switching_notification">កំពុងរៀបចំការថតតាមកាលវិភាគ៖ %1$s</string>
+    <string name="schedule_recording_battery_message">ការបង្កើនប្រសិទ្ធភាពថ្មអាចបញ្ឈប់ការថតតាមកាលវិភាគខណៈពេលទូរស័ព្ទជាប់សោ។ កំណត់ RadiOtter ជា «គ្មានដែនកំណត់» ក្នុងការកំណត់ថ្ម ដើម្បីថតនៅផ្ទៃខាងក្រោយដោយទុកចិត្តបាន។</string>
+    <string name="schedule_recording_battery_title">ការរឹតបន្តឹងថ្មនៅផ្ទៃខាងក្រោយសកម្ម</string>
+    <string name="schedule_recording_cancelled">បានបោះបង់ការថតតាមកាលវិភាគ</string>
+    <string name="action_choose_station">ជ្រើសរើសស្ថានីយ</string>
+    <string name="label_duration_summary">រយៈពេល៖ %1$s</string>
+    <string name="label_end_time">ម៉ោងបញ្ចប់</string>
+    <string name="schedule_recording_error_duration_long">ការថតមិនអាចលើសពី 24 ម៉ោងបានទេ។</string>
+    <string name="schedule_recording_error_duration_short">ការថតត្រូវមានរយៈពេលយ៉ាងហោចណាស់ 1 នាទី។</string>
+    <string name="schedule_recording_error_failed">មិនអាចកំណត់ពេលថតបានទេ។</string>
+    <string name="schedule_recording_error_no_station">សូមជ្រើសរើសស្ថានីយជាមុនសិន។</string>
+    <string name="schedule_recording_error_past_time">ម៉ោងចាប់ផ្តើមត្រូវតែនៅពេលអនាគត។</string>
+    <string name="schedule_recording_next_day_note">បញ្ចប់នៅថ្ងៃបន្ទាប់ (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">មិនបានជ្រើសរើសស្ថានីយ</string>
+    <string name="schedule_recording_no_stations_available">មិនមានស្ថានីយចំណូលចិត្ត ឬថ្មីៗទេ។ ចាក់ ឬដាក់ផ្កាយលើស្ថានីយជាមុនសិន។</string>
+    <string name="schedule_recording_permission_message">ដើម្បីចាប់ផ្តើមថតនៅពេលវេលាកំណត់ពិតប្រាកដ សូមអនុញ្ញាតការជូនដំណឹងច្បាស់លាស់សម្រាប់ RadiOtter ក្នុងការកំណត់ប្រព័ន្ធ។</string>
+    <string name="schedule_recording_permission_title">ទាមទារការអនុញ្ញាតសំឡេងរោទិ៍ច្បាស់លាស់</string>
+    <string name="schedule_recording_saved">បានកំណត់ពេលថត៖ %1$s (%2$s)</string>
+    <string name="label_start_time">ម៉ោងចាប់ផ្តើម</string>
+    <string name="label_station">ស្ថានីយ</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">ប្ដូរទៅផ្ទៃនាឡិកា</string>
+    <string name="schedule_recording_time_picker_switch_to_input">ប្ដូរទៅបញ្ចូលដោយក្តារចុច</string>
+    <string name="schedule_recording_upcoming_title">ការថតតាមកាលវិភាគ</string>
+    <string name="accessibility_date_disabled_repeat">កាលបរិច្ឆេទត្រូវបានបិទ ដោយសារការធ្វើម្តងទៀតសកម្ម</string>
+    <string name="action_add_alarm">បន្ថែមសំឡេងរោទិ៍</string>
+    <string name="action_alarm">សំឡេងរោទិ៍</string>
+    <string name="label_duration">រយៈពេល</string>
+    <string name="label_hours">ម៉ោង</string>
+    <string name="label_minutes">នាទី</string>
+    <string name="label_play_audio">ចាក់សំឡេង</string>
+    <string name="label_start_date">កាលបរិច្ឆេទចាប់ផ្តើម</string>
+    <string name="alarm_fallback_tone_message">មិនអាចចាក់ស្ថានីយបានទេ។ សំឡេងរោទិ៍កំពុងលេង។</string>
+    <string name="settings_skip_queue_after_restart">មុន/បន្ទាប់ បន្ទាប់ពីចាប់ផ្តើមឡើងវិញ</string>
+    <string name="settings_skip_queue_history">ប្រវត្តិចាក់ (បុរាណ)</string>
+    <string name="settings_skip_queue_source">បញ្ជីដែលស្ថានីយត្រូវបានចាក់ពី</string>
+    <string name="action_audio_output">លទ្ធផលអូឌីយ៉ូ</string>
+    <string name="action_exit_fullscreen">ចេញពីពេញអេក្រង់</string>
+    <string name="action_fullscreen_cover">គម្របពេញអេក្រង់</string>
+    <string name="action_open_in_new_window">បើកក្នុងបង្អួចថ្មី</string>
+    <string name="audio_output_open_system_settings">ការកំណត់ Bluetooth និងអូឌីយ៉ូ</string>
+    <string name="drc_mode_gentle">មានតុល្យភាព</string>
+    <string name="drc_mode_gentle_desc">ការបង្ហាប់មធ្យមសម្រាប់ការស្តាប់ប្រចាំថ្ងៃ</string>
+    <string name="drc_mode_night">របៀបពេលយប់</string>
+    <string name="drc_mode_night_desc">ការបង្ហាប់ខ្លាំងប្រឆាំងនឹងការកើនឡើងសំឡេងខ្លាំងភ្លាមៗ</string>
+    <string name="drc_mode_off">បិទ</string>
+    <string name="drc_mode_off_desc">ជួរថាមវន្តដើមពេញលេញ</string>
+    <string name="drc_not_supported">ឧបករណ៍នេះមិនគាំទ្រការបង្ហាប់ជួរថាមវន្តទេ</string>
+    <string name="drc_station_use_global">ប្រើការកំណត់សកល</string>
+    <string name="drc_station_use_global_summary">សកល៖ %1$s</string>
+    <string name="settings_drc_desc">ធ្វើឱ្យកម្រិតសំឡេងលោតភ្លាមៗរលូនជាងមុន (ឧ. ការផ្សាយពាណិជ្ជកម្មខ្លាំងៗពេលកម្មវិធីស្ងាត់)</string>
+    <string name="settings_drc_title">ការបង្ហាប់ជួរថាមវន្ត</string>
+    <string name="label_high">ខ្ពស់</string>
+    <string name="label_low">ទាប</string>
+    <string name="label_medium">មធ្យម</string>
+    <string name="label_sensitivity">ភាពរសើប</string>
+    <string name="settings_shake_title">កាយវិការក្រឡុក</string>
+    <string name="shake_action_next">ស្ថានីយបន្ទាប់</string>
+    <string name="shake_action_next_desc">រំលងទៅស្ថានីយបន្ទាប់ក្នុងបញ្ជីបច្ចុប្បន្ន</string>
+    <string name="shake_action_off">បិទ</string>
+    <string name="shake_action_random">ស្ថានីយចៃដន្យ</string>
+    <string name="shake_action_random_desc">ចាក់ស្ថានីយចៃដន្យ (ក៏មានប្រយោជន៍សម្រាប់រុករករហ័សជាមួយ TalkBack ផងដែរ)</string>
+    <string name="shake_haptic_feedback">មតិត្រឡប់ប៉ះ</string>
+    <string name="shake_haptic_feedback_desc">ញ័រខ្លីពេលរកឃើញការក្រឡុក</string>
+    <string name="shake_ignore_while_recording">មិនអើពើពេលកំពុងថត</string>
+    <string name="shake_ignore_while_recording_desc">ទប់ស្កាត់ការប្ដូរស្ថានីយដោយចៃដន្យអំឡុងពេលថតសកម្ម</string>
+    <string name="shake_ignored_recording_active">បានមិនអើពើការក្រឡុកពេលកំពុងថត</string>
+    <string name="shake_random_source_all_stations">ស្ថានីយទាំងអស់</string>
+    <string name="shake_random_source_all_stations_desc">ជ្រើសរើសដោយចៃដន្យជានិច្ចពីមូលដ្ឋានទិន្នន័យស្ថានីយទាំងមូល</string>
+    <string name="shake_random_source_current_list">បញ្ជីបច្ចុប្បន្ន</string>
+    <string name="shake_random_source_current_list_desc">ជ្រើសរើសពីចំណូលចិត្តសកម្ម បញ្ជីចាក់ តម្រង ការស្វែងរក ឬមូលដ្ឋានទិន្នន័យពេញលេញ</string>
+    <string name="shake_scope_background_short">ផ្ទៃខាងក្រោយ</string>
+    <string name="shake_section_action">សកម្មភាព</string>
+    <string name="shake_section_options">ជម្រើស</string>
+    <string name="shake_section_random_source">ប្រភពស្ថានីយចៃដន្យ</string>
+    <string name="shake_sensitivity_high_desc">ឆ្លើយតបនឹងការក្រឡុកស្រាលជាងមុន</string>
+    <string name="shake_sensitivity_low_desc">ត្រូវការការក្រឡុកខ្លាំងជាងមុន</string>
+    <string name="shake_sensitivity_medium_desc">ការរកឃើញការក្រឡុកមានតុល្យភាព</string>
+    <string name="shake_work_in_background">នៅផ្ទៃខាងក្រោយ / បិទអេក្រង់ផងដែរ</string>
+    <string name="shake_work_in_background_desc">សកម្មនៅផ្ទៃខាងក្រោយតែពេលកំពុងចាក់ប៉ុណ្ណោះ</string>
+</resources>

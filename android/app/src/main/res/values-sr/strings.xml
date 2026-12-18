@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Назив</string>
+    <string name="detail_tags">Ознаке</string>
+    <string name="detail_country">Земља</string>
+    <string name="detail_create_shortcut">Додај на почетни екран</string>
+    <string name="detail_language">Језик</string>
+    <string name="detail_weblink">Веб веза</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Пусти</string>
+    <string name="detail_pause">Пауза</string>
+    <string name="detail_stop">Заустави</string>
+    <string name="detail_share">Подели</string>
+    <string name="detail_play_in_AMARadio">Пусти у RadiOtter</string>
+
+    <string name="action_links">Везе</string>
+    <string name="action_homepage">Почетна страница</string>
+    <string name="action_favorite">Омиљено</string>
+    <string name="action_starred_add">Додај у омиљене</string>
+    <string name="action_starred_remove">Уклони из омиљених</string>
+
+    <string name="action_station_visit_website">Посети веб-сајт</string>
+    <string name="action_station_copy_stream_url">Копирај URL стрима</string>
+    <string name="action_station_share">Подели</string>
+
+    <string name="action_local">Локално</string>
+    <string name="action_skip_to_next">Следеће</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_skip_to_previous">Претходно</string>
+    <string name="action_resume">Настави</string>
+    <string name="action_stop">Заустави</string>
+    <string name="action_search">Претрага</string>
+    <string name="action_delete">Обриши</string>
+    <string name="action_delete_history">Обриши историју</string>
+    <string name="action_delete_favorites">Обриши све омиљене</string>
+    <string name="action_delete_stream_history">Очисти историју нумера</string>
+    <string name="action_ok">У реду</string>
+    <string name="action_cancel">Откажи</string>
+    <string name="action_top_click">Највише кликова</string>
+    <string name="action_toggle_view">Промени приказ</string>
+    <string name="action_top_vote">Највише гласова</string>
+    <string name="action_changed_lately">Недавно измењено</string>
+    <string name="action_currently_playing">Тренутно свира</string>
+    <string name="action_tags">Ознаке</string>
+    <string name="action_countries">Земље/Региони</string>
+    <string name="action_languages">Језици</string>
+    <string name="action_edit">Уреди</string>
+    <string name="action_copy_info">Копирај инфо</string>
+    <string name="action_rename_tab">Преименуј картицу</string>
+    <string name="error_filter_name_required">Прво унесите назив за ову картицу филтера</string>
+    <string name="confirm_delete_filter_tab">Да ли сте сигурни да желите да обришете филтер \"%1$s\"?</string>
+    <string name="filter_empty_title">Направите свој прилагођени радио извор</string>
+    <string name="filter_empty_desc">Направите персонализовани приказ комбиновањем више критеријума. Можете сузити претрагу користећи:</string>
+    <string name="filter_empty_filter_by">Филтрирај по</string>
+    <string name="filter_empty_filter_desc">Земља, Назив радио станице, Ознаке или Језик</string>
+    <string name="filter_empty_sort_by">Сортирај по</string>
+    <string name="filter_empty_sort_desc">Кликови, Абецеда, Гласови или Последња измена</string>
+    <string name="filter_empty_hint">Унесите назив у поље изнад да бисте сачували овај приказ!</string>
+    <string name="error_station_load">Није могуће повезивање са радио станицом</string>
+    <string name="error_list_update">Није могуће повезивање са Radio-Browser сервером</string>
+
+    <string name="error_no_connection">Интернет веза није доступна.</string>
+    <string name="warning_volume_zero">Гласноћа је на нули. Можда нећете ништа чути.</string>
+
+    <string name="share_action">Подели везу радио станице путем…</string>
+
+    <string name="nav_item_stations">Радио станице</string>
+    <string name="nav_item_starred">Омиљене</string>
+    <string name="nav_item_history">Историја</string>
+    <string name="nav_item_settings">Подешавања</string>
+
+    <string name="about_version">Верзија: %1$s</string>
+    <string name="detail_star">Додај у омиљене</string>
+    <string name="detail_unstar">Уклони из омиљених</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Учитавање…</string>
+
+    <string name="sleep_timer" formatted="true">Тајмер за спавање: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Заустави репродукцију након одабраног минута</string>
+    <string name="sleep_timer_apply">Примени</string>
+    <string name="sleep_timer_clear">Очисти</string>
+    <string name="nav_item_add_sleep">Тајмер за спавање</string>
+
+    <string name="nav_item_save_playlist">Извези омиљене као плејлисту</string>
+    <string name="nav_item_load_playlist">Увези омиљене из плејлисте</string>
+    <string name="nav_item_save_history_playlist">Извези историју као плејлисту</string>
+    <string name="confirm_overwrite_file">Преписати датотеку?</string>
+    <string name="dialog_hint_file_name">Унесите назив датотеке</string>
+    <string name="error_empty_field">Ово поље је обавезно</string>
+    <string name="error_invalid_file_name">Неважећи назив датотеке</string>
+    <string name="label_button_cancel">Откажи</string>
+    <string name="label_button_overwrite">Препиши</string>
+    <string name="notify_load_playlist_nok">Није могуће увести из %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Увози се из %1$s&#47;%2$s, молимо сачекајте.</string>
+    <string name="notify_load_playlist_ok">Увезено %1$d станица из %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Није могуће извести у %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Извози се у %1$s&#47;%2$s, молимо сачекајте.</string>
+    <string name="notify_save_playlist_ok">Успешно извезено у %1$s&#47;%2$s</string>
+    <string name="notify_sync_list_deleted_entries">%1$d од %2$d локальних станица на листи су означене као непостојеће на серверу</string>
+
+    <string name="searchpreference_clear_history">Очисти историју</string>
+    <string name="searchpreference_no_results">Нема резултата</string>
+    <string name="searchpreference_search">Претрага…</string>
+    <string name="settings_appearance">Изглед</string>
+    <string name="settings_theme_selection_title">Тема</string>
+    <string name="theme_light">Светла</string>
+    <string name="theme_dark">Тамна</string>
+    <string name="theme_system">Прати систем</string>
+    <string name="settings_compact_style">Компактни режим</string>
+    <string name="settings_compact_style_desc_off">Велика икона са детаљима радио станице</string>
+    <string name="settings_compact_style_desc_on">Мала икона без детаља радио станице</string>
+    <string name="settings_bottom_navigation">Доња навигација</string>
+    <string name="settings_ui_scale">Скалирање интерфејса</string>
+    <string name="settings_language">Језик</string>
+    <string name="ui_scale_compact">Компактно</string>
+    <string name="ui_scale_standard">Стандард система</string>
+    <string name="ui_scale_large">Велико</string>
+    <string name="ui_scale_extra_large">Веома велико</string>
+
+    <string name="settings_interaction">Интеракција</string>
+    <string name="settings_single_use_tags">Прикажи ретко коришћене ознаке</string>
+    <string name="settings_single_use_tags_desc_off">Ретко коришћене ознаке неће бити приказане</string>
+    <string name="settings_single_use_tags_desc_on">Ретко коришћене ознаке ће бити приказане</string>
+
+    <string name="settings_show_broken">Неисправне радио станице</string>
+    <string name="settings_show_broken_on">Прикажи неисправне радио станице на листама</string>
+    <string name="settings_show_broken_off">Не приказуј неисправне радио станице на листама</string>
+
+    <string name="settings_startup_behaviour">Понашање при покретању</string>
+    <string name="action_grid_view">Мрежни приказ</string>
+    <string name="action_list_view">Листни приказ</string>
+
+    <string name="startup_action_title">Радња при покретању</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Прикажи све радио станице</string>
+    <string name="startup_show_favorites">Прикажи омиљене</string>
+    <string name="startup_show_history">Прикажи историју</string>
+    <string name="startup_show_last_view">Последњи приказ</string>
+
+    <string name="settings_load_icons">Прикажи иконе радио станица</string>
+    <string name="settings_load_icons_on">Иконе ће бити преузете</string>
+    <string name="settings_load_icons_off">Иконе неће бити преузете</string>
+
+    <string name="settings_auto_favorite">Ауто-омиљено</string>
+    <string name="settings_auto_favorite_on">Аутоматски додај радио станице у омиљене током слушања</string>
+    <string name="settings_auto_favorite_off">Немој аутоматски додавати радио станице у омиљене током слушања</string>
+
+    <string name="settings_play">Плејер</string>
+    <string name="settings_auto_play_on_startup">Ауто-репродукција</string>
+    <string name="settings_auto_play_on_startup_on">Пусти последњу радио станицу при покретању</string>
+    <string name="settings_auto_play_on_startup_off">Немој пустити последњу радио станицу при покретању</string>
+    <string name="settings_auto_off_on_startup">Ауто-заустављање</string>
+    <string name="settings_auto_off_on_startup_on">Користи тајмер за ауто-заустављање са ауто-репродукцијом</string>
+    <string name="settings_auto_off_on_startup_off">Немој користити тајмер за ауто-заустављање са ауто-репродукцијом</string>
+    <string name="settings_auto_off_sleep_timer">Тајмер за ауто-заустављање</string>
+    <string name="settings_auto_off_sleep_timer_desc">Заустави репродукцију након %1$s минута</string>
+    <string name="settings_play_external">Омогући спољни плејер</string>
+    <string name="settings_play_external_desc_on">Пусти радио станице преко спољног плејера</string>
+    <string name="settings_play_external_desc_off">Пусти радио станице преко RadiOtter</string>
+    <string name="settings_equalizer">Еквилајзер</string>
+
+    <string name="settings_connectivity">Повезивање</string>
+    <string name="settings_connect_timeout">Време истека везе</string>
+    <string name="settings_read_timeout">Време истека читања</string>
+    <string name="settings_resume_timeout">Време истека наставка</string>
+    <string name="settings_retry_timeout">Време истека поновног покушаја</string>
+    <string name="settings_retry_delay">Одлагање поновног повезивања</string>
+    <string name="settings_proxy">Прокси</string>
+    <string name="settings_proxy_login">Корисничко име</string>
+    <string name="settings_proxy_password">Лозинка</string>
+    <string name="settings_proxy_action_test">Тест</string>
+    <string name="settings_proxy_working">Успешно повезано на %s</string>
+    <string name="settings_proxy_not_working">Неуспешно повезивање на %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Вредности које сте навели за прокси су неважеће</string>
+    <string name="ignore_proxy_settings_invalid">Занемарена неважећа подешавања проксија</string>
+    <string name="settings_seconds_format">%d секунди</string>
+    <string name="settings_milliseconds_format">%d милисекунди</string>
+
+    <string name="settings_pause_when_noisy">Паузирај при искључивању слушалица</string>
+
+    <string name="settings_auto_resume_do_not_resume">Немој наставити</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Настави на жичној вези</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Настави репродукцију при прикључивању жичних слушалица</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Настави на Bluetooth вези</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Настави репродукцију при повезивању Bluetooth A2DP уређаја</string>
+
+    <string name="settings_auto_resume_on_any_connected">Настави на било којој вези</string>
+
+    <string name="settings_warn_no_wifi">Упозорење без Wi-Fi везе</string>
+    <string name="settings_warn_no_wifi_on">Упозори при слушању без Wi-Fi везе</string>
+    <string name="settings_warn_no_wifi_off">Без упозорења без Wi-Fi везе</string>
+
+    <string name="notify_pre_play">Повезивање</string>
+    <string name="notify_play">Пуштање</string>
+    <string name="notify_paused">Паузирано</string>
+    <string name="notify_metered_connection">Веза са ограниченим прометом</string>
+
+    <string name="notify_starred">Радио станица је додата у омиљене</string>
+    <string name="notify_autostarred">Радио станица је аутоматски додата у омиљене</string>
+    <string name="notify_unstarred">Радио станица је уклоњена из омиљених</string>
+    <string name="notify_deleted_favorites">Омиљене су обрисане</string>
+    <string name="notify_deleted_history">Историја је обрисана</string>
+
+    <string name="notify_open_link_failure">Није пронађена апликација за отварање везе</string>
+
+    <string name="notify_station_removed_from_list">1 уклоњена</string>
+    <string name="action_station_removed_from_list_undo">ВРАТИ</string>
+
+    <string name="alert_delete_history">Да ли заиста желите да обришете историју?</string>
+    <string name="alert_delete_favorites">Да ли заиста желите да обришете све омиљене?</string>
+    <string name="yes">Да</string>
+    <string name="no">Не</string>
+
+    <string name="alert_select_player">Изаберите плејер</string>
+    <string name="alert_select_player_name">Назив</string>
+    <string name="hostname">Адреса сервера</string>
+    <string name="port">Мрежни порт</string>
+
+    <string name="alert_press_back_to_exit">Притисните Назад још једном за излаз</string>
+
+    <string name="error_stream_url">Проблем са URL-ом стрима</string>
+    <string name="error_caching_stream">Проблем са кеширањем стрима</string>
+    <string name="error_play_stream">Није могуће пустити стрим</string>
+    <string name="error_stream_reconnect_timeout">Није могуће поновно повезивање са стримом: време истекло</string>
+    <string name="warning_no_network_trying_resume">Нема мрежне везе. Покушај наставка када се веза врати.</string>
+    <string name="giving_up_resume">Одустајање од покушаја наставка репродукције</string>
+
+    <string name="error_grant_audiofocus">Систем није одобрио захтев за аудио фокус</string>
+
+    <string name="error_no_equalizer_found">Апликација за еквилајзер није пронађена</string>
+
+    <string name="player_info_status">Статус:&#160;</string>
+    <string name="player_info_status_stopped">заустављено</string>
+    <string name="player_info_status_playing">свира</string>
+    <string name="player_info_transferred">Пренети подаци: %1$s</string>
+
+    <string name="tab_player_art">Омот албума</string>
+    <string name="tab_player_info">Инфо</string>
+    <string name="tab_player_history">Историја нумера</string>
+
+    <string name="station_detail_bitrate">%1$d kbps</string>
+    <string name="station_detail_broken">НЕИСПРАВНО</string>
+    <string name="station_detail_deleted_on_server">ОБРИСАНО</string>
+
+    <string name="station_details_clicks">%1$d кликов</string>
+    <string name="station_details_votes">%1$d гласова</string>
+
+    <string name="image_button_disable">Онемогући</string>
+    <string name="image_button_delete">Обриши</string>
+    <string name="image_button_more">Више</string>
+    <string name="image_button_less">Мање</string>
+    <string name="image_button_repeat">Понови</string>
+    <string name="image_button_dont_repeat">Немој поновити</string>
+    <string name="icon_click_trend_decreasing">Популарност опада</string>
+    <string name="icon_click_trend_increasing">Популарност расте</string>
+    <string name="icon_click_trend_stable">Популарност је стабилна</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% без реклама и приватно</string>
+
+    <string name="action_play_in_external">Пусти у спољном плејеру</string>
+    <string name="action_choose_external_player">Изабери спољни плејер</string>
+
+    <string name="settings_disable_battery_optimization">Репродукција у позадини</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Остало</string>
+    <string name="settings_rate_app">Оцените RadiOtter</string>
+    <string name="settings_rate_app_summary">Ако вам се свиђа апликација, оставите рецензију на Play продавници!</string>
+    <string name="settings_rate_app_github">Уживате у RadiOtter-у?</string>
+    <string name="settings_rate_app_github_summary">Оставите звезду на GitHub-у! Помаже другима да открију апликацију и подржава будући развој.</string>
+    <string name="settings_statistics">Статистика</string>
+    <string name="settings_about">О RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Скочи на следеће</string>
+    <string name="description_btn_skip_to_previous">Скочи на претходно</string>
+
+    <string-array name="weekdays">
+        <item>Н</item>
+        <item>П</item>
+        <item>У</item>
+        <item>С</item>
+        <item>Ч</item>
+        <item>П</item>
+        <item>С</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL стрима успешно копиран</string>
+    <string name="notify_track_info_copied">Информације о нумери успешно копиране</string>
+
+    <string-array name="actions_station_link">
+        <item>Посети веб-сајт</item>
+        <item>Копирај URL стрима</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Откривена је мјерена веза</string>
+    <string name="alert_metered_connection_message">Мјерена веза може узроковати додатне трошкове, притисните \'У реду\' за наставак.</string>
+    <string name="nav_item_statistics">Статистика</string>
+    <string name="nav_item_about">О апликацији</string>
+    <string name="refresh">Освежи</string>
+    <string name="action_filter">Филтер</string>
+    <string name="filter_country">Земља</string>
+    <string name="filter_tag">Ознака</string>
+    <string name="filter_language">Језик</string>
+    <string name="filter_sort_by">Сортирај по</string>
+    <string name="filter_reverse">Обрнути редослед</string>
+    <string name="filter_apply">Примени филтер</string>
+    <string name="sort_name">Назив</string>
+    <string name="sort_votes">Гласови</string>
+    <string name="sort_clicks">Кликови</string>
+    <string name="sort_lastchange">Последња измена</string>
+    <string name="filter_select_country">Изабери земљу</string>
+    <string name="filter_select_language">Изабери језик</string>
+    <string name="filter_type_tag">Унесите ознаку…</string>
+    <string name="filter_tap_to_configure">Додирните за конфигурисање</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Логотип радио станице</string>
+    <string name="accessibility_favorite_selected">Омиљено, изабрано</string>
+    <string name="accessibility_favorite_not_selected">Омиљено, није изабрано</string>
+    <string name="accessibility_category_icon">Икона категорије</string>
+    <string name="accessibility_playing">Тренутно свира</string>
+    <string name="accessibility_menu">Отвори мени</string>
+    <string name="accessibility_search_back">Затвори претрагу</string>
+    <string name="accessibility_filter_reverse">Обрни редослед сортирања</string>
+    <string name="accessibility_clear_text">Очисти текст</string>
+    <string name="accessibility_back">Назад</string>
+    <string name="accessibility_configure">Конфигуриши</string>
+    <string name="accessibility_close">Затвори</string>
+    <string name="accessibility_add_filter">Додај филтер</string>
+    <string name="accessibility_station_options">Опције радио станице</string>
+    <string name="not_applicable">н/п</string>
+    <string name="accessibility_station_description">Станица: %1$s, Језик: %2$s, Ознаке: %3$s</string>
+
+    <string name="error_no_file_manager">Није могуће пронаћи системски менаџер датотека. Уверите се да је истраживач датотека инсталиран и омогућен.</string>
+    <string name="error_no_browser">Није могуће пронаћи веб прегледач. Инсталирајте претраживач да бисте отворили ову везу.</string>
+    <string name="error_no_homepage">Нема доступне почетне странице за ову радио станицу</string>
+    <string name="label_custom">Прилагођене</string>
+    <string name="action_add_custom">Додајте прилагођену радио станицу</string>
+    <string name="station_name">Назив радио станице</string>
+    <string name="stream_url">URL стрима</string>
+    <string name="favicon_url">URL логотипа станице (Favicon)</string>
+    <string name="select_image">Изаберите слику</string>
+    <string name="error_invalid_url">Унесите важећи URL</string>
+    <string name="action_save">Сачувај</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Брзе контроле плејера</string>
+    <string name="widget_description_full">Плејер и листа радио станица</string>
+
+    <string name="settings_auto_db_update">Синхронизација података у позадини</string>
+    <string name="settings_auto_db_update_desc">Аутоматско ажурирање базе података станица преко Radio-Browser API-ја (препоручено).</string>
+    <string name="settings_station_click_counter">Бројач кликова радио станице</string>
+    <string name="settings_station_click_counter_desc">Подржите статистику Radio-Browser анонимним дељењем догађаја репродукције.</string>
+
+    <string name="settings_remove_notification_on_stop">Уклоните обавештење при заустављању</string>
+    <string name="settings_remove_notification_on_stop_desc">Аутоматски одбаци медијско обавештење када се репродукција заустави</string>
+    <string name="settings_auto_resume_audio_focus">Настави након губитка аудио фокуса</string>
+    <string name="settings_auto_resume_audio_focus_desc">Аутоматски наставите репродукцију након заустављања телефонских позива, аларма или другог звука</string>
+
+    <string name="settings_backup_restore">Резервна копија и обнављање</string>
+    <string name="settings_export_backup">Направи пуну резервну копију (ZIP)</string>
+    <string name="settings_export_backup_desc">Чува све омиљене, прилагођене станице и иконе у ZIP датотеци</string>
+    <string name="settings_import_backup">Обнови резервну копију (ZIP)</string>
+    <string name="settings_import_backup_desc">Обнавља омиљене и прилагођене станице из ZIP датотеке резервне копије</string>
+    <string name="backup_export_success">Резервна копија је успешно сачувана</string>
+    <string name="backup_export_error">Чување резервне копије није успело</string>
+    <string name="backup_import_success">Резервна копија је успешно обновљена</string>
+    <string name="backup_import_error">Обнављање резервне копије није успело</string>
+
+    <string name="database_summary_title">Локална база података</string>
+    <string name="database_total_stations">Укупно радио станица</string>
+    <string name="database_last_sync">Последње ажурирање</string>
+    <string name="database_update_now">Ажурирај базу података сада</string>
+    <string name="database_full_update">Ажурирај базу података</string>
+    <string name="database_syncing">Синхронизовање…</string>
+    <string name="database_downloading">Преузимање…</string>
+    <string name="database_stations_loaded">%1$s радио станица</string>
+    <string name="database_sync_channel_name">Синхронизација базе података радио станица</string>
+    <string name="database_sync_success">Ажурирање базе података станица је успешно завршено</string>
+    <string name="database_error_no_connection">Нема интернет везе</string>
+    <string name="database_error_no_space">Нема довољно простора на диску</string>
+    <string name="database_error_failed">Ажурирање базе података није успело</string>
+
+    <string name="settings_disable_battery_optimization_desc">Да бисте наставили репродукцију када је екран искључен, поставите коришћење батерије на \'Неограничено\'.</string>
+    <string name="battery_opt_open_settings">Отвори подешавања</string>
+    <string name="battery_opt_later">Касније</string>
+
+    <string name="cast_network_title">Пронађите Cast уређаје</string>
+    <string name="cast_network_reason">Дозволите приступ локалној мрежи да бисте пронашли и повезали се са Cast звучницима и телевизорима на вашој Wi-Fi мрежи. Након што дозволите приступ, поново додирните Пребаци да бисте изабрали уређај.</string>
+    <string name="cast_network_denied">Приступ локалној мрежи је онемогућен. Дозволите уређаје у близини у подешавањима апликације, а затим поново додирните Пребаци. Радио репродукција на овом телефону остаје доступна.</string>
+    <string name="cast_network_settings">Отворите подешавања</string>
+    <string name="cast_network_continue">Настави</string>
+
+    <string name="action_later">Касније</string>
+
+    <string name="action_open_file_location">Отворите локацију датотеке</string>
+    <string name="action_record">Сними</string>
+    <string name="tab_recordings">Снимци</string>
+    <string name="chapters">Поглавља</string>
+    <string name="error_cannot_open_file">Није могуће отворити датотеку</string>
+    <string name="error_external_player_not_found">Није пронађена ниједна апликација за спољни аудио плејер</string>
+    <string name="error_sharing">Грешка при дељењу</string>
+
+    <string name="accessibility_reorder">Помери станицу</string>
+    <string name="action_stop_recording">Заустави снимање</string>
+    <string name="filter_all">Све</string>
+    <string name="filter_date">Датум</string>
+    <string name="filter_date_from">Од</string>
+    <string name="filter_date_to">До</string>
+    <string name="notify_recording_saved">Снимак је сачуван</string>
+    <string name="timer_infinite">Неограничено</string>
+    <string name="accessibility_maximize_player">Максимизирај плејер</string>
+    <string name="accessibility_minimize_player">Минимизирај плејер</string>
+    <string name="accessibility_reorder_station">Промени редослед %1$s</string>
+    <string name="action_move_down">Помери надоле</string>
+    <string name="action_move_to_top">Помери на врх</string>
+    <string name="action_move_up">Помери нагоре</string>
+    <string name="action_pause_recording">Паузирај снимање</string>
+    <string name="action_play_recording">Пусти снимак</string>
+    <string name="dialog_move_to_position_title">Помери "%1$s" на позицију</string>
+    <string name="label_current_position">(тренутна)</string>
+    <string name="accessibility_filter_date_from">Од датума: %1$s</string>
+    <string name="accessibility_filter_date_to">До датума: %1$s</string>
+    <string name="accessibility_filter_station">Филтер станице: %1$s</string>
+    <string name="accessibility_playback_speed">Брзина репродукције %1$s</string>
+    <string name="accessibility_seek_slider">Положај репродукције</string>
+    <string name="accessibility_time_position">%1$s од %2$s</string>
+    <string name="action_change_playback_speed">Промени брзину репродукције</string>
+    <string name="action_clear_date_filter">Обриши филтер датума</string>
+    <string name="action_clear_station_filter">Обриши филтер станице</string>
+    <string name="action_forward_15s">Напред 15 секунди</string>
+    <string name="action_reset_playback_speed">Врати брзину репродукције на 1x</string>
+    <string name="action_rewind_15s">Назад 15 секунди</string>
+    <string name="action_scroll_to_top">Помери на врх</string>
+    <string name="dialog_replace_recording_message">„%1$s“ се тренутно снима. Да ли желите да зауставите и сачувате тренутни снимак и започнете снимање „%2$s“?</string>
+    <string name="dialog_replace_recording_title">Снимање је у току</string>
+    <string name="filter_all_stations">Све станице</string>
+    <string name="filter_date_any">Било који датум</string>
+    <string name="accessibility_sleep_timer_active_remaining">Активан, преостало је %1$s</string>
+    <string name="accessibility_filter_playlist">Филтер плејлисте: %1$s</string>
+    <string name="accessibility_playlist_delete">Избриши %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Уреди станице у %1$s</string>
+    <string name="accessibility_playlist_rename">Преименуј %1$s</string>
+    <string name="action_clear_playlist_filter">Обриши филтер плејлисте</string>
+    <string name="action_manage_station_playlists">Додај на плејлисту</string>
+    <string name="action_remove_from_playlist">Уклони из „%1$s“</string>
+    <string name="action_scroll_to_bottom">Помери на дно</string>
+    <string name="favorite_list_add_stations">Додај омиљене</string>
+    <string name="favorite_list_all">Све</string>
+    <string name="favorite_list_assign_title">Додај на плејлисте</string>
+    <string name="favorite_list_create">Нова плејлиста</string>
+    <string name="favorite_list_delete_message">Избрисати „%1$s“? Ваше станице ће остати у Омиљеним.</string>
+    <string name="favorite_list_delete_title">Избриши плејлисту</string>
+    <string name="favorite_list_edit_stations">Уреди станице</string>
+    <string name="favorite_list_empty">Ова плејлиста је празна</string>
+    <string name="favorite_list_manage">Управљај плејлистама</string>
+    <string name="favorite_list_name_hint">Назив плејлисте</string>
+    <string name="favorite_list_none_yet">Још нема плејлиста. Направите једну да бисте организовали омиљене.</string>
+    <string name="favorite_list_rename">Преименуј плејлисту</string>
+    <string name="action_reset">Ресетуј</string>
+    <string name="action_station_gain">Јачина звука станице</string>
+    <string name="cover_art_disabled_hint">Претрага омота албума је искључена. Додирните овде да је укључите преко MusicBrainz или Apple Music.</string>
+    <string name="cover_art_enable_label">Омогући претрагу омота албума</string>
+    <string name="cover_art_privacy_notice">Приватност: Када је омогућено, метаподаци тренутне песме (извођач, наслов, албум) шаљу се изабраном спољном сервису (MusicBrainz / Apple Music) ради преузимања омота. Када је искључено, подаци се не шаљу.</string>
+    <string name="cover_art_provider_off">Искључено (само лого станице)</string>
+    <string name="eq_active_on_playback">Подешавања ће се применити када репродукција почне</string>
+    <string name="eq_enable">Омогући еквилајзер</string>
+    <string name="eq_not_supported">Еквилајзер није подржан на овом уређају</string>
+    <string name="eq_station_override">Прилагођени еквилајзер за ову станицу</string>
+    <string name="eq_using_global">Користи се глобални еквилајзер</string>
+    <string name="fcast_connect">Повежи</string>
+    <string name="fcast_connected_content_desc">Повезано са FCast уређајем</string>
+    <string name="fcast_connected_to">Повезано (%1$s)</string>
+    <string name="fcast_connecting_to">Повезивање са %1$s…</string>
+    <string name="fcast_connection_failed">Повезивање није успело: %1$s</string>
+    <string name="fcast_dialog_title">FCast уређаји</string>
+    <string name="fcast_disconnect">Прекини везу</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 или host:46899</string>
+    <string name="fcast_manual_connect_label">Повежи преко IP адресе или имена хоста</string>
+    <string name="fcast_manual_invalid">Унесите исправну IP адресу или име хоста</string>
+    <string name="fcast_no_devices_found">Ниједан FCast пријемник није пронађен на вашој мрежи.</string>
+    <string name="fcast_searching">Претрага FCast пријемника…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android захтева медијско обавештење да би наставио репродукцију у позадини.</string>
+    <string name="settings_cast_backend">Протокол емитовања (Casting)</string>
+    <string name="settings_cover_art_lookup">Онлајн претрага омота албума</string>
+    <string name="settings_volume_normalization">Нормализација јачине звука</string>
+    <string name="settings_volume_normalization_desc">Аутоматски изједначи гласноћу између радио станица</string>
+    <string name="station_gain_desc">Подеси гласноћу за ову станицу (ради са или без аутоматске нормализације)</string>
+    <string name="fcast_volume">Јачина звука</string>
+    <string name="settings_android_auto_layout">Приказ станице за Android Auto</string>
+    <string name="tab_player_cover">Омот</string>
+    <string name="track_search_group_commercial">Комерцијално / Налог или претплата</string>
+    <string name="track_search_group_free">Бесплатно / Без пријаве</string>
+    <string name="track_search_group_open">Отворене / Каталошке базе података</string>
+    <string name="track_search_web">Веб претрага</string>
+    <string name="accessibility_playlist_export">Извези %1$s</string>
+    <string name="action_replace">Замени</string>
+    <string name="favorite_list_export">Извези плејлисту</string>
+    <string name="favorite_list_import">Увези плејлисту</string>
+    <string name="favorite_list_import_copy">Увези као копију</string>
+    <string name="favorite_list_import_exists_message">Плејлиста „%1$s“ већ постоји. Желите ли да је замените или увезете као нову копију?</string>
+    <string name="favorite_list_import_exists_title">Плејлиста већ постоји</string>
+    <string name="favorite_list_import_target_message">Пронађено станица: %1$d. Увести у Све омиљене или као нову плејлисту?</string>
+    <string name="favorite_list_imported_default_name">Увезена плејлиста</string>
+    <string name="notify_playlist_imported">Увезено „%1$s“ (станица: %2$d)</string>
+    <string name="action_shuffle_play">Пусти насумичну станицу</string>
+    <string name="radio_browser_unreachable">radio-browser.info тренутно није доступан</string>
+    <string name="settings_show_scroll_buttons">Дугмад за навигацију померањем</string>
+    <string name="settings_show_scroll_buttons_desc">Прикажи дугмад за брзо померање на врх и дно у доњој десној траци за навигацију</string>
+    <string name="settings_show_shuffle_button">Дугме за насумично</string>
+    <string name="settings_show_shuffle_button_desc">Прикажи дугме за репродукцију насумичне станице у доњој десној траци за навигацију</string>
+    <string name="accessibility_recording_status_open_details">Прикажи детаље снимања</string>
+    <string name="action_schedule_recording">Закажи снимање</string>
+    <string name="dialog_replace_recording_remaining_info">Тренутни снимак: %1$s</string>
+    <string name="recording_end_tomorrow">Сутра, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Сутра (%1$s), %2$s</string>
+    <string name="recording_ends_at">Завршава се у %1$s</string>
+    <string name="recording_ends_at_remaining">Завршава се у %1$s (преостало %2$s)</string>
+    <string name="recording_failed">Снимање није успело</string>
+    <string name="recording_failed_missed">Заказано време је пропуштено</string>
+    <string name="recording_remaining">Преостало %1$s</string>
+    <string name="recording_status_elapsed">Протекло: %1$s</string>
+    <string name="recording_status_ends_at">Завршава се у: %1$s</string>
+    <string name="recording_status_remaining">Преостало: %1$s</string>
+    <string name="recording_status_size">Величина: %1$s</string>
+    <string name="recording_status_unlimited_detail">Док се ручно не заустави</string>
+    <string name="recording_switching_notification">Припрема заказаног снимања: %1$s</string>
+    <string name="schedule_recording_battery_message">Оптимизација батерије може зауставити заказана снимања док је телефон закључан. Подесите RadiOtter на Неограничено у подешавањима батерије за поуздано снимање у позадини.</string>
+    <string name="schedule_recording_battery_title">Ограничење батерије у позадини је активно</string>
+    <string name="schedule_recording_cancelled">Заказано снимање је отказано</string>
+    <string name="action_choose_station">Изабери станицу</string>
+    <string name="label_duration_summary">Трајање: %1$s</string>
+    <string name="label_end_time">Време завршетка</string>
+    <string name="schedule_recording_error_duration_long">Снимање не може трајати дуже од 24 сата.</string>
+    <string name="schedule_recording_error_duration_short">Снимање мора трајати најмање 1 минут.</string>
+    <string name="schedule_recording_error_failed">Није могуће заказати снимање.</string>
+    <string name="schedule_recording_error_no_station">Прво изаберите станицу.</string>
+    <string name="schedule_recording_error_past_time">Време почетка мора бити у будућности.</string>
+    <string name="schedule_recording_next_day_note">Завршава се следећег дана (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Ниједна станица није изабрана</string>
+    <string name="schedule_recording_no_stations_available">Нема доступних омиљених или недавних станица. Прво пустите или означите станицу звездицом.</string>
+    <string name="schedule_recording_permission_message">Да бисте започели снимање у тачно заказано време, дозволите тачне аларме за RadiOtter у подешавањима система.</string>
+    <string name="schedule_recording_permission_title">Потребна је дозвола за тачне аларме</string>
+    <string name="schedule_recording_saved">Заказано снимање: %1$s (%2$s)</string>
+    <string name="label_start_time">Време почетка</string>
+    <string name="label_station">Станица</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Пребаци на бројчаник сата</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Пребаци на унос са тастатуре</string>
+    <string name="schedule_recording_upcoming_title">Заказана снимања</string>
+    <string name="accessibility_date_disabled_repeat">Датум је онемогућен јер је понављање активно</string>
+    <string name="action_add_alarm">Додај аларм</string>
+    <string name="action_alarm">Аларм</string>
+    <string name="label_duration">Трајање</string>
+    <string name="label_hours">Сати</string>
+    <string name="label_minutes">Минути</string>
+    <string name="label_play_audio">Пусти аудио</string>
+    <string name="label_start_date">Датум почетка</string>
+    <string name="alarm_fallback_tone_message">Није могуће репродуковати станицу. Репродукује се тон аларма.</string>
+    <string name="settings_skip_queue_after_restart">Претходно/следеће након поновног покретања</string>
+    <string name="settings_skip_queue_history">Историја репродукције (класична)</string>
+    <string name="settings_skip_queue_source">Листа са које је станица пуштана</string>
+    <string name="action_audio_output">Аудио излаз</string>
+    <string name="action_exit_fullscreen">Изађи из целог екрана</string>
+    <string name="action_fullscreen_cover">Омот преко целог екрана</string>
+    <string name="action_open_in_new_window">Отвори у новом прозору</string>
+    <string name="audio_output_open_system_settings">Bluetooth и аудио подешавања</string>
+    <string name="drc_mode_gentle">Уравнотежено</string>
+    <string name="drc_mode_gentle_desc">Умерена компресија за свакодневно слушање</string>
+    <string name="drc_mode_night">Ноћни режим</string>
+    <string name="drc_mode_night_desc">Јака компресија против изненадних гласних скокова</string>
+    <string name="drc_mode_off">Искључено</string>
+    <string name="drc_mode_off_desc">Пун изворни динамички опсег</string>
+    <string name="drc_not_supported">Компресија динамичког опсега није подржана на овом уређају</string>
+    <string name="drc_station_use_global">Користи глобално подешавање</string>
+    <string name="drc_station_use_global_summary">Глобално: %1$s</string>
+    <string name="settings_drc_desc">Ублажава изненадне скокове јачине звука (нпр. гласне рекламе током тихих емисија)</string>
+    <string name="settings_drc_title">Компресија динамичког опсега</string>
+    <string name="label_high">Високо</string>
+    <string name="label_low">Ниско</string>
+    <string name="label_medium">Средње</string>
+    <string name="label_sensitivity">Осетљивост</string>
+    <string name="settings_shake_title">Покрет протресања</string>
+    <string name="shake_action_next">Следећа станица</string>
+    <string name="shake_action_next_desc">Пређи на следећу станицу на тренутној листи</string>
+    <string name="shake_action_off">Искључено</string>
+    <string name="shake_action_random">Насумична станица</string>
+    <string name="shake_action_random_desc">Пусти насумичну станицу (корисно и за брзо прегледање уз TalkBack)</string>
+    <string name="shake_haptic_feedback">Хаптички одзив</string>
+    <string name="shake_haptic_feedback_desc">Кратка вибрација када се открије протресање</string>
+    <string name="shake_ignore_while_recording">Занемари током снимања</string>
+    <string name="shake_ignore_while_recording_desc">Спречава случајне промене станице током активног снимања</string>
+    <string name="shake_ignored_recording_active">Протресање занемарено током снимања</string>
+    <string name="shake_random_source_all_stations">Све станице</string>
+    <string name="shake_random_source_all_stations_desc">Увек бирај насумично из целе базе станица</string>
+    <string name="shake_random_source_current_list">Тренутна листа</string>
+    <string name="shake_random_source_current_list_desc">Изабери између активних фаворита, плејлисте, филтера, претраге или пуне базе</string>
+    <string name="shake_scope_background_short">Позадина</string>
+    <string name="shake_section_action">Радња</string>
+    <string name="shake_section_options">Опције</string>
+    <string name="shake_section_random_source">Извор насумичне станице</string>
+    <string name="shake_sensitivity_high_desc">Реагује на блаже протресање</string>
+    <string name="shake_sensitivity_low_desc">Захтева чвршће протресање</string>
+    <string name="shake_sensitivity_medium_desc">Уравнотежено откривање протресања</string>
+    <string name="shake_work_in_background">Такође у позадини / при искљученом екрану</string>
+    <string name="shake_work_in_background_desc">Активно у позадини само док траје репродукција</string>
+</resources>

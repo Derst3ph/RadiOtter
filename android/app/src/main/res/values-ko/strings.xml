@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">이름</string>
+    <string name="detail_tags">태그</string>
+    <string name="detail_country">국가</string>
+    <string name="detail_create_shortcut">홈 화면에 추가</string>
+    <string name="detail_language">언어</string>
+    <string name="detail_weblink">웹 링크</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">재생</string>
+    <string name="detail_pause">일시정지</string>
+    <string name="detail_stop">중지</string>
+    <string name="detail_share">공유</string>
+    <string name="detail_play_in_AMARadio">RadiOtter에서 재생</string>
+
+    <string name="action_links">링크</string>
+    <string name="action_homepage">홈페이지</string>
+    <string name="action_favorite">즐겨찾기</string>
+    <string name="action_starred_add">즐겨찾기에 추가</string>
+    <string name="action_starred_remove">즐겨찾기에서 제거</string>
+
+    <string name="action_station_visit_website">웹사이트 방문</string>
+    <string name="action_station_copy_stream_url">스트림 URL 복사</string>
+    <string name="action_station_share">공유</string>
+
+    <string name="action_local">로컬</string>
+    <string name="action_skip_to_next">다음</string>
+    <string name="action_pause">일시정지</string>
+    <string name="action_skip_to_previous">이전</string>
+    <string name="action_resume">재개</string>
+    <string name="action_stop">중지</string>
+    <string name="action_search">검색</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_delete_history">기록 삭제</string>
+    <string name="action_delete_favorites">즐겨찾기 모두 삭제</string>
+    <string name="action_delete_stream_history">곡 기록 삭제</string>
+    <string name="action_ok">확인</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_top_click">최다 클릭</string>
+    <string name="action_toggle_view">보기 전환</string>
+    <string name="action_top_vote">최다 추천</string>
+    <string name="action_changed_lately">최근 변경</string>
+    <string name="action_currently_playing">현재 재생 중</string>
+    <string name="action_tags">태그</string>
+    <string name="action_countries">국가/지역</string>
+    <string name="action_languages">언어</string>
+    <string name="action_edit">편집</string>
+    <string name="action_copy_info">정보 복사</string>
+    <string name="action_rename_tab">탭 이름 변경</string>
+    <string name="error_filter_name_required">이 필터 탭의 이름을 먼저 입력하세요</string>
+    <string name="confirm_delete_filter_tab">\"%1$s\" 필터를 삭제하시겠습니까?</string>
+    <string name="filter_empty_title">나만의 라디오 방송국 피드 만들기</string>
+    <string name="filter_empty_desc">여러 기준을 조합하여 개인화된 보기를 만드세요. 다음을 사용하여 검색 범위를 좁힐 수 있습니다:</string>
+    <string name="filter_empty_filter_by">필터 기준</string>
+    <string name="filter_empty_filter_desc">국가, 라디오 방송국 이름, 태그 또는 언어</string>
+    <string name="filter_empty_sort_by">정렬 기준</string>
+    <string name="filter_empty_sort_desc">클릭수, 알파벳순, 추천수 또는 최근 변경순</string>
+    <string name="filter_empty_hint">이 보기를 저장하려면 위의 필드에 이름을 입력하세요!</string>
+    <string name="error_station_load">라디오 방송국에 연결할 수 없습니다</string>
+    <string name="error_list_update">Radio-Browser 서버에 연결할 수 없습니다</string>
+
+    <string name="error_no_connection">인터넷에 연결되어 있지 않습니다.</string>
+    <string name="warning_volume_zero">볼륨이 0입니다. 소리가 들리지 않을 수 있습니다.</string>
+
+    <string name="share_action">라디오 방송국 링크 공유 대상…</string>
+
+    <string name="nav_item_stations">라디오 방송국</string>
+    <string name="nav_item_starred">즐겨찾기</string>
+    <string name="nav_item_history">기록</string>
+    <string name="nav_item_settings">설정</string>
+
+    <string name="about_version">버전: %1$s</string>
+    <string name="detail_star">즐겨찾기에 추가</string>
+    <string name="detail_unstar">즐겨찾기에서 삭제</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">로딩 중…</string>
+
+    <string name="sleep_timer" formatted="true">취침 예약: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">선택한 시간 후에 재생 중지</string>
+    <string name="sleep_timer_apply">적용</string>
+    <string name="sleep_timer_clear">해제</string>
+    <string name="nav_item_add_sleep">취침 예약</string>
+
+    <string name="nav_item_save_playlist">즐겨찾기를 플레이리스트로 내보내기</string>
+    <string name="nav_item_load_playlist">플레이리스트에서 즐겨찾기 가져오기</string>
+    <string name="nav_item_save_history_playlist">기록을 플레이리스트로 내보내기</string>
+    <string name="confirm_overwrite_file">파일을 덮어쓰시겠습니까?</string>
+    <string name="dialog_hint_file_name">파일 이름 입력</string>
+    <string name="error_empty_field">이 필드는 필수입니다</string>
+    <string name="error_invalid_file_name">유효하지 않은 파일 이름</string>
+    <string name="label_button_cancel">취소</string>
+    <string name="label_button_overwrite">덮어쓰기</string>
+    <string name="notify_load_playlist_nok">플레이리스트를 가져올 수 없습니다</string>
+    <string name="notify_load_playlist_now">플레이리스트를 가져오는 중입니다. 잠시만 기다려 주세요…</string>
+    <string name="notify_load_playlist_ok">%1$d개의 방송국을 가져왔습니다</string>
+    <string name="notify_save_playlist_nok">플레이리스트를 내보낼 수 없습니다</string>
+    <string name="notify_save_playlist_now">플레이리스트를 내보내는 중입니다. 잠시만 기다려 주세요…</string>
+    <string name="notify_save_playlist_ok">플레이리스트를 성공적으로 내보냈습니다</string>
+    <string name="notify_sync_list_deleted_entries">목록의 로컬 방송국 %2$d개 중 %1$d개가 서버에 존재하지 않는 것으로 표시되었습니다</string>
+
+    <string name="searchpreference_clear_history">기록 삭제</string>
+    <string name="searchpreference_no_results">결과 없음</string>
+    <string name="searchpreference_search">검색…</string>
+    <string name="settings_appearance">표시 설정</string>
+    <string name="settings_theme_selection_title">테마</string>
+    <string name="theme_light">밝게</string>
+    <string name="theme_dark">어둡게</string>
+    <string name="theme_system">시스템 설정 따름</string>
+    <string name="settings_compact_style">컴팩트 모드</string>
+    <string name="settings_compact_style_desc_off">라디오 방송국 상세 정보와 함께 큰 아이콘 표시</string>
+    <string name="settings_compact_style_desc_on">상세 정보 없이 작은 아이콘 표시</string>
+    <string name="settings_bottom_navigation">하단 네비게이션</string>
+    <string name="settings_ui_scale">UI 크기 조절</string>
+    <string name="settings_language">언어</string>
+    <string name="ui_scale_compact">컴팩트</string>
+    <string name="ui_scale_standard">시스템 표준</string>
+    <string name="ui_scale_large">크게</string>
+    <string name="ui_scale_extra_large">매우 크게</string>
+
+    <string name="settings_interaction">상호작용</string>
+    <string name="settings_single_use_tags">드문 태그 표시</string>
+    <string name="settings_single_use_tags_desc_off">자주 사용되지 않는 태그는 표시하지 않음</string>
+    <string name="settings_single_use_tags_desc_on">자주 사용되지 않는 태그도 표시</string>
+
+    <string name="settings_show_broken">끊긴 라디오 방송국</string>
+    <string name="settings_show_broken_on">목록에 끊긴 라디오 방송국 표시</string>
+    <string name="settings_show_broken_off">목록에 끊긴 라디오 방송국 표시하지 않음</string>
+
+    <string name="settings_startup_behaviour">시작 동작</string>
+    <string name="action_grid_view">그리드 보기</string>
+    <string name="action_list_view">목록 보기</string>
+
+    <string name="startup_action_title">시작 시 동작</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">모든 라디오 방송국 표시</string>
+    <string name="startup_show_favorites">즐겨찾기 표시</string>
+    <string name="startup_show_history">기록 표시</string>
+    <string name="startup_show_last_view">마지막 보기</string>
+
+    <string name="settings_load_icons">라디오 방송국 아이콘 표시</string>
+    <string name="settings_load_icons_on">아이콘을 다운로드함</string>
+    <string name="settings_load_icons_off">아이콘을 다운로드하지 않음</string>
+
+    <string name="settings_auto_favorite">자동 즐겨찾기</string>
+    <string name="settings_auto_favorite_on">재생 시 라디오 방송국을 자동으로 즐겨찾기에 추가</string>
+    <string name="settings_auto_favorite_off">재생 시 라디오 방송국을 자동으로 즐겨찾기에 추가하지 않음</string>
+
+    <string name="settings_play">플레이어</string>
+    <string name="settings_auto_play_on_startup">자동 재생</string>
+    <string name="settings_auto_play_on_startup_on">시작 시 마지막 라디오 방송국 재생</string>
+    <string name="settings_auto_play_on_startup_off">시작 시 마지막 라디오 방송국 재생하지 않음</string>
+    <string name="settings_auto_off_on_startup">자동 중지</string>
+    <string name="settings_auto_off_on_startup_on">자동 재생과 함께 자동 중지 타이머 사용</string>
+    <string name="settings_auto_off_on_startup_off">자동 재생과 함께 자동 중지 타이머 사용하지 않음</string>
+    <string name="settings_auto_off_sleep_timer">자동 중지 타이머</string>
+    <string name="settings_auto_off_sleep_timer_desc">%1$s분 후 재생 중지</string>
+    <string name="settings_play_external">외부 플레이어 사용</string>
+    <string name="settings_play_external_desc_on">외부 플레이어로 라디오 방송국 재생</string>
+    <string name="settings_play_external_desc_off">RadiOtter로 라디오 방송국 재생</string>
+    <string name="settings_equalizer">이퀄라이저</string>
+
+    <string name="settings_connectivity">연결성</string>
+    <string name="settings_connect_timeout">연결 타임아웃</string>
+    <string name="settings_read_timeout">읽기 타임아웃</string>
+    <string name="settings_resume_timeout">재개 타임아웃</string>
+    <string name="settings_retry_timeout">재시도 타임아웃</string>
+    <string name="settings_retry_delay">재연결 지연</string>
+    <string name="settings_proxy">프록시</string>
+    <string name="settings_proxy_login">사용자 이름</string>
+    <string name="settings_proxy_password">비밀번호</string>
+    <string name="settings_proxy_action_test">테스트</string>
+    <string name="settings_proxy_working">%s에 성공적으로 연결되었습니다</string>
+    <string name="settings_proxy_not_working">%1$s에 연결 실패\n%2$s</string>
+    <string name="settings_proxy_invalid">제공된 프록시 값이 유효하지 않습니다</string>
+    <string name="ignore_proxy_settings_invalid">유효하지 않은 프록시 설정을 무시했습니다</string>
+    <string name="settings_seconds_format">%d초</string>
+    <string name="settings_milliseconds_format">%d밀리초</string>
+
+    <string name="settings_pause_when_noisy">헤드셋 연결 해제 시 일시정지</string>
+
+    <string name="settings_auto_resume_do_not_resume">재개하지 않음</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">유선 연결 시 재개</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">유선 헤드셋 연결 시 재생 재개</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">블루투스 연결 시 재개</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">블루투스 A2DP 장치 연결 시 재생 재개</string>
+
+    <string name="settings_auto_resume_on_any_connected">모든 연결 시 재개</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi 아님 경고</string>
+    <string name="settings_warn_no_wifi_on">Wi-Fi 연결 없이 재생할 때 경고</string>
+    <string name="settings_warn_no_wifi_off">Wi-Fi 연결 없어도 경고하지 않음</string>
+
+    <string name="notify_pre_play">연결 중</string>
+    <string name="notify_play">재생 중</string>
+    <string name="notify_paused">일시정지됨</string>
+    <string name="notify_metered_connection">종량제 연결</string>
+
+    <string name="notify_starred">라디오 방송국이 즐겨찾기에 추가되었습니다</string>
+    <string name="notify_autostarred">라디오 방송국이 자동으로 즐겨찾기에 추가되었습니다</string>
+    <string name="notify_unstarred">라디오 방송국이 즐겨찾기에서 제거되었습니다</string>
+    <string name="notify_deleted_favorites">즐겨찾기가 삭제되었습니다</string>
+    <string name="notify_deleted_history">기록이 삭제되었습니다</string>
+
+    <string name="notify_open_link_failure">링크를 열 수 있는 앱을 찾을 수 없습니다</string>
+
+    <string name="notify_station_removed_from_list">1개 제거됨</string>
+    <string name="action_station_removed_from_list_undo">실행 취소</string>
+
+    <string name="alert_delete_history">정말로 기록을 삭제하시겠습니까?</string>
+    <string name="alert_delete_favorites">정말로 즐겨찾기를 모두 삭제하시겠습니까?</string>
+    <string name="yes">예</string>
+    <string name="no">아니요</string>
+
+    <string name="alert_select_player">플레이어를 선택하세요</string>
+    <string name="alert_select_player_name">이름</string>
+    <string name="hostname">서버 주소</string>
+    <string name="port">네트워크 포트</string>
+
+    <string name="alert_press_back_to_exit">종료하려면 뒤로 버튼을 한 번 더 누르세요</string>
+
+    <string name="error_stream_url">스트림 URL 문제</string>
+    <string name="error_caching_stream">스트림 캐싱 문제</string>
+    <string name="error_play_stream">스트림을 재생할 수 없습니다</string>
+    <string name="error_stream_reconnect_timeout">스트림에 재연결할 수 없음: 타임아웃</string>
+    <string name="warning_no_network_trying_resume">네트워크 연결 없음. 연결 시 재개 시도 중.</string>
+    <string name="giving_up_resume">재생 재개 시도 중단</string>
+
+    <string name="error_grant_audiofocus">시스템에서 오디오 포커스 권한을 부여하지 않았습니다</string>
+
+    <string name="error_no_equalizer_found">이퀄라이저 앱을 찾을 수 없습니다</string>
+
+    <string name="player_info_status">상태:&#160;</string>
+    <string name="player_info_status_stopped">중지됨</string>
+    <string name="player_info_status_playing">재생 중</string>
+    <string name="player_info_transferred">전송된 데이터: %1$s</string>
+
+    <string name="tab_player_art">앨범 아트</string>
+    <string name="tab_player_info">정보</string>
+    <string name="tab_player_history">곡 기록</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">손상됨</string>
+    <string name="station_detail_deleted_on_server">삭제됨</string>
+
+    <string name="station_details_clicks">%1$d 클릭</string>
+    <string name="station_details_votes">%1$d 추천</string>
+
+    <string name="image_button_disable">비활성화</string>
+    <string name="image_button_delete">삭제</string>
+    <string name="image_button_more">더 보기</string>
+    <string name="image_button_less">간략히 보기</string>
+    <string name="image_button_repeat">반복</string>
+    <string name="image_button_dont_repeat">반복 안 함</string>
+    <string name="icon_click_trend_decreasing">인기 하락 중</string>
+    <string name="icon_click_trend_increasing">인기 상승 중</string>
+    <string name="icon_click_trend_stable">인기 유지 중</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% 광고 없음 및 개인 정보 보호</string>
+
+    <string name="action_play_in_external">외부 플레이어에서 재생</string>
+    <string name="action_choose_external_player">외부 플레이어 선택</string>
+
+    <string name="settings_disable_battery_optimization">백그라운드 재생</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">기타</string>
+    <string name="settings_rate_app">RadiOtter 평가하기</string>
+    <string name="settings_rate_app_summary">앱이 마음에 드신다면 Play 스토어에 리뷰를 남겨주세요!</string>
+    <string name="settings_rate_app_github">RadiOtter를 즐기고 계시나요?</string>
+    <string name="settings_rate_app_github_summary">GitHub에 별표를 남겨주세요! 이는 다른 사람들이 앱을 발견하는 데 도움이 되고 향후 개발을 지원합니다.</string>
+    <string name="settings_statistics">통계</string>
+    <string name="settings_about">RadiOtter 정보</string>
+
+    <string name="description_btn_skip_to_next">다음으로 건너뛰기</string>
+    <string name="description_btn_skip_to_previous">이전으로 건너뛰기</string>
+
+    <string-array name="weekdays">
+        <item>일</item>
+        <item>월</item>
+        <item>화</item>
+        <item>수</item>
+        <item>목</item>
+        <item>금</item>
+        <item>토</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">스트림 URL이 복사되었습니다</string>
+    <string name="notify_track_info_copied">곡 정보가 복사되었습니다</string>
+
+    <string-array name="actions_station_link">
+        <item>웹사이트 방문</item>
+        <item>스트림 URL 복사</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">데이터 요금제 연결 감지됨</string>
+    <string name="alert_metered_connection_message">데이터 요금이 발생할 수 있습니다. 계속하려면 \'확인\'을 누르세요.</string>
+    <string name="nav_item_statistics">통계</string>
+    <string name="nav_item_about">정보</string>
+    <string name="refresh">새로고침</string>
+    <string name="action_filter">필터</string>
+    <string name="filter_country">국가</string>
+    <string name="filter_tag">태그</string>
+    <string name="filter_language">언어</string>
+    <string name="filter_sort_by">정렬 기준</string>
+    <string name="filter_reverse">순서 반전</string>
+    <string name="filter_apply">필터 적용</string>
+    <string name="sort_name">이름</string>
+    <string name="sort_votes">추천수</string>
+    <string name="sort_clicks">클릭수</string>
+    <string name="sort_lastchange">마지막 변경</string>
+    <string name="filter_select_country">국가 선택</string>
+    <string name="filter_select_language">언어 선택</string>
+    <string name="filter_type_tag">태그 입력…</string>
+    <string name="filter_tap_to_configure">탭하여 설정</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">라디오 방송국 로고</string>
+    <string name="accessibility_favorite_selected">즐겨찾기, 선택됨</string>
+    <string name="accessibility_favorite_not_selected">즐겨찾기, 선택 안 됨</string>
+    <string name="accessibility_category_icon">카테고리 아이콘</string>
+    <string name="accessibility_playing">현재 재생 중</string>
+    <string name="accessibility_menu">메뉴 열기</string>
+    <string name="accessibility_search_back">검색 닫기</string>
+    <string name="accessibility_filter_reverse">정렬 순서 반전</string>
+    <string name="accessibility_clear_text">텍스트 지우기</string>
+    <string name="accessibility_back">뒤로</string>
+    <string name="accessibility_configure">구성</string>
+    <string name="accessibility_close">닫기</string>
+    <string name="accessibility_add_filter">필터 추가</string>
+    <string name="accessibility_station_options">라디오 방송국 옵션</string>
+    <string name="not_applicable">해당 없음</string>
+    <string name="accessibility_station_description">방송국: %1$s, 언어: %2$s, 태그: %3$s</string>
+
+    <string name="error_no_file_manager">시스템 파일 관리자를 찾을 수 없습니다. 파일 탐색기가 설치되어 활성화되어 있는지 확인하세요.</string>
+    <string name="error_no_browser">웹 브라우저를 찾을 수 없습니다. 이 링크를 열려면 브라우저를 설치하세요.</string>
+    <string name="error_no_homepage">이 라디오 방송국에 사용할 수 있는 홈페이지가 없습니다.</string>
+    <string name="label_custom">사용자 지정</string>
+    <string name="action_add_custom">사용자 지정 라디오 방송국 추가</string>
+    <string name="station_name">라디오 방송국 이름</string>
+    <string name="stream_url">스트림 URL</string>
+    <string name="favicon_url">방송국 로고 URL (Favicon)</string>
+    <string name="select_image">이미지 선택</string>
+    <string name="error_invalid_url">유효한 URL을 입력하세요</string>
+    <string name="action_save">저장</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">빠른 플레이어 컨트롤</string>
+    <string name="widget_description_full">플레이어 및 라디오 방송국 목록</string>
+
+    <string name="settings_auto_db_update">백그라운드 데이터 동기화</string>
+    <string name="settings_auto_db_update_desc">Radio-Browser API를 통해 라디오 방송국 데이터베이스를 자동 업데이트합니다(권장).</string>
+    <string name="settings_station_click_counter">라디오 방송국 클릭 카운터</string>
+    <string name="settings_station_click_counter_desc">익명으로 재생 이벤트를 공유하여 Radio-Browser 통계를 지원합니다.</string>
+
+    <string name="settings_remove_notification_on_stop">정지 시 알림 제거</string>
+    <string name="settings_remove_notification_on_stop_desc">재생이 정지되면 미디어 알림을 자동으로 제거합니다</string>
+    <string name="settings_auto_resume_audio_focus">오디오 포커스 손실 후 재개</string>
+    <string name="settings_auto_resume_audio_focus_desc">전화 통화, 알람 또는 기타 오디오 중지 후 자동으로 재생을 재개합니다.</string>
+
+    <string name="settings_backup_restore">백업 및 복원</string>
+    <string name="settings_export_backup">전체 백업 생성 (ZIP)</string>
+    <string name="settings_export_backup_desc">모든 즐겨찾기, 사용자 지정 방송국 및 아이콘을 ZIP 파일로 저장합니다</string>
+    <string name="settings_import_backup">백업 복원 (ZIP)</string>
+    <string name="settings_import_backup_desc">ZIP 백업 파일에서 즐겨찾기 및 사용자 지정 방송국을 복원합니다</string>
+    <string name="backup_export_success">백업이 성공적으로 저장되었습니다</string>
+    <string name="backup_export_error">백업 저장 실패</string>
+    <string name="backup_import_success">백업이 성공적으로 복원되었습니다</string>
+    <string name="backup_import_error">백업 복원 실패</string>
+
+    <string name="database_summary_title">로컬 데이터베이스</string>
+    <string name="database_total_stations">총 라디오 방송국</string>
+    <string name="database_last_sync">최근 업데이트</string>
+    <string name="database_update_now">지금 데이터베이스 업데이트</string>
+    <string name="database_full_update">데이터베이스 업데이트</string>
+    <string name="database_syncing">동기화 중…</string>
+    <string name="database_downloading">다운로드 중…</string>
+    <string name="database_stations_loaded">%1$s개 라디오 방송국</string>
+    <string name="database_sync_channel_name">라디오 방송국 데이터베이스 동기화</string>
+    <string name="database_sync_success">방송국 데이터베이스 업데이트가 성공적으로 완료되었습니다</string>
+    <string name="database_error_no_connection">인터넷 연결이 없습니다</string>
+    <string name="database_error_no_space">디스크 공간이 부족합니다</string>
+    <string name="database_error_failed">데이터베이스 업데이트 실패</string>
+
+    <string name="settings_disable_battery_optimization_desc">화면이 꺼진 상태에서도 재생을 유지하려면 배터리 사용량을 \'제한 없음\'으로 설정하세요.</string>
+    <string name="battery_opt_open_settings">설정 열기</string>
+    <string name="battery_opt_later">나중에</string>
+
+    <string name="cast_network_title">Cast 기기 찾기</string>
+    <string name="cast_network_reason">Wi-Fi에서 Cast 스피커와 TV를 찾아 연결하려면 로컬 네트워크 액세스를 허용하세요. 액세스를 허용한 후 전송을 다시 탭하여 기기를 선택하세요.</string>
+    <string name="cast_network_denied">로컬 네트워크 액세스가 비활성화되었습니다. 앱 설정에서 주변 기기를 허용한 다음 전송을 다시 탭하세요. 이 휴대전화에서는 계속해서 라디오를 재생할 수 있습니다.</string>
+    <string name="cast_network_settings">설정 열기</string>
+    <string name="cast_network_continue">계속</string>
+
+    <string name="action_later">나중에</string>
+
+    <string name="action_open_file_location">파일 위치 열기</string>
+    <string name="action_record">녹음</string>
+    <string name="tab_recordings">녹음</string>
+    <string name="chapters">장</string>
+    <string name="error_cannot_open_file">파일을 열 수 없습니다</string>
+    <string name="error_external_player_not_found">외부 오디오 플레이어 앱을 찾을 수 없습니다</string>
+    <string name="error_sharing">공유 오류</string>
+
+    <string name="accessibility_reorder">방송국 이동</string>
+    <string name="action_stop_recording">녹음 중지</string>
+    <string name="filter_all">전체</string>
+    <string name="filter_date">날짜</string>
+    <string name="filter_date_from">시작일</string>
+    <string name="filter_date_to">종료일</string>
+    <string name="notify_recording_saved">녹음이 저장되었습니다</string>
+    <string name="timer_infinite">무제한</string>
+    <string name="accessibility_maximize_player">플레이어 최대화</string>
+    <string name="accessibility_minimize_player">플레이어 최소화</string>
+    <string name="accessibility_reorder_station">%1$s 순서 변경</string>
+    <string name="action_move_down">아래로 이동</string>
+    <string name="action_move_to_top">맨 위로 이동</string>
+    <string name="action_move_up">위로 이동</string>
+    <string name="action_pause_recording">녹음 일시정지</string>
+    <string name="action_play_recording">녹음 재생</string>
+    <string name="dialog_move_to_position_title">"%1$s" 위치 이동</string>
+    <string name="label_current_position">(현재)</string>
+    <string name="accessibility_filter_date_from">시작 날짜: %1$s</string>
+    <string name="accessibility_filter_date_to">종료 날짜: %1$s</string>
+    <string name="accessibility_filter_station">방송국 필터: %1$s</string>
+    <string name="accessibility_playback_speed">재생 속도 %1$s</string>
+    <string name="accessibility_seek_slider">재생 위치</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">재생 속도 변경</string>
+    <string name="action_clear_date_filter">날짜 필터 지우기</string>
+    <string name="action_clear_station_filter">방송국 필터 지우기</string>
+    <string name="action_forward_15s">15초 앞으로</string>
+    <string name="action_reset_playback_speed">재생 속도를 1x로 초기화</string>
+    <string name="action_rewind_15s">15초 뒤로</string>
+    <string name="action_scroll_to_top">맨 위로 스크롤</string>
+    <string name="dialog_replace_recording_message">"%1$s" 녹음이 진행 중입니다. 현재 녹음을 중지 및 저장하고 "%2$s" 녹음을 시작하시겠습니까?</string>
+    <string name="dialog_replace_recording_title">녹음 진행 중</string>
+    <string name="filter_all_stations">모든 방송국</string>
+    <string name="filter_date_any">모든 날짜</string>
+    <string name="accessibility_sleep_timer_active_remaining">활성, %1$s 남음</string>
+    <string name="accessibility_filter_playlist">재생목록 필터: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s 삭제</string>
+    <string name="accessibility_playlist_edit_stations">%1$s의 방송국 편집</string>
+    <string name="accessibility_playlist_rename">%1$s 이름 변경</string>
+    <string name="action_clear_playlist_filter">재생목록 필터 지우기</string>
+    <string name="action_manage_station_playlists">재생목록에 추가</string>
+    <string name="action_remove_from_playlist">"%1$s"에서 제거</string>
+    <string name="action_scroll_to_bottom">맨 아래로 스크롤</string>
+    <string name="favorite_list_add_stations">즐겨찾기 추가</string>
+    <string name="favorite_list_all">전체</string>
+    <string name="favorite_list_assign_title">재생목록에 추가</string>
+    <string name="favorite_list_create">새 재생목록</string>
+    <string name="favorite_list_delete_message">"%1$s" 재생목록을 삭제할까요? 방송국은 즐겨찾기에 그대로 유지됩니다.</string>
+    <string name="favorite_list_delete_title">재생목록 삭제</string>
+    <string name="favorite_list_edit_stations">방송국 편집</string>
+    <string name="favorite_list_empty">재생목록이 비어 있습니다</string>
+    <string name="favorite_list_manage">재생목록 관리</string>
+    <string name="favorite_list_name_hint">재생목록 이름</string>
+    <string name="favorite_list_none_yet">아직 재생목록이 없습니다. 즐겨찾기를 정리하려면 새 재생목록을 만드세요.</string>
+    <string name="favorite_list_rename">재생목록 이름 변경</string>
+    <string name="action_reset">초기화</string>
+    <string name="action_station_gain">방송국 볼륨</string>
+    <string name="cover_art_disabled_hint">앨범 아트 검색이 꺼져 있습니다. MusicBrainz 또는 iTunes로 활성화하려면 여기를 탭하세요.</string>
+    <string name="cover_art_enable_label">앨범 아트 검색 활성화</string>
+    <string name="cover_art_privacy_notice">개인정보 보호: 활성화하면 커버 아트를 가져오기 위해 현재 곡의 메타데이터(아티스트, 제목, 앨범)가 선택한 외부 서비스(MusicBrainz / Apple Music)로 전송됩니다. 끄면 전송되지 않습니다.</string>
+    <string name="cover_art_provider_off">끄기 (방송국 로고만)</string>
+    <string name="eq_active_on_playback">재생이 시작되면 설정이 적용됩니다</string>
+    <string name="eq_enable">이퀄라이저 활성화</string>
+    <string name="eq_not_supported">이 기기에서는 이퀄라이저가 지원되지 않습니다</string>
+    <string name="eq_station_override">이 방송국 전용 이퀄라이저</string>
+    <string name="eq_using_global">전역 이퀄라이저 사용 중</string>
+    <string name="fcast_connect">연결</string>
+    <string name="fcast_connected_content_desc">FCast 기기에 연결됨</string>
+    <string name="fcast_connected_to">연결됨 (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s에 연결 중…</string>
+    <string name="fcast_connection_failed">연결 실패: %1$s</string>
+    <string name="fcast_dialog_title">FCast 기기</string>
+    <string name="fcast_disconnect">연결 해제</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 또는 host:46899</string>
+    <string name="fcast_manual_connect_label">IP 또는 호스트 이름으로 연결</string>
+    <string name="fcast_manual_invalid">유효한 IP 주소 또는 호스트 이름을 입력하세요</string>
+    <string name="fcast_no_devices_found">네트워크에서 FCast 수신기를 찾을 수 없습니다.</string>
+    <string name="fcast_searching">FCast 수신기 검색 중…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android에서 백그라운드 재생을 재개하려면 미디어 알림이 필요합니다.</string>
+    <string name="settings_cast_backend">캐스팅 프로토콜</string>
+    <string name="settings_cover_art_lookup">온라인 앨범 아트 검색</string>
+    <string name="settings_volume_normalization">볼륨 정규화</string>
+    <string name="settings_volume_normalization_desc">라디오 방송국 간 음량을 자동으로 균형 있게 조절</string>
+    <string name="station_gain_desc">이 방송국의 음량을 조절합니다 (자동 정규화 사용 여부와 관계없이 작동)</string>
+    <string name="fcast_volume">볼륨</string>
+    <string name="settings_android_auto_layout">Android Auto 방송국 보기</string>
+    <string name="tab_player_cover">커버</string>
+    <string name="track_search_group_commercial">상업용 / 계정 또는 구독</string>
+    <string name="track_search_group_free">무료 / 로그인 불필요</string>
+    <string name="track_search_group_open">개방형 / 카탈로그 데이터베이스</string>
+    <string name="track_search_web">웹 검색</string>
+    <string name="accessibility_playlist_export">%1$s 내보내기</string>
+    <string name="action_replace">바꾸기</string>
+    <string name="favorite_list_export">재생목록 내보내기</string>
+    <string name="favorite_list_import">재생목록 가져오기</string>
+    <string name="favorite_list_import_copy">사본으로 가져오기</string>
+    <string name="favorite_list_import_exists_message">"%1$s" 재생목록이 이미 있습니다. 바꾸시겠습니까, 아니면 새 사본으로 가져오시겠습니까?</string>
+    <string name="favorite_list_import_exists_title">재생목록이 이미 있습니다</string>
+    <string name="favorite_list_import_target_message">%1$d개 방송국을 찾았습니다. 모든 즐겨찾기에 가져올까요, 아니면 새 재생목록으로 가져올까요?</string>
+    <string name="favorite_list_imported_default_name">가져온 재생목록</string>
+    <string name="notify_playlist_imported">"%1$s" 가져옴 (방송국 %2$d개)</string>
+    <string name="action_shuffle_play">임의 방송국 재생</string>
+    <string name="radio_browser_unreachable">현재 radio-browser.info에 연결할 수 없습니다</string>
+    <string name="settings_show_scroll_buttons">스크롤 탐색 버튼</string>
+    <string name="settings_show_scroll_buttons_desc">오른쪽 하단 탐색 모음에 빠른 위로 및 아래로 스크롤 버튼 표시</string>
+    <string name="settings_show_shuffle_button">셔플 버튼</string>
+    <string name="settings_show_shuffle_button_desc">오른쪽 하단 탐색 모음에 임의 방송국 재생 버튼 표시</string>
+    <string name="accessibility_recording_status_open_details">녹음 세부정보 보기</string>
+    <string name="action_schedule_recording">녹음 예약</string>
+    <string name="dialog_replace_recording_remaining_info">현재 녹음: %1$s</string>
+    <string name="recording_end_tomorrow">내일 %1$s</string>
+    <string name="recording_end_tomorrow_with_date">내일 (%1$s) %2$s</string>
+    <string name="recording_ends_at">%1$s에 종료</string>
+    <string name="recording_ends_at_remaining">%1$s에 종료 (%2$s 남음)</string>
+    <string name="recording_failed">녹음 실패</string>
+    <string name="recording_failed_missed">예약 시간을 놓쳤습니다</string>
+    <string name="recording_remaining">%1$s 남음</string>
+    <string name="recording_status_elapsed">경과 시간: %1$s</string>
+    <string name="recording_status_ends_at">종료 시간: %1$s</string>
+    <string name="recording_status_remaining">남은 시간: %1$s</string>
+    <string name="recording_status_size">크기: %1$s</string>
+    <string name="recording_status_unlimited_detail">수동으로 중지할 때까지</string>
+    <string name="recording_switching_notification">예약 녹음 준비 중: %1$s</string>
+    <string name="schedule_recording_battery_message">화면이 잠겨 있을 때 배터리 최적화로 인해 예약 녹음이 중단될 수 있습니다. 안정적인 백그라운드 녹음을 위해 배터리 설정에서 RadiOtter를 제한 없음으로 설정하세요.</string>
+    <string name="schedule_recording_battery_title">백그라운드 배터리 제한 활성화됨</string>
+    <string name="schedule_recording_cancelled">예약 녹음이 취소되었습니다</string>
+    <string name="action_choose_station">방송국 선택</string>
+    <string name="label_duration_summary">길이: %1$s</string>
+    <string name="label_end_time">종료 시간</string>
+    <string name="schedule_recording_error_duration_long">녹음 시간은 24시간을 초과할 수 없습니다.</string>
+    <string name="schedule_recording_error_duration_short">녹음 길이는 최소 1분 이상이어야 합니다.</string>
+    <string name="schedule_recording_error_failed">녹음을 예약할 수 없습니다.</string>
+    <string name="schedule_recording_error_no_station">먼저 방송국을 선택하세요.</string>
+    <string name="schedule_recording_error_past_time">시작 시간은 미래 시간이어야 합니다.</string>
+    <string name="schedule_recording_next_day_note">다음 날 종료 (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">선택된 방송국 없음</string>
+    <string name="schedule_recording_no_stations_available">즐겨찾기 또는 최근 방송국이 없습니다. 먼저 방송국을 재생하거나 별표를 누르세요.</string>
+    <string name="schedule_recording_permission_message">정확한 예약 시간에 녹음을 시작하려면 시스템 설정에서 RadiOtter의 정확한 알람을 허용하세요.</string>
+    <string name="schedule_recording_permission_title">정확한 알람 권한 필요</string>
+    <string name="schedule_recording_saved">녹음 예약됨: %1$s (%2$s)</string>
+    <string name="label_start_time">시작 시간</string>
+    <string name="label_station">방송국</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">시계 다이얼로 전환</string>
+    <string name="schedule_recording_time_picker_switch_to_input">키보드 입력으로 전환</string>
+    <string name="schedule_recording_upcoming_title">예약된 녹음</string>
+    <string name="accessibility_date_disabled_repeat">반복이 활성화되어 날짜가 비활성화되었습니다</string>
+    <string name="action_add_alarm">알람 추가</string>
+    <string name="action_alarm">알람</string>
+    <string name="label_duration">길이</string>
+    <string name="label_hours">시간</string>
+    <string name="label_minutes">분</string>
+    <string name="label_play_audio">오디오 재생</string>
+    <string name="label_start_date">시작일</string>
+    <string name="alarm_fallback_tone_message">방송국을 재생할 수 없습니다. 알람음이 재생 중입니다.</string>
+    <string name="settings_skip_queue_after_restart">다시 시작한 후 이전/다음</string>
+    <string name="settings_skip_queue_history">재생 기록 (클래식)</string>
+    <string name="settings_skip_queue_source">방송국이 재생된 목록</string>
+    <string name="action_audio_output">오디오 출력</string>
+    <string name="action_exit_fullscreen">전체 화면 종료</string>
+    <string name="action_fullscreen_cover">전체 화면 커버</string>
+    <string name="action_open_in_new_window">새 창에서 열기</string>
+    <string name="audio_output_open_system_settings">Bluetooth 및 오디오 설정</string>
+    <string name="drc_mode_gentle">균형</string>
+    <string name="drc_mode_gentle_desc">일상 청취를 위한 적당한 압축</string>
+    <string name="drc_mode_night">야간 모드</string>
+    <string name="drc_mode_night_desc">갑작스러운 큰 음량 변화에 대한 강한 압축</string>
+    <string name="drc_mode_off">끄기</string>
+    <string name="drc_mode_off_desc">원래의 전체 다이내믹 레인지</string>
+    <string name="drc_not_supported">이 기기에서는 다이내믹 레인지 압축이 지원되지 않습니다</string>
+    <string name="drc_station_use_global">전역 설정 사용</string>
+    <string name="drc_station_use_global_summary">전역: %1$s</string>
+    <string name="settings_drc_desc">갑작스러운 음량 급증을 부드럽게 줄입니다(예: 조용한 프로그램 중 큰 광고)</string>
+    <string name="settings_drc_title">다이내믹 레인지 압축</string>
+    <string name="label_high">높음</string>
+    <string name="label_low">낮음</string>
+    <string name="label_medium">중간</string>
+    <string name="label_sensitivity">민감도</string>
+    <string name="settings_shake_title">흔들기 제스처</string>
+    <string name="shake_action_next">다음 방송국</string>
+    <string name="shake_action_next_desc">현재 목록의 다음 방송국으로 이동합니다</string>
+    <string name="shake_action_off">끄기</string>
+    <string name="shake_action_random">무작위 방송국</string>
+    <string name="shake_action_random_desc">무작위 방송국을 재생합니다(TalkBack으로 빠르게 탐색할 때도 유용합니다)</string>
+    <string name="shake_haptic_feedback">햅틱 피드백</string>
+    <string name="shake_haptic_feedback_desc">흔들림이 감지되면 짧게 진동합니다</string>
+    <string name="shake_ignore_while_recording">녹음 중 무시</string>
+    <string name="shake_ignore_while_recording_desc">녹음 중 실수로 방송국이 바뀌는 것을 방지합니다</string>
+    <string name="shake_ignored_recording_active">녹음 중이라 흔들기가 무시되었습니다</string>
+    <string name="shake_random_source_all_stations">모든 방송국</string>
+    <string name="shake_random_source_all_stations_desc">항상 전체 방송국 데이터베이스에서 무작위로 선택합니다</string>
+    <string name="shake_random_source_current_list">현재 목록</string>
+    <string name="shake_random_source_current_list_desc">활성 즐겨찾기, 재생목록, 필터, 검색 또는 전체 데이터베이스에서 선택합니다</string>
+    <string name="shake_scope_background_short">백그라운드</string>
+    <string name="shake_section_action">동작</string>
+    <string name="shake_section_options">옵션</string>
+    <string name="shake_section_random_source">무작위 방송국 출처</string>
+    <string name="shake_sensitivity_high_desc">더 약한 흔들림에도 반응합니다</string>
+    <string name="shake_sensitivity_low_desc">더 강한 흔들림이 필요합니다</string>
+    <string name="shake_sensitivity_medium_desc">균형 잡힌 흔들림 감지</string>
+    <string name="shake_work_in_background">백그라운드 / 화면 꺼짐에서도 사용</string>
+    <string name="shake_work_in_background_desc">재생 중일 때만 백그라운드에서 활성화됩니다</string>
+</resources>

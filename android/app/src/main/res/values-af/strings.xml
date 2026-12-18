@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Naam</string>
+    <string name="detail_tags">Etikette</string>
+    <string name="detail_country">Land</string>
+    <string name="detail_create_shortcut">Voeg by tuisskerm</string>
+    <string name="detail_language">Taal</string>
+    <string name="detail_weblink">Webskakel</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Speel</string>
+    <string name="detail_pause">Pouseer</string>
+    <string name="detail_stop">Stop</string>
+    <string name="detail_share">Deel</string>
+    <string name="detail_play_in_AMARadio">Speel in RadiOtter</string>
+
+    <string name="action_links">Skakels</string>
+    <string name="action_homepage">Tuisblad</string>
+    <string name="action_favorite">Gunsteling</string>
+    <string name="action_starred_add">Voeg by gunstelinge</string>
+    <string name="action_starred_remove">Verwyder uit gunstelinge</string>
+
+    <string name="action_station_visit_website">Besoek webtuiste</string>
+    <string name="action_station_copy_stream_url">Kopieer stroom-URL</string>
+    <string name="action_station_share">Deel</string>
+
+    <string name="action_local">Plaaslik</string>
+    <string name="action_skip_to_next">Volgende</string>
+    <string name="action_pause">Pouseer</string>
+    <string name="action_skip_to_previous">Vorige</string>
+    <string name="action_resume">Hervat</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_search">Soek</string>
+    <string name="action_delete">Vee uit</string>
+    <string name="action_delete_history">Vee geskiedenis uit</string>
+    <string name="action_delete_favorites">Vee alle gunstelinge uit</string>
+    <string name="action_delete_stream_history">Maak snitgeskiedenis skoon</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="action_top_click">Gewildste kliks</string>
+    <string name="action_toggle_view">Wissel aansig</string>
+    <string name="action_top_vote">Meeste stemme</string>
+    <string name="action_changed_lately">Onlangs gewysig</string>
+    <string name="action_currently_playing">Speel tans</string>
+    <string name="action_tags">Etikette</string>
+    <string name="action_countries">Lande/Streke</string>
+    <string name="action_languages">Tale</string>
+    <string name="action_edit">Wysig</string>
+    <string name="action_copy_info">Kopieer inligting</string>
+    <string name="action_rename_tab">Hernoem oortjie</string>
+
+    <string name="error_filter_name_required">Voer asseblief eers \'n naam vir hierdie filteroortjie in</string>
+    <string name="confirm_delete_filter_tab">Is jy seker jy wil die filter \"%1$s\" uitvee?</string>
+    <string name="filter_empty_title">Bou jou eie radiostasiestroom</string>
+    <string name="filter_empty_desc">Skep \'n persoonlike aansig deur verskeie kriteria te kombineer. Jy kan jou soektog beperk deur:</string>
+    <string name="filter_empty_filter_by">Filter volgens:</string>
+    <string name="filter_empty_filter_desc">Land, Radiostasienaam, Etikette of Taal</string>
+    <string name="filter_empty_sort_by">Sorteer volgens:</string>
+    <string name="filter_empty_sort_desc">Klieks, Alfabet, Stemme of Laaste verandering</string>
+    <string name="filter_empty_hint">Tik \'n naam in die veld hierbo om hierdie aansig te stoor!</string>
+
+    <string name="error_station_load">Kon nie aan radiostasie koppel nie</string>
+    <string name="error_list_update">Kon nie aan Radio-Browser-bediener koppel nie</string>
+
+    <string name="error_no_connection">Geen internetverbinding beskikbaar nie</string>
+    <string name="warning_volume_zero">Volume is op nul. Jy sal dalk niks hoor nie.</string>
+
+    <string name="share_action">Deel radiostasieskakel met…</string>
+
+    <string name="nav_item_stations">Radiostasies</string>
+    <string name="nav_item_starred">Gunstelinge</string>
+    <string name="nav_item_history">Geskiedenis</string>
+    <string name="nav_item_settings">Instellings</string>
+
+    <string name="about_version">Weergawe: %1$s</string>
+    <string name="detail_star">Voeg by gunstelinge</string>
+    <string name="detail_unstar">Verwyder uit gunstelinge</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Laai tans…</string>
+
+    <string name="sleep_timer" formatted="true">Slaapafteller: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Stop speel na die gekose minuut</string>
+    <string name="sleep_timer_apply">Pas toe</string>
+    <string name="sleep_timer_clear">Maak skoon</string>
+    <string name="nav_item_add_sleep">Slaapafteller</string>
+
+    <string name="nav_item_save_playlist">Voer gunstelinge uit as snitlys</string>
+    <string name="nav_item_load_playlist">Voer gunstelinge in vanaf snitlys</string>
+    <string name="nav_item_save_history_playlist">Voer geskiedenis uit as snitlys</string>
+    <string name="confirm_overwrite_file">Oorskryf die lêer?</string>
+    <string name="dialog_hint_file_name">Voer lêernaam in</string>
+    <string name="error_empty_field">Hierdie veld word vereis</string>
+    <string name="error_invalid_file_name">Ongeldige lêernaam</string>
+    <string name="label_button_cancel">Kanselleer</string>
+    <string name="label_button_overwrite">Oorskryf</string>
+    <string name="notify_load_playlist_nok">Kon nie snitlys invoer nie</string>
+    <string name="notify_load_playlist_now">Voer snitlys in, wag asseblief…</string>
+    <string name="notify_load_playlist_ok">%1$d stasies ingevoer</string>
+    <string name="notify_save_playlist_nok">Kon nie snitlys uitvoer nie</string>
+    <string name="notify_save_playlist_now">Voer snitlys uit, wag asseblief…</string>
+    <string name="notify_save_playlist_ok">Snitlys suksesvol uitgevoer</string>
+    <string name="notify_sync_list_deleted_entries">%1$d van %2$d plaaslike stasies in die lys is as nie-bestaande op die bediener gemerk</string>
+
+    <string name="searchpreference_clear_history">Vee geskiedenis uit</string>
+    <string name="searchpreference_no_results">Geen resultate nie</string>
+    <string name="searchpreference_search">Soek…</string>
+    <string name="settings_appearance">Voorkoms</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Lig</string>
+    <string name="theme_dark">Donker</string>
+    <string name="theme_system">Volg stelsel</string>
+    <string name="settings_compact_style">Kompakte modus</string>
+    <string name="settings_compact_style_desc_off">Groot ikoon met radiostasie-besonderhede</string>
+    <string name="settings_compact_style_desc_on">Klein ikoon sonder radiostasie-besonderhede</string>
+    <string name="settings_bottom_navigation">Onderste navigasie</string>
+    <string name="settings_ui_scale">UI-skalering</string>
+    <string name="settings_language">Taal</string>
+    <string name="ui_scale_compact">Kompak</string>
+    <string name="ui_scale_standard">Stelselstandaard</string>
+    <string name="ui_scale_large">Groot</string>
+    <string name="ui_scale_extra_large">Baie groot</string>
+
+    <string name="settings_interaction">Interaksie</string>
+    <string name="settings_single_use_tags">Wys etikette wat min gebruik word</string>
+    <string name="settings_single_use_tags_desc_off">Etikette wat min gebruik word, sal nie gewys word nie</string>
+    <string name="settings_single_use_tags_desc_on">Etikette wat min gebruik word, sal gewys word</string>
+
+    <string name="settings_show_broken">Defekte stasies</string>
+    <string name="settings_show_broken_on">Wys defekte radiostasies in lyste</string>
+    <string name="settings_show_broken_off">Moenie defekte radiostasies in lyste wys nie</string>
+
+    <string name="settings_startup_behaviour">Begin-gedrag</string>
+    <string name="action_grid_view">Rooster-aansig</string>
+    <string name="action_list_view">Lys-aansig</string>
+
+    <string name="startup_action_title">Begin-aksie</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Wys alle radiostasies</string>
+    <string name="startup_show_favorites">Wys gunstelinge</string>
+    <string name="startup_show_history">Wys geskiedenis</string>
+    <string name="startup_show_last_view">Laaste aansig</string>
+
+    <string name="settings_load_icons">Wys radiostasie-ikone</string>
+    <string name="settings_load_icons_on">Ikone sal afgelaai word</string>
+    <string name="settings_load_icons_off">Ikone sal nie afgelaai word nie</string>
+
+    <string name="settings_auto_favorite">Outo-gunstelinge</string>
+    <string name="settings_auto_favorite_on">Voeg stasies outomaties by gunstelinge wanneer dit gespeel word</string>
+    <string name="settings_auto_favorite_off">Moenie stasies outomaties by gunstelinge voeg wanneer dit gespeel word nie</string>
+
+    <string name="settings_play">Speler</string>
+    <string name="settings_auto_play_on_startup">Outo-speel</string>
+    <string name="settings_auto_play_on_startup_on">Speel laaste radiostasie by begin</string>
+    <string name="settings_auto_play_on_startup_off">Moenie laaste radiostasie by begin speel nie</string>
+    <string name="settings_auto_off_on_startup">Outo-stop</string>
+    <string name="settings_auto_off_on_startup_on">Gebruik outo-stop-afteller met outo-speel</string>
+    <string name="settings_auto_off_on_startup_off">Moenie outo-stop-afteller met outo-speel gebruik nie</string>
+    <string name="settings_auto_off_sleep_timer">Outo-stop-afteller</string>
+    <string name="settings_auto_off_sleep_timer_desc">Stop speel na %1$s minute</string>
+    <string name="settings_play_external">Aktiveer eksterne speler</string>
+    <string name="settings_play_external_desc_on">Speel radiostasies met eksterne speler</string>
+    <string name="settings_play_external_desc_off">Speel radiostasies met RadiOtter</string>
+    <string name="settings_equalizer">Toonbeheer</string>
+
+    <string name="settings_connectivity">Konnektiwiteit</string>
+    <string name="settings_connect_timeout">Konneksie-uitteltyd</string>
+    <string name="settings_read_timeout">Lees-uitteltyd</string>
+    <string name="settings_resume_timeout">Hervat-uitteltyd</string>
+    <string name="settings_retry_timeout">Herprobeer-uitteltyd</string>
+    <string name="settings_retry_delay">Herverbinding-vertraging</string>
+    <string name="settings_proxy">Instaanbediener (Proxy)</string>
+    <string name="settings_proxy_login">Gebruikersnaam</string>
+    <string name="settings_proxy_password">Wagwoord</string>
+    <string name="settings_proxy_action_test">Toets</string>
+    <string name="settings_proxy_working">Suksesvol verbind met %s</string>
+    <string name="settings_proxy_not_working">Kon nie verbind met %1$s nie\n%2$s</string>
+    <string name="settings_proxy_invalid">Die waardes wat jy verskaf het vir die instaanbediener is ongeldig</string>
+    <string name="ignore_proxy_settings_invalid">Ongeldige instaanbediener-instellings is geïgnoreer</string>
+    <string name="settings_seconds_format">%d sekondes</string>
+    <string name="settings_milliseconds_format">%d millisekondes</string>
+
+    <string name="settings_pause_when_noisy">Pouseer wanneer koptelefoon ontkoppel word</string>
+
+    <string name="settings_auto_resume_do_not_resume">Moenie hervat nie</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Hervat op bedrade verbinding</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Hervat terugspeel wanneer bedrade koptelefoon ingeprop word</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Hervat op Bluetooth-verbinding</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Hervat terugspeel wanneer Bluetooth A2DP-toestel verbind word</string>
+
+    <string name="settings_auto_resume_on_any_connected">Hervat op enige verbinding</string>
+
+    <string name="settings_warn_no_wifi">Waarskuwing vir geen Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Waarsku wanneer gespeel word sonder Wi-Fi-verbinding</string>
+    <string name="settings_warn_no_wifi_off">Geen waarskuwing wanneer nie op Wi-Fi-verbinding nie</string>
+
+    <string name="notify_pre_play">Verbind tans</string>
+    <string name="notify_play">Speel tans</string>
+    <string name="notify_paused">Gepouseer</string>
+    <string name="notify_metered_connection">Gemonitorde verbinding</string>
+
+    <string name="notify_starred">Radiostasie by gunstelinge gevoeg</string>
+    <string name="notify_autostarred">Radiostasie outomaties by gunstelinge gevoeg</string>
+    <string name="notify_unstarred">Radiostasie uit gunstelinge verwyder</string>
+    <string name="notify_deleted_favorites">Die gunstelinge is uitgevee</string>
+    <string name="notify_deleted_history">Die geskiedenis is uitgevee</string>
+
+    <string name="notify_open_link_failure">Geen toepassing gevind om die skakel oop te maak nie</string>
+
+    <string name="notify_station_removed_from_list">1 Verwyder</string>
+    <string name="action_station_removed_from_list_undo">ONGEDAAN MAAK</string>
+
+    <string name="alert_delete_history">Wil jy regtig die geskiedenis uitvee?</string>
+    <string name="alert_delete_favorites">Wil jy regtig alle gunstelinge uitvee?</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+
+    <string name="alert_select_player">Kies asseblief \'n speler</string>
+    <string name="alert_select_player_name">Naam</string>
+    <string name="hostname">Bedieneradres</string>
+    <string name="port">Netwerkpoort</string>
+
+    <string name="alert_press_back_to_exit">Druk weer terug om af te sluit</string>
+
+    <string name="error_stream_url">Stroom-URL probleem</string>
+    <string name="error_caching_stream">Stroom-geheue probleem</string>
+    <string name="error_play_stream">Kon nie stroom speel nie</string>
+    <string name="error_stream_reconnect_timeout">Kon nie herverbind met die stroom nie: uitteltyd</string>
+    <string name="warning_no_network_trying_resume">Geen netwerkverbinding nie. Probeer hervat wanneer verbinding terug is.</string>
+    <string name="giving_up_resume">Laat vaar poging om terugspeel te hervat</string>
+
+    <string name="error_grant_audiofocus">Versoek vir oudiofokus is nie deur die stelsel toegestaan nie</string>
+
+    <string name="error_no_equalizer_found">Geen toonbeheer-toepassing gevind nie</string>
+
+    <string name="player_info_status">Status:&#160;</string>
+    <string name="player_info_status_stopped">gestop</string>
+    <string name="player_info_status_playing">speel</string>
+    <string name="player_info_transferred">Oorgedraagde data: %1$s</string>
+
+    <string name="tab_player_art">Albumkuns</string>
+    <string name="tab_player_info">Inligting</string>
+    <string name="tab_player_history">Snitgeskiedenis</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">GEBREEK</string>
+    <string name="station_detail_deleted_on_server">GESKRAP</string>
+
+    <string name="station_details_clicks">%1$d klieks</string>
+    <string name="station_details_votes">%1$d stemme</string>
+
+    <string name="image_button_disable">Deaktiveer</string>
+    <string name="image_button_delete">Vee uit</string>
+    <string name="image_button_more">Meer</string>
+    <string name="image_button_less">Minder</string>
+    <string name="image_button_repeat">Herhaal</string>
+    <string name="image_button_dont_repeat">Moenie herhaal nie</string>
+    <string name="icon_click_trend_decreasing">Gewildheid neem af</string>
+    <string name="icon_click_trend_increasing">Gewildheid neem toe</string>
+    <string name="icon_click_trend_stable">Gewildheid stabiel</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Advertensievry &amp; Privaat</string>
+
+    <string name="action_play_in_external">Speel in eksterne speler</string>
+    <string name="action_choose_external_player">Kies eksterne speler</string>
+
+    <string name="settings_disable_battery_optimization">Agtergrondspeel</string>
+    <string name="settings_ignore_battery_optimization_summary_on">Battery-optimering word geïgnoreer, RadiOtter behoort altyd fokus te kan herwin.</string>
+    <string name="settings_ignore_battery_optimization_summary_off">Battery-optimering is geaktiveer, RadiOtter sal dalk nie fokus kan herwin as dit in die agtergrond is nie.</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Ander</string>
+    <string name="settings_rate_app">Gradeer RadiOtter</string>
+    <string name="settings_rate_app_summary">As jy van die toepassing hou, laat asseblief \'n resensie op die Play Store!</string>
+    <string name="settings_statistics">Statistiek</string>
+    <string name="settings_about">Oor RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Spring na volgende</string>
+    <string name="description_btn_skip_to_previous">Spring na vorige</string>
+
+    <string-array name="weekdays">
+        <item>S</item>
+        <item>M</item>
+        <item>D</item>
+        <item>W</item>
+        <item>D</item>
+        <item>V</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Stroom-URL suksesvol gekopieer</string>
+    <string name="notify_track_info_copied">Snitinligting suksesvol gekopieer</string>
+
+    <string-array name="actions_station_link">
+        <item>Besoek webtuiste</item>
+        <item>Kopieer stroom-URL</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Gemonitorde verbinding bespeur</string>
+    <string name="alert_metered_connection_message">Gemonitorde verbinding kan addisionele koste aangaan, druk \'OK\' om voort te gaan.</string>
+    <string name="nav_item_statistics">Statistiek</string>
+    <string name="nav_item_about">Oor</string>
+    <string name="refresh">Verfris</string>
+    <string name="action_filter">Filter</string>
+    <string name="filter_country">Land</string>
+    <string name="filter_tag">Etiket</string>
+    <string name="filter_language">Taal</string>
+    <string name="filter_sort_by">Sorteer volgens</string>
+    <string name="filter_reverse">Omgekeerde volgorde</string>
+    <string name="filter_apply">Pas filter toe</string>
+    <string name="sort_name">Naam</string>
+    <string name="sort_votes">Stemme</string>
+    <string name="sort_clicks">Klieks</string>
+    <string name="sort_lastchange">Laaste verandering</string>
+    <string name="filter_select_country">Kies Land</string>
+    <string name="filter_select_language">Kies Taal</string>
+    <string name="filter_type_tag">Tik etiket…</string>
+    <string name="filter_tap_to_configure">Tik om op te stel</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Radiostasie-logo</string>
+    <string name="accessibility_favorite_selected">Gunsteling, gekies</string>
+    <string name="accessibility_favorite_not_selected">Gunsteling, nie gekies nie</string>
+    <string name="accessibility_category_icon">Kategorie-ikoon</string>
+    <string name="accessibility_playing">Speel tans</string>
+    <string name="accessibility_menu">Maak spyskaart oop</string>
+    <string name="accessibility_search_back">Sluit soektog</string>
+    <string name="accessibility_filter_reverse">Omgekeerde sorteervolgorde</string>
+    <string name="accessibility_clear_text">Vee teks uit</string>
+    <string name="accessibility_back">Terug</string>
+    <string name="accessibility_configure">Stel op</string>
+    <string name="accessibility_close">Sluit</string>
+    <string name="accessibility_add_filter">Voeg filter by</string>
+    <string name="accessibility_station_options">Radiostasie-opsies</string>
+    <string name="not_applicable">n.v.t.</string>
+    <string name="accessibility_station_description">Stasie: %1$s, Taal: %2$s, Etikette: %3$s</string>
+
+    <string name="error_no_file_manager">Kon nie \'n stelsellêerbestuurder kry nie. Maak asseblief seker dat \'n lêerverkenner geïnstalleer en geaktiveer is.</string>
+    <string name="error_no_browser">Kon nie \'n webblaaier vind nie. Installeer asseblief \'n blaaier om hierdie skakel oop te maak.</string>
+    <string name="error_no_homepage">Geen tuisblad beskikbaar vir hierdie stasie nie</string>
+    <string name="label_custom">Pasgemaak</string>
+    <string name="action_add_custom">Voeg pasgemaakte radiostasie by</string>
+    <string name="station_name">Radiostasienaam</string>
+    <string name="stream_url">Stroom URL</string>
+    <string name="favicon_url">Favicon-URL (opsioneel)</string>
+    <string name="select_image">Kies Beeld</string>
+    <string name="error_invalid_url">Voer asseblief \'n geldige URL in</string>
+    <string name="action_save">Stoor</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Vinnige spelerkontroles</string>
+    <string name="widget_description_full">Speler en stasielys</string>
+
+    <string name="settings_auto_db_update">Agtergrondsinkronisasie</string>
+    <string name="settings_auto_db_update_desc">Werk stasiedatabasis outomaties op via Radio-Browser API (aanbeveel).</string>
+    <string name="settings_station_click_counter">Stasie-kliekteller</string>
+    <string name="settings_station_click_counter_desc">Ondersteun Radio-Browser-statistieke deur terugspeel-gebeurtenisse anoniem te deel.</string>
+    <string name="settings_rate_app_github">Geniet jy RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Los \'n ster op GitHub! Dit help ander om die toepassing te ontdek en ondersteun toekomstige ontwikkeling.</string>
+
+    <string name="settings_remove_notification_on_stop">Verwyder kennisgewing by stop</string>
+    <string name="settings_remove_notification_on_stop_desc">Maak die mediakennisgewing outomaties toe wanneer speel gestop word</string>
+    <string name="settings_auto_resume_audio_focus">Hervat na klankfokusverlies</string>
+    <string name="settings_auto_resume_audio_focus_desc">Hervat speel outomaties nadat telefoonoproepe, alarms of ander oudio gestop het</string>
+
+    <string name="settings_backup_restore">Rugsteun en herstel</string>
+    <string name="settings_export_backup">Skep volledige rugsteun (ZIP)</string>
+    <string name="settings_export_backup_desc">Stoor alle gunstelinge, eie stasies en plaaslike ikone in \'n ZIP-lêer</string>
+    <string name="settings_import_backup">Herstel rugsteun (ZIP)</string>
+    <string name="settings_import_backup_desc">Herstel gunstelinge, eie stasies en ikone uit \'n ZIP-rugsteunlêer</string>
+    <string name="backup_export_success">Rugsteun suksesvol gestoor</string>
+    <string name="backup_export_error">Kon nie rugsteun stoor nie</string>
+    <string name="backup_import_success">Rugsteun suksesvol herstel</string>
+    <string name="backup_import_error">Kon nie rugsteun herstel nie</string>
+
+    <string name="database_summary_title">Plaaslike databasis</string>
+    <string name="database_total_stations">Totale radiostasies</string>
+    <string name="database_last_sync">Laaste sinkronisasie</string>
+    <string name="database_update_now">Dateer databasis nou op</string>
+    <string name="database_full_update">Dateer databasis op</string>
+    <string name="database_syncing">Sinkroniseer tans…</string>
+    <string name="database_downloading">Laai tans af…</string>
+    <string name="database_stations_loaded">%1$s radiostasies</string>
+    <string name="database_sync_channel_name">Radiostasiedatabasis-sinkronisasie</string>
+    <string name="database_sync_success">Stasiedatabasisopdatering suksesvol voltooi</string>
+    <string name="database_error_no_connection">Geen internetverbinding nie</string>
+    <string name="database_error_no_space">Nie genoeg skyfspasie beskikbaar nie</string>
+    <string name="database_error_failed">Databasisopdatering het misluk</string>
+
+    <string name="settings_disable_battery_optimization_desc">Stel batterygebruik op \'Onbeperk\' om aan te hou speel met die skerm af.</string>
+    <string name="battery_opt_open_settings">Maak instellings oop</string>
+    <string name="battery_opt_later">Later</string>
+
+    <string name="cast_network_title">Soek Cast-toestelle</string>
+    <string name="cast_network_reason">Laat plaaslike netwerktoegang toe om Cast-luidsprekers en TV\'s op jou Wi-Fi te vind en daaraan te koppel. Nadat jy toegang toegelaat het, tik weer op Cast om \'n toestel te kies.</string>
+    <string name="cast_network_denied">Plaaslike netwerktoegang is gedeaktiveer. Laat Naby-toestelle toe in programinstellings, en tik dan weer op Cast. Radioterugspeel op hierdie foon bly beskikbaar.</string>
+    <string name="cast_network_settings">Maak instellings oop</string>
+    <string name="cast_network_continue">Gaan voort</string>
+
+    <string name="action_later">Later</string>
+
+    <string name="action_open_file_location">Maak lêerligging oop</string>
+    <string name="action_record">Neem op</string>
+    <string name="tab_recordings">Opnames</string>
+    <string name="chapters">Hoofstukke</string>
+    <string name="error_cannot_open_file">Kan nie lêer oopmaak nie</string>
+    <string name="error_external_player_not_found">Geen eksterne oudiospeler-toepassing gevind nie</string>
+    <string name="error_sharing">Kon nie deel nie</string>
+
+    <string name="accessibility_reorder">Skuif stasie</string>
+    <string name="action_stop_recording">Stop opname</string>
+    <string name="filter_all">Almal</string>
+    <string name="filter_date">Datum</string>
+    <string name="filter_date_from">Van</string>
+    <string name="filter_date_to">Tot</string>
+    <string name="notify_recording_saved">Opname gestoor</string>
+    <string name="timer_infinite">Onbeperk</string>
+    <string name="accessibility_maximize_player">Maksimeer speler</string>
+    <string name="accessibility_minimize_player">Minimaliseer speler</string>
+    <string name="accessibility_reorder_station">Herrangskik %1$s</string>
+    <string name="action_move_down">Skuif af</string>
+    <string name="action_move_to_top">Skuif na bo</string>
+    <string name="action_move_up">Skuif op</string>
+    <string name="action_pause_recording">Onderbreek opname</string>
+    <string name="action_play_recording">Speel opname</string>
+    <string name="dialog_move_to_position_title">Skuif "%1$s" na posisie</string>
+    <string name="label_current_position">(huidige)</string>
+    <string name="accessibility_filter_date_from">Vanaf datum: %1$s</string>
+    <string name="accessibility_filter_date_to">Tot datum: %1$s</string>
+    <string name="accessibility_filter_station">Stasiefilter: %1$s</string>
+    <string name="accessibility_playback_speed">Terugspeelspoed %1$s</string>
+    <string name="accessibility_seek_slider">Terugspeelposisie</string>
+    <string name="accessibility_time_position">%1$s van %2$s</string>
+    <string name="action_change_playback_speed">Verander terugspeelspoed</string>
+    <string name="action_clear_date_filter">Vee datumfilter uit</string>
+    <string name="action_clear_station_filter">Vee stasiefilter uit</string>
+    <string name="action_forward_15s">15 sekondes vorentoe</string>
+    <string name="action_reset_playback_speed">Stel terugspeelspoed terug na 1x</string>
+    <string name="action_rewind_15s">15 sekondes terug</string>
+    <string name="action_scroll_to_top">Rol na bo</string>
+    <string name="dialog_replace_recording_message">"%1$s" word tans opgeneem. Wil jy die huidige opname stop en stoor en begin om "%2$s" op te neem?</string>
+    <string name="dialog_replace_recording_title">Opname aan die gang</string>
+    <string name="filter_all_stations">Alle stasies</string>
+    <string name="filter_date_any">Enige datum</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktief, %1$s oor</string>
+    <string name="accessibility_filter_playlist">Snitlysfilter: %1$s</string>
+    <string name="accessibility_playlist_delete">Vee %1$s uit</string>
+    <string name="accessibility_playlist_edit_stations">Wysig stasies in %1$s</string>
+    <string name="accessibility_playlist_rename">Hernoem %1$s</string>
+    <string name="action_clear_playlist_filter">Vee snitlysfilter uit</string>
+    <string name="action_manage_station_playlists">Voeg by snitlys</string>
+    <string name="action_remove_from_playlist">Verwyder uit "%1$s"</string>
+    <string name="action_scroll_to_bottom">Rol na onder</string>
+    <string name="favorite_list_add_stations">Voeg gunstelinge by</string>
+    <string name="favorite_list_all">Almal</string>
+    <string name="favorite_list_assign_title">Voeg by snitlyste</string>
+    <string name="favorite_list_create">Nuwe snitlys</string>
+    <string name="favorite_list_delete_message">Vee "%1$s" uit? Jou stasies sal in Gunstelinge bly.</string>
+    <string name="favorite_list_delete_title">Vee snitlys uit</string>
+    <string name="favorite_list_edit_stations">Wysig stasies</string>
+    <string name="favorite_list_empty">Hierdie snitlys is leeg</string>
+    <string name="favorite_list_manage">Bestuur snitlyste</string>
+    <string name="favorite_list_name_hint">Snitlysnaam</string>
+    <string name="favorite_list_none_yet">Nog geen snitlyste nie. Skep een om jou gunstelinge te organiseer.</string>
+    <string name="favorite_list_rename">Hernoem snitlys</string>
+    <string name="action_reset">Stel terug</string>
+    <string name="action_station_gain">Stasievolume</string>
+    <string name="cover_art_disabled_hint">Albumkuns-opsoek is afgeskakel. Tik hier om dit met MusicBrainz of Apple Music te aktiveer.</string>
+    <string name="cover_art_enable_label">Aktiveer albumkuns-opsoek</string>
+    <string name="cover_art_privacy_notice">Privaatheid: Wanneer dit geaktiveer is, word huidige liedjie-metadata (kunstenaar, titel, album) na die geselekteerde eksterne diens (MusicBrainz / Apple Music) gestuur om omslagkuns te haal. Wanneer dit afgeskakel is, word geen liedjie-metadata gestuur nie.</string>
+    <string name="cover_art_provider_off">Af (slegs stasielogo)</string>
+    <string name="eq_active_on_playback">Instellings sal van toepassing wees wanneer afspeel begin</string>
+    <string name="eq_enable">Aktiveer gelykmaker</string>
+    <string name="eq_not_supported">Gelykmaker word nie op hierdie toestel ondersteun nie</string>
+    <string name="eq_station_override">Pasgemaakte gelykmaker vir hierdie stasie</string>
+    <string name="eq_using_global">Gebruik globale gelykmaker</string>
+    <string name="fcast_connect">Koppel</string>
+    <string name="fcast_connected_content_desc">Gekoppel aan FCast-toestel</string>
+    <string name="fcast_connected_to">Gekoppel (%1$s)</string>
+    <string name="fcast_connecting_to">Koppel aan %1$s…</string>
+    <string name="fcast_connection_failed">Verbinding het misluk: %1$s</string>
+    <string name="fcast_dialog_title">FCast-toestelle</string>
+    <string name="fcast_disconnect">Ontkoppel</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 of host:46899</string>
+    <string name="fcast_manual_connect_label">Koppel via IP of gasheernaam</string>
+    <string name="fcast_manual_invalid">Voer \'n geldige IP-adres of gasheernaam in</string>
+    <string name="fcast_no_devices_found">Geen FCast-ontvangers op jou netwerk gevind nie.</string>
+    <string name="fcast_searching">Soek tans na FCast-ontvangers…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android vereis die mediakennisgewing om terugspeel in die agtergrond te hervat.</string>
+    <string name="settings_cast_backend">Stroomprotokol</string>
+    <string name="settings_cover_art_lookup">Aanlyn albumkuns-opsoek</string>
+    <string name="settings_volume_normalization">Volumenormalisering</string>
+    <string name="settings_volume_normalization_desc">Balanseer outomaties die volume tussen radiostasies</string>
+    <string name="station_gain_desc">Pas die volume vir hierdie stasie aan (werk met of sonder outonormalisering)</string>
+    <string name="fcast_volume">Volume</string>
+    <string name="settings_android_auto_layout">Android Auto-stasieaansig</string>
+    <string name="tab_player_cover">Cover</string>
+    <string name="track_search_group_commercial">Kommersieel / Rekening of intekening</string>
+    <string name="track_search_group_free">Gratis / Geen aanmelding</string>
+    <string name="track_search_group_open">Oop / Katalogusdatabasisse</string>
+    <string name="track_search_web">Websoektog</string>
+    <string name="accessibility_playlist_export">Voer %1$s uit</string>
+    <string name="action_replace">Vervang</string>
+    <string name="favorite_list_export">Voer snitlys uit</string>
+    <string name="favorite_list_import">Voer snitlys in</string>
+    <string name="favorite_list_import_copy">Voer in as kopie</string>
+    <string name="favorite_list_import_exists_message">Die snitlys "%1$s" bestaan reeds. Wil jy dit vervang of as \'n nuwe kopie invoer?</string>
+    <string name="favorite_list_import_exists_title">Snitlys bestaan reeds</string>
+    <string name="favorite_list_import_target_message">%1$d stasies gevind. Voer in na Alle gunstelinge of as \'n nuwe snitlys?</string>
+    <string name="favorite_list_imported_default_name">Ingevoerde snitlys</string>
+    <string name="notify_playlist_imported">"%1$s" ingevoer (%2$d stasies)</string>
+    <string name="action_shuffle_play">Speel ewekansige stasie</string>
+    <string name="radio_browser_unreachable">radio-browser.info is tans onbereikbaar</string>
+    <string name="settings_show_scroll_buttons">Rolnavigasieknoppies</string>
+    <string name="settings_show_scroll_buttons_desc">Wys knoppies om vinnig na bo en onder te rol in die onderste regter navigasiebalk</string>
+    <string name="settings_show_shuffle_button">Skommelknoppie</string>
+    <string name="settings_show_shuffle_button_desc">Wys knoppie om \'n ewekansige stasie te speel in die onderste regter navigasiebalk</string>
+    <string name="accessibility_recording_status_open_details">Wys opnamebesonderhede</string>
+    <string name="action_schedule_recording">Skeduleer opname</string>
+    <string name="dialog_replace_recording_remaining_info">Huidige opname: %1$s</string>
+    <string name="recording_end_tomorrow">Môre, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Môre (%1$s), %2$s</string>
+    <string name="recording_ends_at">Eindig om %1$s</string>
+    <string name="recording_ends_at_remaining">Eindig %1$s (%2$s oor)</string>
+    <string name="recording_failed">Opname het misluk</string>
+    <string name="recording_failed_missed">Geskeduleerde tyd is gemis</string>
+    <string name="recording_remaining">%1$s oor</string>
+    <string name="recording_status_elapsed">Verstreke: %1$s</string>
+    <string name="recording_status_ends_at">Eindig om: %1$s</string>
+    <string name="recording_status_remaining">Oorblywende: %1$s</string>
+    <string name="recording_status_size">Grootte: %1$s</string>
+    <string name="recording_status_unlimited_detail">Totdat dit met die hand gestop word</string>
+    <string name="recording_switching_notification">Berei geskeduleerde opname voor: %1$s</string>
+    <string name="schedule_recording_battery_message">Batteryoptimalisering kan geskeduleerde opnames stop terwyl die foon gesluit is. Stel RadiOtter op Onbeperk in die batteryinstellings vir betroubare agtergrondopname.</string>
+    <string name="schedule_recording_battery_title">Agtergrondbatterybeperking aktief</string>
+    <string name="schedule_recording_cancelled">Geskeduleerde opname gekanselleer</string>
+    <string name="action_choose_station">Kies stasie</string>
+    <string name="label_duration_summary">Tydsduur: %1$s</string>
+    <string name="label_end_time">Eindtyd</string>
+    <string name="schedule_recording_error_duration_long">Opname kan nie langer as 24 uur wees nie.</string>
+    <string name="schedule_recording_error_duration_short">Opname moet minstens 1 minuut lank wees.</string>
+    <string name="schedule_recording_error_failed">Kon nie opname skeduleer nie.</string>
+    <string name="schedule_recording_error_no_station">Kies asseblief eers \'n stasie.</string>
+    <string name="schedule_recording_error_past_time">Begintyd moet in die toekoms wees.</string>
+    <string name="schedule_recording_next_day_note">Eindig volgende dag (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Geen stasie gekies nie</string>
+    <string name="schedule_recording_no_stations_available">Geen gunsteling- of onlangse stasies beskikbaar nie. Speel of merk eers \'n stasie met \'n ster.</string>
+    <string name="schedule_recording_permission_message">Om opnames op die presiese geskeduleerde tyd te begin, laat presiese alarms vir RadiOtter in die stelselinstellings toe.</string>
+    <string name="schedule_recording_permission_title">Presiese alarmtoestemming vereis</string>
+    <string name="schedule_recording_saved">Opname geskeduleer: %1$s (%2$s)</string>
+    <string name="label_start_time">Begintyd</string>
+    <string name="label_station">Stasie</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Skakel oor na horlosiewyser</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Skakel oor na sleutelbordinvoer</string>
+    <string name="schedule_recording_upcoming_title">Geskeduleerde opnames</string>
+    <string name="accessibility_date_disabled_repeat">Datum is gedeaktiveer omdat herhaling aktief is</string>
+    <string name="action_add_alarm">Voeg alarm by</string>
+    <string name="action_alarm">Alarm</string>
+    <string name="label_duration">Duur</string>
+    <string name="label_hours">Ure</string>
+    <string name="label_minutes">Minute</string>
+    <string name="label_play_audio">Speel oudio</string>
+    <string name="label_start_date">Begindatum</string>
+    <string name="alarm_fallback_tone_message">Kon nie stasie speel nie. Alarmtoon klink.</string>
+    <string name="settings_skip_queue_after_restart">Vorige/volgende na herbegin</string>
+    <string name="settings_skip_queue_history">Terugspeelgeskiedenis (klassiek)</string>
+    <string name="settings_skip_queue_source">Lys waaruit die stasie gespeel is</string>
+    <string name="action_audio_output">Oudio-uitvoer</string>
+    <string name="action_exit_fullscreen">Verlaat volskerm</string>
+    <string name="action_fullscreen_cover">Volskerm-omslag</string>
+    <string name="action_open_in_new_window">Maak oop in nuwe venster</string>
+    <string name="audio_output_open_system_settings">Bluetooth- en oudio-instellings</string>
+    <string name="drc_mode_gentle">Gebalanseerd</string>
+    <string name="drc_mode_gentle_desc">Matige kompressie vir alledaagse luister</string>
+    <string name="drc_mode_night">Nagmodus</string>
+    <string name="drc_mode_night_desc">Sterk kompressie teen skielike harde spronge</string>
+    <string name="drc_mode_off">Af</string>
+    <string name="drc_mode_off_desc">Volle oorspronklike dinamiese omvang</string>
+    <string name="drc_not_supported">Dinamiese omvangkompressie word nie op hierdie toestel ondersteun nie</string>
+    <string name="drc_station_use_global">Gebruik globale instelling</string>
+    <string name="drc_station_use_global_summary">Globaal: %1$s</string>
+    <string name="settings_drc_desc">Maak skielike volumespronge glad (bv. harde advertensies tydens stil programme)</string>
+    <string name="settings_drc_title">Dinamiese omvangkompressie</string>
+    <string name="label_high">Hoog</string>
+    <string name="label_low">Laag</string>
+    <string name="label_medium">Medium</string>
+    <string name="label_sensitivity">Sensitiwiteit</string>
+    <string name="settings_shake_title">Skudgebaar</string>
+    <string name="shake_action_next">Volgende stasie</string>
+    <string name="shake_action_next_desc">Slaan oor na die volgende stasie in die huidige lys</string>
+    <string name="shake_action_off">Af</string>
+    <string name="shake_action_random">Ewekansige stasie</string>
+    <string name="shake_action_random_desc">Speel \'n ewekansige stasie (ook nuttig om vinnig met TalkBack te blaai)</string>
+    <string name="shake_haptic_feedback">Haptiese terugvoer</string>
+    <string name="shake_haptic_feedback_desc">Kort vibrasie wanneer \'n skud bespeur word</string>
+    <string name="shake_ignore_while_recording">Ignoreer tydens opname</string>
+    <string name="shake_ignore_while_recording_desc">Voorkom toevallige stasieveranderinge tydens \'n aktiewe opname</string>
+    <string name="shake_ignored_recording_active">Skud geïgnoreer tydens opname</string>
+    <string name="shake_random_source_all_stations">Alle stasies</string>
+    <string name="shake_random_source_all_stations_desc">Kies altyd lukraak uit die hele stasiedatabasis</string>
+    <string name="shake_random_source_current_list">Huidige lys</string>
+    <string name="shake_random_source_current_list_desc">Kies uit aktiewe gunstelinge, snitlys, filter, soek of volledige databasis</string>
+    <string name="shake_scope_background_short">Agtergrond</string>
+    <string name="shake_section_action">Aksie</string>
+    <string name="shake_section_options">Opsies</string>
+    <string name="shake_section_random_source">Ewekansige stasiebron</string>
+    <string name="shake_sensitivity_high_desc">Reageer op \'n sagter skud</string>
+    <string name="shake_sensitivity_low_desc">Vereis \'n stewiger skud</string>
+    <string name="shake_sensitivity_medium_desc">Gebalanseerde skudbespeuring</string>
+    <string name="shake_work_in_background">Ook in agtergrond / skerm af</string>
+    <string name="shake_work_in_background_desc">Slegs aktief in die agtergrond terwyl terugspeel loop</string>
+</resources>

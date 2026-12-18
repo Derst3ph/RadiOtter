@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Pangalan</string>
+    <string name="detail_tags">Mga Tag</string>
+    <string name="detail_country">Bansa</string>
+    <string name="detail_create_shortcut">Idagdag sa home screen</string>
+    <string name="detail_language">Wika</string>
+    <string name="detail_weblink">Weblink</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">I-play</string>
+    <string name="detail_pause">I-pause</string>
+    <string name="detail_stop">I-stop</string>
+    <string name="detail_share">Ibahagi</string>
+    <string name="detail_play_in_AMARadio">I-play sa RadiOtter</string>
+
+    <string name="action_links">Mga Link</string>
+    <string name="action_homepage">Homepage</string>
+    <string name="action_favorite">Paborito</string>
+    <string name="action_starred_add">Idagdag sa mga paborito</string>
+    <string name="action_starred_remove">Alisin sa mga paborito</string>
+
+    <string name="action_station_visit_website">Bisitahin ang Website</string>
+    <string name="action_station_copy_stream_url">Kopyahin ang Stream URL</string>
+    <string name="action_station_share">Ibahagi</string>
+
+    <string name="action_local">Lokal</string>
+    <string name="action_skip_to_next">Susunod</string>
+    <string name="action_pause">I-pause</string>
+    <string name="action_skip_to_previous">Nakaraan</string>
+    <string name="action_resume">Ipagpatuloy</string>
+    <string name="action_stop">I-stop</string>
+    <string name="action_search">Maghanap</string>
+    <string name="action_delete">I-delete</string>
+    <string name="action_delete_history">I-delete ang history</string>
+    <string name="action_delete_favorites">I-delete lahat ng paborito</string>
+    <string name="action_delete_stream_history">I-clear ang history ng track</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">I-cancel</string>
+    <string name="action_top_click">Top Click</string>
+    <string name="action_toggle_view">I-toggle ang view</string>
+    <string name="action_top_vote">Top Vote</string>
+    <string name="action_changed_lately">Kamakailang Binago</string>
+    <string name="action_currently_playing">Nagpapatugtog</string>
+    <string name="action_tags">Mga Tag</string>
+    <string name="action_countries">Mga Bansa/Rehiyon</string>
+    <string name="action_languages">Mga Wika</string>
+    <string name="action_edit">I-edit</string>
+    <string name="action_copy_info">Kopyahin ang Info</string>
+    <string name="action_rename_tab">I-rename ang Tab</string>
+    <string name="error_filter_name_required">Mangyaring maglagay muna ng pangalan para sa filter tab na ito</string>
+    <string name="confirm_delete_filter_tab">Sigurado ka bang gusto mong i-delete ang filter na \"%1$s\"?</string>
+    <string name="filter_empty_title">Buuin ang Iyong Custom Radio Station Feed</string>
+    <string name="filter_empty_desc">Gumawa ng personalized na view sa pamamagitan ng pagsasama ng maraming criteria. Maaari mong paliitin ang iyong paghahanap gamit ang:</string>
+    <string name="filter_empty_filter_by">I-filter ayon sa</string>
+    <string name="filter_empty_filter_desc">Bansa, Pangalan ng Istasyon ng Radyo, Mga Tag, o Wika</string>
+    <string name="filter_empty_sort_by">I-sort ayon sa</string>
+    <string name="filter_empty_sort_desc">Mga Click, Alphabet, Mga Boto, o Huling Pagbabago</string>
+    <string name="filter_empty_hint">Mag-type ng pangalan sa field sa itaas para i-save ang view na ito!</string>
+    <string name="error_station_load">Hindi makakonekta sa istasyon ng radyo</string>
+    <string name="error_list_update">Hindi makakonekta sa Radio-Browser server</string>
+
+    <string name="error_no_connection">Walang available na koneksyon sa internet</string>
+    <string name="warning_volume_zero">Zero ang volume. Maaaring wala kang marinig.</string>
+
+    <string name="share_action">Ibahagi ang link ng istasyon ng radyo sa…</string>
+
+    <string name="nav_item_stations">Mga Istasyon ng Radyo</string>
+    <string name="nav_item_starred">Mga Paborito</string>
+    <string name="nav_item_history">History</string>
+    <string name="nav_item_settings">Mga Setting</string>
+
+    <string name="about_version">Bersyon: %1$s</string>
+    <string name="detail_star">Idagdag sa mga paborito</string>
+    <string name="detail_unstar">Alisin sa mga paborito</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Naglo-load…</string>
+
+    <string name="sleep_timer" formatted="true">Sleep timer: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">I-stop ang pag-play pagkatapos ng napiling minuto</string>
+    <string name="sleep_timer_apply">I-apply</string>
+    <string name="sleep_timer_clear">I-clear</string>
+    <string name="nav_item_add_sleep">Sleep timer</string>
+
+    <string name="nav_item_save_playlist">I-export ang mga paborito bilang playlist</string>
+    <string name="nav_item_load_playlist">Mag-import ng mga paborito mula sa playlist</string>
+    <string name="nav_item_save_history_playlist">I-export ang history bilang playlist</string>
+    <string name="confirm_overwrite_file">I-overwrite ang file?</string>
+    <string name="dialog_hint_file_name">Ilagay ang pangalan ng file</string>
+    <string name="error_empty_field">Ang field na ito ay kinakailangan</string>
+    <string name="error_invalid_file_name">Invalid na pangalan ng file</string>
+    <string name="label_button_cancel">I-cancel</string>
+    <string name="label_button_overwrite">I-overwrite</string>
+    <string name="notify_load_playlist_nok">Hindi ma-import ang playlist</string>
+    <string name="notify_load_playlist_now">Ini-import ang playlist, mangyaring maghintay…</string>
+    <string name="notify_load_playlist_ok">%1$d na istasyon ang na-import</string>
+    <string name="notify_save_playlist_nok">Hindi ma-export ang playlist</string>
+    <string name="notify_save_playlist_now">Ine-export ang playlist, mangyaring maghintay…</string>
+    <string name="notify_save_playlist_ok">Matagumpay na na-export ang playlist</string>
+    <string name="notify_sync_list_deleted_entries">%1$d sa %2$d lokal na station sa listahan ay minarkahang hindi umiiral sa server</string>
+
+    <string name="searchpreference_clear_history">I-clear ang history</string>
+    <string name="searchpreference_no_results">Walang resulta</string>
+    <string name="searchpreference_search">Maghanap…</string>
+    <string name="settings_appearance">Hitsura</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Maliwanag</string>
+    <string name="theme_dark">Madilim</string>
+    <string name="theme_system">Sundin ang system</string>
+    <string name="settings_compact_style">Compact mode</string>
+    <string name="settings_compact_style_desc_off">Malaking icon na may mga detalye ng istasyon ng radyo</string>
+    <string name="settings_compact_style_desc_on">Maliit na icon na walang mga detalye ng istasyon ng radyo</string>
+    <string name="settings_bottom_navigation">Bottom navigation</string>
+    <string name="settings_ui_scale">UI Scaling</string>
+    <string name="settings_language">Wika</string>
+    <string name="ui_scale_compact">Compact</string>
+    <string name="ui_scale_standard">System Standard</string>
+    <string name="ui_scale_large">Malaki</string>
+    <string name="ui_scale_extra_large">Napakalaki</string>
+
+    <string name="settings_interaction">Pakikipag-ugnayan</string>
+    <string name="settings_single_use_tags">Ipakita ang mga bihirang gamiting tag</string>
+    <string name="settings_single_use_tags_desc_off">Ang mga bihirang gamiting tag ay hindi ipakikita</string>
+    <string name="settings_single_use_tags_desc_on">Ang mga bihirang gamiting tag ay ipakikita</string>
+
+    <string name="settings_show_broken">Sira na mga istasyon ng radyo</string>
+    <string name="settings_show_broken_on">Ipakita ang mga sirang istasyon ng radyo sa mga listahan</string>
+    <string name="settings_show_broken_off">Huwag ipakita ang mga sirang istasyon ng radyo sa mga listahan</string>
+
+    <string name="settings_startup_behaviour">Gawi sa Pagsisimula</string>
+    <string name="action_grid_view">Grid View</string>
+    <string name="action_list_view">List View</string>
+
+    <string name="startup_action_title">Action sa pagsisimula</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Ipakita lahat ng istasyon ng radyo</string>
+    <string name="startup_show_favorites">Ipakita ang mga paborito</string>
+    <string name="startup_show_history">Ipakita ang history</string>
+    <string name="startup_show_last_view">Huling view</string>
+
+    <string name="settings_load_icons">Ipakita ang mga icon ng istasyon ng radyo</string>
+    <string name="settings_load_icons_on">Mada-download ang mga icon</string>
+    <string name="settings_load_icons_off">Hindi mada-download ang mga icon</string>
+
+    <string name="settings_auto_favorite">Auto-paborito</string>
+    <string name="settings_auto_favorite_on">Awtomatikong idagdag ang mga istasyon sa mga paborito kapag pinapatugtog</string>
+    <string name="settings_auto_favorite_off">Huwag awtomatikong idagdag ang mga istasyon sa mga paborito</string>
+
+    <string name="settings_play">Player</string>
+    <string name="settings_auto_play_on_startup">Auto-play</string>
+    <string name="settings_auto_play_on_startup_on">I-play ang huling istasyon ng radyo sa pagsisimula</string>
+    <string name="settings_auto_play_on_startup_off">Huwag i-play ang huling istasyon ng radyo sa pagsisimula</string>
+    <string name="settings_auto_off_on_startup">Auto-stop</string>
+    <string name="settings_auto_off_on_startup_on">Gamitin ang auto-stop timer sa auto-play</string>
+    <string name="settings_auto_off_on_startup_off">Huwag gamitin ang auto-stop timer sa auto-play</string>
+    <string name="settings_auto_off_sleep_timer">Auto-stop timer</string>
+    <string name="settings_auto_off_sleep_timer_desc">I-stop ang pag-play pagkatapos ng %1$s minuto</string>
+    <string name="settings_play_external">I-enable ang external player</string>
+    <string name="settings_play_external_desc_on">I-play ang mga istasyon ng radyo gamit ang external player</string>
+    <string name="settings_play_external_desc_off">I-play ang mga istasyon ng radyo gamit ang RadiOtter</string>
+    <string name="settings_equalizer">Equalizer</string>
+
+    <string name="settings_connectivity">Koneksyon</string>
+    <string name="settings_connect_timeout">Connection timeout</string>
+    <string name="settings_read_timeout">Read timeout</string>
+    <string name="settings_resume_timeout">Resume timeout</string>
+    <string name="settings_retry_timeout">Retry timeout</string>
+    <string name="settings_retry_delay">Reconnection delay</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Username</string>
+    <string name="settings_proxy_password">Password</string>
+    <string name="settings_proxy_action_test">Subukan</string>
+    <string name="settings_proxy_working">Matagumpay na nakakonekta sa %s</string>
+    <string name="settings_proxy_not_working">Nabigong kumonekta sa %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Ang mga value na ibinigay mo para sa proxy ay invalid</string>
+    <string name="ignore_proxy_settings_invalid">In-ignore ang invalid na mga setting ng proxy</string>
+    <string name="settings_seconds_format">%d segundo</string>
+    <string name="settings_milliseconds_format">%d milisegundo</string>
+
+    <string name="settings_pause_when_noisy">I-pause kapag nadiskonekta ang headset</string>
+
+    <string name="settings_auto_resume_do_not_resume">Huwag ipagpatuloy</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Ipagpatuloy sa wired connection</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Ipagpatuloy ang playback kapag nag-plug-in ng wired headset</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Ipagpatuloy sa Bluetooth connection</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Ipagpatuloy ang playback kapag kumonekta ang Bluetooth A2DP device</string>
+
+    <string name="settings_auto_resume_on_any_connected">Ipagpatuloy sa anumang koneksyon</string>
+
+    <string name="settings_warn_no_wifi">Babala kung walang Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Magbabala kapag nagpapatugtog nang walang Wi-Fi connection</string>
+    <string name="settings_warn_no_wifi_off">Walang babala kapag wala sa Wi-Fi connection</string>
+
+    <string name="notify_pre_play">Kumokonekta</string>
+    <string name="notify_play">Nagpapatugtog</string>
+    <string name="notify_paused">Naka-pause</string>
+    <string name="notify_metered_connection">Metered connection</string>
+
+    <string name="notify_starred">Naidagdag na ang istasyon ng radyo sa mga paborito</string>
+    <string name="notify_autostarred">Awtomatikong naidagdag ang istasyon ng radyo sa mga paborito</string>
+    <string name="notify_unstarred">Naalis na ang istasyon ng radyo sa mga paborito</string>
+    <string name="notify_deleted_favorites">Na-delete na ang mga paborito</string>
+    <string name="notify_deleted_history">Na-delete na ang history</string>
+
+    <string name="notify_open_link_failure">Walang nahanap na application para buksan ang link</string>
+
+    <string name="notify_station_removed_from_list">1 Inalis</string>
+    <string name="action_station_removed_from_list_undo">I-UNDO</string>
+
+    <string name="alert_delete_history">Gusto mo ba talagang i-delete ang history?</string>
+    <string name="alert_delete_favorites">Gusto mo ba talagang i-delete ang lahat ng paborito?</string>
+    <string name="yes">Oo</string>
+    <string name="no">Hindi</string>
+
+    <string name="alert_select_player">Mangyaring pumili ng player</string>
+    <string name="alert_select_player_name">Pangalan</string>
+    <string name="hostname">Address ng Server</string>
+    <string name="port">Port ng Network</string>
+
+    <string name="alert_press_back_to_exit">Pindutin ang back nang isa pang beses para lumabas</string>
+
+    <string name="error_stream_url">Problema sa Stream URL</string>
+    <string name="error_caching_stream">Problema sa stream caching</string>
+    <string name="error_play_stream">Hindi ma-play ang stream</string>
+    <string name="error_stream_reconnect_timeout">Hindi muling makakonekta sa stream: timeout</string>
+    <string name="warning_no_network_trying_resume">Walang network connection. Sinusubukang ipagpatuloy kapag bumalik ang koneksyon.</string>
+    <string name="giving_up_resume">Itinitigil na ang pagtatangkang ipagpatuloy ang playback</string>
+
+    <string name="error_grant_audiofocus">Ang kahilingan para sa audio focus ay hindi pinagbigyan ng system</string>
+
+    <string name="error_no_equalizer_found">Walang nahanap na equalizer app</string>
+
+    <string name="player_info_status">Status:&#160;</string>
+    <string name="player_info_status_stopped">naka-stop</string>
+    <string name="player_info_status_playing">nagpapatugtog</string>
+    <string name="player_info_transferred">Inilipat na data: %1$s</string>
+
+    <string name="tab_player_art">Album art</string>
+    <string name="tab_player_info">Impormasyon</string>
+    <string name="tab_player_history">History ng track</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">SIRA</string>
+    <string name="station_detail_deleted_on_server">NA-DELETE</string>
+
+    <string name="station_details_clicks">%1$d click</string>
+    <string name="station_details_votes">%1$d boto</string>
+
+    <string name="image_button_disable">I-disable</string>
+    <string name="image_button_delete">I-delete</string>
+    <string name="image_button_more">Higit pa</string>
+    <string name="image_button_less">Mas kaunti</string>
+    <string name="image_button_repeat">I-repeat</string>
+    <string name="image_button_dont_repeat">Huwag i-repeat</string>
+    <string name="icon_click_trend_decreasing">Bumababa ang katanyagan</string>
+    <string name="icon_click_trend_increasing">Tumataas ang katanyagan</string>
+    <string name="icon_click_trend_stable">Stable ang katanyagan</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Ad-Free &amp; Pribado</string>
+
+    <string name="action_play_in_external">I-play sa external player</string>
+    <string name="action_choose_external_player">Pumili ng external player</string>
+
+    <string name="settings_disable_battery_optimization">Playback sa Background</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Iba pa</string>
+    <string name="settings_rate_app">I-rate ang RadiOtter</string>
+    <string name="settings_rate_app_summary">Kung gusto mo ang app, mangyaring mag-iwan ng review sa Play Store!</string>
+    <string name="settings_statistics">Mga Istatistika</string>
+    <string name="settings_about">Tungkol sa RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Lumaktaw sa susunod</string>
+    <string name="description_btn_skip_to_previous">Lumaktaw sa nakaraan</string>
+
+    <string-array name="weekdays">
+        <item>L</item>
+        <item>L</item>
+        <item>M</item>
+        <item>M</item>
+        <item>H</item>
+        <item>B</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Matagumpay na nakopya ang Stream URL</string>
+    <string name="notify_track_info_copied">Matagumpay na nakopya ang impormasyon ng track</string>
+
+    <string-array name="actions_station_link">
+        <item>Bisitahin ang Website</item>
+        <item>Kopyahin ang Stream URL</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">May na-detect na metered connection</string>
+    <string name="alert_metered_connection_message">Ang metered connection ay maaaring magkaroon ng karagdagang bayad, pindutin ang \'OK\' para magpatuloy.</string>
+    <string name="nav_item_statistics">Mga Istatistika</string>
+    <string name="nav_item_about">Tungkol sa</string>
+    <string name="refresh">I-refresh</string>
+    <string name="action_filter">Filter</string>
+    <string name="filter_country">Bansa</string>
+    <string name="filter_tag">Tag</string>
+    <string name="filter_language">Wika</string>
+    <string name="filter_sort_by">I-sort ayon sa</string>
+    <string name="filter_reverse">Baligtad na pagkakasunod-sunod</string>
+    <string name="filter_apply">I-apply ang Filter</string>
+    <string name="sort_name">Pangalan</string>
+    <string name="sort_votes">Mga Boto</string>
+    <string name="sort_clicks">Mga Click</string>
+    <string name="sort_lastchange">Huling Pagbabago</string>
+    <string name="filter_select_country">Pumili ng Bansa</string>
+    <string name="filter_select_language">Pumili ng Wika</string>
+    <string name="filter_type_tag">Mag-type ng Tag…</string>
+    <string name="filter_tap_to_configure">I-tap para i-configure</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logo ng istasyon ng radyo</string>
+    <string name="accessibility_favorite_selected">Paborito, napili</string>
+    <string name="accessibility_favorite_not_selected">Paborito, hindi napili</string>
+    <string name="accessibility_category_icon">Icon ng kategorya</string>
+    <string name="accessibility_playing">Kasalukuyang nagpapatugtog</string>
+    <string name="accessibility_menu">Buksan ang menu</string>
+    <string name="accessibility_search_back">Isara ang paghahanap</string>
+    <string name="accessibility_filter_reverse">Baligtarin ang pagkakasunod-sunod</string>
+    <string name="accessibility_clear_text">I-clear ang text</string>
+    <string name="accessibility_back">Bumalik</string>
+    <string name="accessibility_configure">I-configure</string>
+    <string name="accessibility_close">Isara</string>
+    <string name="accessibility_add_filter">Magdagdag ng filter</string>
+    <string name="accessibility_station_options">Mga opsyon sa istasyon ng radyo</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">Istasyon: %1$s, Wika: %2$s, Mga Tag: %3$s</string>
+
+    <string name="error_no_file_manager">Hindi makahanap ng system file manager. Pakitiyak na naka-install at naka-enable ang isang file explorer.</string>
+    <string name="error_no_browser">Hindi makahanap ng web browser. Mangyaring mag-install ng browser upang buksan ang link na ito.</string>
+    <string name="error_no_homepage">Walang available na homepage para sa istasyong ito</string>
+    <string name="label_custom">Custom</string>
+    <string name="action_add_custom">Magdagdag ng Custom na Istasyon ng Radyo</string>
+    <string name="station_name">Pangalan ng Istasyon ng Radyo</string>
+    <string name="stream_url">Stream URL</string>
+    <string name="favicon_url">URL ng Logo ng Istasyon (Favicon)</string>
+    <string name="select_image">Piliin ang Imahe</string>
+    <string name="error_invalid_url">Mangyaring magpasok ng wastong URL</string>
+    <string name="action_save">I-save</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Mabilis na kontrol ng player</string>
+    <string name="widget_description_full">Player at listahan ng mga istasyon ng radyo</string>
+
+    <string name="settings_auto_db_update">Pag-sync ng Data sa Background</string>
+    <string name="settings_auto_db_update_desc">Awtomatikong i-update ang database ng istasyon sa pamamagitan ng Radio-Browser API (inirerekomenda).</string>
+    <string name="settings_station_click_counter">Click counter ng istasyon ng radyo</string>
+    <string name="settings_station_click_counter_desc">Suportahan ang mga istatistika ng Radio-Browser sa pamamagitan ng hindi nagpapakilalang pagbabahagi ng mga kaganapan sa pagpapatugtog.</string>
+    <string name="settings_rate_app_github">Tinatangkilik ang RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Mag-iwan ng star sa GitHub! Nakakatulong ito sa iba na matuklasan ang app at sumusuporta sa pag-unlad sa hinaharap.</string>
+
+    <string name="settings_remove_notification_on_stop">Alisin ang notification kapag itinigil</string>
+    <string name="settings_remove_notification_on_stop_desc">Awtomatikong i-dismiss ang media notification kapag itinigil ang pagpapatugtog</string>
+    <string name="settings_auto_resume_audio_focus">Ipagpatuloy pagkatapos mawala ang audio focus</string>
+    <string name="settings_auto_resume_audio_focus_desc">Awtomatikong ipagpatuloy ang pag-playback pagkatapos ng mga tawag sa telepono, alarma, o iba pang paghinto ng audio</string>
+
+    <string name="settings_backup_restore">Backup at Restore</string>
+    <string name="settings_export_backup">Gumawa ng Kumpletong Backup (ZIP)</string>
+    <string name="settings_export_backup_desc">Ise-save ang lahat ng paborito, custom na istasyon, at icon sa isang ZIP file</string>
+    <string name="settings_import_backup">I-restore ang Backup (ZIP)</string>
+    <string name="settings_import_backup_desc">Iro-restore ang mga paborito at custom na istasyon mula sa ZIP backup file</string>
+    <string name="backup_export_success">Matagumpay na na-save ang backup</string>
+    <string name="backup_export_error">Hindi na-save ang backup</string>
+    <string name="backup_import_success">Matagumpay na na-restore ang backup</string>
+    <string name="backup_import_error">Hindi na-restore ang backup</string>
+
+    <string name="database_summary_title">Lokal na Database</string>
+    <string name="database_total_stations">Kabuuan ng mga Istasyon ng Radyo</string>
+    <string name="database_last_sync">Huling Update</string>
+    <string name="database_update_now">I-update ang Database Ngayon</string>
+    <string name="database_full_update">I-update ang Database</string>
+    <string name="database_syncing">Nagsi-sync…</string>
+    <string name="database_downloading">Nagda-download…</string>
+    <string name="database_stations_loaded">%1$s istasyon ng radyo</string>
+    <string name="database_sync_channel_name">Pagsi-sync ng Database ng mga Istasyon ng Radyo</string>
+    <string name="database_sync_success">Matagumpay na natapos ang pag-update ng database</string>
+    <string name="database_error_no_connection">Walang koneksyon sa internet</string>
+    <string name="database_error_no_space">Kulang ang libreng espasyo sa disk</string>
+    <string name="database_error_failed">Pumakla ang pag-update ng database</string>
+
+    <string name="settings_disable_battery_optimization_desc">Upang ipagpatuloy ang pagpapatugtog kapag nakapatay ang screen, i-set ang paggamit ng baterya sa \'Walang Restriksyon\'.</string>
+    <string name="battery_opt_open_settings">Buksan ang Settings</string>
+    <string name="battery_opt_later">Mamaya</string>
+
+    <string name="cast_network_title">Maghanap ng mga Cast device</string>
+    <string name="cast_network_reason">Payagan ang access sa lokal na network upang mahanap at kumonekta sa mga Cast speaker at TV sa iyong Wi-Fi. Pagkatapos payagan ang access, i-tap muli ang Cast para pumili ng device.</string>
+    <string name="cast_network_denied">Naka-disable ang access sa lokal na network. Payagan ang Mga Kalapit na device sa mga setting ng app, pagkatapos ay i-tap muli ang Cast. Nananatiling available ang pag-playback ng radyo sa teleponong ito.</string>
+    <string name="cast_network_settings">Buksan ang mga setting</string>
+    <string name="cast_network_continue">Magpatuloy</string>
+
+    <string name="action_later">Mamaya</string>
+
+    <string name="action_open_file_location">Buksan ang lokasyon ng file</string>
+    <string name="action_record">Itala</string>
+    <string name="tab_recordings">Mga recording</string>
+    <string name="chapters">Mga kabanata</string>
+    <string name="error_cannot_open_file">Hindi mabuksan ang file</string>
+    <string name="error_external_player_not_found">Walang nakitang external na audio player app</string>
+    <string name="error_sharing">Error sa pagbabahagi</string>
+
+    <string name="accessibility_reorder">Ilipat ang istasyon</string>
+    <string name="action_stop_recording">Itigil ang pagre-record</string>
+    <string name="filter_all">Lahat</string>
+    <string name="filter_date">Petsa</string>
+    <string name="filter_date_from">Mula</string>
+    <string name="filter_date_to">Hanggang</string>
+    <string name="notify_recording_saved">Nai-save ang pagre-record</string>
+    <string name="timer_infinite">Walang limitasyon</string>
+    <string name="accessibility_maximize_player">I-maximize ang player</string>
+    <string name="accessibility_minimize_player">I-minimize ang player</string>
+    <string name="accessibility_reorder_station">Muling ayusin ang %1$s</string>
+    <string name="action_move_down">Ilipat pababa</string>
+    <string name="action_move_to_top">Ilipat sa itaas</string>
+    <string name="action_move_up">Ilipat pataas</string>
+    <string name="action_pause_recording">I-pause ang pagre-record</string>
+    <string name="action_play_recording">I-play ang recording</string>
+    <string name="dialog_move_to_position_title">Ilipat ang "%1$s" sa posisyon</string>
+    <string name="label_current_position">(kasalukuyan)</string>
+    <string name="accessibility_filter_date_from">Mula sa petsa: %1$s</string>
+    <string name="accessibility_filter_date_to">Hanggang sa petsa: %1$s</string>
+    <string name="accessibility_filter_station">Filter ng istasyon: %1$s</string>
+    <string name="accessibility_playback_speed">Bilis ng playback %1$s</string>
+    <string name="accessibility_seek_slider">Posisyon ng playback</string>
+    <string name="accessibility_time_position">%1$s ng %2$s</string>
+    <string name="action_change_playback_speed">Baguhin ang bilis ng playback</string>
+    <string name="action_clear_date_filter">I-clear ang filter ng petsa</string>
+    <string name="action_clear_station_filter">I-clear ang filter ng istasyon</string>
+    <string name="action_forward_15s">I-forward nang 15 segundo</string>
+    <string name="action_reset_playback_speed">I-reset ang bilis ng playback sa 1x</string>
+    <string name="action_rewind_15s">I-rewind nang 15 segundo</string>
+    <string name="action_scroll_to_top">Mag-scroll sa itaas</string>
+    <string name="dialog_replace_recording_message">Kasalukuyang nire-record ang "%1$s". Gusto mo bang ihinto at i-save ang kasalukuyang recording at simulan ang pag-record ng "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Kasalukuyang nagre-record</string>
+    <string name="filter_all_stations">Lahat ng istasyon</string>
+    <string name="filter_date_any">Kahit anong petsa</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktibo, %1$s ang natitira</string>
+    <string name="accessibility_filter_playlist">Filter ng playlist: %1$s</string>
+    <string name="accessibility_playlist_delete">I-delete ang %1$s</string>
+    <string name="accessibility_playlist_edit_stations">I-edit ang mga istasyon sa %1$s</string>
+    <string name="accessibility_playlist_rename">Palitan ang pangalan ng %1$s</string>
+    <string name="action_clear_playlist_filter">I-clear ang filter ng playlist</string>
+    <string name="action_manage_station_playlists">Idagdag sa playlist</string>
+    <string name="action_remove_from_playlist">Alisin sa "%1$s"</string>
+    <string name="action_scroll_to_bottom">Mag-scroll pababa</string>
+    <string name="favorite_list_add_stations">Magdagdag ng mga paborito</string>
+    <string name="favorite_list_all">Lahat</string>
+    <string name="favorite_list_assign_title">Idagdag sa mga playlist</string>
+    <string name="favorite_list_create">Bagong playlist</string>
+    <string name="favorite_list_delete_message">I-delete ang "%1$s"? Mananatili sa Mga Paborito ang iyong mga istasyon.</string>
+    <string name="favorite_list_delete_title">I-delete ang playlist</string>
+    <string name="favorite_list_edit_stations">I-edit ang mga istasyon</string>
+    <string name="favorite_list_empty">Walang laman ang playlist na ito</string>
+    <string name="favorite_list_manage">Pamahalaan ang mga playlist</string>
+    <string name="favorite_list_name_hint">Pangalan ng playlist</string>
+    <string name="favorite_list_none_yet">Wala pang mga playlist. Gumawa ng isa upang ayusin ang iyong mga paborito.</string>
+    <string name="favorite_list_rename">Palitan ang pangalan ng playlist</string>
+    <string name="action_reset">I-reset</string>
+    <string name="action_station_gain">Volume ng istasyon</string>
+    <string name="cover_art_disabled_hint">Naka-off ang paghahanap ng album art. I-tap dito upang i-enable gamit ang MusicBrainz o Apple Music.</string>
+    <string name="cover_art_enable_label">I-enable ang paghahanap ng album art</string>
+    <string name="cover_art_privacy_notice">Privacy: Kapag naka-enable, ang kasalukuyang metadata ng kanta (artist, pamagat, album) ay ipinapadala sa napiling panlabas na serbisyo (MusicBrainz / Apple Music) upang kumuha ng cover art. Kapag naka-off, walang metadata ng kanta ang ipinapadala.</string>
+    <string name="cover_art_provider_off">Naka-off (logo ng istasyon lang)</string>
+    <string name="eq_active_on_playback">Ilalapat ang mga setting kapag nagsimula ang playback</string>
+    <string name="eq_enable">I-enable ang equalizer</string>
+    <string name="eq_not_supported">Hindi sinusuportahan ang equalizer sa device na ito</string>
+    <string name="eq_station_override">Custom na equalizer para sa istasyong ito</string>
+    <string name="eq_using_global">Gumagamit ng global equalizer</string>
+    <string name="fcast_connect">Kumonekta</string>
+    <string name="fcast_connected_content_desc">Nakakonekta sa FCast device</string>
+    <string name="fcast_connected_to">Nakakonekta (%1$s)</string>
+    <string name="fcast_connecting_to">Kumokonekta sa %1$s…</string>
+    <string name="fcast_connection_failed">Nabigo ang koneksyon: %1$s</string>
+    <string name="fcast_dialog_title">Mga FCast device</string>
+    <string name="fcast_disconnect">Idiskonekta</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 o host:46899</string>
+    <string name="fcast_manual_connect_label">Kumonekta gamit ang IP o hostname</string>
+    <string name="fcast_manual_invalid">Maglagay ng wastong IP address o hostname</string>
+    <string name="fcast_no_devices_found">Walang nakitang FCast receiver sa iyong network.</string>
+    <string name="fcast_searching">Naghahanap ng mga FCast receiver…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Kailangan ng Android ang media notification upang ipagpatuloy ang playback sa background.</string>
+    <string name="settings_cast_backend">Protokol sa pag-cast</string>
+    <string name="settings_cover_art_lookup">Online na paghahanap ng album art</string>
+    <string name="settings_volume_normalization">Normalization ng volume</string>
+    <string name="settings_volume_normalization_desc">Awtomatikong balansehin ang lakas ng tunog sa pagitan ng mga istasyon ng radyo</string>
+    <string name="station_gain_desc">Isaayos ang lakas ng tunog para sa istasyong ito (gumagana nang mayroon o walang auto normalization)</string>
+    <string name="fcast_volume">Volume</string>
+    <string name="settings_android_auto_layout">View ng istasyon ng Android Auto</string>
+    <string name="tab_player_cover">Cover</string>
+    <string name="track_search_group_commercial">Komersyal / Account o subscription</string>
+    <string name="track_search_group_free">Libre / Walang login</string>
+    <string name="track_search_group_open">Buksan / Catalog database</string>
+    <string name="track_search_web">Paghahanap sa web</string>
+    <string name="accessibility_playlist_export">I-export ang %1$s</string>
+    <string name="action_replace">Palitan</string>
+    <string name="favorite_list_export">I-export ang playlist</string>
+    <string name="favorite_list_import">I-import ang playlist</string>
+    <string name="favorite_list_import_copy">I-import bilang kopya</string>
+    <string name="favorite_list_import_exists_message">Mayroon nang playlist na "%1$s". Gusto mo ba itong palitan o i-import bilang bagong kopya?</string>
+    <string name="favorite_list_import_exists_title">Mayroon nang playlist</string>
+    <string name="favorite_list_import_target_message">Nakakita ng %1$d istasyon. I-import sa Lahat ng paborito o bilang bagong playlist?</string>
+    <string name="favorite_list_imported_default_name">Na-import na playlist</string>
+    <string name="notify_playlist_imported">Na-import ang "%1$s" (%2$d istasyon)</string>
+    <string name="action_shuffle_play">Magpatugtog ng random na istasyon</string>
+    <string name="radio_browser_unreachable">Hindi maabot ang radio-browser.info sa ngayon</string>
+    <string name="settings_show_scroll_buttons">Mga button sa pag-scroll</string>
+    <string name="settings_show_scroll_buttons_desc">Ipakita ang mga button para sa mabilis na pag-scroll pataas at pababa sa ibabang kanang navigation bar</string>
+    <string name="settings_show_shuffle_button">Shuffle button</string>
+    <string name="settings_show_shuffle_button_desc">Ipakita ang button para sa pagpapatugtog ng random na istasyon sa ibabang kanang navigation bar</string>
+    <string name="accessibility_recording_status_open_details">Ipakita ang mga detalye ng pag-record</string>
+    <string name="action_schedule_recording">Iskedyul ang pag-record</string>
+    <string name="dialog_replace_recording_remaining_info">Kasalukuyang pag-record: %1$s</string>
+    <string name="recording_end_tomorrow">Bukas, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Bukas (%1$s), %2$s</string>
+    <string name="recording_ends_at">Nagtatapos nang %1$s</string>
+    <string name="recording_ends_at_remaining">Nagtatapos nang %1$s (%2$s natitira)</string>
+    <string name="recording_failed">Nabigo ang pag-record</string>
+    <string name="recording_failed_missed">Lumipas ang nakaiskedyul na oras</string>
+    <string name="recording_remaining">%1$s natitira</string>
+    <string name="recording_status_elapsed">Lumipas: %1$s</string>
+    <string name="recording_status_ends_at">Nagtatapos nang: %1$s</string>
+    <string name="recording_status_remaining">Natitira: %1$s</string>
+    <string name="recording_status_size">Laki: %1$s</string>
+    <string name="recording_status_unlimited_detail">Hanggang manu-manong ihinto</string>
+    <string name="recording_switching_notification">Inihahanda ang nakaiskedyul na pag-record: %1$s</string>
+    <string name="schedule_recording_battery_message">Maaaring ihinto ng pag-optimize ng baterya ang mga naka-iskedyul na pag-record habang naka-lock ang telepono. Itakda ang RadiOtter sa Walang limitasyon sa mga setting ng baterya para sa maaasahang background recording.</string>
+    <string name="schedule_recording_battery_title">Aktibo ang paghihigpit sa baterya sa background</string>
+    <string name="schedule_recording_cancelled">Kinansela ang nakaiskedyul na pag-record</string>
+    <string name="action_choose_station">Pumili ng istasyon</string>
+    <string name="label_duration_summary">Tagal: %1$s</string>
+    <string name="label_end_time">Oras ng pagtatapos</string>
+    <string name="schedule_recording_error_duration_long">Hindi maaaring lumampas sa 24 oras ang pag-record.</string>
+    <string name="schedule_recording_error_duration_short">Dapat na hindi bababa sa 1 minuto ang haba ng pag-record.</string>
+    <string name="schedule_recording_error_failed">Hindi na-iskedyul ang pag-record.</string>
+    <string name="schedule_recording_error_no_station">Mangyaring pumili muna ng istasyon.</string>
+    <string name="schedule_recording_error_past_time">Dapat nasa hinaharap ang oras ng pagsisimula.</string>
+    <string name="schedule_recording_next_day_note">Magtatapos sa susunod na araw (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Walang napiling istasyon</string>
+    <string name="schedule_recording_no_stations_available">Walang available na paborito o kamakailang istasyon. Magpatugtog o mag-star muna ng istasyon.</string>
+    <string name="schedule_recording_permission_message">Upang masimulan ang mga pag-record sa eksaktong nakaiskedyul na oras, payagan ang mga eksaktong alarma para sa RadiOtter sa mga setting ng system.</string>
+    <string name="schedule_recording_permission_title">Kinakailangan ang pahintulot sa eksaktong alarma</string>
+    <string name="schedule_recording_saved">Naka-iskedyul ang pag-record: %1$s (%2$s)</string>
+    <string name="label_start_time">Oras ng pagsisimula</string>
+    <string name="label_station">Istasyon</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Lumipat sa dial ng orasan</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Lumipat sa keyboard input</string>
+    <string name="schedule_recording_upcoming_title">Mga naka-iskedyul na pag-record</string>
+    <string name="accessibility_date_disabled_repeat">Naka-disable ang petsa dahil aktibo ang pag-uulit</string>
+    <string name="action_add_alarm">Magdagdag ng alarma</string>
+    <string name="action_alarm">Alarma</string>
+    <string name="label_duration">Tagal</string>
+    <string name="label_hours">Oras</string>
+    <string name="label_minutes">Minuto</string>
+    <string name="label_play_audio">I-play ang audio</string>
+    <string name="label_start_date">Petsa ng pagsisimula</string>
+    <string name="alarm_fallback_tone_message">Hindi mapatugtog ang istasyon. Tumutugtog ang tono ng alarma.</string>
+    <string name="settings_skip_queue_after_restart">Nakaraan/susunod pagkatapos i-restart</string>
+    <string name="settings_skip_queue_history">History ng pag-playback (classic)</string>
+    <string name="settings_skip_queue_source">Listahan kung saan pinatugtog ang istasyon</string>
+    <string name="action_audio_output">Output ng audio</string>
+    <string name="action_exit_fullscreen">Lumabas sa fullscreen</string>
+    <string name="action_fullscreen_cover">Fullscreen cover</string>
+    <string name="action_open_in_new_window">Buksan sa bagong window</string>
+    <string name="audio_output_open_system_settings">Mga setting ng Bluetooth at audio</string>
+    <string name="drc_mode_gentle">Balansyado</string>
+    <string name="drc_mode_gentle_desc">Katamtamang compression para sa araw-araw na pakikinig</string>
+    <string name="drc_mode_night">Night mode</string>
+    <string name="drc_mode_night_desc">Malakas na compression laban sa biglaang malalakas na pagtalon</string>
+    <string name="drc_mode_off">Naka-off</string>
+    <string name="drc_mode_off_desc">Buong orihinal na dynamic range</string>
+    <string name="drc_not_supported">Hindi sinusuportahan ng device na ito ang dynamic range compression</string>
+    <string name="drc_station_use_global">Gamitin ang pandaigdigang setting</string>
+    <string name="drc_station_use_global_summary">Pandaigdigan: %1$s</string>
+    <string name="settings_drc_desc">Pinapakalma ang biglaang pagtaas ng volume (hal. malalakas na patalastas sa tahimik na programa)</string>
+    <string name="settings_drc_title">Dynamic range compression</string>
+    <string name="label_high">Mataas</string>
+    <string name="label_low">Mababa</string>
+    <string name="label_medium">Katamtaman</string>
+    <string name="label_sensitivity">Sensitivity</string>
+    <string name="settings_shake_title">Kumpas ng pag-alog</string>
+    <string name="shake_action_next">Susunod na istasyon</string>
+    <string name="shake_action_next_desc">Lumaktaw sa susunod na istasyon sa kasalukuyang listahan</string>
+    <string name="shake_action_off">Naka-off</string>
+    <string name="shake_action_random">Random na istasyon</string>
+    <string name="shake_action_random_desc">Magpatugtog ng random na istasyon (kapaki-pakinabang din sa mabilis na pag-browse gamit ang TalkBack)</string>
+    <string name="shake_haptic_feedback">Haptic feedback</string>
+    <string name="shake_haptic_feedback_desc">Maikling vibration kapag may natukoy na pag-alog</string>
+    <string name="shake_ignore_while_recording">Huwag pansinin habang nagre-record</string>
+    <string name="shake_ignore_while_recording_desc">Pinipigilan ang hindi sinasadyang pagpapalit ng istasyon habang may aktibong pag-record</string>
+    <string name="shake_ignored_recording_active">Binalewala ang pag-alog habang nagre-record</string>
+    <string name="shake_random_source_all_stations">Lahat ng istasyon</string>
+    <string name="shake_random_source_all_stations_desc">Palaging pumili nang random mula sa buong database ng istasyon</string>
+    <string name="shake_random_source_current_list">Kasalukuyang listahan</string>
+    <string name="shake_random_source_current_list_desc">Pumili mula sa mga aktibong paborito, playlist, filter, paghahanap, o buong database</string>
+    <string name="shake_scope_background_short">Background</string>
+    <string name="shake_section_action">Aksyon</string>
+    <string name="shake_section_options">Mga opsyon</string>
+    <string name="shake_section_random_source">Pinagmulan ng random na istasyon</string>
+    <string name="shake_sensitivity_high_desc">Tumutugon sa mas magaan na pag-alog</string>
+    <string name="shake_sensitivity_low_desc">Nangangailangan ng mas matatag na pag-alog</string>
+    <string name="shake_sensitivity_medium_desc">Balanseng pagtukoy ng pag-alog</string>
+    <string name="shake_work_in_background">Gayundin sa background / naka-off ang screen</string>
+    <string name="shake_work_in_background_desc">Aktibo sa background lamang habang tumatakbo ang playback</string>
+</resources>

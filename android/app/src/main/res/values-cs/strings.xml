@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Jméno</string>
+    <string name="detail_tags">Tagy</string>
+    <string name="detail_country">Země</string>
+    <string name="detail_create_shortcut">Přidat na domovskou obrazovku</string>
+    <string name="detail_language">Jazyk</string>
+    <string name="detail_weblink">Webový odkaz</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Přehrát</string>
+    <string name="detail_pause">Pozastavit</string>
+    <string name="detail_stop">Zastavit</string>
+    <string name="detail_share">Sdílet</string>
+    <string name="detail_play_in_AMARadio">Přehrát v RadiOtter</string>
+
+    <string name="action_links">Odkazy</string>
+    <string name="action_homepage">Domovská stránka</string>
+    <string name="action_favorite">Oblíbené</string>
+    <string name="action_starred_add">Přidat k oblíbeným</string>
+    <string name="action_starred_remove">Odebrat z oblíbených</string>
+
+    <string name="action_station_visit_website">Navštívit webovou stránku</string>
+    <string name="action_station_copy_stream_url">Kopírovat URL streamu</string>
+    <string name="action_station_share">Sdílet</string>
+
+    <string name="action_local">Místní</string>
+    <string name="action_skip_to_next">Další</string>
+    <string name="action_pause">Pozastavit</string>
+    <string name="action_skip_to_previous">Předchozí</string>
+    <string name="action_resume">Pokračovat</string>
+    <string name="action_stop">Zastavit</string>
+    <string name="action_search">Hledat</string>
+    <string name="action_delete">Smazat</string>
+    <string name="action_delete_history">Smazat historii</string>
+    <string name="action_delete_favorites">Smazat oblíbené</string>
+    <string name="action_delete_stream_history">Vymazat historii skladeb</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Zrušit</string>
+    <string name="action_top_click">Nejsledovanější</string>
+    <string name="action_toggle_view">Přepnout zobrazení</string>
+    <string name="action_top_vote">Nejlépe hodnocené</string>
+    <string name="action_changed_lately">Nedávno změněné</string>
+    <string name="action_currently_playing">Právě hraje</string>
+    <string name="action_tags">Tagy</string>
+    <string name="action_countries">Země/Regiony</string>
+    <string name="action_languages">Jazyky</string>
+    <string name="action_edit">Upravit</string>
+    <string name="action_copy_info">Kopírovat informace</string>
+    <string name="action_rename_tab">Přejmenovat kartu</string>
+    <string name="error_filter_name_required">Zadejte prosím nejprve název pro tuto kartu filtru</string>
+    <string name="confirm_delete_filter_tab">Opravdu chcete smazat filtr \"%1$s\"?</string>
+    <string name="filter_empty_title">Vytvořte si vlastní kanál rádiových stanic</string>
+    <string name="filter_empty_desc">Vytvořte si personalizované zobrazení kombinací více kritérií. Hledání můžete zúžit pomocí:</string>
+    <string name="filter_empty_filter_by">Filtrovat podle</string>
+    <string name="filter_empty_filter_desc">Země, Název rádiové stanice, Tagy nebo Jazyk</string>
+    <string name="filter_empty_sort_by">Seřadit podle</string>
+    <string name="filter_empty_sort_desc">Kliknutí, Abeceda, Hlasy nebo Poslední změna</string>
+    <string name="filter_empty_hint">Zadejte název do pole výše a uložte toto vlastní zobrazení!</string>
+    <string name="error_station_load">Nepodařilo se připojit k rádiové stanici</string>
+    <string name="error_list_update">Nepodařilo se připojit k serveru Radio-Browser</string>
+
+    <string name="error_no_connection">Není k dispozici žádné připojení k internetu</string>
+    <string name="warning_volume_zero">Hlasitost je na nule. Možná nic neuslyšíte.</string>
+
+    <string name="share_action">Sdílet odkaz na rádiovou stanici s&#8230;</string>
+
+    <string name="nav_item_stations">Rádiové stanice</string>
+    <string name="nav_item_starred">Oblíbené</string>
+    <string name="nav_item_history">Historie</string>
+    <string name="nav_item_settings">Nastavení</string>
+
+    <string name="about_version">Verze: %1$s</string>
+    <string name="detail_star">Přidat k oblíbeným</string>
+    <string name="detail_unstar">Odebrat z oblíbených</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Načítání&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">Časovač spánku: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Zastavit přehrávání po zvolené minutě</string>
+    <string name="sleep_timer_apply">Použít</string>
+    <string name="sleep_timer_clear">Vymazat</string>
+    <string name="nav_item_add_sleep">Časovač spánku</string>
+
+    <string name="nav_item_save_playlist">Exportovat oblíbené jako playlist</string>
+    <string name="nav_item_load_playlist">Importovat oblíbené z playlistu</string>
+    <string name="nav_item_save_history_playlist">Exportovat historii jako playlist</string>
+    <string name="confirm_overwrite_file">Přepsat soubor?</string>
+    <string name="dialog_hint_file_name">Zadejte název souboru</string>
+    <string name="error_empty_field">Toto pole je povinné</string>
+    <string name="error_invalid_file_name">Neplatný název souboru</string>
+    <string name="label_button_cancel">Zrušit</string>
+    <string name="label_button_overwrite">Přepsat</string>
+    <string name="notify_load_playlist_nok">Nepodařilo se importovat playlist</string>
+    <string name="notify_load_playlist_now">Importuji playlist, čekejte prosím…</string>
+    <string name="notify_load_playlist_ok">Importováno %1$d stanic</string>
+    <string name="notify_save_playlist_nok">Nepodařilo se exportovat playlist</string>
+    <string name="notify_save_playlist_now">Exportuji playlist, čekejte prosím…</string>
+    <string name="notify_save_playlist_ok">Playlist byl úspěšně exportován</string>
+    <string name="notify_sync_list_deleted_entries">%1$d z %2$d místních stanic v seznamu označeno jako neexistující na serveru</string>
+
+    <string name="searchpreference_clear_history">Vymazat historii</string>
+    <string name="searchpreference_no_results">Žádné výsledky</string>
+    <string name="searchpreference_search">Hledat&#8230;</string>
+    <string name="settings_appearance">Vzhled</string>
+    <string name="settings_theme_selection_title">Motiv</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="theme_system">Podle systému</string>
+    <string name="settings_compact_style">Kompaktní režim</string>
+    <string name="settings_compact_style_desc_off">Velká ikona s detaily rádiové stanice</string>
+    <string name="settings_compact_style_desc_on">Malá ikona bez detailů rádiové stanice</string>
+    <string name="settings_bottom_navigation">Dolní navigace</string>
+    <string name="settings_ui_scale">Měřítko UI</string>
+    <string name="settings_language">Jazyk</string>
+    <string name="ui_scale_compact">Kompaktní</string>
+    <string name="ui_scale_standard">Standardní</string>
+    <string name="ui_scale_large">Velké</string>
+    <string name="ui_scale_extra_large">Velmi velké</string>
+
+    <string name="settings_interaction">Interakce</string>
+    <string name="settings_single_use_tags">Zobrazit zřídka používané tagy</string>
+    <string name="settings_single_use_tags_desc_off">Zřídka používané tagy se nebudou zobrazovat</string>
+    <string name="settings_single_use_tags_desc_on">Zřídka používané tagy se budou zobrazovat</string>
+
+    <string name="settings_show_broken">Nefunkční rádiové stanice</string>
+    <string name="settings_show_broken_on">Zobrazovat nefunkční rádiové stanice v seznamech</string>
+    <string name="settings_show_broken_off">Nezobrazovat nefunkční rádiové stanice v seznamech</string>
+
+    <string name="settings_startup_behaviour">Chování při spuštění</string>
+    <string name="action_grid_view">Zobrazení mřížky</string>
+    <string name="action_list_view">Zobrazení seznamu</string>
+
+    <string name="startup_action_title">Akce při spuštění</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Zobrazit všechny rádiové stanice</string>
+    <string name="startup_show_favorites">Zobrazit oblíbené</string>
+    <string name="startup_show_history">Zobrazit historii</string>
+    <string name="startup_show_last_view">Poslední zobrazení</string>
+
+    <string name="settings_load_icons">Zobrazit ikony rádiových stanic</string>
+    <string name="settings_load_icons_on">Ikony budou staženy</string>
+    <string name="settings_load_icons_off">Ikony nebudou staženy</string>
+
+    <string name="settings_auto_favorite">Automatické oblíbené</string>
+    <string name="settings_auto_favorite_on">Při přehrávání automaticky přidávat rádiové stanice k oblíbeným</string>
+    <string name="settings_auto_favorite_off">Nepřidávat rádiové stanice automaticky k oblíbeným při přehrávání</string>
+
+    <string name="settings_play">Přehrávač</string>
+    <string name="settings_auto_play_on_startup">Automatické přehrávání</string>
+    <string name="settings_auto_play_on_startup_on">Při spuštění přehrát poslední rádiovou stanici</string>
+    <string name="settings_auto_play_on_startup_off">Nepřehrávat poslední rádiovou stanici při spuštění</string>
+    <string name="settings_auto_off_on_startup">Automatické zastavení</string>
+    <string name="settings_auto_off_on_startup_on">Použít časovač automatického zastavení s automatickým přehráváním</string>
+    <string name="settings_auto_off_on_startup_off">Nepoužívat časovač automatického zastavení s automatickým přehráváním</string>
+    <string name="settings_auto_off_sleep_timer">Časovač automatického zastavení</string>
+    <string name="settings_auto_off_sleep_timer_desc">Zastavit přehrávání po %1$s minutách</string>
+    <string name="settings_play_external">Povolit externí přehrávač</string>
+    <string name="settings_play_external_desc_on">Přehrávat rádiové stanice v externím přehrávači</string>
+    <string name="settings_play_external_desc_off">Přehrávat rádiové stanice v RadiOtter</string>
+    <string name="settings_equalizer">Ekvalizér</string>
+
+    <string name="settings_connectivity">Konektivita</string>
+    <string name="settings_connect_timeout">Časový limit připojení</string>
+    <string name="settings_read_timeout">Časový limit čtení</string>
+    <string name="settings_resume_timeout">Časový limit pokračování</string>
+    <string name="settings_retry_timeout">Časový limit opakování</string>
+    <string name="settings_retry_delay">Zpoždění opětovného připojení</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Uživatelské jméno</string>
+    <string name="settings_proxy_password">Heslo</string>
+    <string name="settings_proxy_action_test">Testovat</string>
+    <string name="settings_proxy_working">Úspěšně připojeno k %s</string>
+    <string name="settings_proxy_not_working">Nepodařilo se připojit k %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Zadané hodnoty pro proxy jsou neplatné</string>
+    <string name="ignore_proxy_settings_invalid">Ignorováno neplatné nastavení proxy</string>
+    <string name="settings_seconds_format">%d sekund</string>
+    <string name="settings_milliseconds_format">%d milisekund</string>
+
+    <string name="settings_pause_when_noisy">Pozastavit při odpojení náhlavní soupravy</string>
+
+    <string name="settings_auto_resume_do_not_resume">Nepokračovat</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Pokračovat při kabelovém připojení</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Pokračovat v přehrávání po připojení kabelové náhlavní soupravy</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Pokračovat při Bluetooth připojení</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Pokračovat v přehrávání po připojení Bluetooth A2DP zařízení</string>
+
+    <string name="settings_auto_resume_on_any_connected">Pokračovat při jakémkoliv připojení</string>
+
+    <string name="settings_warn_no_wifi">Upozornění na chybějící Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Upozornit při přehrávání bez Wi-Fi připojení</string>
+    <string name="settings_warn_no_wifi_off">Žádné upozornění při přehrávání bez Wi-Fi</string>
+
+    <string name="notify_pre_play">Připojování</string>
+    <string name="notify_play">Přehrávání</string>
+    <string name="notify_paused">Pozastaveno</string>
+    <string name="notify_metered_connection">Měřené připojení</string>
+
+    <string name="notify_starred">Rádiová stanice byla přidána k oblíbeným</string>
+    <string name="notify_autostarred">Rádiová stanice byla automaticky přidána k oblíbeným</string>
+    <string name="notify_unstarred">Rádiová stanice byla odebrána z oblíbených</string>
+    <string name="notify_deleted_favorites">Oblíbené byly smazány</string>
+    <string name="notify_deleted_history">Historie byla smazána</string>
+
+    <string name="notify_open_link_failure">Nebyla nalezena žádná aplikace pro otevření odkazu</string>
+
+    <string name="notify_station_removed_from_list">1 Odstraněno</string>
+    <string name="action_station_removed_from_list_undo">ZPĚT</string>
+
+    <string name="alert_delete_history">Opravdu chcete smazat historii?</string>
+    <string name="alert_delete_favorites">Opravdu chcete smazat všechny oblíbené?</string>
+    <string name="yes">Ano</string>
+    <string name="no">Ne</string>
+
+    <string name="alert_select_player">Vyberte prosím přehrávač</string>
+    <string name="alert_select_player_name">Jméno</string>
+    <string name="hostname">Adresa serveru</string>
+    <string name="port">Síťový port</string>
+
+    <string name="alert_press_back_to_exit">Stiskněte znovu zpět pro ukončení</string>
+
+    <string name="error_stream_url">Problém s URL streamu</string>
+    <string name="error_caching_stream">Problém s ukládáním streamu do mezipaměti</string>
+    <string name="error_play_stream">Nepodařilo se přehrát stream</string>
+    <string name="error_stream_reconnect_timeout">Nepodařilo se znovu připojit ke streamu: časový limit vypršel</string>
+    <string name="warning_no_network_trying_resume">Žádné síťové připojení. Pokus o obnovení po obnovení připojení.</string>
+    <string name="giving_up_resume">Vzdávám pokus o obnovení přehrávání</string>
+
+    <string name="error_grant_audiofocus">Žádost o audio focus nebyla systémem udělena</string>
+
+    <string name="error_no_equalizer_found">Nebyla nalezena žádná aplikace ekvalizéru</string>
+
+    <string name="player_info_status">Stav:&#160;</string>
+    <string name="player_info_status_stopped">zastaveno</string>
+    <string name="player_info_status_playing">hraje</string>
+    <string name="player_info_transferred">Přenesená data: %1$s</string>
+
+    <string name="tab_player_art">Přebal alba</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Historie skladeb</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">NEFUNKČNÍ</string>
+    <string name="station_detail_deleted_on_server">SMAZÁNO</string>
+
+    <string name="station_details_clicks">%1$d kliknutí</string>
+    <string name="station_details_votes">%1$d hlasů</string>
+
+    <string name="image_button_disable">Zakázat</string>
+    <string name="image_button_delete">Smazat</string>
+    <string name="image_button_more">Více</string>
+    <string name="image_button_less">Méně</string>
+    <string name="image_button_repeat">Opakovat</string>
+    <string name="image_button_dont_repeat">Neopakovat</string>
+    <string name="icon_click_trend_decreasing">Popularita klesá</string>
+    <string name="icon_click_trend_increasing">Popularita stoupá</string>
+    <string name="icon_click_trend_stable">Popularita je stabilní</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% bez reklam a soukromé</string>
+
+    <string name="action_play_in_external">Přehrát v externím přehrávači</string>
+    <string name="action_choose_external_player">Vybrat externí přehrávač</string>
+
+    <string name="settings_disable_battery_optimization">Přehrávání na pozadí</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Ostatní</string>
+    <string name="settings_rate_app">Ohodnotit RadiOtter</string>
+    <string name="settings_rate_app_summary">Pokud se vám aplikace líbí, zanechte prosím recenzi v Obchodě Play!</string>
+    <string name="settings_statistics">Statistiky</string>
+    <string name="settings_about">O RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Skočit na další</string>
+    <string name="description_btn_skip_to_previous">Skočit na předchozí</string>
+
+    <string-array name="weekdays">
+        <item>N</item>
+        <item>P</item>
+        <item>Ú</item>
+        <item>S</item>
+        <item>Č</item>
+        <item>P</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL streamu úspěšně zkopírováno</string>
+    <string name="notify_track_info_copied">Informace o skladbě úspěšně zkopírovány</string>
+
+    <string-array name="actions_station_link">
+        <item>Navštívit webovou stránku</item>
+        <item>Kopírovat URL streamu</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Detekováno měřené připojení</string>
+    <string name="alert_metered_connection_message">Měřené připojení může být zpoplatněno, pokračujte stisknutím \'OK\'.</string>
+    <string name="nav_item_statistics">Statistiky</string>
+    <string name="nav_item_about">O aplikaci</string>
+    <string name="refresh">Obnovit</string>
+    <string name="action_filter">Filtr</string>
+    <string name="filter_country">Země</string>
+    <string name="filter_tag">Tag</string>
+    <string name="filter_language">Jazyk</string>
+    <string name="filter_sort_by">Seřadit podle</string>
+    <string name="filter_reverse">Obrátit pořadí</string>
+    <string name="filter_apply">Použít filtr</string>
+    <string name="sort_name">Jméno</string>
+    <string name="sort_votes">Hlasy</string>
+    <string name="sort_clicks">Kliknutí</string>
+    <string name="sort_lastchange">Poslední změna</string>
+    <string name="filter_select_country">Vyberte zemi</string>
+    <string name="filter_select_language">Vyberte jazyk</string>
+    <string name="filter_type_tag">Zadejte tag&#8230;</string>
+    <string name="filter_tap_to_configure">Klepnutím nakonfigurujete</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logo rádiové stanice</string>
+    <string name="accessibility_favorite_selected">Oblíbené, vybráno</string>
+    <string name="accessibility_favorite_not_selected">Oblíbené, nevybráno</string>
+    <string name="accessibility_category_icon">Ikona kategorie</string>
+    <string name="accessibility_playing">Právě hraje</string>
+    <string name="accessibility_menu">Otevřít nabídku</string>
+    <string name="accessibility_search_back">Zavřít hledání</string>
+    <string name="accessibility_filter_reverse">Obrátit pořadí řazení</string>
+    <string name="accessibility_clear_text">Vymazat text</string>
+    <string name="accessibility_back">Zpět</string>
+    <string name="accessibility_configure">Konfigurovat</string>
+    <string name="accessibility_close">Zavřít</string>
+    <string name="accessibility_add_filter">Přidat filtr</string>
+    <string name="accessibility_station_options">Možnosti rádiové stanice</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Stanice: %1$s, Jazyk: %2$s, Štítky: %3$s</string>
+
+    <string name="error_no_file_manager">Nelze najít správce systémových souborů. Ujistěte se, že je nainstalován a povolen průzkumník souborů.</string>
+    <string name="error_no_browser">Nelze najít webový prohlížeč. Chcete-li otevřít tento odkaz, nainstalujte si prohlížeč.</string>
+    <string name="error_no_homepage">Pro tuto stanici není k dispozici žádná domovská stránka</string>
+    <string name="label_custom">Vlastní</string>
+    <string name="action_add_custom">Přidat vlastní rádiovou stanici</string>
+    <string name="station_name">Název rádiové stanice</string>
+    <string name="stream_url">Adresa URL streamu</string>
+    <string name="favicon_url">URL ikony stanice (Favicon)</string>
+    <string name="select_image">Vyberte Obrázek</string>
+    <string name="error_invalid_url">Zadejte prosím platnou adresu URL</string>
+    <string name="action_save">Uložit</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Rychlé ovládání přehrávače</string>
+    <string name="widget_description_full">Přehrávač a seznam rádiových stanic</string>
+
+    <string name="settings_auto_db_update">Synchronizace dat na pozadí</string>
+    <string name="settings_auto_db_update_desc">Automatická aktualizace databáze stanic přes Radio-Browser API (doporučeno).</string>
+    <string name="settings_station_click_counter">Počítadlo kliknutí rádiové stanice</string>
+    <string name="settings_station_click_counter_desc">Podporujte statistiky Radio-Browser anonymním sdílením událostí přehrávání.</string>
+    <string name="settings_rate_app_github">Líbí se vám RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Zanechte hvězdu na GitHubu! Pomáhá ostatním objevit aplikaci a podporuje budoucí vývoj.</string>
+
+    <string name="settings_remove_notification_on_stop">Odebrat upozornění při zastavení</string>
+    <string name="settings_remove_notification_on_stop_desc">Automaticky zrušit oznámení o médiích, když se přehrávání zastaví</string>
+    <string name="settings_auto_resume_audio_focus">Obnovit po ztrátě zaměření zvuku</string>
+    <string name="settings_auto_resume_audio_focus_desc">Automaticky obnovit přehrávání po ukončení telefonních hovorů, budíků nebo jiných zvuků</string>
+
+    <string name="settings_backup_restore">Zálohování a obnovení</string>
+    <string name="settings_export_backup">Vytvořit úplnou zálohu (ZIP)</string>
+    <string name="settings_export_backup_desc">Uloží všechny oblíbené, vlastní stanice a ikony do jednoho souboru ZIP</string>
+    <string name="settings_import_backup">Obnovit zálohu (ZIP)</string>
+    <string name="settings_import_backup_desc">Obnoví oblíbené a vlastní stanice ze záložního souboru ZIP</string>
+    <string name="backup_export_success">Záloha úspěšně uložena</string>
+    <string name="backup_export_error">Zálohu se nepodařilo uložit</string>
+    <string name="backup_import_success">Záloha úspěšně obnovena</string>
+    <string name="backup_import_error">Zálohu se nepodařilo obnovit</string>
+
+    <string name="database_summary_title">Místní databáze</string>
+    <string name="database_total_stations">Celkem rádiových stanic</string>
+    <string name="database_last_sync">Poslední synchronizace</string>
+    <string name="database_update_now">Aktualizovat databázi nyní</string>
+    <string name="database_full_update">Aktualizovat databázi</string>
+    <string name="database_syncing">Synchronizace…</string>
+    <string name="database_downloading">Stahování…</string>
+    <string name="database_stations_loaded">%1$s rádiových stanic</string>
+    <string name="database_sync_channel_name">Synchronizace databáze rádiových stanic</string>
+    <string name="database_sync_success">Aktualizace databáze stanic byla úspěšně dokončena</string>
+    <string name="database_error_no_connection">Žádné připojení k internetu</string>
+    <string name="database_error_no_space">Nedostatek místa na disku</string>
+    <string name="database_error_failed">Aktualizace databáze selhala</string>
+
+    <string name="settings_disable_battery_optimization_desc">Chcete-li pokračovat v přehrávání při vypnuté obrazovce, nastavte využití baterie na \'Neomezeno\'.</string>
+    <string name="battery_opt_open_settings">Otevřít nastavení</string>
+    <string name="battery_opt_later">Později</string>
+
+    <string name="cast_network_title">Najděte zařízení Cast</string>
+    <string name="cast_network_reason">Povolte přístup k místní síti za účelem vyhledání reproduktorů a televizorů Cast ve vaší síti Wi-Fi a připojení k nim. Po povolení přístupu znovu klepněte na Odeslat a vyberte zařízení.</string>
+    <string name="cast_network_denied">Přístup k místní síti je zakázán. Povolte zařízení v okolí v nastavení aplikace a poté znovu klepněte na Odeslat. Přehrávání rádia na tomto telefonu zůstává dostupné.</string>
+    <string name="cast_network_settings">Otevřete nastavení</string>
+    <string name="cast_network_continue">Pokračovat</string>
+
+    <string name="action_later">Později</string>
+
+    <string name="action_open_file_location">Otevřete umístění souboru</string>
+    <string name="action_record">Nahrávat</string>
+    <string name="tab_recordings">Nahrávky</string>
+    <string name="chapters">Kapitoly</string>
+    <string name="error_cannot_open_file">Nelze otevřít soubor</string>
+    <string name="error_external_player_not_found">Nebyla nalezena žádná aplikace pro externí audio přehrávač</string>
+    <string name="error_sharing">Chyba při sdílení</string>
+
+    <string name="accessibility_reorder">Přesunout stanici</string>
+    <string name="action_stop_recording">Zastavit nahrávání</string>
+    <string name="filter_all">Vše</string>
+    <string name="filter_date">Datum</string>
+    <string name="filter_date_from">Od</string>
+    <string name="filter_date_to">Do</string>
+    <string name="notify_recording_saved">Záznam uložen</string>
+    <string name="timer_infinite">Neomezeně</string>
+    <string name="accessibility_maximize_player">Maximalizovat přehrávač</string>
+    <string name="accessibility_minimize_player">Minimalizovat přehrávač</string>
+    <string name="accessibility_reorder_station">Změnit pořadí %1$s</string>
+    <string name="action_move_down">Posunout dolů</string>
+    <string name="action_move_to_top">Přesunout nahoru</string>
+    <string name="action_move_up">Posunout nahoru</string>
+    <string name="action_pause_recording">Pozastavit nahrávání</string>
+    <string name="action_play_recording">Přehrát záznam</string>
+    <string name="dialog_move_to_position_title">Přesunout "%1$s" na pozici</string>
+    <string name="label_current_position">(aktuální)</string>
+    <string name="accessibility_filter_date_from">Od data: %1$s</string>
+    <string name="accessibility_filter_date_to">Do data: %1$s</string>
+    <string name="accessibility_filter_station">Filtr stanic: %1$s</string>
+    <string name="accessibility_playback_speed">Rychlost přehrávání %1$s</string>
+    <string name="accessibility_seek_slider">Pozice přehrávání</string>
+    <string name="accessibility_time_position">%1$s z %2$s</string>
+    <string name="action_change_playback_speed">Změnit rychlost přehrávání</string>
+    <string name="action_clear_date_filter">Vymazat filtr data</string>
+    <string name="action_clear_station_filter">Vymazat filtr stanic</string>
+    <string name="action_forward_15s">Vpřed o 15 sekund</string>
+    <string name="action_reset_playback_speed">Obnovit rychlost přehrávání na 1x</string>
+    <string name="action_rewind_15s">Zpět o 15 sekund</string>
+    <string name="action_scroll_to_top">Posunout nahoru</string>
+    <string name="dialog_replace_recording_message">Stanice "%1$s" se právě nahrává. Chcete zastavit a uložit aktuální nahrávku a spustit nahrávání "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Probíhá nahrávání</string>
+    <string name="filter_all_stations">Všechny stanice</string>
+    <string name="filter_date_any">Jakékoliv datum</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktivní, zbývá %1$s</string>
+    <string name="accessibility_filter_playlist">Filtr seznamu skladeb: %1$s</string>
+    <string name="accessibility_playlist_delete">Smazat %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Upravit stanice v %1$s</string>
+    <string name="accessibility_playlist_rename">Přejmenovat %1$s</string>
+    <string name="action_clear_playlist_filter">Vymazat filtr seznamu skladeb</string>
+    <string name="action_manage_station_playlists">Přidat do seznamu skladeb</string>
+    <string name="action_remove_from_playlist">Odebrat z "%1$s"</string>
+    <string name="action_scroll_to_bottom">Posunout dolů</string>
+    <string name="favorite_list_add_stations">Přidat oblíbené</string>
+    <string name="favorite_list_all">Vše</string>
+    <string name="favorite_list_assign_title">Přidat do seznamů skladeb</string>
+    <string name="favorite_list_create">Nový seznam skladeb</string>
+    <string name="favorite_list_delete_message">Smazat "%1$s"? Vaše stanice zůstanou v Oblíbených.</string>
+    <string name="favorite_list_delete_title">Smazat seznam skladeb</string>
+    <string name="favorite_list_edit_stations">Upravit stanice</string>
+    <string name="favorite_list_empty">Tento seznam skladeb je prázdný</string>
+    <string name="favorite_list_manage">Spravovat seznamy skladeb</string>
+    <string name="favorite_list_name_hint">Název seznamu skladeb</string>
+    <string name="favorite_list_none_yet">Zatím žádné seznamy skladeb. Vytvořte jeden pro uspořádání oblíbených.</string>
+    <string name="favorite_list_rename">Přejmenovat seznam skladeb</string>
+    <string name="action_reset">Obnovit</string>
+    <string name="action_station_gain">Hlasitost stanice</string>
+    <string name="cover_art_disabled_hint">Vyhledávání obalů alb je vypnuto. Klepnutím sem jej zapnete pomocí MusicBrainz nebo Apple Music.</string>
+    <string name="cover_art_enable_label">Povolit vyhledávání obalů alb</string>
+    <string name="cover_art_privacy_notice">Soukromí: Pokud je zapnuto, metadata aktuální skladby (interpret, název, album) se odesílají vybrané externí službě (MusicBrainz / Apple Music) pro načtení obalu. Při vypnutí se žádná metadata neodesílají.</string>
+    <string name="cover_art_provider_off">Vypnuto (pouze logo stanice)</string>
+    <string name="eq_active_on_playback">Nastavení se projeví po spuštění přehrávání</string>
+    <string name="eq_enable">Povolit ekvalizér</string>
+    <string name="eq_not_supported">Ekvalizér není na tomto zařízení podporován</string>
+    <string name="eq_station_override">Vlastní ekvalizér pro tuto stanici</string>
+    <string name="eq_using_global">Používá se globální ekvalizér</string>
+    <string name="fcast_connect">Připojit</string>
+    <string name="fcast_connected_content_desc">Připojeno k zařízení FCast</string>
+    <string name="fcast_connected_to">Připojeno (%1$s)</string>
+    <string name="fcast_connecting_to">Připojování k %1$s…</string>
+    <string name="fcast_connection_failed">Připojení se nezdařilo: %1$s</string>
+    <string name="fcast_dialog_title">Zařízení FCast</string>
+    <string name="fcast_disconnect">Odpojit</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 nebo host:46899</string>
+    <string name="fcast_manual_connect_label">Připojit přes IP nebo název hostitele</string>
+    <string name="fcast_manual_invalid">Zadejte platnou IP adresu nebo název hostitele</string>
+    <string name="fcast_no_devices_found">Ve vaší síti nebyly nalezeny žádné přijímače FCast.</string>
+    <string name="fcast_searching">Hledání přijímačů FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android vyžaduje mediální oznámení pro obnovení přehrávání na pozadí.</string>
+    <string name="settings_cast_backend">Protokol vysílání (Casting)</string>
+    <string name="settings_cover_art_lookup">Online vyhledávání obalů alb</string>
+    <string name="settings_volume_normalization">Normalizace hlasitosti</string>
+    <string name="settings_volume_normalization_desc">Automaticky vyrovnávat hlasitost mezi rozhlasovými stanicemi</string>
+    <string name="station_gain_desc">Upravit hlasitost pro tuto stanici (funguje s automatickou normalizací i bez ní)</string>
+    <string name="fcast_volume">Hlasitost</string>
+    <string name="settings_android_auto_layout">Zobrazení stanice pro Android Auto</string>
+    <string name="tab_player_cover">Obal</string>
+    <string name="track_search_group_commercial">Komerční / Účet nebo předplatné</string>
+    <string name="track_search_group_free">Zdarma / Bez přihlášení</string>
+    <string name="track_search_group_open">Otevřené / Katalogové databáze</string>
+    <string name="track_search_web">Vyhledávání na webu</string>
+    <string name="accessibility_playlist_export">Exportovat %1$s</string>
+    <string name="action_replace">Nahradit</string>
+    <string name="favorite_list_export">Exportovat seznam skladeb</string>
+    <string name="favorite_list_import">Importovat seznam skladeb</string>
+    <string name="favorite_list_import_copy">Importovat jako kopii</string>
+    <string name="favorite_list_import_exists_message">Seznam skladeb "%1$s" již existuje. Chcete jej nahradit nebo importovat jako novou kopii?</string>
+    <string name="favorite_list_import_exists_title">Seznam skladeb již existuje</string>
+    <string name="favorite_list_import_target_message">Nalezeno stanic: %1$d. Importovat do Všech oblíbených nebo jako nový seznam skladeb?</string>
+    <string name="favorite_list_imported_default_name">Importovaný seznam skladeb</string>
+    <string name="notify_playlist_imported">Importováno "%1$s" (stanic: %2$d)</string>
+    <string name="action_shuffle_play">Přehrát náhodnou stanici</string>
+    <string name="radio_browser_unreachable">radio-browser.info je aktuálně nedostupný</string>
+    <string name="settings_show_scroll_buttons">Navigační tlačítka posouvání</string>
+    <string name="settings_show_scroll_buttons_desc">Zobrazit tlačítka rychlého posunu nahoru a dolů v pravém dolním navigačním panelu</string>
+    <string name="settings_show_shuffle_button">Tlačítko náhodného přehrávání</string>
+    <string name="settings_show_shuffle_button_desc">Zobrazit tlačítko přehrávání náhodné stanice v pravém dolním navigačním panelu</string>
+    <string name="accessibility_recording_status_open_details">Zobrazit podrobnosti nahrávání</string>
+    <string name="action_schedule_recording">Naplánovat nahrávání</string>
+    <string name="dialog_replace_recording_remaining_info">Aktuální nahrávání: %1$s</string>
+    <string name="recording_end_tomorrow">Zítra, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Zítra (%1$s), %2$s</string>
+    <string name="recording_ends_at">Končí v %1$s</string>
+    <string name="recording_ends_at_remaining">Končí v %1$s (zbývá %2$s)</string>
+    <string name="recording_failed">Nahrávání se nezdařilo</string>
+    <string name="recording_failed_missed">Naplánovaný čas byl zmeškán</string>
+    <string name="recording_remaining">Zbývá %1$s</string>
+    <string name="recording_status_elapsed">Uplynulo: %1$s</string>
+    <string name="recording_status_ends_at">Končí v: %1$s</string>
+    <string name="recording_status_remaining">Zbývá: %1$s</string>
+    <string name="recording_status_size">Velikost: %1$s</string>
+    <string name="recording_status_unlimited_detail">Dokud nebude ručně zastaveno</string>
+    <string name="recording_switching_notification">Připravuje se plánované nahrávání: %1$s</string>
+    <string name="schedule_recording_battery_message">Optimalizace baterie může při zamknutém telefonu zastavit plánovaná nahrávání. Pro spolehlivé nahrávání na pozadí nastavte u RadiOtter v nastavení baterie režim Bez omezení.</string>
+    <string name="schedule_recording_battery_title">Omezení baterie na pozadí je aktivní</string>
+    <string name="schedule_recording_cancelled">Plánované nahrávání zrušeno</string>
+    <string name="action_choose_station">Vybrat stanici</string>
+    <string name="label_duration_summary">Délka: %1$s</string>
+    <string name="label_end_time">Čas ukončení</string>
+    <string name="schedule_recording_error_duration_long">Nahrávání nesmí přesáhnout 24 hodin.</string>
+    <string name="schedule_recording_error_duration_short">Nahrávání musí trvat alespoň 1 minutu.</string>
+    <string name="schedule_recording_error_failed">Nahrávání se nepodařilo naplánovat.</string>
+    <string name="schedule_recording_error_no_station">Nejprve vyberte stanici.</string>
+    <string name="schedule_recording_error_past_time">Čas zahájení musí být v budoucnosti.</string>
+    <string name="schedule_recording_next_day_note">Končí následující den (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Není vybrána žádná stanice</string>
+    <string name="schedule_recording_no_stations_available">Nejsou k dispozici žádné oblíbené ani nedávné stanice. Nejprve stanici přehrajte nebo označte hvězdičkou.</string>
+    <string name="schedule_recording_permission_message">Chcete-li nahrávání spouštět v přesně naplánovaný čas, povolte v nastavení systému pro RadiOtter přesné alarmy.</string>
+    <string name="schedule_recording_permission_title">Je vyžadováno oprávnění pro přesné alarmy</string>
+    <string name="schedule_recording_saved">Nahrávání naplánováno: %1$s (%2$s)</string>
+    <string name="label_start_time">Čas zahájení</string>
+    <string name="label_station">Stanice</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Přepnout na ciferník</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Přepnout na zadávání z klávesnice</string>
+    <string name="schedule_recording_upcoming_title">Plánovaná nahrávání</string>
+    <string name="accessibility_date_disabled_repeat">Datum je zakázáno, protože je aktivní opakování</string>
+    <string name="action_add_alarm">Přidat budík</string>
+    <string name="action_alarm">Budík</string>
+    <string name="label_duration">Délka</string>
+    <string name="label_hours">Hodiny</string>
+    <string name="label_minutes">Minuty</string>
+    <string name="label_play_audio">Přehrát zvuk</string>
+    <string name="label_start_date">Datum zahájení</string>
+    <string name="alarm_fallback_tone_message">Stanici se nepodařilo přehrát. Přehrává se tón budíku.</string>
+    <string name="settings_skip_queue_after_restart">Předchozí/další po restartu</string>
+    <string name="settings_skip_queue_history">Historie přehrávání (klasická)</string>
+    <string name="settings_skip_queue_source">Seznam, ze kterého byla stanice přehrána</string>
+    <string name="action_audio_output">Zvukový výstup</string>
+    <string name="action_exit_fullscreen">Ukončit celou obrazovku</string>
+    <string name="action_fullscreen_cover">Obal na celou obrazovku</string>
+    <string name="action_open_in_new_window">Otevřít v novém okně</string>
+    <string name="audio_output_open_system_settings">Nastavení Bluetooth a zvuku</string>
+    <string name="drc_mode_gentle">Vyvážený</string>
+    <string name="drc_mode_gentle_desc">Střední komprese pro každodenní poslech</string>
+    <string name="drc_mode_night">Noční režim</string>
+    <string name="drc_mode_night_desc">Silná komprese proti náhlým hlasitým skokům</string>
+    <string name="drc_mode_off">Vypnuto</string>
+    <string name="drc_mode_off_desc">Plný původní dynamický rozsah</string>
+    <string name="drc_not_supported">Komprese dynamického rozsahu není na tomto zařízení podporována</string>
+    <string name="drc_station_use_global">Použít globální nastavení</string>
+    <string name="drc_station_use_global_summary">Globální: %1$s</string>
+    <string name="settings_drc_desc">Vyhladí náhlé skoky hlasitosti (např. hlasité reklamy během tichých pořadů)</string>
+    <string name="settings_drc_title">Komprese dynamického rozsahu</string>
+    <string name="label_high">Vysoká</string>
+    <string name="label_low">Nízká</string>
+    <string name="label_medium">Střední</string>
+    <string name="label_sensitivity">Citlivost</string>
+    <string name="settings_shake_title">Gesto zatřesení</string>
+    <string name="shake_action_next">Další stanice</string>
+    <string name="shake_action_next_desc">Přejít na další stanici v aktuálním seznamu</string>
+    <string name="shake_action_off">Vypnuto</string>
+    <string name="shake_action_random">Náhodná stanice</string>
+    <string name="shake_action_random_desc">Přehrát náhodnou stanici (vhodné i pro rychlé procházení s TalkBackem)</string>
+    <string name="shake_haptic_feedback">Haptická odezva</string>
+    <string name="shake_haptic_feedback_desc">Krátká vibrace při zjištění zatřesení</string>
+    <string name="shake_ignore_while_recording">Ignorovat při nahrávání</string>
+    <string name="shake_ignore_while_recording_desc">Zabraňuje nechtěné změně stanice během aktivního nahrávání</string>
+    <string name="shake_ignored_recording_active">Zatřesení během nahrávání ignorováno</string>
+    <string name="shake_random_source_all_stations">Všechny stanice</string>
+    <string name="shake_random_source_all_stations_desc">Vždy vybírat náhodně z celé databáze stanic</string>
+    <string name="shake_random_source_current_list">Aktuální seznam</string>
+    <string name="shake_random_source_current_list_desc">Vybrat z aktivních oblíbených, seznamu skladeb, filtru, vyhledávání nebo celé databáze</string>
+    <string name="shake_scope_background_short">Pozadí</string>
+    <string name="shake_section_action">Akce</string>
+    <string name="shake_section_options">Možnosti</string>
+    <string name="shake_section_random_source">Zdroj náhodné stanice</string>
+    <string name="shake_sensitivity_high_desc">Reaguje na jemnější zatřesení</string>
+    <string name="shake_sensitivity_low_desc">Vyžaduje pevnější zatřesení</string>
+    <string name="shake_sensitivity_medium_desc">Vyvážená detekce zatřesení</string>
+    <string name="shake_work_in_background">Také na pozadí / při vypnutém displeji</string>
+    <string name="shake_work_in_background_desc">Aktivní na pozadí pouze během přehrávání</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="local_music_title">Meine Musik</string>
+    <string name="local_music_permission">Erlaube in der RadiOtter-App am Handy den Zugriff auf deine Musikdateien.</string>
+    <string name="local_music_allow">Zugriff erlauben</string>
+    <string name="local_music_empty">Keine Musikdateien gefunden.</string>
+</resources>

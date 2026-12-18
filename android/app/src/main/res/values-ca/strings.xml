@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Nom</string>
+    <string name="detail_tags">Etiquetes</string>
+    <string name="detail_country">País</string>
+    <string name="detail_create_shortcut">Afegeix a pantalla d\'inici</string>
+    <string name="detail_language">Idioma</string>
+    <string name="detail_weblink">Enllaç web</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Reprodueix</string>
+    <string name="detail_pause">Posa en pausa</string>
+    <string name="detail_stop">Atura</string>
+    <string name="detail_share">Comparteix</string>
+    <string name="detail_play_in_AMARadio">Reprodueix en RadiOtter</string>
+
+    <string name="action_links">Links</string>
+    <string name="action_homepage">Pàgina inicial</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_starred_add">Afegeix a preferides</string>
+    <string name="action_starred_remove">Elimina de preferides</string>
+
+    <string name="action_station_visit_website">Visitar el lloc web</string>
+    <string name="action_station_copy_stream_url">Copia l\'URL del flux</string>
+    <string name="action_station_share">Comparteix</string>
+
+    <string name="action_local">Local</string>
+    <string name="action_skip_to_next">Següent</string>
+    <string name="action_pause">Posa en pausa</string>
+    <string name="action_skip_to_previous">Anterior</string>
+    <string name="action_resume">Reprèn</string>
+    <string name="action_stop">Atura</string>
+    <string name="action_search">Cerca</string>
+    <string name="action_delete">Suprimeix</string>
+    <string name="action_delete_history">Suprimeix l\'historial</string>
+    <string name="action_delete_favorites">Suprimeix les preferides</string>
+    <string name="action_delete_stream_history">Esborra l\'historial de pistes</string>
+    <string name="action_ok">D\'acord</string>
+    <string name="action_cancel">Cancel·la</string>
+    <string name="action_top_click">Les més clicades</string>
+    <string name="action_toggle_view">Canvia visualització</string>
+    <string name="action_top_vote">Les més votades</string>
+    <string name="action_changed_lately">Darrers canvis</string>
+    <string name="action_currently_playing">Reproducció en curs</string>
+    <string name="action_tags">Etiquetes</string>
+    <string name="action_countries">Països/Regions</string>
+    <string name="action_languages">Idiomes</string>
+    <string name="action_edit">Edita</string>
+    <string name="action_copy_info">Copia Info</string>
+    <string name="action_rename_tab">Reanomenar pestanya</string>
+    <string name="error_filter_name_required">Introduïu primer un nom per a aquesta pestanya de filtre</string>
+    <string name="confirm_delete_filter_tab">Esteu segur que voleu suprimir el filtre \"%1$s\"?</string>
+    <string name="filter_empty_title">Construeix el teu propi feed d\'emissores de ràdio</string>
+    <string name="filter_empty_desc">Creeu una vista personalitzada combinant diversos criteris. Podeu restringir la cerca mitjançant:</string>
+    <string name="filter_empty_filter_by">Filtra per</string>
+    <string name="filter_empty_filter_desc">País, Nom de l\'emissora de ràdio, Etiquetes o Idioma</string>
+    <string name="filter_empty_sort_by">Ordena per</string>
+    <string name="filter_empty_sort_desc">Clics, Alfabet, Vots o Últim canvi</string>
+    <string name="filter_empty_hint">Escriviu un nom al camp anterior per desar aquesta vista personalitzada!</string>
+    <string name="error_station_load">No s\'ha pogut connectar a l\'emissora de ràdio</string>
+    <string name="error_list_update">No s\'ha pogut connectar al servidor Radio-Browser</string>
+
+    <string name="error_no_connection">No hi ha connexió a Internet disponible</string>
+    <string name="warning_volume_zero">El volum està a zero. Pot ser que no sentis res.</string>
+
+    <string name="share_action">Compartir emissora de ràdio amb&#8230;</string>
+
+    <string name="nav_item_stations">Emissores de ràdio</string>
+    <string name="nav_item_starred">Preferides</string>
+    <string name="nav_item_history">Historial</string>
+    <string name="nav_item_settings">Configuració</string>
+
+    <string name="about_version">Versió: %1$s</string>
+    <string name="detail_star">Afegir a preferides</string>
+    <string name="detail_unstar">Suprimeix de preferides</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Carregant&#8230;</string>
+
+    <string formatted="true" name="sleep_timer">Temporitzador: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Atura la reproducció després del minut seleccionat</string>
+    <string name="sleep_timer_apply">Aplica</string>
+    <string name="sleep_timer_clear">Esborra</string>
+    <string name="nav_item_add_sleep">Temporitzador</string>
+
+    <string name="nav_item_save_playlist">Exportar favorits com a llista de reproducció</string>
+    <string name="nav_item_load_playlist">Importar favorits de la llista de reproducció</string>
+    <string name="nav_item_save_history_playlist">Exportar historial com a llista de reproducció</string>
+    <string name="confirm_overwrite_file">Sobreescriu el fitxer?</string>
+    <string name="dialog_hint_file_name">Introduïu el nom del fitxer</string>
+    <string name="error_empty_field">Aquest camp és obligatori</string>
+    <string name="error_invalid_file_name">Nom de fitxer no vàlid</string>
+    <string name="label_button_cancel">Cancel·lar</string>
+    <string name="label_button_overwrite">Sobreescriure</string>
+    <string name="notify_load_playlist_nok">No s\'ha pogut importar la llista de reproducció</string>
+    <string name="notify_load_playlist_now">S\'està important la llista de reproducció, espereu…</string>
+    <string name="notify_load_playlist_ok">S\'han importat %1$d emissores</string>
+    <string name="notify_save_playlist_nok">No s\'ha pogut exportar la llista de reproducció</string>
+    <string name="notify_save_playlist_now">S\'està exportant la llista de reproducció, espereu…</string>
+    <string name="notify_save_playlist_ok">Llista de reproducció exportada correctament</string>
+    <string name="notify_sync_list_deleted_entries">%1$d de %2$d emissores locals a la llista marcades com a no existents al servidor</string>
+
+    <string name="searchpreference_clear_history">Esborra historial</string>
+    <string name="searchpreference_no_results">Sense resultats</string>
+    <string name="searchpreference_search">Cerca&#8230;</string>
+    <string name="settings_appearance">Aparença</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Clar</string>
+    <string name="theme_dark">Fosc</string>
+    <string name="theme_system">Seguir el sistema</string>
+    <string name="settings_compact_style">Mode compacte</string>
+    <string name="settings_compact_style_desc_off">Icona gran amb els detalls de l\'emissora de ràdio</string>
+    <string name="settings_compact_style_desc_on">Icona petita sense detalls de l\'emissora de ràdio</string>
+    <string name="settings_bottom_navigation">Navegació inferior</string>
+    <string name="settings_ui_scale">Escala d\'UI</string>
+    <string name="settings_language">Idioma</string>
+    <string name="ui_scale_compact">Compacte</string>
+    <string name="ui_scale_standard">Estàndard del sistema</string>
+    <string name="ui_scale_large">Gran</string>
+    <string name="ui_scale_extra_large">Molt gran</string>
+
+    <string name="settings_interaction">Interacció</string>
+    <string name="settings_single_use_tags">Mostra etiquetes poc usades</string>
+    <string name="settings_single_use_tags_desc_off">Les etiquetes poc usades no es mostraran</string>
+    <string name="settings_single_use_tags_desc_on">Es mostraran etiquetes poc usades</string>
+
+    <string name="settings_show_broken">Emissores de ràdio espatllades</string>
+    <string name="settings_show_broken_on">Mostra les emissores de ràdio espatllades a les llistes</string>
+    <string name="settings_show_broken_off">No mostris les emissores de ràdio espatllades a les llistes</string>
+
+    <string name="settings_startup_behaviour">Comportament inicial</string>
+    <string name="action_grid_view">Vista en graella</string>
+    <string name="action_list_view">Vista en llista</string>
+
+    <string name="startup_action_title">Acció inicial</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Mostra totes les emissores de ràdio</string>
+    <string name="startup_show_favorites">Mostra les preferides</string>
+    <string name="startup_show_history">Mostra l\'historial</string>
+    <string name="startup_show_last_view">Darrera visualització</string>
+
+    <string name="settings_load_icons">Mostra les icones de les emissores de ràdio</string>
+    <string name="settings_load_icons_on">Es descarregaran les icones</string>
+    <string name="settings_load_icons_off">No es descarregaran les icones</string>
+
+    <string name="settings_auto_favorite">Auto-favorits</string>
+    <string name="settings_auto_favorite_on">Afegir emissores de ràdio automàticament a les preferides quan s\'estan reproduint</string>
+    <string name="settings_auto_favorite_off">No afegir emissores de ràdio automàticament a les preferides quan s\'estan reproduint</string>
+
+    <string name="settings_play">Reproducció</string>
+    <string name="settings_auto_play_on_startup">Auto-reproducció</string>
+    <string name="settings_auto_play_on_startup_on">Reproduir la darrera emissora de ràdio a l\'inici</string>
+    <string name="settings_auto_play_on_startup_off">No reproduir la darrera emissora de ràdio a l\'inici</string>
+    <string name="settings_auto_off_on_startup">Auto-aturada</string>
+    <string name="settings_auto_off_on_startup_on">Utilitzar el temporitzador d\'auto-aturada amb l\'auto-reproducció</string>
+    <string name="settings_auto_off_on_startup_off">No utilitzar el temporitzador d\'auto-aturada amb l\'auto-reproducció</string>
+    <string name="settings_auto_off_sleep_timer">Temporitzador d\'auto-aturada</string>
+    <string name="settings_auto_off_sleep_timer_desc">Atura la reproducció després de %1$s minuts</string>
+    <string name="settings_play_external">Activa el reproductor extern</string>
+    <string name="settings_play_external_desc_on">Reprodueix emissores de ràdio amb reproductor extern</string>
+    <string name="settings_play_external_desc_off">Reprodueix les emissores de ràdio amb RadiOtter</string>
+    <string name="settings_equalizer">Equalitzador</string>
+
+    <string name="settings_connectivity">Connectivitat</string>
+    <string name="settings_connect_timeout">Temps d\'espera de connexió</string>
+    <string name="settings_read_timeout">Temps d\'espera de lectura</string>
+    <string name="settings_resume_timeout">Temps d\'espera de represa</string>
+    <string name="settings_retry_timeout">Temps d\'espera de reintent</string>
+    <string name="settings_retry_delay">Retard de reconnexió</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Nom d\'usuari</string>
+    <string name="settings_proxy_password">Contrasenya</string>
+    <string name="settings_proxy_action_test">Test</string>
+    <string name="settings_proxy_working">Connectat correctament a %s</string>
+    <string name="settings_proxy_not_working">No s\'ha pogut connectar a %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Els valors que heu proporcionat per al servidor intermediari no són vàlids</string>
+    <string name="ignore_proxy_settings_invalid">S\'ha ignorat la configuració del servidor intermediari no vàlida</string>
+    <string name="settings_seconds_format">%d segons</string>
+    <string name="settings_milliseconds_format">%d mil·lisegons</string>
+
+    <string name="settings_pause_when_noisy">Posa en pausa quan es desconnectin els auriculars</string>
+
+    <string name="settings_auto_resume_do_not_resume">No reprendre</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Reprendre amb connexió per cable</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Reprendre la reproducció en connectar auriculars per cable</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Reprendre amb connexió Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Reprendre la reproducció en connectar dispositius Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Reprendre amb qualsevol connexió</string>
+
+    <string name="settings_warn_no_wifi">Avís sense Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Avisa quan es reprodueix sense connexió Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">No avisar quan no hi ha connexió Wi-Fi</string>
+
+    <string name="notify_pre_play">Connectant</string>
+    <string name="notify_play">Reproduint</string>
+    <string name="notify_paused">En pausa</string>
+    <string name="notify_metered_connection">Connexió mesurada</string>
+
+    <string name="notify_starred">S\'ha afegit l\'emissora de ràdio a les preferides</string>
+    <string name="notify_autostarred">L\'emissora de ràdio s\'ha afegit automàticament a les preferides</string>
+    <string name="notify_unstarred">L\'emissora de ràdio s\'ha eliminat de les preferides</string>
+    <string name="notify_deleted_favorites">S\'han suprimit les preferides</string>
+    <string name="notify_deleted_history">S\'ha suprimit l\'historial</string>
+
+    <string name="notify_open_link_failure">No s\'ha trobat cap aplicació per obrir l\'enllaç</string>
+
+    <string name="notify_station_removed_from_list">1 Eliminat</string>
+    <string name="action_station_removed_from_list_undo">DESFER</string>
+
+    <string name="alert_delete_history">Segur que voleu suprimir l\'historial?</string>
+    <string name="alert_delete_favorites">Segur que voleu eliminar totes les preferides?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+    <string name="alert_select_player">Seleccioneu un reproductor</string>
+    <string name="alert_select_player_name">Nom</string>
+    <string name="hostname">Adreça del servidor</string>
+    <string name="port">Port de xarxa</string>
+
+    <string name="alert_press_back_to_exit">Torneu a prémer enrere per sortir</string>
+
+    <string name="error_stream_url">Problema amb l\'URL del flux</string>
+    <string name="error_caching_stream">Problema amb la memòria cau del flux</string>
+    <string name="error_play_stream">No es pot reproduir el flux</string>
+    <string name="error_stream_reconnect_timeout">No es pot tornar a connectar al flux: temps d\'espera esgotat</string>
+    <string name="warning_no_network_trying_resume">Sense connexió de xarxa. S\'intentarà reprendre quan es torni a connectar.</string>
+    <string name="giving_up_resume">S\'ha abandonat l\'intent de reprendre la reproducció</string>
+
+    <string name="error_grant_audiofocus">El sistema no ha concedit la sol·licitud de focus d\'àudio</string>
+
+    <string name="error_no_equalizer_found">No s\'ha trobat cap aplicació d\'equalitzador</string>
+
+    <string name="player_info_status">Estat:&#160;</string>
+    <string name="player_info_status_stopped">aturat</string>
+    <string name="player_info_status_playing">reproduint</string>
+    <string name="player_info_transferred">Dades transferides: %1$s</string>
+
+    <string name="tab_player_art">Caràtula de l\'àlbum</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Historial de cançons</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ERROR</string>
+    <string name="station_detail_deleted_on_server">SUPRIMIT</string>
+
+    <string name="station_details_clicks">%1$d clics</string>
+    <string name="station_details_votes">%1$d vots</string>
+
+    <string name="image_button_disable">Inhabilitar</string>
+    <string name="image_button_delete">Suprimir</string>
+    <string name="image_button_more">Més</string>
+    <string name="image_button_less">Menys</string>
+    <string name="image_button_repeat">Repetició</string>
+    <string name="image_button_dont_repeat">Sense repetició</string>
+    <string name="icon_click_trend_decreasing">Popularitat decreixent</string>
+    <string name="icon_click_trend_increasing">Popularitat creixent</string>
+    <string name="icon_click_trend_stable">Popularitat estable</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% lliure de publicitat i privat</string>
+
+    <string name="action_play_in_external">Reprodueix en un reproductor extern</string>
+    <string name="action_choose_external_player">Tria un reproductor extern</string>
+
+    <string name="settings_disable_battery_optimization">Reproducció en segon pla</string>
+    <string name="settings_ignore_battery_optimization_summary_on">S\'ignora l\'optimització de la bateria, RadiOtter sempre hauria de poder tornar a centrar-se després de la pèrdua de focus.</string>
+    <string name="settings_ignore_battery_optimization_summary_off">S\'activa l\'optimització de la bateria, és possible que RadiOtter no pugui recuperar el focus després de la pèrdua de focus si es troba en segon pla.</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Altres</string>
+    <string name="settings_rate_app">Valora RadiOtter</string>
+    <string name="settings_rate_app_summary">Si t\'agrada l\'aplicació, deixa una ressenya a la Play Store!</string>
+    <string name="settings_statistics">Estadístiques</string>
+    <string name="settings_about">Sobre RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Salta al següent</string>
+    <string name="description_btn_skip_to_previous">Salta a l\'anterior</string>
+
+    <string-array name="weekdays">
+        <item>dg</item>
+        <item>dl</item>
+        <item>dt</item>
+        <item>dc</item>
+        <item>dj</item>
+        <item>dv</item>
+        <item>ds</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">L\'URL del flux s\'ha copiat correctament</string>
+    <string name="notify_track_info_copied">La informació de la pista s\'ha copiat correctament</string>
+
+    <string-array name="actions_station_link">
+        <item>Visiteu el lloc web</item>
+        <item>Copia l\'URL del flux</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Connexió mesurada detectada</string>
+    <string name="alert_metered_connection_message">Una connexió mesurada pot comportar càrrecs addicionals, premeu \'D\'acord\' per continuar.</string>
+    <string name="nav_item_statistics">Estadístiques</string>
+    <string name="nav_item_about">Sobre</string>
+    <string name="refresh">Actualització</string>
+    <string name="action_filter">Filtre</string>
+    <string name="filter_country">País</string>
+    <string name="filter_tag">Etiqueta</string>
+    <string name="filter_language">Idioma</string>
+    <string name="filter_sort_by">Ordena per</string>
+    <string name="filter_reverse">Inverteix l\'ordre</string>
+    <string name="filter_apply">Aplica el filtre</string>
+    <string name="sort_name">Nom</string>
+    <string name="sort_votes">Vots</string>
+    <string name="sort_clicks">Clics</string>
+    <string name="sort_lastchange">Últim canvi</string>
+    <string name="filter_select_country">Selecciona el país</string>
+    <string name="filter_select_language">Selecciona l\'idioma</string>
+    <string name="filter_type_tag">Escriu l\'etiqueta&#8230;</string>
+    <string name="filter_tap_to_configure">Toqueu per configurar</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logotip de l\'emissora de ràdio</string>
+    <string name="accessibility_favorite_selected">Preferit, seleccionat</string>
+    <string name="accessibility_favorite_not_selected">Preferit, no seleccionat</string>
+    <string name="accessibility_category_icon">Icona de categoria</string>
+    <string name="accessibility_playing">S\'està reproduint actualment</string>
+    <string name="accessibility_menu">Obre el menú</string>
+    <string name="accessibility_search_back">Tanca la cerca</string>
+    <string name="accessibility_filter_reverse">Inverteix l\'ordre de classificació</string>
+    <string name="accessibility_clear_text">Esborra el text</string>
+    <string name="accessibility_back">Enrere</string>
+    <string name="accessibility_configure">Configura</string>
+    <string name="accessibility_close">Tanca</string>
+    <string name="accessibility_add_filter">Afegeix filtre</string>
+    <string name="accessibility_station_options">Opcions de l\'emissora de ràdio</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Emissora: %1$s, Idioma: %2$s, Etiquetes: %3$s</string>
+
+    <string name="error_no_file_manager">No s\'ha pogut trobar un gestor de fitxers del sistema. Assegureu-vos que hi hagi instal·lat i activat un explorador de fitxers.</string>
+    <string name="error_no_browser">No s\'ha pogut trobar un navegador web. Instal·leu un navegador per obrir aquest enllaç.</string>
+    <string name="error_no_homepage">No hi ha cap pàgina d\'inici disponible per a aquesta estació</string>
+    <string name="label_custom">Personalitzat</string>
+    <string name="action_add_custom">Afegeix una emissora de ràdio personalitzada</string>
+    <string name="station_name">Nom de l\'emissora de ràdio</string>
+    <string name="stream_url">URL del flux</string>
+    <string name="favicon_url">URL de la icona (Favicon)</string>
+    <string name="select_image">Seleccioneu Imatge</string>
+    <string name="error_invalid_url">Introduïu un URL vàlid</string>
+    <string name="action_save">Desa</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Controls ràpids del reproductor</string>
+    <string name="widget_description_full">Reproductor i llista d\'emissores de ràdio</string>
+
+    <string name="settings_auto_db_update">Sincronització de dades de fons</string>
+    <string name="settings_auto_db_update_desc">Actualització automàtica de la base de dades de l\'estació mitjançant l\'API Radio-Browser (recomanat).</string>
+    <string name="settings_station_click_counter">Comptador de clics de l\'estació</string>
+    <string name="settings_station_click_counter_desc">Admet les estadístiques del navegador de ràdio compartint esdeveniments de reproducció de manera anònima.</string>
+    <string name="settings_rate_app_github">Gaudeix d\'RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Deixa una estrella a GitHub! Ajuda a altres a descobrir l\'aplicació i dóna suport al desenvolupament futur.</string>
+
+    <string name="settings_remove_notification_on_stop">Suprimeix la notificació en aturar</string>
+    <string name="settings_remove_notification_on_stop_desc">Descarta automàticament la notificació multimèdia quan s\'atura la reproducció</string>
+    <string name="settings_auto_resume_audio_focus">Reprèn després de la pèrdua del focus d\'àudio</string>
+    <string name="settings_auto_resume_audio_focus_desc">Reprèn automàticament la reproducció després de trucades telefòniques, alarmes o altres aturades d\'àudio</string>
+
+    <string name="settings_backup_restore">Còpia de seguretat i restauració</string>
+    <string name="settings_export_backup">Crea una còpia de seguretat completa (ZIP)</string>
+    <string name="settings_export_backup_desc">Desa totes les emissores preferides, personalitzades i icones en un fitxer ZIP</string>
+    <string name="settings_import_backup">Restaura la còpia de seguretat (ZIP)</string>
+    <string name="settings_import_backup_desc">Restaura les preferides i les emissores personalitzades des d\'un fitxer ZIP</string>
+    <string name="backup_export_success">S\'ha desat la còpia de seguretat correctament</string>
+    <string name="backup_export_error">No s\'ha pogut desar la còpia de seguretat</string>
+    <string name="backup_import_success">S\'ha restaurat la còpia de seguretat correctament</string>
+    <string name="backup_import_error">No s\'ha pogut restaurar la còpia de seguretat</string>
+
+    <string name="database_summary_title">Base de dades local</string>
+    <string name="database_total_stations">Total d\'emissores de ràdio</string>
+    <string name="database_last_sync">Última actualització</string>
+    <string name="database_update_now">Actualitza la base de dades ara</string>
+    <string name="database_full_update">Actualitza la base de dades</string>
+    <string name="database_syncing">S\'està sincronitzant…</string>
+    <string name="database_downloading">S\'està descarregant…</string>
+    <string name="database_stations_loaded">%1$s emissores de ràdio</string>
+    <string name="database_sync_channel_name">Sincronització de la base de dades d\'emissores</string>
+    <string name="database_sync_success">S\'ha completat l\'actualització de la base de dades correctament</string>
+    <string name="database_error_no_connection">Sense connexió a Internet</string>
+    <string name="database_error_no_space">No hi ha prou espai al disc</string>
+    <string name="database_error_failed">Ha fallat l\'actualització de la base de dades</string>
+
+    <string name="settings_disable_battery_optimization_desc">Per mantenir la reproducció amb la pantalla apagada, establiu l\'ús de la bateria a \'Sense restriccions\'.</string>
+    <string name="battery_opt_open_settings">Obre la configuració</string>
+    <string name="battery_opt_later">Més tard</string>
+
+    <string name="cast_network_title">Cerca dispositius Cast</string>
+    <string name="cast_network_reason">Permet l\'accés a la xarxa local per trobar altaveus i televisors Cast a la teva Wi-Fi i connectar-hi. Després de permetre l\'accés, torna a tocar Emet per triar un dispositiu.</string>
+    <string name="cast_network_denied">L\'accés a la xarxa local està desactivat. Permet els dispositius propers a la configuració de l\'aplicació i, a continuació, torna a tocar Emet. La reproducció de ràdio en aquest telèfon continua disponible.</string>
+    <string name="cast_network_settings">Obre la configuració</string>
+    <string name="cast_network_continue">Continua</string>
+
+    <string name="action_later">Més tard</string>
+
+    <string name="action_open_file_location">Obre la ubicació del fitxer</string>
+    <string name="action_record">Enregistra</string>
+    <string name="tab_recordings">Enregistraments</string>
+    <string name="chapters">Capítols</string>
+    <string name="error_cannot_open_file">No es pot obrir el fitxer</string>
+    <string name="error_external_player_not_found">No s\'ha trobat cap aplicació de reproductor d\'àudio extern</string>
+    <string name="error_sharing">S\'ha produït un error en compartir</string>
+
+    <string name="accessibility_reorder">Mou l\'estació</string>
+    <string name="action_stop_recording">Atura la gravació</string>
+    <string name="filter_all">Tots</string>
+    <string name="filter_date">Data</string>
+    <string name="filter_date_from">Des de</string>
+    <string name="filter_date_to">Fins a</string>
+    <string name="notify_recording_saved">Enregistrament guardat</string>
+    <string name="timer_infinite">Il·limitat</string>
+    <string name="accessibility_maximize_player">Maximitza el reproductor</string>
+    <string name="accessibility_minimize_player">Minimitza el reproductor</string>
+    <string name="accessibility_reorder_station">Reordena %1$s</string>
+    <string name="action_move_down">Mou avall</string>
+    <string name="action_move_to_top">Mou a dalt de tot</string>
+    <string name="action_move_up">Mou amunt</string>
+    <string name="action_pause_recording">Posa en pausa la gravació</string>
+    <string name="action_play_recording">Reprodueix la gravació</string>
+    <string name="dialog_move_to_position_title">Mou "%1$s" a la posició</string>
+    <string name="label_current_position">(actual)</string>
+    <string name="accessibility_filter_date_from">Des de la data: %1$s</string>
+    <string name="accessibility_filter_date_to">Fins a la data: %1$s</string>
+    <string name="accessibility_filter_station">Filtre d\'emissora: %1$s</string>
+    <string name="accessibility_playback_speed">Velocitat de reproducció %1$s</string>
+    <string name="accessibility_seek_slider">Posició de reproducció</string>
+    <string name="accessibility_time_position">%1$s de %2$s</string>
+    <string name="action_change_playback_speed">Canvia la velocitat de reproducció</string>
+    <string name="action_clear_date_filter">Esborra el filtre de data</string>
+    <string name="action_clear_station_filter">Esborra el filtre d\'emissora</string>
+    <string name="action_forward_15s">Avança 15 segons</string>
+    <string name="action_reset_playback_speed">Restableix la velocitat de reproducció a 1x</string>
+    <string name="action_rewind_15s">Rebobina 15 segons</string>
+    <string name="action_scroll_to_top">Desplaça\'t a dalt de tot</string>
+    <string name="dialog_replace_recording_message">Actualment s\'està gravant "%1$s". Vols aturar i desar la gravació actual i començar a gravar "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Gravació en curs</string>
+    <string name="filter_all_stations">Totes les emissores</string>
+    <string name="filter_date_any">Qualsevol data</string>
+    <string name="accessibility_sleep_timer_active_remaining">Actiu, queda %1$s</string>
+    <string name="accessibility_filter_playlist">Filtre de llista de reproducció: %1$s</string>
+    <string name="accessibility_playlist_delete">Suprimeix %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Edita emissores a %1$s</string>
+    <string name="accessibility_playlist_rename">Canvia el nom de %1$s</string>
+    <string name="action_clear_playlist_filter">Esborra el filtre de llista de reproducció</string>
+    <string name="action_manage_station_playlists">Afegeix a la llista de reproducció</string>
+    <string name="action_remove_from_playlist">Elimina de "%1$s"</string>
+    <string name="action_scroll_to_bottom">Desplaça\'t fins al final</string>
+    <string name="favorite_list_add_stations">Afegeix preferits</string>
+    <string name="favorite_list_all">Totes</string>
+    <string name="favorite_list_assign_title">Afegeix a llistes de reproducció</string>
+    <string name="favorite_list_create">Nova llista de reproducció</string>
+    <string name="favorite_list_delete_message">Vols suprimir "%1$s"? Les teves emissores romandran a Preferits.</string>
+    <string name="favorite_list_delete_title">Suprimeix la llista de reproducció</string>
+    <string name="favorite_list_edit_stations">Edita emissores</string>
+    <string name="favorite_list_empty">Aquesta llista de reproducció és buida</string>
+    <string name="favorite_list_manage">Gestiona les llistes de reproducció</string>
+    <string name="favorite_list_name_hint">Nom de la llista de reproducció</string>
+    <string name="favorite_list_none_yet">Encara no hi ha cap llista de reproducció. Crea\'n una per organitzar els teus preferits.</string>
+    <string name="favorite_list_rename">Canvia el nom de la llista de reproducció</string>
+    <string name="action_reset">Restableix</string>
+    <string name="action_station_gain">Volum de l\'emissora</string>
+    <string name="cover_art_disabled_hint">La cerca de caràtules d\'àlbum està desactivada. Toca aquí per activar-la amb MusicBrainz o Apple Music.</string>
+    <string name="cover_art_enable_label">Activa la cerca de caràtules d\'àlbum</string>
+    <string name="cover_art_privacy_notice">Privadesa: quan està activat, les metadades de la cançó actual (artista, títol, àlbum) s\'envien al servei extern seleccionat (MusicBrainz / Apple Music) per obtenir la caràtula. Quan està desactivat, no s\'envien metadades.</string>
+    <string name="cover_art_provider_off">Desactivat (només logotip de l\'emissora)</string>
+    <string name="eq_active_on_playback">La configuració s\'aplicarà quan comenci la reproducció</string>
+    <string name="eq_enable">Activa l\'equalitzador</string>
+    <string name="eq_not_supported">L\'equalitzador no és compatible amb aquest dispositiu</string>
+    <string name="eq_station_override">Equalitzador personalitzat per a aquesta emissora</string>
+    <string name="eq_using_global">S\'està utilitzant l\'equalitzador global</string>
+    <string name="fcast_connect">Connecta</string>
+    <string name="fcast_connected_content_desc">Connectat al dispositiu FCast</string>
+    <string name="fcast_connected_to">Connectat (%1$s)</string>
+    <string name="fcast_connecting_to">Connectant amb %1$s…</string>
+    <string name="fcast_connection_failed">Error de connexió: %1$s</string>
+    <string name="fcast_dialog_title">Dispositius FCast</string>
+    <string name="fcast_disconnect">Desconnecta</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 o host:46899</string>
+    <string name="fcast_manual_connect_label">Connecta per IP o nom d\'amfitrió</string>
+    <string name="fcast_manual_invalid">Introdueix una adreça IP o un nom d\'amfitrió vàlid</string>
+    <string name="fcast_no_devices_found">No s\'han trobat receptors FCast a la xarxa.</string>
+    <string name="fcast_searching">Cercant receptors FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android requereix la notificació multimèdia per reprendre la reproducció en segon pla.</string>
+    <string name="settings_cast_backend">Protocol de transmissió (Casting)</string>
+    <string name="settings_cover_art_lookup">Cerca en línia de caràtules d\'àlbum</string>
+    <string name="settings_volume_normalization">Normalització del volum</string>
+    <string name="settings_volume_normalization_desc">Equilibra automàticament el volum entre emissores de ràdio</string>
+    <string name="station_gain_desc">Ajusta el volum d\'aquesta emissora (funciona amb o sense normalització automàtica)</string>
+    <string name="fcast_volume">Volum</string>
+    <string name="settings_android_auto_layout">Vista d\'emissora d\'Android Auto</string>
+    <string name="tab_player_cover">Portada</string>
+    <string name="track_search_group_commercial">Comercial / Compte o subscripció</string>
+    <string name="track_search_group_free">Gratuït / Sense inici de sessió</string>
+    <string name="track_search_group_open">Obertes / Bases de dades de catàleg</string>
+    <string name="track_search_web">Cerca web</string>
+    <string name="accessibility_playlist_export">Exporta %1$s</string>
+    <string name="action_replace">Substitueix</string>
+    <string name="favorite_list_export">Exporta la llista de reproducció</string>
+    <string name="favorite_list_import">Importa la llista de reproducció</string>
+    <string name="favorite_list_import_copy">Importa com a còpia</string>
+    <string name="favorite_list_import_exists_message">La llista de reproducció "%1$s" ja existeix. Vols substituir-la o importar-la com a còpia nova?</string>
+    <string name="favorite_list_import_exists_title">La llista de reproducció ja existeix</string>
+    <string name="favorite_list_import_target_message">S\'han trobat %1$d emissores. Vols importar-les a Tots els preferits o com a llista de reproducció nova?</string>
+    <string name="favorite_list_imported_default_name">Llista de reproducció importada</string>
+    <string name="notify_playlist_imported">S\'ha importat "%1$s" (%2$d emissores)</string>
+    <string name="action_shuffle_play">Reprodueix una emissora a l\'atzar</string>
+    <string name="radio_browser_unreachable">radio-browser.info no és accessible actualment</string>
+    <string name="settings_show_scroll_buttons">Botons de navegació de desplaçament</string>
+    <string name="settings_show_scroll_buttons_desc">Mostra els botons de desplaçament ràpid cap amunt i cap avall a la barra de navegació inferior dreta</string>
+    <string name="settings_show_shuffle_button">Botó aleatori</string>
+    <string name="settings_show_shuffle_button_desc">Mostra el botó de reproducció d\'emissores a l\'atzar a la barra de navegació inferior dreta</string>
+    <string name="accessibility_recording_status_open_details">Mostra els detalls de la gravació</string>
+    <string name="action_schedule_recording">Programa la gravació</string>
+    <string name="dialog_replace_recording_remaining_info">Gravació actual: %1$s</string>
+    <string name="recording_end_tomorrow">Demà, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Demà (%1$s), %2$s</string>
+    <string name="recording_ends_at">Acaba a les %1$s</string>
+    <string name="recording_ends_at_remaining">Acaba a les %1$s (en queda %2$s)</string>
+    <string name="recording_failed">La gravació ha fallat</string>
+    <string name="recording_failed_missed">S\'ha perdut l\'hora programada</string>
+    <string name="recording_remaining">En queda %1$s</string>
+    <string name="recording_status_elapsed">Transcorregut: %1$s</string>
+    <string name="recording_status_ends_at">Acaba a les: %1$s</string>
+    <string name="recording_status_remaining">Restant: %1$s</string>
+    <string name="recording_status_size">Mida: %1$s</string>
+    <string name="recording_status_unlimited_detail">Fins que s\'aturi manualment</string>
+    <string name="recording_switching_notification">S\'està preparant la gravació programada: %1$s</string>
+    <string name="schedule_recording_battery_message">L\'optimització de la bateria pot aturar les gravacions programades mentre el telèfon està bloquejat. Configura RadiOtter sense restriccions a la bateria per a una gravació en segon pla fiable.</string>
+    <string name="schedule_recording_battery_title">Restricció de bateria en segon pla activa</string>
+    <string name="schedule_recording_cancelled">S\'ha cancel·lat la gravació programada</string>
+    <string name="action_choose_station">Tria una emissora</string>
+    <string name="label_duration_summary">Durada: %1$s</string>
+    <string name="label_end_time">Hora de finalització</string>
+    <string name="schedule_recording_error_duration_long">La gravació no pot superar les 24 hores.</string>
+    <string name="schedule_recording_error_duration_short">La gravació ha de durar com a mínim 1 minut.</string>
+    <string name="schedule_recording_error_failed">No s\'ha pogut programar la gravació.</string>
+    <string name="schedule_recording_error_no_station">Selecciona primer una emissora.</string>
+    <string name="schedule_recording_error_past_time">L\'hora d\'inici ha de ser en el futur.</string>
+    <string name="schedule_recording_next_day_note">Acaba l\'endemà (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">No s\'ha seleccionat cap emissora</string>
+    <string name="schedule_recording_no_stations_available">No hi ha emissores preferides ni recents disponibles. Reprodueix o destaca una emissora primer.</string>
+    <string name="schedule_recording_permission_message">Per iniciar les gravacions a l\'hora programada exacta, permet les alarmes exactes per a RadiOtter a la configuració del sistema.</string>
+    <string name="schedule_recording_permission_title">Cal permís d\'alarma exacte</string>
+    <string name="schedule_recording_saved">Gravació programada: %1$s (%2$s)</string>
+    <string name="label_start_time">Hora d\'inici</string>
+    <string name="label_station">Emissora</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Canvia al selector de rellotge</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Canvia a l\'entrada de teclat</string>
+    <string name="schedule_recording_upcoming_title">Gravacions programades</string>
+    <string name="accessibility_date_disabled_repeat">La data està desactivada perquè la repetició està activa</string>
+    <string name="action_add_alarm">Afegeix una alarma</string>
+    <string name="action_alarm">Alarma</string>
+    <string name="label_duration">Durada</string>
+    <string name="label_hours">Hores</string>
+    <string name="label_minutes">Minuts</string>
+    <string name="label_play_audio">Reprodueix l\'àudio</string>
+    <string name="label_start_date">Data d\'inici</string>
+    <string name="alarm_fallback_tone_message">No s\'ha pogut reproduir l\'emissora. S\'està reproduint el to d\'alarma.</string>
+    <string name="settings_skip_queue_after_restart">Anterior/següent després de reiniciar</string>
+    <string name="settings_skip_queue_history">Historial de reproducció (clàssic)</string>
+    <string name="settings_skip_queue_source">Llista des d\'on s\'ha reproduït l\'emissora</string>
+    <string name="action_audio_output">Sortida d\'àudio</string>
+    <string name="action_exit_fullscreen">Surt de la pantalla completa</string>
+    <string name="action_fullscreen_cover">Portada a pantalla completa</string>
+    <string name="action_open_in_new_window">Obre en una finestra nova</string>
+    <string name="audio_output_open_system_settings">Configuració de Bluetooth i àudio</string>
+    <string name="drc_mode_gentle">Equilibrat</string>
+    <string name="drc_mode_gentle_desc">Compressió moderada per a l\'escolta diària</string>
+    <string name="drc_mode_night">Mode nocturn</string>
+    <string name="drc_mode_night_desc">Compressió forta contra salts sobtats i forts</string>
+    <string name="drc_mode_off">Desactivat</string>
+    <string name="drc_mode_off_desc">Gamma dinàmica original completa</string>
+    <string name="drc_not_supported">La compressió de rang dinàmic no és compatible amb aquest dispositiu</string>
+    <string name="drc_station_use_global">Utilitza la configuració global</string>
+    <string name="drc_station_use_global_summary">Global: %1$s</string>
+    <string name="settings_drc_desc">Suavitza els salts de volum sobtats (per exemple, anuncis forts durant programes tranquils)</string>
+    <string name="settings_drc_title">Compressió de rang dinàmic</string>
+    <string name="label_high">Alta</string>
+    <string name="label_low">Baixa</string>
+    <string name="label_medium">Mitjana</string>
+    <string name="label_sensitivity">Sensibilitat</string>
+    <string name="settings_shake_title">Gest d\'agitar</string>
+    <string name="shake_action_next">Emissora següent</string>
+    <string name="shake_action_next_desc">Salta a l\'emissora següent de la llista actual</string>
+    <string name="shake_action_off">Desactivat</string>
+    <string name="shake_action_random">Emissora aleatòria</string>
+    <string name="shake_action_random_desc">Reprodueix una emissora aleatòria (també útil per navegar ràpidament amb TalkBack)</string>
+    <string name="shake_haptic_feedback">Resposta hàptica</string>
+    <string name="shake_haptic_feedback_desc">Vibració curta en detectar una sacsejada</string>
+    <string name="shake_ignore_while_recording">Ignora durant la gravació</string>
+    <string name="shake_ignore_while_recording_desc">Evita canvis d\'emissora accidentals durant una gravació activa</string>
+    <string name="shake_ignored_recording_active">Sacsejada ignorada durant la gravació</string>
+    <string name="shake_random_source_all_stations">Totes les emissores</string>
+    <string name="shake_random_source_all_stations_desc">Tria sempre a l\'atzar de tota la base de dades d\'emissores</string>
+    <string name="shake_random_source_current_list">Llista actual</string>
+    <string name="shake_random_source_current_list_desc">Tria entre preferits actius, llista de reproducció, filtre, cerca o base de dades completa</string>
+    <string name="shake_scope_background_short">Segon pla</string>
+    <string name="shake_section_action">Acció</string>
+    <string name="shake_section_options">Opcions</string>
+    <string name="shake_section_random_source">Font d\'emissora aleatòria</string>
+    <string name="shake_sensitivity_high_desc">Respon a una sacsejada més suau</string>
+    <string name="shake_sensitivity_low_desc">Requereix una sacsejada més ferma</string>
+    <string name="shake_sensitivity_medium_desc">Detecció de sacsejades equilibrada</string>
+    <string name="shake_work_in_background">També en segon pla / pantalla apagada</string>
+    <string name="shake_work_in_background_desc">Actiu en segon pla només mentre s\'està reproduint</string>
+</resources>

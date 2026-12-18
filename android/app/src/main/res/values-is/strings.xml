@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Heiti</string>
+    <string name="detail_tags">Merki</string>
+    <string name="detail_country">Land</string>
+    <string name="detail_create_shortcut">Bæta á heimaskjá</string>
+    <string name="detail_language">Tungumál</string>
+    <string name="detail_weblink">Veftengi</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Spila</string>
+    <string name="detail_pause">Hlé</string>
+    <string name="detail_stop">Stöðva</string>
+    <string name="detail_share">Deila</string>
+    <string name="detail_play_in_AMARadio">Spila í RadiOtter</string>
+
+    <string name="action_links">Tenglar</string>
+    <string name="action_homepage">Heimasíða</string>
+    <string name="action_favorite">Í uppáhaldi</string>
+    <string name="action_starred_add">Bæta í uppáhald</string>
+    <string name="action_starred_remove">Fjarlægja úr uppáhaldi</string>
+
+    <string name="action_station_visit_website">Heimsækja vefsíðu</string>
+    <string name="action_station_copy_stream_url">Afrita straumslóð</string>
+    <string name="action_station_share">Deila</string>
+
+    <string name="action_local">Staðbundið</string>
+    <string name="action_skip_to_next">Næsta</string>
+    <string name="action_pause">Hlé</string>
+    <string name="action_skip_to_previous">Fyrra</string>
+    <string name="action_resume">Halda áfram</string>
+    <string name="action_stop">Stöðva</string>
+    <string name="action_search">Leita</string>
+    <string name="action_delete">Eyða</string>
+    <string name="action_delete_history">Eyða ferli</string>
+    <string name="action_delete_favorites">Eyða öllum í uppáhaldi</string>
+    <string name="action_delete_stream_history">Hreinsa lagaferil</string>
+    <string name="action_ok">Í lagi</string>
+    <string name="action_cancel">Hætta við</string>
+    <string name="action_top_click">Mest smellt</string>
+    <string name="action_toggle_view">Skipta um útlit</string>
+    <string name="action_top_vote">Mest kosning</string>
+    <string name="action_changed_lately">Nýlega breytt</string>
+    <string name="action_currently_playing">Í spilun</string>
+    <string name="action_tags">Merki</string>
+    <string name="action_countries">Lönd/Svæði</string>
+    <string name="action_languages">Tungumál</string>
+    <string name="action_edit">Breyta</string>
+    <string name="action_copy_info">Afrita upplýsingar</string>
+    <string name="action_rename_tab">Endurnefna flipa</string>
+    <string name="error_filter_name_required">Vinsamlegast sláðu fyrst inn heiti á þennan síuflipa</string>
+    <string name="confirm_delete_filter_tab">Ertu viss um að þú viljir eyða síunni \"%1$s\"?</string>
+    <string name="filter_empty_title">Búðu til þitt eigið útvarpsstöðvastreymi</string>
+    <string name="filter_empty_desc">Búðu til sérsniðið yfirlit með því að sameina mörg skilyrði. Þú getur þrengt leitina með:</string>
+    <string name="filter_empty_filter_by">Sía eftir</string>
+    <string name="filter_empty_filter_desc">Landi, heiti útvarpsstöðvar, merkjum eða tungumáli</string>
+    <string name="filter_empty_sort_by">Raða eftir</string>
+    <string name="filter_empty_sort_desc">Smellum, stafrófsröð, atkvæðum eða síðustu breytingu</string>
+    <string name="filter_empty_hint">Sláðu inn heiti í reitinn hér að ofan til að vista þetta yfirlit!</string>
+    <string name="error_station_load">Gat ekki tengst útvarpsstöðinni</string>
+    <string name="error_list_update">Gat ekki tengst Radio-Browser þjóni</string>
+
+    <string name="error_no_connection">Engin nettenging í boði.</string>
+    <string name="warning_volume_zero">Hljóðstyrkur er á núlli. Þú heyrir kannski ekki neitt.</string>
+
+    <string name="share_action">Deila tengli á útvarpsstöð með…</string>
+
+    <string name="nav_item_stations">Útvarpsstöðvar</string>
+    <string name="nav_item_starred">Í uppáhaldi</string>
+    <string name="nav_item_history">Ferill</string>
+    <string name="nav_item_settings">Stillingar</string>
+
+    <string name="about_version">Útgáfa: %1$s</string>
+    <string name="detail_star">Bæta í uppáhald</string>
+    <string name="detail_unstar">Fjarlægja úr uppáhaldi</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Hleður…</string>
+
+    <string name="sleep_timer" formatted="true">Svefntími: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Stöðva spilun eftir valinn tíma</string>
+    <string name="sleep_timer_apply">Virkja</string>
+    <string name="sleep_timer_clear">Hreinsa</string>
+    <string name="nav_item_add_sleep">Svefntími</string>
+
+    <string name="nav_item_save_playlist">Flytja út í uppáhaldi sem spilunarlista</string>
+    <string name="nav_item_load_playlist">Flytja inn í uppáhaldi úr spilunarlista</string>
+    <string name="nav_item_save_history_playlist">Flytja út feril sem spilunarlista</string>
+    <string name="confirm_overwrite_file">Skrifa yfir skrána?</string>
+    <string name="dialog_hint_file_name">Sláðu inn skráarheiti</string>
+    <string name="error_empty_field">Þessi reitur er áskilinn</string>
+    <string name="error_invalid_file_name">Ógilt skráarheiti</string>
+    <string name="label_button_cancel">Hætta við</string>
+    <string name="label_button_overwrite">Skrifa yfir</string>
+    <string name="notify_load_playlist_nok">Gat ekki flutt inn spilunarlista</string>
+    <string name="notify_load_playlist_now">Flyt inn spilunarlista, vinsamlegast bíðið…</string>
+    <string name="notify_load_playlist_ok">%1$d stöðvar fluttar inn</string>
+    <string name="notify_save_playlist_nok">Gat ekki flutt út spilunarlista</string>
+    <string name="notify_save_playlist_now">Flyt út spilunarlista, vinsamlegast bíðið…</string>
+    <string name="notify_save_playlist_ok">Spilunarlisti fluttur út</string>
+    <string name="notify_sync_list_deleted_entries">%1$d af %2$d staðbundnum stöðvum á listanum eru merktar sem ekki til á þjóni</string>
+
+    <string name="searchpreference_clear_history">Hreinsa feril</string>
+    <string name="searchpreference_no_results">Engar niðurstöður</string>
+    <string name="searchpreference_search">Leita…</string>
+    <string name="settings_appearance">Útlit</string>
+    <string name="settings_theme_selection_title">Þema</string>
+    <string name="theme_light">Ljóst</string>
+    <string name="theme_dark">Dökkt</string>
+    <string name="theme_system">Fylgja kerfi</string>
+    <string name="settings_compact_style">Þjappað útlit</string>
+    <string name="settings_compact_style_desc_off">Stórt tákn með upplýsingum um útvarpsstöð</string>
+    <string name="settings_compact_style_desc_on">Lítið tákn án upplýsinga um útvarpsstöð</string>
+    <string name="settings_bottom_navigation">Neðri leiðsögn</string>
+    <string name="settings_ui_scale">Skölun viðmóts</string>
+    <string name="settings_language">Tungumál</string>
+    <string name="ui_scale_compact">Þjappað</string>
+    <string name="ui_scale_standard">Sjálfgefið kerfi</string>
+    <string name="ui_scale_large">Stórt</string>
+    <string name="ui_scale_extra_large">Mjög stórt</string>
+
+    <string name="settings_interaction">Samskipti</string>
+    <string name="settings_single_use_tags">Sýna sjaldgæf merki</string>
+    <string name="settings_single_use_tags_desc_off">Sjaldgæf merki verða ekki sýnd</string>
+    <string name="settings_single_use_tags_desc_on">Sjaldgæf merki verða sýnd</string>
+
+    <string name="settings_show_broken">Óvirkar útvarpsstöðvar</string>
+    <string name="settings_show_broken_on">Sýna óvirkar útvarpsstöðvar á listum</string>
+    <string name="settings_show_broken_off">Ekki sýna óvirkar útvarpsstöðvar á listum</string>
+
+    <string name="settings_startup_behaviour">Ræsing</string>
+    <string name="action_grid_view">Reitayfirlit</string>
+    <string name="action_list_view">Listayfirlit</string>
+
+    <string name="startup_action_title">Aðgerð við ræsingu</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Sýna allar útvarpsstöðvar</string>
+    <string name="startup_show_favorites">Sýna í uppáhaldi</string>
+    <string name="startup_show_history">Sýna feril</string>
+    <string name="startup_show_last_view">Síðasta yfirlit</string>
+
+    <string name="settings_load_icons">Sýna tákn útvarpsstöðva</string>
+    <string name="settings_load_icons_on">Tákn verða sótt</string>
+    <string name="settings_load_icons_off">Tákn verða ekki sótt</string>
+
+    <string name="settings_auto_favorite">Sjálfvirkt í uppáhald</string>
+    <string name="settings_auto_favorite_on">Bæta útvarpsstöðvum sjálfkrafa í uppáhald við spilun</string>
+    <string name="settings_auto_favorite_off">Ekki bæta útvarpsstöðvum sjálfkrafa í uppáhald við spilun</string>
+
+    <string name="settings_play">Spilari</string>
+    <string name="settings_auto_play_on_startup">Sjálfvirk spilun</string>
+    <string name="settings_auto_play_on_startup_on">Spila síðustu útvarpsstöð við ræsingu</string>
+    <string name="settings_auto_play_on_startup_off">Ekki spila síðustu útvarpsstöð við ræsingu</string>
+    <string name="settings_auto_off_on_startup">Sjálfvirk stöðvun</string>
+    <string name="settings_auto_off_on_startup_on">Nota stöðvunartíma með sjálfvirkri spilun</string>
+    <string name="settings_auto_off_on_startup_off">Ekki nota stöðvunartíma með sjálfvirkri spilun</string>
+    <string name="settings_auto_off_sleep_timer">Sjálfvirkur stöðvunartími</string>
+    <string name="settings_auto_off_sleep_timer_desc">Stöðva spilun eftir %1$s mínútur</string>
+    <string name="settings_play_external">Nota ytri spilara</string>
+    <string name="settings_play_external_desc_on">Spila útvarpsstöðvar með ytri spilara</string>
+    <string name="settings_play_external_desc_off">Spila útvarpsstöðvar með RadiOtter</string>
+    <string name="settings_equalizer">Tónjafnari</string>
+
+    <string name="settings_connectivity">Tenging</string>
+    <string name="settings_connect_timeout">Tímavörður tengingar</string>
+    <string name="settings_read_timeout">Tímavörður lesturs</string>
+    <string name="settings_resume_timeout">Tímavörður framhalds</string>
+    <string name="settings_retry_timeout">Tímavörður endurtilraunar</string>
+    <string name="settings_retry_delay">Bið eftir endurtengingu</string>
+    <string name="settings_proxy">Milliþjónn (Proxy)</string>
+    <string name="settings_proxy_login">Notandanafn</string>
+    <string name="settings_proxy_password">Lykilorð</string>
+    <string name="settings_proxy_action_test">Prófa</string>
+    <string name="settings_proxy_working">Tenging við %s tókst</string>
+    <string name="settings_proxy_not_working">Tenging við %1$s mistókst\n%2$s</string>
+    <string name="settings_proxy_invalid">Uppgefin gildi fyrir milliþjón eru ógild</string>
+    <string name="ignore_proxy_settings_invalid">Hunsaði ógildar stillingar milliþjóns</string>
+    <string name="settings_seconds_format">%d sekúndur</string>
+    <string name="settings_milliseconds_format">%d millisekúndur</string>
+
+    <string name="settings_pause_when_noisy">Setja á hlé þegar heyrnartól eru tekin úr sambandi</string>
+
+    <string name="settings_auto_resume_do_not_resume">Ekki halda áfram</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Halda áfram við tengingu með snúru</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Hefja spilun þegar heyrnartól með snúru eru sett í samband</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Halda áfram við Bluetooth tengingu</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Hefja spilun þegar Bluetooth A2DP tæki er tengt</string>
+
+    <string name="settings_auto_resume_on_any_connected">Halda áfram við hvaða tengingu sem er</string>
+
+    <string name="settings_warn_no_wifi">Viðvörun án Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Vara við þegar spilað er án Wi-Fi tengingar</string>
+    <string name="settings_warn_no_wifi_off">Engin viðvörun þegar Wi-Fi tenging vantar</string>
+
+    <string name="notify_pre_play">Tengist</string>
+    <string name="notify_play">Spilar</string>
+    <string name="notify_paused">Á hléi</string>
+    <string name="notify_metered_connection">Tenging með gagnamælingu</string>
+
+    <string name="notify_starred">Útvarpsstöð hefur verið bætt í uppáhald</string>
+    <string name="notify_autostarred">Útvarpsstöð hefur verið bætt sjálfkrafa í uppáhald</string>
+    <string name="notify_unstarred">Útvarpsstöð hefur verið fjarlægð úr uppáhaldi</string>
+    <string name="notify_deleted_favorites">Uppáhaldi hefur verið eytt</string>
+    <string name="notify_deleted_history">Ferli hefur verið eytt</string>
+
+    <string name="notify_open_link_failure">Ekkert forrit fannst til að opna tengilinn</string>
+
+    <string name="notify_station_removed_from_list">1 fjarlægð</string>
+    <string name="action_station_removed_from_list_undo">AFTURKALLA</string>
+
+    <string name="alert_delete_history">Viltu örugglega eyða ferlinum?</string>
+    <string name="alert_delete_favorites">Viltu örugglega eyða öllu í uppáhaldi?</string>
+    <string name="yes">Já</string>
+    <string name="no">Nei</string>
+
+    <string name="alert_select_player">Vinsamlegast veldu spilara</string>
+    <string name="alert_select_player_name">Heiti</string>
+    <string name="hostname">Veffang þjóns</string>
+    <string name="port">Netsengi</string>
+
+    <string name="alert_press_back_to_exit">Ýttu aftur á til baka til að loka</string>
+
+    <string name="error_stream_url">Vandamál með straumslóð</string>
+    <string name="error_caching_stream">Vandamál við biðminni straums</string>
+    <string name="error_play_stream">Gat ekki spilað straum</string>
+    <string name="error_stream_reconnect_timeout">Gat ekki endurtengst við straum: rann út á tíma</string>
+    <string name="warning_no_network_trying_resume">Engin nettenging. Reyni að halda áfram þegar tenging næst.</string>
+    <string name="giving_up_resume">Hætti við tilraun til að halda spilun áfram</string>
+
+    <string name="error_grant_audiofocus">Kerfið veitti ekki leyfi fyrir hljóðfókus</string>
+
+    <string name="error_no_equalizer_found">Ekkert tónjafnaraforrit fannst</string>
+
+    <string name="player_info_status">Staða:&#160;</string>
+    <string name="player_info_status_stopped">stöðvað</string>
+    <string name="player_info_status_playing">spilar</string>
+    <string name="player_info_transferred">Flutt gögn: %1$s</string>
+
+    <string name="tab_player_art">Plötuumslag</string>
+    <string name="tab_player_info">Upplýsingar</string>
+    <string name="tab_player_history">Lagaferill</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ÓVIRKT</string>
+    <string name="station_detail_deleted_on_server">EYTT</string>
+
+    <string name="station_details_clicks">%1$d smellir</string>
+    <string name="station_details_votes">%1$d atkvæði</string>
+
+    <string name="image_button_disable">Gera óvirkt</string>
+    <string name="image_button_delete">Eyða</string>
+    <string name="image_button_more">Meira</string>
+    <string name="image_button_less">Minna</string>
+    <string name="image_button_repeat">Endurtaka</string>
+    <string name="image_button_dont_repeat">Ekki endurtaka</string>
+    <string name="icon_click_trend_decreasing">Vinsældir minnka</string>
+    <string name="icon_click_trend_increasing">Vinsældir aukast</string>
+    <string name="icon_click_trend_stable">Vinsældir stöðugar</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% án auglýsinga &amp; einkalíf</string>
+
+    <string name="action_play_in_external">Spila í ytri spilara</string>
+    <string name="action_choose_external_player">Velja ytri spilara</string>
+
+    <string name="settings_disable_battery_optimization">Bakgrunnsspilun</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Annað</string>
+    <string name="settings_rate_app">Gefa RadiOtter einkunn</string>
+    <string name="settings_rate_app_summary">Ef þér líkar vel við appið, vinsamlegast gefðu því umsögn í Play Store!</string>
+    <string name="settings_rate_app_github">Hefurðu gaman af RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Skildu eftir stjörnu á GitHub! Það hjálpar öðrum að uppgötva appið og styður framtíðarþróun.</string>
+    <string name="settings_statistics">Tölfræði</string>
+    <string name="settings_about">Um RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Stökkva á næsta</string>
+    <string name="description_btn_skip_to_previous">Stökkva á fyrra</string>
+
+    <string-array name="weekdays">
+        <item>S</item>
+        <item>M</item>
+        <item>Þ</item>
+        <item>M</item>
+        <item>F</item>
+        <item>F</item>
+        <item>L</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Straumslóð var afrituð</string>
+    <string name="notify_track_info_copied">Lagaupplýsingar voru afritaðar</string>
+
+    <string-array name="actions_station_link">
+        <item>Heimsækja vefsíðu</item>
+        <item>Afrita straumslóð</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Gagnamæld tenging fannst</string>
+    <string name="alert_metered_connection_message">Gagnamæld tenging getur kostað aukalega, ýttu á \'Í lagi\' til að halda áfram.</string>
+    <string name="nav_item_statistics">Tölfræði</string>
+    <string name="nav_item_about">Um forritið</string>
+    <string name="refresh">Uppfæra</string>
+    <string name="action_filter">Sía</string>
+    <string name="filter_country">Land</string>
+    <string name="filter_tag">Merki</string>
+    <string name="filter_language">Tungumál</string>
+    <string name="filter_sort_by">Raða eftir</string>
+    <string name="filter_reverse">Öfug röð</string>
+    <string name="filter_apply">Virkja síu</string>
+    <string name="sort_name">Heiti</string>
+    <string name="sort_votes">Atkvæði</string>
+    <string name="sort_clicks">Smellir</string>
+    <string name="sort_lastchange">Síðasta breyting</string>
+    <string name="filter_select_country">Veldu land</string>
+    <string name="filter_select_language">Veldu tungumál</string>
+    <string name="filter_type_tag">Sláðu inn merki…</string>
+    <string name="filter_tap_to_configure">Snertu til að stilla</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Merki útvarpsstöðvar</string>
+    <string name="accessibility_favorite_selected">Í uppáhaldi, valið</string>
+    <string name="accessibility_favorite_not_selected">Í uppáhaldi, ekki valið</string>
+    <string name="accessibility_category_icon">Flokkstákn</string>
+    <string name="accessibility_playing">Í spilun</string>
+    <string name="accessibility_menu">Opna valmynd</string>
+    <string name="accessibility_search_back">Loka leit</string>
+    <string name="accessibility_filter_reverse">Snúa við röðun</string>
+    <string name="accessibility_clear_text">Hreinsa texta</string>
+    <string name="accessibility_back">Til baka</string>
+    <string name="accessibility_configure">Stilla</string>
+    <string name="accessibility_close">Loka</string>
+    <string name="accessibility_add_filter">Bæta við síu</string>
+    <string name="accessibility_station_options">Valkostir útvarpsstöðvar</string>
+    <string name="not_applicable">á ekki við</string>
+    <string name="accessibility_station_description">Stöð: %1$s, Tungumál: %2$s, Merki: %3$s</string>
+
+    <string name="error_no_file_manager">Gat ekki fundið kerfisskráastjóra. Gakktu úr skugga um að skráarkönnuður sé uppsettur og virkur.</string>
+    <string name="error_no_browser">Gat ekki fundið vafra. Vinsamlegast settu upp vafra til að opna þennan tengil.</string>
+    <string name="error_no_homepage">Engin heimasíða í boði fyrir þessa útvarpsstöð</string>
+    <string name="label_custom">Sérsniðin</string>
+    <string name="action_add_custom">Bættu við sérsniðinni útvarpsstöð</string>
+    <string name="station_name">Útvarpsstöðvarheiti</string>
+    <string name="stream_url">Slóð á streymi</string>
+    <string name="favicon_url">Logo-slóð stöðvar (Favicon)</string>
+    <string name="select_image">Veldu Mynd</string>
+    <string name="error_invalid_url">Vinsamlegast sláðu inn gilda vefslóð</string>
+    <string name="action_save">Vista</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Fljótlegar spilarastýringar</string>
+    <string name="widget_description_full">Spilari og listi yfir útvarpsstöðvar</string>
+
+    <string name="settings_auto_db_update">Bakgrunnsgagnasamstilling</string>
+    <string name="settings_auto_db_update_desc">Uppfærðu gagnagrunn útvarpsstöðva sjálfkrafa með Radio-Browser API (mælt með).</string>
+    <string name="settings_station_click_counter">Smelliteljari útvarpsstöðvar</string>
+    <string name="settings_station_click_counter_desc">Styðjið tölfræði Radio-Browser með því að deila spilunarviðburðum nafnlaust.</string>
+
+    <string name="settings_remove_notification_on_stop">Fjarlægja tilkynningu við stöðvun</string>
+    <string name="settings_remove_notification_on_stop_desc">Gleyma spilunartilkynningu sjálfkrafa þegar spilun er stöðvuð</string>
+    <string name="settings_auto_resume_audio_focus">Haltu áfram eftir að hljóðfókus hefur tapast</string>
+    <string name="settings_auto_resume_audio_focus_desc">Haltu spilun sjálfkrafa áfram eftir að símtöl, vekjara eða annað hljóð hættir</string>
+
+    <string name="settings_backup_restore">Öryggisafritun og endurheimt</string>
+    <string name="settings_export_backup">Búa til fullkomið öryggisafrit (ZIP)</string>
+    <string name="settings_export_backup_desc">Vistar allt í uppáhaldi, sérsniðnar stöðvar og tákn í ZIP-skrá</string>
+    <string name="settings_import_backup">Endurheimta öryggisafrit (ZIP)</string>
+    <string name="settings_import_backup_desc">Endurheimtir allt í uppáhaldi og sérsniðnar stöðvar úr ZIP-öryggisafritsskrá</string>
+    <string name="backup_export_success">Öryggisafrit vistað</string>
+    <string name="backup_export_error">Ekki tókst að vista öryggisafrit</string>
+    <string name="backup_import_success">Öryggisafrit endurheimt</string>
+    <string name="backup_import_error">Ekki tókst að endurheimta öryggisafrit</string>
+
+    <string name="database_summary_title">Staðbundinn gagnagrunnur</string>
+    <string name="database_total_stations">Útvarpsstöðvar samtals</string>
+    <string name="database_last_sync">Síðasta uppfærsla</string>
+    <string name="database_update_now">Uppfæra gagnagrunn núna</string>
+    <string name="database_full_update">Uppfæra gagnagrunn</string>
+    <string name="database_syncing">Samstillir…</string>
+    <string name="database_downloading">Sækir…</string>
+    <string name="database_stations_loaded">%1$s útvarpsstöðvar</string>
+    <string name="database_sync_channel_name">Samstilling gagnagrunns útvarpsstöðva</string>
+    <string name="database_sync_success">Uppfærslu gagnagrunns stöðva lokið</string>
+    <string name="database_error_no_connection">Engin nettenging</string>
+    <string name="database_error_no_space">Ekki nægilegt diskpláss</string>
+    <string name="database_error_failed">Uppfærsla gagnagrunns mistókst</string>
+
+    <string name="settings_disable_battery_optimization_desc">Til að halda spilun áfram þegar slökkt er á skjánum skal stilla rafhlöðunotkun á \'Ótakmarkað\'.</string>
+    <string name="battery_opt_open_settings">Opna stillingar</string>
+    <string name="battery_opt_later">Síðar</string>
+
+    <string name="cast_network_title">Finndu Cast tæki</string>
+    <string name="cast_network_reason">Leyfðu aðgang að staðarneti til að finna og tengjast Cast hátalara og sjónvörpum á Wi-Fi. Eftir að þú hefur leyft aðgang skaltu ýta á Cast aftur til að velja tæki.</string>
+    <string name="cast_network_denied">Aðgangur að staðarneti er óvirkur. Leyfðu nálæg tæki í forritastillingum og pikkaðu svo aftur á Senda út. Útvarpsspilun á þessum síma er áfram tiltæk.</string>
+    <string name="cast_network_settings">Opnaðu stillingar</string>
+    <string name="cast_network_continue">Halda áfram</string>
+
+    <string name="action_later">Seinna</string>
+
+    <string name="action_open_file_location">Opna skráarstaðsetningu</string>
+    <string name="action_record">Upptaka</string>
+    <string name="tab_recordings">Upptökur</string>
+    <string name="chapters">Kaflar</string>
+    <string name="error_cannot_open_file">Get ekki opnað skrá</string>
+    <string name="error_external_player_not_found">Ekkert ytri hljóðspilaraforrit fannst</string>
+    <string name="error_sharing">Villa við að deila</string>
+
+    <string name="accessibility_reorder">Færa stöð</string>
+    <string name="action_stop_recording">Stöðva upptöku</string>
+    <string name="filter_all">Allt</string>
+    <string name="filter_date">Dagsetning</string>
+    <string name="filter_date_from">Frá</string>
+    <string name="filter_date_to">Til</string>
+    <string name="notify_recording_saved">Upptaka vistuð</string>
+    <string name="timer_infinite">Ótakmarkað</string>
+    <string name="accessibility_maximize_player">Stækka spilara</string>
+    <string name="accessibility_minimize_player">Minnka spilara</string>
+    <string name="accessibility_reorder_station">Endurraða %1$s</string>
+    <string name="action_move_down">Færa niður</string>
+    <string name="action_move_to_top">Færa efst</string>
+    <string name="action_move_up">Færa upp</string>
+    <string name="action_pause_recording">Gera hlé á upptöku</string>
+    <string name="action_play_recording">Spila upptöku</string>
+    <string name="dialog_move_to_position_title">Færa "%1$s" í stöðu</string>
+    <string name="label_current_position">(núverandi)</string>
+    <string name="accessibility_filter_date_from">Frá dagsetningu: %1$s</string>
+    <string name="accessibility_filter_date_to">Til dagsetningar: %1$s</string>
+    <string name="accessibility_filter_station">Stöðvarsía: %1$s</string>
+    <string name="accessibility_playback_speed">Afspilunarhraði %1$s</string>
+    <string name="accessibility_seek_slider">Afspilunarstaða</string>
+    <string name="accessibility_time_position">%1$s af %2$s</string>
+    <string name="action_change_playback_speed">Breyta afspilunarhraða</string>
+    <string name="action_clear_date_filter">Hreinsa dagsetningarsíu</string>
+    <string name="action_clear_station_filter">Hreinsa stöðvarsíu</string>
+    <string name="action_forward_15s">Áfram um 15 sekúndur</string>
+    <string name="action_reset_playback_speed">Endurstilla afspilunarhraða í 1x</string>
+    <string name="action_rewind_15s">Til baka um 15 sekúndur</string>
+    <string name="action_scroll_to_top">Skruna efst</string>
+    <string name="dialog_replace_recording_message">Verið er að taka upp „%1$s“. Viltu stöðva og vista núverandi upptöku og hefja upptöku á „%2$s“?</string>
+    <string name="dialog_replace_recording_title">Upptaka í gangi</string>
+    <string name="filter_all_stations">Allar stöðvar</string>
+    <string name="filter_date_any">Hvaða dagsetning sem er</string>
+    <string name="accessibility_sleep_timer_active_remaining">Virkt, %1$s eftir</string>
+    <string name="accessibility_filter_playlist">Spilunarlistasía: %1$s</string>
+    <string name="accessibility_playlist_delete">Eyða %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Breyta stöðvum í %1$s</string>
+    <string name="accessibility_playlist_rename">Endurnefna %1$s</string>
+    <string name="action_clear_playlist_filter">Hreinsa spilunarlistasíu</string>
+    <string name="action_manage_station_playlists">Bæta á spilunarlista</string>
+    <string name="action_remove_from_playlist">Fjarlægja af "%1$s"</string>
+    <string name="action_scroll_to_bottom">Skruna neðst</string>
+    <string name="favorite_list_add_stations">Bæta við uppáhalds</string>
+    <string name="favorite_list_all">Allar</string>
+    <string name="favorite_list_assign_title">Bæta á spilunarlista</string>
+    <string name="favorite_list_create">Nýr spilunarlisti</string>
+    <string name="favorite_list_delete_message">Eyða „%1$s“? Stöðvarnar þínar verða áfram í Uppáhalds.</string>
+    <string name="favorite_list_delete_title">Eyða spilunarlista</string>
+    <string name="favorite_list_edit_stations">Breyta stöðvum</string>
+    <string name="favorite_list_empty">Þessi spilunarlisti er tómur</string>
+    <string name="favorite_list_manage">Stjórna spilunarlistum</string>
+    <string name="favorite_list_name_hint">Heiti spilunarlista</string>
+    <string name="favorite_list_none_yet">Engir spilunarlistar ennþá. Búðu til einn til að skipuleggja uppáhaldsstöðvarnar þínar.</string>
+    <string name="favorite_list_rename">Endurnefna spilunarlista</string>
+    <string name="action_reset">Endurstilla</string>
+    <string name="action_station_gain">Hljóðstyrkur stöðvar</string>
+    <string name="cover_art_disabled_hint">Slökkt er á leit að plötuumslögum. Pikkaðu hér til að virkja hana með MusicBrainz eða Apple Music.</string>
+    <string name="cover_art_enable_label">Virkja leit að plötuumslögum</string>
+    <string name="cover_art_privacy_notice">Persónuvernd: Þegar virkt eru lýsigögn núverandi lags (listamaður, titill, plata) send til valinnar ytri þjónustu (MusicBrainz / Apple Music) til að sækja umslag. Þegar slökkt er eru engin lýsigögn send.</string>
+    <string name="cover_art_provider_off">Slökkt (aðeins merki stöðvar)</string>
+    <string name="eq_active_on_playback">Stillingar taka gildi þegar spilun hefst</string>
+    <string name="eq_enable">Virkja tónjafnara</string>
+    <string name="eq_not_supported">Tónjafnari er ekki studdur á þessu tæki</string>
+    <string name="eq_station_override">Sérsniðinn tónjafnari fyrir þessa stöð</string>
+    <string name="eq_using_global">Almennur tónjafnari í notkun</string>
+    <string name="fcast_connect">Tengjast</string>
+    <string name="fcast_connected_content_desc">Tengt við FCast tæki</string>
+    <string name="fcast_connected_to">Tengt (%1$s)</string>
+    <string name="fcast_connecting_to">Tengist %1$s…</string>
+    <string name="fcast_connection_failed">Tenging mistókst: %1$s</string>
+    <string name="fcast_dialog_title">FCast tæki</string>
+    <string name="fcast_disconnect">Aftengja</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 eða host:46899</string>
+    <string name="fcast_manual_connect_label">Tengjast með IP eða hýsingarheiti</string>
+    <string name="fcast_manual_invalid">Sláðu inn gilda IP-tölu eða hýsingarheiti</string>
+    <string name="fcast_no_devices_found">Engir FCast móttakarar fundust á netinu þínu.</string>
+    <string name="fcast_searching">Leitar að FCast móttökurum…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android krefst margmiðlunartilkynningar til að halda spilun áfram í bakgrunni.</string>
+    <string name="settings_cast_backend">Útsendingarregla (Casting)</string>
+    <string name="settings_cover_art_lookup">Netleit að plötuumslögum</string>
+    <string name="settings_volume_normalization">Hljóðstyrksjöfnun</string>
+    <string name="settings_volume_normalization_desc">Jafna hljóðstyrk sjálfkrafa milli útvarpsstöðva</string>
+    <string name="station_gain_desc">Stilla hljóðstyrk fyrir þessa stöð (virkar með eða án sjálfvirkrar jöfnunar)</string>
+    <string name="fcast_volume">Hljóðstyrkur</string>
+    <string name="settings_android_auto_layout">Android Auto stöðvasýn</string>
+    <string name="tab_player_cover">Umslag</string>
+    <string name="track_search_group_commercial">Auglýsinga / Reikningur eða áskrift</string>
+    <string name="track_search_group_free">Ókeypis / Engin innskráning</string>
+    <string name="track_search_group_open">Opnir / Vörulista gagnagrunnar</string>
+    <string name="track_search_web">Vefleit</string>
+    <string name="accessibility_playlist_export">Flytja út %1$s</string>
+    <string name="action_replace">Skipta út</string>
+    <string name="favorite_list_export">Flytja út lagalista</string>
+    <string name="favorite_list_import">Flytja inn lagalista</string>
+    <string name="favorite_list_import_copy">Flytja inn sem afrit</string>
+    <string name="favorite_list_import_exists_message">Lagalistinn „%1$s“ er þegar til. Viltu skipta honum út eða flytja hann inn sem nýtt afrit?</string>
+    <string name="favorite_list_import_exists_title">Lagalisti er þegar til</string>
+    <string name="favorite_list_import_target_message">Fann %1$d stöðvar. Flytja inn í Öll eftirlæti eða sem nýjan lagalista?</string>
+    <string name="favorite_list_imported_default_name">Innfluttur lagalisti</string>
+    <string name="notify_playlist_imported">Flutti inn „%1$s“ (%2$d stöðvar)</string>
+    <string name="action_shuffle_play">Spila handahófskennda stöð</string>
+    <string name="radio_browser_unreachable">Ekki næst í radio-browser.info eins og er</string>
+    <string name="settings_show_scroll_buttons">Skrunhnappar fyrir leiðsögn</string>
+    <string name="settings_show_scroll_buttons_desc">Sýna hnappa til að skruna hratt upp og niður í neðri hægri leiðsögustiku</string>
+    <string name="settings_show_shuffle_button">Stokkunarhnappur</string>
+    <string name="settings_show_shuffle_button_desc">Sýna hnapp til að spila handahófskennda stöð í neðri hægri leiðsögustiku</string>
+    <string name="accessibility_recording_status_open_details">Sýna upplýsingar um upptöku</string>
+    <string name="action_schedule_recording">Áætla upptöku</string>
+    <string name="dialog_replace_recording_remaining_info">Núverandi upptaka: %1$s</string>
+    <string name="recording_end_tomorrow">Á morgun, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Á morgun (%1$s), %2$s</string>
+    <string name="recording_ends_at"> lýkur kl. %1$s</string>
+    <string name="recording_ends_at_remaining">Lýkur kl. %1$s (%2$s eftir)</string>
+    <string name="recording_failed">Upptaka mistókst</string>
+    <string name="recording_failed_missed">Áætlaður tími fór forgörðum</string>
+    <string name="recording_remaining">%1$s eftir</string>
+    <string name="recording_status_elapsed">Liðinn tími: %1$s</string>
+    <string name="recording_status_ends_at">Lýkur kl.: %1$s</string>
+    <string name="recording_status_remaining">Eftir: %1$s</string>
+    <string name="recording_status_size">Stærð: %1$s</string>
+    <string name="recording_status_unlimited_detail">Þar til stöðvað handvirkt</string>
+    <string name="recording_switching_notification">Undirbýr áætlaða upptöku: %1$s</string>
+    <string name="schedule_recording_battery_message">Rafhlöðubestun getur stöðvað áætlaðar upptökur á meðan síminn er læstur. Stilltu RadiOtter á Ótakmarkað í rafhlöðustillingum fyrir áreiðanlega bakgrunnsupptöku.</string>
+    <string name="schedule_recording_battery_title">Bakgrunnsrafhlöðutakmörkun virk</string>
+    <string name="schedule_recording_cancelled">Áætlaðri upptöku aflýst</string>
+    <string name="action_choose_station">Veldu stöð</string>
+    <string name="label_duration_summary">Lengd: %1$s</string>
+    <string name="label_end_time">Lokatími</string>
+    <string name="schedule_recording_error_duration_long">Upptaka má ekki vera lengri en 24 klst.</string>
+    <string name="schedule_recording_error_duration_short">Upptaka verður að vera að minnsta kosti 1 mínútu löng.</string>
+    <string name="schedule_recording_error_failed">Ekki tókst að áætla upptöku.</string>
+    <string name="schedule_recording_error_no_station">Veldu fyrst stöð.</string>
+    <string name="schedule_recording_error_past_time">Upphafstími verður að vera í framtíðinni.</string>
+    <string name="schedule_recording_next_day_note">Lýkur næsta dag (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Engin stöð valin</string>
+    <string name="schedule_recording_no_stations_available">Engar uppáhalds- eða nýlegar stöðvar í boði. Spilaðu eða stjörnumerktu stöð fyrst.</string>
+    <string name="schedule_recording_permission_message">Til að hefja upptökur á nákvæmum áætluðum tíma skaltu leyfa nákvæmar viðvaranir fyrir RadiOtter í kerfisstillingum.</string>
+    <string name="schedule_recording_permission_title">Nákvæmt viðvörunarleyfi krafist</string>
+    <string name="schedule_recording_saved">Upptaka áætluð: %1$s (%2$s)</string>
+    <string name="label_start_time">Upphafstími</string>
+    <string name="label_station">Stöð</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Skipta yfir í klukkuskífu</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Skipta yfir í lyklaborðsinnslátt</string>
+    <string name="schedule_recording_upcoming_title">Áætlaðar upptökur</string>
+    <string name="accessibility_date_disabled_repeat">Dagsetning er óvirk vegna þess að endurtaka er virk</string>
+    <string name="action_add_alarm">Bæta við vekjara</string>
+    <string name="action_alarm">Vekjari</string>
+    <string name="label_duration">Lengd</string>
+    <string name="label_hours">Klukkustundir</string>
+    <string name="label_minutes">Mínútur</string>
+    <string name="label_play_audio">Spila hljóð</string>
+    <string name="label_start_date">Upphafsdagur</string>
+    <string name="alarm_fallback_tone_message">Gat ekki spilað stöð. Vekjaratónn í spilun.</string>
+    <string name="settings_skip_queue_after_restart">Fyrri/næsta eftir endurræsingu</string>
+    <string name="settings_skip_queue_history">Spilunarsaga (klassísk)</string>
+    <string name="settings_skip_queue_source">Listi sem stöðin var spiluð úr</string>
+    <string name="action_audio_output">Hljóðúttak</string>
+    <string name="action_exit_fullscreen">Fara úr fullum skjá</string>
+    <string name="action_fullscreen_cover">Umslag á fullum skjá</string>
+    <string name="action_open_in_new_window">Opna í nýjum glugga</string>
+    <string name="audio_output_open_system_settings">Bluetooth- og hljóðstillingar</string>
+    <string name="drc_mode_gentle">Jafnvægi</string>
+    <string name="drc_mode_gentle_desc">Hófleg þjöppun fyrir daglega hlustun</string>
+    <string name="drc_mode_night">Næturstilling</string>
+    <string name="drc_mode_night_desc">Sterk þjöppun gegn skyndilegum háum stökkum</string>
+    <string name="drc_mode_off">Slökkt</string>
+    <string name="drc_mode_off_desc">Fullt upprunalegt kviksvið</string>
+    <string name="drc_not_supported">Kviksviðsþjöppun er ekki studd á þessu tæki</string>
+    <string name="drc_station_use_global">Nota alþjóðlega stillingu</string>
+    <string name="drc_station_use_global_summary">Alþjóðlegt: %1$s</string>
+    <string name="settings_drc_desc">Jafnar út skyndileg hljóðstyrksstökk (t.d. háværar auglýsingar í hljóðlátum þáttum)</string>
+    <string name="settings_drc_title">Kviksviðsþjöppun</string>
+    <string name="label_high">Há</string>
+    <string name="label_low">Lág</string>
+    <string name="label_medium">Miðlungs</string>
+    <string name="label_sensitivity">Næmni</string>
+    <string name="settings_shake_title">Hristihreyfing</string>
+    <string name="shake_action_next">Næsta stöð</string>
+    <string name="shake_action_next_desc">Hoppa á næstu stöð á núverandi lista</string>
+    <string name="shake_action_off">Slökkt</string>
+    <string name="shake_action_random">Handahófskennd stöð</string>
+    <string name="shake_action_random_desc">Spila handahófskennda stöð (einnig gagnlegt til að flakka hratt með TalkBack)</string>
+    <string name="shake_haptic_feedback">Áþreifanleg svörun</string>
+    <string name="shake_haptic_feedback_desc">Stuttur titringur þegar hristingur greinist</string>
+    <string name="shake_ignore_while_recording">Hunsa meðan á upptöku stendur</string>
+    <string name="shake_ignore_while_recording_desc">Kemur í veg fyrir óvart stöðvaskipti meðan á virkri upptöku stendur</string>
+    <string name="shake_ignored_recording_active">Hristingi hunsað við upptöku</string>
+    <string name="shake_random_source_all_stations">Allar stöðvar</string>
+    <string name="shake_random_source_all_stations_desc">Velja alltaf af handahófi úr öllum stöðvagagnagrunninum</string>
+    <string name="shake_random_source_current_list">Núverandi listi</string>
+    <string name="shake_random_source_current_list_desc">Velja úr virkum uppáhaldsstöðvum, lagalista, síu, leit eða fullum gagnagrunni</string>
+    <string name="shake_scope_background_short">Bakgrunnur</string>
+    <string name="shake_section_action">Aðgerð</string>
+    <string name="shake_section_options">Valkostir</string>
+    <string name="shake_section_random_source">Uppspretta handahófskenndrar stöðvar</string>
+    <string name="shake_sensitivity_high_desc">Bregst við mýkri hristingi</string>
+    <string name="shake_sensitivity_low_desc">Krefst fastari hristings</string>
+    <string name="shake_sensitivity_medium_desc">Jafnvægisstillt hristigreining</string>
+    <string name="shake_work_in_background">Einnig í bakgrunni / á slökktum skjá</string>
+    <string name="shake_work_in_background_desc">Aðeins virkt í bakgrunni á meðan spilun er í gangi</string>
+</resources>

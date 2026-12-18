@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Suna</string>
+    <string name="detail_tags">Alamomi</string>
+    <string name="detail_country">Ƙasa</string>
+    <string name="detail_create_shortcut">Ƙara zuwa allo na gida</string>
+    <string name="detail_language">Harshe</string>
+    <string name="detail_weblink">Hanyar yanar gizo</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Kunna</string>
+    <string name="detail_pause">Tsaikawu</string>
+    <string name="detail_stop">Atsayar</string>
+    <string name="detail_share">Raba</string>
+    <string name="detail_play_in_AMARadio">Kunna a RadiOtter</string>
+
+    <string name="action_links">Hanyoyi</string>
+    <string name="action_homepage">Shafin gida</string>
+    <string name="action_favorite">Rai da kuka fi so</string>
+    <string name="action_starred_add">Ƙara zuwa abubuwan da aka fi so</string>
+    <string name="action_starred_remove">Cire daga abubuwan da aka fi so</string>
+
+    <string name="action_station_visit_website">Jayi ziyarar gidan yanar gizo</string>
+    <string name="action_station_copy_stream_url">Kwafi haɗin sauti (Stream URL)</string>
+    <string name="action_station_share">Raba</string>
+
+    <string name="action_local">Na gida</string>
+    <string name="action_skip_to_next">Na gaba</string>
+    <string name="action_pause">Tsaikawu</string>
+    <string name="action_skip_to_previous">Na baya</string>
+    <string name="action_resume">Ci gaba</string>
+    <string name="action_stop">Atsayar</string>
+    <string name="action_search">Nema</string>
+    <string name="action_delete">Goge</string>
+    <string name="action_delete_history">Goge tarihin kasancewa</string>
+    <string name="action_delete_favorites">Goge duk abubuwan da aka fi so</string>
+    <string name="action_delete_stream_history">Goge tarihin waƙoƙi</string>
+    <string name="action_ok">To</string>
+    <string name="action_cancel">Soke</string>
+    <string name="action_top_click">Mafi yawan danna</string>
+    <string name="action_toggle_view">Sauya salon kallo</string>
+    <string name="action_top_vote">Mafi yawan ƙuri\'a</string>
+    <string name="action_changed_lately">Wanda aka sauya kwanan nan</string>
+    <string name="action_currently_playing">Yana kunne yanzu</string>
+    <string name="action_tags">Alamomi</string>
+    <string name="action_countries">Ƙasashe/Yankuna</string>
+    <string name="action_languages">Harsuna</string>
+    <string name="action_edit">Gyara</string>
+    <string name="action_copy_info">Kwafi bayani</string>
+    <string name="action_rename_tab">Sake sunan shafin</string>
+
+    <string name="error_filter_name_required">Da fatan za ku fara shigar da suna don wannan shafin scagewa</string>
+    <string name="confirm_delete_filter_tab">Shin kun tabbata kuna son goge \"%1$s\"?</string>
+    <string name="filter_empty_title">Gina kansa jerin gidajen rediyo</string>
+    <string name="filter_empty_desc">Ƙirƙiri salon ra\'ayi na kanku ta hanyar haɗa ka\'idoji daban-daban. Kuna iya rage bincikenku ta:</string>
+    <string name="filter_empty_filter_by">Tace ta hanyar:</string>
+    <string name="filter_empty_filter_desc">Ƙasa, Sunan gidan rediyo, Alamomi ko Harshe</string>
+    <string name="filter_empty_sort_by">Saita ta hanyar:</string>
+    <string name="filter_empty_sort_desc">Dannawa, Harafi, Ƙuri\'a ko Sauye-sauyen kwanan nan</string>
+    <string name="filter_empty_hint">Rubuta suna a akwatin da ke sama don adana wannan kallo!</string>
+
+    <string name="error_station_load">An kasa haɗawa da gidan rediyon</string>
+    <string name="error_list_update">An kasa haɗawa da uwar garken Radio-Browser</string>
+
+    <string name="error_no_connection">Babu haɗin intanet da ake da shi</string>
+    <string name="warning_volume_zero">Sautin yana sifili. Za ku iya rashin jin komai.</string>
+
+    <string name="share_action">Raba hanyar gidan rediyo da…</string>
+
+    <string name="nav_item_stations">Gidajen Rediyo</string>
+    <string name="nav_item_starred">Mafi so</string>
+    <string name="nav_item_history">Tarihi</string>
+    <string name="nav_item_settings">Saituna</string>
+
+    <string name="about_version">Sigar: %1$s</string>
+    <string name="detail_star">Ƙara zuwa abubuwan da aka fi so</string>
+    <string name="detail_unstar">Cire daga abubuwan da aka fi so</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Yana lodi…</string>
+
+    <string name="sleep_timer" formatted="true">Agogon barci: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Atsayar da kunne bayan minti na zabin</string>
+    <string name="sleep_timer_apply">Aiwatar</string>
+    <string name="sleep_timer_clear">Goge</string>
+    <string name="nav_item_add_sleep">Agogon barci</string>
+
+    <string name="nav_item_save_playlist">Fitar da mafi so zuwa jerin waƙoƙi</string>
+    <string name="nav_item_load_playlist">Shigar da mafi so daga jerin waƙoƙi</string>
+    <string name="nav_item_save_history_playlist">Fitar da tarihi zuwa jerin waƙoƙi</string>
+    <string name="confirm_overwrite_file">A sake rubuta akan faifan?</string>
+    <string name="dialog_hint_file_name">Shigar da sunan faifan</string>
+    <string name="error_empty_field">Wannan wajen yana da mahimmanci</string>
+    <string name="error_invalid_file_name">Sunan faifan bai dace ba</string>
+    <string name="label_button_cancel">Soke</string>
+    <string name="label_button_overwrite">Sake rubutawa</string>
+    <string name="notify_load_playlist_nok">Ba a iya shigar da jerin waƙoƙi ba</string>
+    <string name="notify_load_playlist_now">Ana shigar da jerin waƙoƙi, da fatan za a jira…</string>
+    <string name="notify_load_playlist_ok">An shigar da gidajen rediyo %1$d</string>
+    <string name="notify_save_playlist_nok">Ba a iya fitar da jerin waƙoƙi ba</string>
+    <string name="notify_save_playlist_now">Ana fitar da jerin waƙoƙi, da fatan za a jira…</string>
+    <string name="notify_save_playlist_ok">An fitar da jerin waƙoƙi cikin nasara</string>
+    <string name="notify_sync_list_deleted_entries">%1$d daga gidan rediyo %2$d na kusa a cikin jerin ba sa cikin uwar garken</string>
+
+    <string name="searchpreference_clear_history">Goge tarihi</string>
+    <string name="searchpreference_no_results">Babu sakamako</string>
+    <string name="searchpreference_search">Nema…</string>
+    <string name="settings_appearance">Salo</string>
+    <string name="settings_theme_selection_title">Lalla</string>
+    <string name="theme_light">Fari</string>
+    <string name="theme_dark">Baki</string>
+    <string name="theme_system">Sallamar tsarin na\'ura</string>
+    <string name="settings_compact_style">Mafi ƙarancin girma</string>
+    <string name="settings_compact_style_desc_off">Alama mai girma tare da bayanai</string>
+    <string name="settings_compact_style_desc_on">Alama ƙarama ba tare da bayanai ba</string>
+    <string name="settings_bottom_navigation">Kewayawa a ƙasa</string>
+    <string name="settings_ui_scale">Girman kewayawa</string>
+    <string name="settings_language">Harshe</string>
+    <string name="ui_scale_compact">Ƙarami</string>
+    <string name="ui_scale_standard">Sada aminci</string>
+    <string name="ui_scale_large">Babba</string>
+    <string name="ui_scale_extra_large">Mafi girma</string>
+
+    <string name="settings_interaction">Ayyuka</string>
+    <string name="settings_single_use_tags">Nuna alamomi marasa amfani da yawa</string>
+    <string name="settings_single_use_tags_desc_off">Alamomi marasa amfani da yawa ba za a nuna su ba</string>
+    <string name="settings_single_use_tags_desc_on">Alamomi marasa amfani da yawa za a nuna su</string>
+
+    <string name="settings_show_broken">Gidajen rediyo marasa aiki</string>
+    <string name="settings_show_broken_on">Nuna gidajen rediyo marasa aiki a cikin jerin</string>
+    <string name="settings_show_broken_off">Kada a nuna gidajen rediyo marasa aiki a cikin jerin</string>
+
+    <string name="settings_startup_behaviour">Aiki a farkon buɗewa</string>
+    <string name="action_grid_view">Kallon ma\'auni (Grid)</string>
+    <string name="action_list_view">Kallon jeri (List)</string>
+
+    <string name="startup_action_title">Aiki a farkon fara</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Nuna duk gidajen rediyo</string>
+    <string name="startup_show_favorites">Nuna mafi so</string>
+    <string name="startup_show_history">Nuna tarihi</string>
+    <string name="startup_show_last_view">Kallo na ƙarshe</string>
+
+    <string name="settings_load_icons">Nuna alamun gidan rediyo</string>
+    <string name="settings_load_icons_on">Za a saukar da alamun gidan rediyo</string>
+    <string name="settings_load_icons_off">Ba za a saukar da alamun gidan rediyo ba</string>
+
+    <string name="settings_auto_favorite">Auto-mafi so</string>
+    <string name="settings_auto_favorite_on">Ƙara gidan rediyo zuwa mafi so yayin kunne</string>
+    <string name="settings_auto_favorite_off">Kada a ƙara gidan rediyo zuwa mafi so yayin kunne</string>
+
+    <string name="settings_play">Na\'urar kunne</string>
+    <string name="settings_auto_play_on_startup">Auto-play</string>
+    <string name="settings_auto_play_on_startup_on">Kunna gidan rediyon ƙarshe a farkon farawa</string>
+    <string name="settings_auto_play_on_startup_off">Kada a kunna gidan rediyon ƙarshe a farkon farawa</string>
+    <string name="settings_auto_off_on_startup">Auto-stop</string>
+    <string name="settings_auto_off_on_startup_on">Amfani da agogon auto-stop tare da auto-play</string>
+    <string name="settings_auto_off_on_startup_off">Kada a yi amfani da agogon auto-stop tare da auto-play</string>
+    <string name="settings_auto_off_sleep_timer">Agogon auto-stop</string>
+    <string name="settings_auto_off_sleep_timer_desc">Atsayar da kunne bayan minti %1$s</string>
+    <string name="settings_play_external">Kunna na\'urar waje</string>
+    <string name="settings_play_external_desc_on">Kunna rediyo da na\'urar waje</string>
+    <string name="settings_play_external_desc_off">Kunna rediyo da RadiOtter</string>
+    <string name="settings_equalizer">Equalizer</string>
+
+    <string name="settings_connectivity">Harkokin haɗi</string>
+    <string name="settings_connect_timeout">Lokacin haɗi ya ƙare</string>
+    <string name="settings_read_timeout">Lokacin karatun sauti ya ƙare</string>
+    <string name="settings_resume_timeout">Lokacin komawa aiki ya ƙare</string>
+    <string name="settings_retry_timeout">Lokacin sake gwadawa ya ƙare</string>
+    <string name="settings_retry_delay">Jinkirin sake haɗawa</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Sunan mai amfani</string>
+    <string name="settings_proxy_password">Lambar sirri</string>
+    <string name="settings_proxy_action_test">Gwada</string>
+    <string name="settings_proxy_working">An haɗa da %s cikin nasara</string>
+    <string name="settings_proxy_not_working">Kasa haɗawa da %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Bayanan proxy ɗin da kuka shigar ba su da kyau</string>
+    <string name="ignore_proxy_settings_invalid">An watsar da bayanan proxy marasa kyau</string>
+    <string name="settings_seconds_format">Sakan %d</string>
+    <string name="settings_milliseconds_format">Milisakan %d</string>
+
+    <string name="settings_pause_when_noisy">Tsaikawu lokacin da aka cire hular kunne</string>
+
+    <string name="settings_auto_resume_do_not_resume">Kada a ci gaba</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Ci gaba a haɗin igiya</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Ci gaba da kunne lokacin da aka haɗa hular kunne na igiya</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Ci gaba a haɗin Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Ci gaba da kunne lokacin da aka haɗa na\'urar Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Ci gaba a duka haɗe-haɗe</string>
+
+    <string name="settings_warn_no_wifi">Gargadi na rashin Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Bayar da gargadi yayin kunna sauti ba tare da Wi-Fi ba</string>
+    <string name="settings_warn_no_wifi_off">Kada a bayar da gargadi lokacin da babu Wi-Fi</string>
+
+    <string name="notify_pre_play">Yana haɗawa</string>
+    <string name="notify_play">Yana kunne</string>
+    <string name="notify_paused">An tsaikatar</string>
+    <string name="notify_metered_connection">Haɗin intanet na kuɗi (Metered)</string>
+
+    <string name="notify_starred">An ƙara gidan rediyon zuwa mafi so</string>
+    <string name="notify_autostarred">An ƙara gidan rediyon zuwa mafi so ta atomatik</string>
+    <string name="notify_unstarred">An cire gidan rediyon daga mafi so</string>
+    <string name="notify_deleted_favorites">An goge duk mafi so</string>
+    <string name="notify_deleted_history">An goge tarihi</string>
+
+    <string name="notify_open_link_failure">Babu wata manhaja da aka samu don buɗe haɗin</string>
+
+    <string name="notify_station_removed_from_list">An cire 1</string>
+    <string name="action_station_removed_from_list_undo">SOKE</string>
+
+    <string name="alert_delete_history">Shin da gaske kuna son goge tarihi?</string>
+    <string name="alert_delete_favorites">Shin da gaske kuna son goge duka abubuwan da aka fi so?</string>
+    <string name="yes">E</string>
+    <string name="no">A\'a</string>
+
+    <string name="alert_select_player">Da fatan za ku zaɓi manhajar kunnawa</string>
+    <string name="alert_select_player_name">Suna</string>
+    <string name="hostname">Adireshin uwar garke</string>
+    <string name="port">Tashar sadarwa (Port)</string>
+
+    <string name="alert_press_back_to_exit">Danna maɓallin baya sake guda ɗaya don fita</string>
+
+    <string name="error_stream_url">Matsalar haɗin sauti</string>
+    <string name="error_caching_stream">Matsalar adana haɗin sauti</string>
+    <string name="error_play_stream">Ba za a iya kunna sautin ba</string>
+    <string name="error_stream_reconnect_timeout">Kasa sake haɗawa da sautin: lokaci ya ƙare</string>
+    <string name="warning_no_network_trying_resume">Babu haɗin hanyar sadarwa. Yana ƙoƙarin komawa da zarar haɗin ya dawo.</string>
+    <string name="giving_up_resume">An soke ƙoƙarin komawa kunne</string>
+
+    <string name="error_grant_audiofocus">Tsarin na\'urar bai ba da damar sauti ba</string>
+
+    <string name="error_no_equalizer_found">Babu manhajar equalizer da aka samu</string>
+
+    <string name="player_info_status">Matsayi:&#160;</string>
+    <string name="player_info_status_stopped">an atsayar</string>
+    <string name="player_info_status_playing">yana kunne</string>
+    <string name="player_info_transferred">Bayanai da aka tura: %1$s</string>
+
+    <string name="tab_player_art">Hoto na waƙa</string>
+    <string name="tab_player_info">Bayanai</string>
+    <string name="tab_player_history">Tarihin waƙoƙi</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">MARAS AIKI</string>
+    <string name="station_detail_deleted_on_server">AN GOGE</string>
+
+    <string name="station_details_clicks">Dannawa %1$d</string>
+    <string name="station_details_votes">Ƙuri\'a %1$d</string>
+
+    <string name="image_button_disable">Kashe</string>
+    <string name="image_button_delete">Goge</string>
+    <string name="image_button_more">Mafi yawa</string>
+    <string name="image_button_less">Mafi ƙaranta</string>
+    <string name="image_button_repeat">Sake maimaitawa</string>
+    <string name="image_button_dont_repeat">Kada a maimaita</string>
+    <string name="icon_click_trend_decreasing">Shahara tana raguwa</string>
+    <string name="icon_click_trend_increasing">Shahara tana ƙaruwa</string>
+    <string name="icon_click_trend_stable">Shahara tana nan daram</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Kyauta daga Tallace-tallace &amp; Sirri</string>
+
+    <string name="action_play_in_external">Kunna da na\'urar waje</string>
+    <string name="action_choose_external_player">Zaɓi na\'urar waje</string>
+
+    <string name="settings_disable_battery_optimization">Cigaba da kunne a baya</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Sauran</string>
+    <string name="settings_rate_app">Ba RadiOtter maki</string>
+    <string name="settings_rate_app_summary">Idan kuna son manhajar, da fatan za ku bar ma\'auni a Play Store!</string>
+    <string name="settings_rate_app_github">Kuna jin dadin RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Bada tauraro a GitHub! Yana taimakawa sauran mutane su gano manhajar kuma yana tallafawa ci gaban gaba.</string>
+    <string name="settings_statistics">Kididdiga</string>
+    <string name="settings_about">Game da RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Tsallake zuwa na gaba</string>
+    <string name="description_btn_skip_to_previous">Tsallake zuwa na baya</string>
+
+    <string-array name="weekdays">
+        <item>L</item>
+        <item>L</item>
+        <item>T</item>
+        <item>L</item>
+        <item>A</item>
+        <item>J</item>
+        <item>A</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">An kwafi URL ɗin sauti cikin nasara</string>
+    <string name="notify_track_info_copied">An kwafi bayanin waƙa cikin nasara</string>
+
+    <string-array name="actions_station_link">
+        <item>Ziyarci gidan yanar gizo</item>
+        <item>Kwafi URL ɗin sauti</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">An gano haɗin intanet na kuɗi</string>
+    <string name="alert_metered_connection_message">Haɗin intanet na kuɗi na iya kawo ƙarin kuɗi, danna \'To\' don ci gaba.</string>
+    <string name="nav_item_statistics">Kididdiga</string>
+    <string name="nav_item_about">Game da</string>
+    <string name="refresh">Sabunta</string>
+    <string name="action_filter">Scagewa</string>
+    <string name="filter_country">Ƙasa</string>
+    <string name="filter_tag">Alama</string>
+    <string name="filter_language">Harshe</string>
+    <string name="filter_sort_by">Saita ta hanyar</string>
+    <string name="filter_reverse">Maimaita jeri</string>
+    <string name="filter_apply">Aiwatar da scagewa</string>
+    <string name="sort_name">Suna</string>
+    <string name="sort_votes">Ƙuri\'a</string>
+    <string name="sort_clicks">Dannawa</string>
+    <string name="sort_lastchange">Sauye-sauyen kwanan nan</string>
+    <string name="filter_select_country">Zaɓi ƙasa</string>
+    <string name="filter_select_language">Zaɓi harshe</string>
+    <string name="filter_type_tag">Rubuta alama…</string>
+    <string name="filter_tap_to_configure">Danna don saita</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Alamar gidan rediyo</string>
+    <string name="accessibility_favorite_selected">Mafi so, an zaɓa</string>
+    <string name="accessibility_favorite_not_selected">Mafi so, ba a zaɓa ba</string>
+    <string name="accessibility_category_icon">Alamar rukuni</string>
+    <string name="accessibility_playing">Yana kunne yanzu</string>
+    <string name="accessibility_menu">Buɗe jerin ayyuka</string>
+    <string name="accessibility_search_back">Rufe bincike</string>
+    <string name="accessibility_filter_reverse">Sauya tsarin jerin</string>
+    <string name="accessibility_clear_text">Goge rubutu</string>
+    <string name="accessibility_back">Koma baya</string>
+    <string name="accessibility_configure">Saita</string>
+    <string name="accessibility_close">Rufe</string>
+    <string name="accessibility_add_filter">Ƙara scagewa</string>
+    <string name="accessibility_station_options">Zabin gidan rediyo</string>
+    <string name="not_applicable">Babu</string>
+    <string name="accessibility_station_description">Gidan rediyo: %1$s, Harshe: %2$s, Alamomi: %3$s</string>
+
+    <string name="error_no_file_manager">Ba a samu manhajar sarrafa fayiloli na na\'ura ba. Tabbatar cewa an girka ma\'adana.</string>
+    <string name="error_no_browser">Ba a samu mai binciken yanar gizo ba. Da fatan za ku girka mai bincike don buɗe wannan haɗin.</string>
+    <string name="error_no_homepage">Babu shafin gida don wannan gidan rediyon</string>
+    <string name="label_custom">Na kanku</string>
+    <string name="action_add_custom">Ƙara gidan rediyo na kanku</string>
+    <string name="station_name">Sunan gidan rediyo</string>
+    <string name="stream_url">Hanyar haɗin sauti</string>
+    <string name="favicon_url">Hanyar alamar gidan rediyo (Favicon)</string>
+    <string name="select_image">Zaɓi hoto</string>
+    <string name="error_invalid_url">Da fatan za ku shigar da hanyar sadarwa mai kyau</string>
+    <string name="action_save">Adana</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Mafi saurin sarrafa na\'urar kunne</string>
+    <string name="widget_description_full">Na\'urar kunne da jerin gidajen rediyo</string>
+
+    <string name="settings_auto_db_update">Sabunta rikodin bayanai a baya</string>
+    <string name="settings_auto_db_update_desc">Sabunta rikodin bayanai na gidan rediyo ta hanyar Radio-Browser API (ana ba da shawarar).</string>
+    <string name="settings_station_click_counter">Mabuɗin danna gidan rediyo</string>
+    <string name="settings_station_click_counter_desc">Taimaka wa kididdigar Radio-Browser ta hanyar raba ayyukan kunne a asirce.</string>
+
+    <string name="settings_remove_notification_on_stop">Cire sanarwa lokacin atsayarwa</string>
+    <string name="settings_remove_notification_on_stop_desc">Cire sanarwar sauti ta atomatik lokacin da aka atsayar da kunne</string>
+    <string name="settings_auto_resume_audio_focus">Ci gaba bayan asarar sarrafa sauti</string>
+    <string name="settings_auto_resume_audio_focus_desc">Ci gaba da kunne ta atomatik bayan kiran waya, ƙararrawa ko sauran dakatarwar sauti</string>
+
+    <string name="settings_backup_restore">Ajiya da maido da bayanai</string>
+    <string name="settings_export_backup">Ajiye dukkan bayanai (ZIP)</string>
+    <string name="settings_export_backup_desc">Yana adana duk abubuwan da aka fi so, gidajen rediyo na kanku da alamomi a cikin faifai ZIP</string>
+    <string name="settings_import_backup">Maido da bayanai daga ajiya (ZIP)</string>
+    <string name="settings_import_backup_desc">Yana maido da abubuwan da aka fi so da gidajen rediyo daga faifan ZIP</string>
+    <string name="backup_export_success">An adana ajiyar bayanai cikin nasara</string>
+    <string name="backup_export_error">An kasa adana ajiyar bayanai</string>
+    <string name="backup_import_success">An maido da ajiyar bayanai cikin nasara</string>
+    <string name="backup_import_error">An kasa maido da ajiyar bayanai</string>
+
+    <string name="database_summary_title">Rikodin bayanai na na\'ura</string>
+    <string name="database_total_stations">Jimlar gidajen rediyo</string>
+    <string name="database_last_sync">Sabuntawa na ƙarshe</string>
+    <string name="database_update_now">Sabunta rikodin bayanai yanzu</string>
+    <string name="database_full_update">Sabunta rikodin bayanai</string>
+    <string name="database_syncing">Yana sabuntawa…</string>
+    <string name="database_downloading">Yana saukarwa…</string>
+    <string name="database_stations_loaded">Gidajen rediyo %1$s</string>
+    <string name="database_sync_channel_name">Sabunta rikodin bayanai na gidajen rediyo</string>
+    <string name="database_sync_success">An kammala sabunta rikodin bayanai cikin nasara</string>
+    <string name="database_error_no_connection">Babu haɗin intanet</string>
+    <string name="database_error_no_space">Babu isasshen sarari a ma\'adana</string>
+    <string name="database_error_failed">An kasa sabunta rikodin bayanai</string>
+
+    <string name="settings_disable_battery_optimization_desc">Domin ci gaba da kunna sauti yayin da allon ke kashe, saita amfani da batir zuwa \'Unrestricted\'.</string>
+    <string name="battery_opt_open_settings">Buɗe saituna</string>
+    <string name="battery_opt_later">Daga baya</string>
+
+    <string name="cast_network_title">Nemo na\'urorin Cast</string>
+    <string name="cast_network_reason">Bada damar hanyar sadarwar gida don nemo da haɗi zuwa masu magana da Cast da TV akan Wi-Fi naka. Bayan ba da izinin shiga, matsa Cast sake don zaɓar na\'ura.</string>
+    <string name="cast_network_denied">An kashe hanyar sadarwar gida. Bada na\'urorin Kusa a cikin saitunan app, sannan sake matsa Cast. Akwai sake kunna rediyo akan wannan wayar.</string>
+    <string name="cast_network_settings">Buɗe saitunan</string>
+    <string name="cast_network_continue">Ci gaba</string>
+
+    <string name="action_later">Daga baya</string>
+
+    <string name="action_open_file_location">Buɗe wurin fayil</string>
+    <string name="action_record">Yi rikodin</string>
+    <string name="tab_recordings">Rikodi</string>
+    <string name="chapters">Babi</string>
+    <string name="error_cannot_open_file">Ba za a iya buɗe fayil ba</string>
+    <string name="error_external_player_not_found">Ba a sami app ɗin mai kunna sauti na waje ba</string>
+    <string name="error_sharing">Kuskuren rabawa</string>
+
+    <string name="accessibility_reorder">Matsar da gidan rediyo</string>
+    <string name="action_stop_recording">Dakatar da rikodi</string>
+    <string name="filter_all">Duka</string>
+    <string name="filter_date">Kwanan wata</string>
+    <string name="filter_date_from">Daga</string>
+    <string name="filter_date_to">Zuwa</string>
+    <string name="notify_recording_saved">An ajiye rikodin</string>
+    <string name="timer_infinite">Ba iyaka</string>
+    <string name="accessibility_maximize_player">Faɗaɗa mai kunnawa</string>
+    <string name="accessibility_minimize_player">Rage mai kunnawa</string>
+    <string name="accessibility_reorder_station">Sake tsara %1$s</string>
+    <string name="action_move_down">Matsa ƙasa</string>
+    <string name="action_move_to_top">Matsa zuwa sama</string>
+    <string name="action_move_up">Matsa sama</string>
+    <string name="action_pause_recording">Dakatar da rikodi</string>
+    <string name="action_play_recording">Kunna rikodi</string>
+    <string name="dialog_move_to_position_title">Matsar da "%1$s" zuwa matsayi</string>
+    <string name="label_current_position">(na yanzu)</string>
+    <string name="accessibility_filter_date_from">Daga kwanan wata: %1$s</string>
+    <string name="accessibility_filter_date_to">Zuwa kwanan wata: %1$s</string>
+    <string name="accessibility_filter_station">Tace tasha: %1$s</string>
+    <string name="accessibility_playback_speed">Saurin kunnawa %1$s</string>
+    <string name="accessibility_seek_slider">Matsayin kunnawa</string>
+    <string name="accessibility_time_position">%1$s cikin %2$s</string>
+    <string name="action_change_playback_speed">Canja saurin kunnawa</string>
+    <string name="action_clear_date_filter">Share tace kwanan wata</string>
+    <string name="action_clear_station_filter">Share tace tasha</string>
+    <string name="action_forward_15s">Gaba da sakan 15</string>
+    <string name="action_reset_playback_speed">Sake saita saurin kunnawa zuwa 1x</string>
+    <string name="action_rewind_15s">Baya da sakan 15</string>
+    <string name="action_scroll_to_top">Gungura zuwa sama</string>
+    <string name="dialog_replace_recording_message">Ana yin rikodin "%1$s" a halin yanzu. Kuna son dakatarwa da ajiye rikodin na yanzu sannan ku fara rikodin "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Ana ci gaba da rikodi</string>
+    <string name="filter_all_stations">Duk tashoshi</string>
+    <string name="filter_date_any">Kowane kwanan wata</string>
+    <string name="accessibility_sleep_timer_active_remaining">Mai aiki, saura %1$s</string>
+    <string name="accessibility_filter_playlist">Tace jerin waƙoƙi: %1$s</string>
+    <string name="accessibility_playlist_delete">Share %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Gyara tashoshi a %1$s</string>
+    <string name="accessibility_playlist_rename">Sake sunan %1$s</string>
+    <string name="action_clear_playlist_filter">Share tace jerin waƙoƙi</string>
+    <string name="action_manage_station_playlists">Ƙara zuwa jerin waƙoƙi</string>
+    <string name="action_remove_from_playlist">Cire daga "%1$s"</string>
+    <string name="action_scroll_to_bottom">Gungura zuwa ƙasa</string>
+    <string name="favorite_list_add_stations">Ƙara waɗanda aka fi so</string>
+    <string name="favorite_list_all">Duka</string>
+    <string name="favorite_list_assign_title">Ƙara zuwa jerin waƙoƙi</string>
+    <string name="favorite_list_create">Sabon jerin waƙoƙi</string>
+    <string name="favorite_list_delete_message">A share "%1$s"? Tashoshinka za su ci gaba da kasancewa a cikin Waɗanda aka fi so.</string>
+    <string name="favorite_list_delete_title">Share jerin waƙoƙi</string>
+    <string name="favorite_list_edit_stations">Gyara tashoshi</string>
+    <string name="favorite_list_empty">Wannan jerin waƙoƙin babu komai a ciki</string>
+    <string name="favorite_list_manage">Sarrafa jerin waƙoƙi</string>
+    <string name="favorite_list_name_hint">Sunan jerin waƙoƙi</string>
+    <string name="favorite_list_none_yet">Babu jerin waƙoƙi tukuna. Ƙirƙiri guda ɗaya don tsara waɗanda kuka fi so.</string>
+    <string name="favorite_list_rename">Sake sunan jerin waƙoƙi</string>
+    <string name="action_reset">Sake saiti</string>
+    <string name="action_station_gain">Ƙarar sautin tasha</string>
+    <string name="cover_art_disabled_hint">An kashe binciken hoton kundi. Matsa nan don kunna shi ta amfani da MusicBrainz ko Apple Music.</string>
+    <string name="cover_art_enable_label">Kunna binciken hoton kundi</string>
+    <string name="cover_art_privacy_notice">Sirri: Idan an kunna, ana aika bayanan waƙar yanzu (mawaƙi, take, kundi) zuwa sabis na waje da aka zaɓa (MusicBrainz / Apple Music) don nemo hoton murfi. Idan an kashe, ba a aika wani bayani ba.</string>
+    <string name="cover_art_provider_off">Kashe (tambarin tasha kawai)</string>
+    <string name="eq_active_on_playback">Za a yi amfani da saituna da zarar kunnawa ta fara</string>
+    <string name="eq_enable">Kunna mai daidaita sauti (Equalizer)</string>
+    <string name="eq_not_supported">Ba a tallafawa Equalizer akan wannan na\'urar</string>
+    <string name="eq_station_override">Equalizer na musamman don wannan tasha</string>
+    <string name="eq_using_global">Amfani da Equalizer na gama-gari</string>
+    <string name="fcast_connect">Haɗa</string>
+    <string name="fcast_connected_content_desc">An haɗa da na\'urar FCast</string>
+    <string name="fcast_connected_to">An haɗa (%1$s)</string>
+    <string name="fcast_connecting_to">Ana haɗawa da %1$s…</string>
+    <string name="fcast_connection_failed">Haɗi ya gaza: %1$s</string>
+    <string name="fcast_dialog_title">Na\'urorin FCast</string>
+    <string name="fcast_disconnect">Cire haɗi</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ko host:46899</string>
+    <string name="fcast_manual_connect_label">Haɗa ta IP ko sunan mai masauki</string>
+    <string name="fcast_manual_invalid">Shigar da ingantaccen adireshin IP ko sunan mai masauki</string>
+    <string name="fcast_no_devices_found">Ba a sami masu karɓar FCast akan hanyar sadarwarku ba.</string>
+    <string name="fcast_searching">Ana neman masu karɓar FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android na buƙatar sanarwar mai jarida don ci gaba da kunnawa a bango.</string>
+    <string name="settings_cast_backend">Ka\'idar watsawa (Casting)</string>
+    <string name="settings_cover_art_lookup">Binciken hoton kundi ta kan layi</string>
+    <string name="settings_volume_normalization">Daidaita ƙarar sauti</string>
+    <string name="settings_volume_normalization_desc">Daidaita ƙarar sauti ta atomatik tsakanin tashoshin rediyo</string>
+    <string name="station_gain_desc">Daidaita ƙarar sauti don wannan tasha (yana aiki tare da ko ba tare da daidaitawa ta atomatik ba)</string>
+    <string name="fcast_volume">Ƙarar sauti</string>
+    <string name="settings_android_auto_layout">Duban tasha na Android Auto</string>
+    <string name="tab_player_cover">Murfi</string>
+    <string name="track_search_group_commercial">Kasuwanci / Asusu ko biyan kuɗi</string>
+    <string name="track_search_group_free">Kyauta / Babu shiga</string>
+    <string name="track_search_group_open">Buɗaɗɗu / Bayanan kundin bayanai</string>
+    <string name="track_search_web">Binciken yanar gizo</string>
+    <string name="accessibility_playlist_export">Fitar da %1$s</string>
+    <string name="action_replace">Sauya</string>
+    <string name="favorite_list_export">Fitar da jerin waƙoƙi</string>
+    <string name="favorite_list_import">Shigo da jerin waƙoƙi</string>
+    <string name="favorite_list_import_copy">Shigo da shi a matsayin kwafi</string>
+    <string name="favorite_list_import_exists_message">Jerin waƙoƙi "%1$s" ya riga ya wanzu. Kuna son maye gurbinsa ko shigo da shi a matsayin sabon kwafi?</string>
+    <string name="favorite_list_import_exists_title">Jerin waƙoƙi ya riga ya wanzu</string>
+    <string name="favorite_list_import_target_message">An sami tashoshi %1$d. Shigo da su cikin Duk waɗanda aka fi so ko a matsayin sabon jerin waƙoƙi?</string>
+    <string name="favorite_list_imported_default_name">Jerin waƙoƙi da aka shigo da shi</string>
+    <string name="notify_playlist_imported">An shigo da "%1$s" (tashoshi %2$d)</string>
+    <string name="action_shuffle_play">Kunna tasha bazuwar</string>
+    <string name="radio_browser_unreachable">Ba a iya samun radio-browser.info a halin yanzu</string>
+    <string name="settings_show_scroll_buttons">Maɓallan kewayawa na gungurawa</string>
+    <string name="settings_show_scroll_buttons_desc">Nuna maɓallan gungurawa da sauri sama da ƙasa a mashin kewayawa na ƙasa dama</string>
+    <string name="settings_show_shuffle_button">Maɓallin shuffle</string>
+    <string name="settings_show_shuffle_button_desc">Nuna maɓallin kunna tasha bazuwar a mashin kewayawa na ƙasa dama</string>
+    <string name="accessibility_recording_status_open_details">Nuna bayanan rikodi</string>
+    <string name="action_schedule_recording">Jadawalin rikodi</string>
+    <string name="dialog_replace_recording_remaining_info">Rikodi na yanzu: %1$s</string>
+    <string name="recording_end_tomorrow">Gobe, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Gobe (%1$s), %2$s</string>
+    <string name="recording_ends_at">Yana ƙarewa da %1$s</string>
+    <string name="recording_ends_at_remaining">Yana ƙarewa da %1$s (%2$s ya rage)</string>
+    <string name="recording_failed">Rikodi ya gaza</string>
+    <string name="recording_failed_missed">An rasa lokacin da aka tsara</string>
+    <string name="recording_remaining">%1$s ya rage</string>
+    <string name="recording_status_elapsed">Lokacin da ya wuce: %1$s</string>
+    <string name="recording_status_ends_at">Yana ƙarewa a: %1$s</string>
+    <string name="recording_status_remaining">Ya rage: %1$s</string>
+    <string name="recording_status_size">Girman fayil: %1$s</string>
+    <string name="recording_status_unlimited_detail">Sai an dakatar da hannu</string>
+    <string name="recording_switching_notification">Ana shirya rikodin da aka tsara: %1$s</string>
+    <string name="schedule_recording_battery_message">Inganta baturi na iya dakatar da rikodin da aka tsara yayin da waya ke kulle. Saita RadiOtter zuwa Mara iyaka a saitunan baturi don ingantaccen rikodi a bango.</string>
+    <string name="schedule_recording_battery_title">Ƙuntata baturi a bango yana aiki</string>
+    <string name="schedule_recording_cancelled">An soke rikodin da aka tsara</string>
+    <string name="action_choose_station">Zaɓi tasha</string>
+    <string name="label_duration_summary">Tsawon lokaci: %1$s</string>
+    <string name="label_end_time">Lokacin ƙarewa</string>
+    <string name="schedule_recording_error_duration_long">Rikodi ba zai iya wuce awanni 24 ba.</string>
+    <string name="schedule_recording_error_duration_short">Dole ne rikodin ya kai aƙalla minti 1.</string>
+    <string name="schedule_recording_error_failed">Ba a iya tsara rikodi ba.</string>
+    <string name="schedule_recording_error_no_station">Da fatan za a zaɓi tasha tukuna.</string>
+    <string name="schedule_recording_error_past_time">Dole ne lokacin farawa ya kasance a gaba.</string>
+    <string name="schedule_recording_next_day_note">Yana ƙarewa washegari (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Ba a zaɓi tasha ba</string>
+    <string name="schedule_recording_no_stations_available">Babu tashoshin da aka fi so ko na baya-bayan nan. Kunna ko yi wa tasha tauraro tukuna.</string>
+    <string name="schedule_recording_permission_message">Don fara rikodi a daidai lokacin da aka tsara, ba da damar ƙararrawa madaidaiciya ga RadiOtter a saitunan tsarin.</string>
+    <string name="schedule_recording_permission_title">Ana buƙatar izinin ƙararrawa madaidaiciya</string>
+    <string name="schedule_recording_saved">An tsara rikodi: %1$s (%2$s)</string>
+    <string name="label_start_time">Lokacin farawa</string>
+    <string name="label_station">Tasha</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Canja zuwa agogon bugun kira</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Canja zuwa shigar da madannai</string>
+    <string name="schedule_recording_upcoming_title">Rikodin da aka tsara</string>
+    <string name="accessibility_date_disabled_repeat">An kashe kwanan wata saboda maimaitawa yana aiki</string>
+    <string name="action_add_alarm">Ƙara ƙararrawa</string>
+    <string name="action_alarm">Ƙararrawa</string>
+    <string name="label_duration">Tsawon lokaci</string>
+    <string name="label_hours">Awanni</string>
+    <string name="label_minutes">Mintuna</string>
+    <string name="label_play_audio">Kunna sauti</string>
+    <string name="label_start_date">Ranar farawa</string>
+    <string name="alarm_fallback_tone_message">An kasa kunna tasha. Ana kunna sautin ƙararrawa.</string>
+    <string name="settings_skip_queue_after_restart">Na baya/na gaba bayan sake farawa</string>
+    <string name="settings_skip_queue_history">Tarihin sake kunnawa (na gargajiya)</string>
+    <string name="settings_skip_queue_source">Jerin da aka kunna tashar daga ciki</string>
+    <string name="action_audio_output">Fitowar sauti</string>
+    <string name="action_exit_fullscreen">Fita cikakken allo</string>
+    <string name="action_fullscreen_cover">Murfin cikakken allo</string>
+    <string name="action_open_in_new_window">Buɗe a sabuwar taga</string>
+    <string name="audio_output_open_system_settings">Saitunan Bluetooth da sauti</string>
+    <string name="drc_mode_gentle">Daidaitacce</string>
+    <string name="drc_mode_gentle_desc">Matsakaicin matsawa don sauraron yau da kullun</string>
+    <string name="drc_mode_night">Yanayin dare</string>
+    <string name="drc_mode_night_desc">Matsawa mai ƙarfi kan ƙaruwar sauti kwatsam</string>
+    <string name="drc_mode_off">Kashe</string>
+    <string name="drc_mode_off_desc">Cikakken kewayo mai ƙarfi na asali</string>
+    <string name="drc_not_supported">Ba a tallafawa matsa lamba mai ƙarfi a wannan na\'ura ba</string>
+    <string name="drc_station_use_global">Yi amfani da saitin gama-gari</string>
+    <string name="drc_station_use_global_summary">Gama-gari: %1$s</string>
+    <string name="settings_drc_desc">Yana daidaita ƙaruwar ƙarar sauti kwatsam (misali tallace-tallace masu ƙarfi yayin shirye-shiryen shiru)</string>
+    <string name="settings_drc_title">Matsa lamba mai ƙarfi</string>
+    <string name="label_high">Babba</string>
+    <string name="label_low">Ƙarami</string>
+    <string name="label_medium">Matsakaici</string>
+    <string name="label_sensitivity">Hankali</string>
+    <string name="settings_shake_title">Alamar girgizawa</string>
+    <string name="shake_action_next">Tasha ta gaba</string>
+    <string name="shake_action_next_desc">Tsallake zuwa tasha ta gaba a jerin na yanzu</string>
+    <string name="shake_action_off">Kashe</string>
+    <string name="shake_action_random">Tasha bazuwar</string>
+    <string name="shake_action_random_desc">Kunna tasha bazuwar (yana taimakawa wajen saurin bincike da TalkBack)</string>
+    <string name="shake_haptic_feedback">Amsar tabawa (Haptic)</string>
+    <string name="shake_haptic_feedback_desc">Gajeruwar girgiza idan an gano girgizawa</string>
+    <string name="shake_ignore_while_recording">Yi watsi yayin rikodi</string>
+    <string name="shake_ignore_while_recording_desc">Yana hana canza tasha ba da gangan ba yayin rikodi mai aiki</string>
+    <string name="shake_ignored_recording_active">An yi watsi da girgizawa yayin rikodi</string>
+    <string name="shake_random_source_all_stations">Duk tashoshi</string>
+    <string name="shake_random_source_all_stations_desc">Ko da yaushe zaɓi ba da gangan daga dukkan bayanan tashoshi</string>
+    <string name="shake_random_source_current_list">Jerin na yanzu</string>
+    <string name="shake_random_source_current_list_desc">Zaɓa daga abubuwan da aka fi so, lissafin waƙa, tacewa, bincike, ko cikakken bayanan</string>
+    <string name="shake_scope_background_short">Bango</string>
+    <string name="shake_section_action">Aiki</string>
+    <string name="shake_section_options">Zaɓuɓɓuka</string>
+    <string name="shake_section_random_source">Tushen tasha bazuwar</string>
+    <string name="shake_sensitivity_high_desc">Yana amsawa ga girgizawa mai sauƙi</string>
+    <string name="shake_sensitivity_low_desc">Yana buƙatar girgizawa mai ƙarfi</string>
+    <string name="shake_sensitivity_medium_desc">Daidaitaccen gano girgizawa</string>
+    <string name="shake_work_in_background">Har ila yau a bango / idan allo ya mutu</string>
+    <string name="shake_work_in_background_desc">Yana aiki a bango kawai yayin da sake kunnawa ke gudana</string>
+</resources>

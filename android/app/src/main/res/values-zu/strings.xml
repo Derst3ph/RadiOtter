@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Igama</string>
+    <string name="detail_tags">Omaka</string>
+    <string name="detail_country">Izwe</string>
+    <string name="detail_create_shortcut">Engeza esikrinini sasekhaya</string>
+    <string name="detail_language">Ulimi</string>
+    <string name="detail_weblink">Isixhumanisi sewebhu</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Dlala</string>
+    <string name="detail_pause">Misa kancane</string>
+    <string name="detail_stop">Misa</string>
+    <string name="detail_share">Yabelana</string>
+    <string name="detail_play_in_AMARadio">Dlala ku-RadiOtter</string>
+
+    <string name="action_links">Izixhumanisi</string>
+    <string name="action_homepage">Ikhasi lasekhaya</string>
+    <string name="action_favorite">Okuthandayo</string>
+    <string name="action_starred_add">Engeza kokuthandayo</string>
+    <string name="action_starred_remove">Susa kokuthandayo</string>
+
+    <string name="action_station_visit_website">Vakashela iwebhusayithi</string>
+    <string name="action_station_copy_stream_url">Kopisha i-URL yokusakaza</string>
+    <string name="action_station_share">Yabelana</string>
+
+    <string name="action_local">Okulapha</string>
+    <string name="action_skip_to_next">Okulandelayo</string>
+    <string name="action_pause">Misa kancane</string>
+    <string name="action_skip_to_previous">Okudlule</string>
+    <string name="action_resume">Qhubeka</string>
+    <string name="action_stop">Misa</string>
+    <string name="action_search">Sesha</string>
+    <string name="action_delete">Susa</string>
+    <string name="action_delete_history">Susa umlando</string>
+    <string name="action_delete_favorites">Susa konke okuthandayo</string>
+    <string name="action_delete_stream_history">Sula umlando wezingoma</string>
+    <string name="action_ok">KULUNGILE</string>
+    <string name="action_cancel">Khansela</string>
+    <string name="action_top_click">Okuchofozwe kakhulu</string>
+    <string name="action_toggle_view">Shintsha ukubuka</string>
+    <string name="action_top_vote">Okuvotelwe kakhulu</string>
+    <string name="action_changed_lately">Okushintshwe muva nje</string>
+    <string name="action_currently_playing">Kudlalwa njengamanje</string>
+    <string name="action_tags">Omaka</string>
+    <string name="action_countries">Amazwe/Izifunda</string>
+    <string name="action_languages">Izilimi</string>
+    <string name="action_edit">Hlela</string>
+    <string name="action_copy_info">Kopisha Ulwazi</string>
+    <string name="action_rename_tab">Qamba kabusha ithebhu</string>
+    <string name="error_filter_name_required">Sicela uqale ufake igama lale thebhu yesihlungi</string>
+    <string name="confirm_delete_filter_tab">Uqinisekile ukuthi ufuna ukususa isihlungi esithi \"%1$s\"?</string>
+    <string name="filter_empty_title">Yakha Uhlu Lwakho Lweziteshi Zomsakazo</string>
+    <string name="filter_empty_desc">Dala ukubuka komuntu siqu ngokuhlanganisa imibandela eminingi. Unganciphisa usesho lwakho usebenzisa:</string>
+    <string name="filter_empty_filter_by">Hlunga ngoku:</string>
+    <string name="filter_empty_filter_desc">Izwe, Igama Lesiteshi Zomsakazo, Omaka, noma Ulimi</string>
+    <string name="filter_empty_sort_by">Hlela ngoku:</string>
+    <string name="filter_empty_sort_desc">Ukuchofoza, Alfabhethi, Amavoti, noma Izinguquko Zokugcina</string>
+    <string name="filter_empty_hint">Bhala igama kunkundla engenhla ukuze ugcine lokhu kubuka!</string>
+    <string name="error_station_load">Ayikwazanga ukuxhuma esiteshini zomsakazo</string>
+    <string name="error_list_update">Ayikwazanga ukuxhuma kuseva ye-Radio-Browser</string>
+
+    <string name="error_no_connection">Alukho uxhumano lwe-inthanethi.</string>
+    <string name="warning_volume_zero">Ivolumu ikuziro. Ungase ungezwa lutho.</string>
+
+    <string name="share_action">Yabelana ngesixhumanisi sesiteshi zomsakazo no…</string>
+
+    <string name="nav_item_stations">Iziteshi Zomsakazo</string>
+    <string name="nav_item_starred">Okuthandayo</string>
+    <string name="nav_item_history">Umlando</string>
+    <string name="nav_item_settings">Izilungiselelo</string>
+
+    <string name="about_version">Inguqulo: %1$s</string>
+    <string name="detail_star">Engeza kokuthandayo</string>
+    <string name="detail_unstar">Susa kokuthandayo</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Iyaloda…</string>
+
+    <string name="sleep_timer" formatted="true">Isikhathi sokulala: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Misa ukudlala ngemuva komzuzu okhethiwe</string>
+    <string name="sleep_timer_apply">Faka isicelo</string>
+    <string name="sleep_timer_clear">Sula</string>
+    <string name="nav_item_add_sleep">Isikhathi sokulala</string>
+
+    <string name="nav_item_save_playlist">Khipha okuthandayo njengohlu lokudlalwayo</string>
+    <string name="nav_item_load_playlist">Landa okuthandayo ohulwini lokudlalwayo</string>
+    <string name="nav_item_save_history_playlist">Khipha umlando njengohlu lokudlalwayo</string>
+    <string name="confirm_overwrite_file">Bhala phezu kwefayela?</string>
+    <string name="dialog_hint_file_name">Faka igama lefayela</string>
+    <string name="error_empty_field">Le nkundla iyadingeka</string>
+    <string name="error_invalid_file_name">Igama lefayela elingavumelekile</string>
+    <string name="label_button_cancel">Khansela</string>
+    <string name="label_button_overwrite">Bhala phezu kwalo</string>
+    <string name="notify_load_playlist_nok">Ayikwazanga ukulanda kusuka ku-%1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Ilanda kusuka ku-%1$s&#47;%2$s, sicela ulinde.</string>
+    <string name="notify_load_playlist_ok">Kulandwe iziteshi ezingu-%1$d kusuka ku-%2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Ayikwazanga ukukhiphela ku-%1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Ikhiphela ku-%1$s&#47;%2$s, sicela ulinde.</string>
+    <string name="notify_save_playlist_ok">Ikhiphele ku-%1$s&#47;%2$s ngempumelelo</string>
+    <string name="notify_sync_list_deleted_entries">U-%1$d kwezingu-%2$d zeziteshi zasendaweni ohlwini zimakwe njengezingekho kuseva</string>
+
+    <string name="searchpreference_clear_history">Sula umlando</string>
+    <string name="searchpreference_no_results">Azikho imiphumela</string>
+    <string name="searchpreference_search">Sesha…</string>
+    <string name="settings_appearance">Ukubukeka</string>
+    <string name="settings_theme_selection_title">Itimu</string>
+    <string name="theme_light">Okukhanyayo</string>
+    <string name="theme_dark">Okumnyama</string>
+    <string name="theme_system">Landela isistimu</string>
+    <string name="settings_compact_style">Imodi ehlangene</string>
+    <string name="settings_compact_style_desc_off">Isithonjana esikhulu esisetshenziswa nemininingwane yesiteshi zomsakazo</string>
+    <string name="settings_compact_style_desc_on">Isithonjana esincane esisetshenziswa ngaphandle kwemininingwane yesiteshi zomsakazo</string>
+    <string name="settings_bottom_navigation">Ukuzulazula kwangezansi</string>
+    <string name="settings_ui_scale">Ukunwebeka kwe-UI</string>
+    <string name="settings_language">Ulimi</string>
+    <string name="ui_scale_compact">Kuhlangene</string>
+    <string name="ui_scale_standard">Okujwayelekile Kwesistimu</string>
+    <string name="ui_scale_large">Kukhulu</string>
+    <string name="ui_scale_extra_large">Kukhulu Kakhulu</string>
+
+    <string name="settings_interaction">Ukusebenzisana</string>
+    <string name="settings_single_use_tags">Bonisa omaka abangasetshenziswa kakhulu</string>
+    <string name="settings_single_use_tags_desc_off">Omaka abangasetshenziswa kakhulu ngeke baboniswe</string>
+
+    <string name="settings_single_use_tags_desc_on">Omaka abangasetshenziswa kakhulu bazoboniswa</string>
+
+    <string name="settings_show_broken">Iziteshi zomsakazo ezaphukile</string>
+    <string name="settings_show_broken_on">Bonisa iziteshi zomsakazo ezaphukile ezinhlwini</string>
+    <string name="settings_show_broken_off">Ungazibonisi iziteshi zomsakazo ezaphukile ezinhlwini</string>
+
+    <string name="settings_startup_behaviour">Ukuziphatha Kwasekuqaleni</string>
+    <string name="action_grid_view">Ukubukwa Kwegridi</string>
+    <string name="action_list_view">Ukubukwa Kohlu</string>
+
+    <string name="startup_action_title">Isenzo sokuqala</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Bonisa zonke iziteshi zomsakazo</string>
+    <string name="startup_show_favorites">Bonisa okuthandayo</string>
+    <string name="startup_show_history">Bonisa umlando</string>
+    <string name="startup_show_last_view">Ukubuka kokugcina</string>
+
+    <string name="settings_load_icons">Bonisa izithonjana ziziteshi zomsakazo</string>
+    <string name="settings_load_icons_on">Izithonjana zizolandwa</string>
+    <string name="settings_load_icons_off">Izithonjana ngeke zilandwe</string>
+
+    <string name="settings_auto_favorite">Ukuzenzakalela kokuthandayo</string>
+    <string name="settings_auto_favorite_on">Engeza iziteshi zomsakazo ngokuzenzakalelayo kokuthandayo lapho udlala</string>
+    <string name="settings_auto_favorite_off">Ungenzi iziteshi zomsakazo ngokuzenzakalelayo kokuthandayo lapho udlala</string>
+
+    <string name="settings_play">Isidlali</string>
+    <string name="settings_auto_play_on_startup">Ukuzidlala ngokwakho</string>
+    <string name="settings_auto_play_on_startup_on">Dlala isiteshi zomsakazo sokugcina lapho uqala</string>
+    <string name="settings_auto_play_on_startup_off">Ungadlali isiteshi zomsakazo sokugcina lapho uqala</string>
+    <string name="settings_auto_off_on_startup">Ukuzimisa ngokwakho</string>
+    <string name="settings_auto_off_on_startup_on">Sebenzisa isikhathi sokuzimisa ngokwakho ngokuzidlala ngokwakho</string>
+    <string name="settings_auto_off_on_startup_off">Ungasebenzisi isikhathi sokuzimisa ngokwakho ngokuzidlala ngokwakho</string>
+    <string name="settings_auto_off_sleep_timer">Isikhathi sokuzimisa ngokwakho</string>
+    <string name="settings_auto_off_sleep_timer_desc">Misa ukudlala ngemuva kwemizuzu engu-%1$s</string>
+    <string name="settings_play_external">Nika amandla isidlali sangaphandle</string>
+    <string name="settings_play_external_desc_on">Dlala iziteshi zomsakazo ngesidlali sangaphandle</string>
+    <string name="settings_play_external_desc_off">Dlala iziteshi zomsakazo nge-RadiOtter</string>
+    <string name="settings_equalizer">I-Equalizer</string>
+
+    <string name="settings_connectivity">Ukuxhumana</string>
+    <string name="settings_connect_timeout">Ukuphela kwesikhathi sokuxhuma</string>
+    <string name="settings_read_timeout">Ukuphela kwesikhathi sokufunda</string>
+    <string name="settings_resume_timeout">Ukuphela kwesikhathi sokuqalisa kabusha</string>
+    <string name="settings_retry_timeout">Ukuphela kwesikhathi sokuzama kabusha</string>
+    <string name="settings_retry_delay">Ukubambezeleka kokuxhuma kabusha</string>
+    <string name="settings_proxy">I-Proxy</string>
+    <string name="settings_proxy_login">Igama lomsebenzisi</string>
+    <string name="settings_proxy_password">Iphasiwedi</string>
+    <string name="settings_proxy_action_test">Hlola</string>
+    <string name="settings_proxy_working">Ixhume ngempumelelo ku-%s</string>
+    <string name="settings_proxy_not_working">Yehlehlile ukuxhuma ku-%1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Amanani owanikezile we-proxy awavumelekile</string>
+    <string name="ignore_proxy_settings_invalid">Izilungiselelo ze-proxy ezingavumelekile zishayiwe indiva</string>
+    <string name="settings_seconds_format">imizuzwana engu-%d</string>
+    <string name="settings_milliseconds_format">izinkulungwane zemizuzwana ezingu-%d</string>
+
+    <string name="settings_pause_when_noisy">Misa kancane lapho ama-headphone enqanyulwa</string>
+
+    <string name="settings_auto_resume_do_not_resume">Ungaqalisi kabusha</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Qalisa kabusha ekuxhumekeni kwentambo</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Qalisa kabusha ukudlala lapho kufakwa ama-headphone anentambo</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Qalisa kabusha ekuxhumekeni kwe-Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Qalisa kabusha ukudlala lapho kuxhunywa idivayisi ye-Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Qalisa kabusha kunoma ikuphi ukuxhumana</string>
+
+    <string name="settings_warn_no_wifi">Isixwayiso sokungabi bikho kwe-Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Xwayisa lapho udlala ngaphandle kokuxhumeka kwe-Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Akukho sixwayiso lapho ungekho ekuxhumekeni kwe-Wi-Fi</string>
+
+    <string name="notify_pre_play">Iyayixhuma</string>
+    <string name="notify_play">Iyadlala</string>
+    <string name="notify_paused">Imiswe kancane</string>
+    <string name="notify_metered_connection">Uxhumano olulinganisiwe</string>
+
+    <string name="notify_starred">Isiteshi zomsakazo sengeziwe kokuthandayo</string>
+    <string name="notify_autostarred">Isiteshi zomsakazo sengeziwe ngokuzenzakalelayo kokuthandayo</string>
+    <string name="notify_unstarred">Isiteshi zomsakazo susiwe kokuthandayo</string>
+    <string name="notify_deleted_favorites">Okuthandayo kususiwe</string>
+    <string name="notify_deleted_history">Umlando ususiwe</string>
+
+    <string name="notify_open_link_failure">Alukho uhlelo lokusebenza olutholiwe ukuze luvule isixhumanisi</string>
+
+    <string name="notify_station_removed_from_list">Susiwe engu-1</string>
+    <string name="action_station_removed_from_list_undo">HLELA KABUSHA</string>
+
+    <string name="alert_delete_history">Ingabe ufuna ngempela ukususa umlando?</string>
+    <string name="alert_delete_favorites">Ingabe ufuna ngempela ukususa konke okuthandayo?</string>
+    <string name="yes">Yebo</string>
+    <string name="no">Cha</string>
+
+    <string name="alert_select_player">Sicela ukhethe isidlali</string>
+    <string name="alert_select_player_name">Igama</string>
+    <string name="hostname">Ikheli lesiphakeli</string>
+    <string name="port">Imbobo yenethiwekhi</string>
+
+    <string name="alert_press_back_to_exit">Cindezela emuva futhi ukuze uphume</string>
+
+    <string name="error_stream_url">Inkinga ye-URL yokusakaza</string>
+    <string name="error_caching_stream">Inkinga yokugcina ukusakaza kwasendaweni</string>
+    <string name="error_play_stream">Ayikwazi ukudlala ukusakaza</string>
+    <string name="error_stream_reconnect_timeout">Ayikwazi ukuxhuma kabusha ekusakazeni: isikhathi siphelile</string>
+    <string name="warning_no_network_trying_resume">Alukho uxhumano lwenethiwekhi. Izama ukuqhubeka lapho uxhumano lubuya.</string>
+    <string name="giving_up_resume">Iyeka umzamo wokuqhubeka nokudlala</string>
+
+    <string name="error_grant_audiofocus">Isicelo sokugxila komsindo asizange sinikezwe yisistimu</string>
+
+    <string name="error_no_equalizer_found">Alukho uhlelo lokusebenza lwe-equalizer olutholiwe</string>
+
+    <string name="player_info_status">Isimo:&#160;</string>
+    <string name="player_info_status_stopped">kumisiwe</string>
+    <string name="player_info_status_playing">iyadlala</string>
+    <string name="player_info_transferred">Idatha edlulisiwe: %1$s</string>
+
+    <string name="tab_player_art">Ubuciko be-albhamu</string>
+    <string name="tab_player_info">Ulwazi</string>
+    <string name="tab_player_history">Umlando wezingoma</string>
+
+    <string name="station_detail_bitrate">%1$d kbps</string>
+    <string name="station_detail_broken">KWAPPUKILE</string>
+    <string name="station_detail_deleted_on_server">SUSIWE</string>
+
+    <string name="station_details_clicks">ukuchofoza okungu-%1$d</string>
+    <string name="station_details_votes">amavoti angu-%1$d</string>
+
+    <string name="image_button_disable">Khubaza</string>
+    <string name="image_button_delete">Susa</string>
+    <string name="image_button_more">Okuningi</string>
+    <string name="image_button_less">Okuncane</string>
+    <string name="image_button_repeat">Phinda</string>
+    <string name="image_button_dont_repeat">Ungaphindi</string>
+    <string name="icon_click_trend_decreasing">Ukuduma kuyehla</string>
+    <string name="icon_click_trend_increasing">Ukuduma kuyakhula</string>
+    <string name="icon_click_trend_stable">Ukuduma kuzinzile</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Ayinazo Izikhangiso &amp; Inobumfihlo</string>
+
+    <string name="action_play_in_external">Dlala kusidlali sangaphandle</string>
+    <string name="action_choose_external_player">Khetha isidlali sangaphandle</string>
+
+    <string name="settings_disable_battery_optimization">Ukudlala ngemuva</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Okunye</string>
+    <string name="settings_rate_app">Linganisa i-RadiOtter</string>
+    <string name="settings_rate_app_summary">Uma uthanda uhlelo lokusebenza, sicela ushiye isibuyekezo ku-Play Store!</string>
+    <string name="settings_rate_app_github">Ujabulela i-RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Shiya inkanyezi ku-GitHub! Isiza abanye ukuthola uhlelo lokusebenza futhi isekele ukuthuthukiswa kwesikhathi esizayo.</string>
+    <string name="settings_statistics">Izibalo</string>
+    <string name="settings_about">Mayelana ne-RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Yeqela kokulandelayo</string>
+    <string name="description_btn_skip_to_previous">Yeqela kokudlule</string>
+
+    <string-array name="weekdays">
+        <item>S</item>
+        <item>M</item>
+        <item>T</item>
+        <item>W</item>
+        <item>T</item>
+        <item>F</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">I-URL yokusakaza ikopishwe ngempumelelo</string>
+    <string name="notify_track_info_copied">Ulwazi lwengoma lukopishwe ngempumelelo</string>
+
+    <string-array name="actions_station_link">
+        <item>Vakashela iwebhusayithi</item>
+        <item>Kopisha i-URL yokusakaza</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Kutholwe uxhumano olulinganisiwe</string>
+    <string name="alert_metered_connection_message">Uxhumano olulinganisiwe lungadala izindleko ezengeziwe, cindezela \'KULUNGILE\' ukuze uqhubeke.</string>
+    <string name="nav_item_statistics">Izibalo</string>
+    <string name="nav_item_about">Mayelana</string>
+    <string name="refresh">Vuselela</string>
+    <string name="action_filter">Isihlungi</string>
+    <string name="filter_country">Izwe</string>
+    <string name="filter_tag">Omaka</string>
+    <string name="filter_language">Ulimi</string>
+    <string name="filter_sort_by">Hlela ngoku</string>
+    <string name="filter_reverse">Hlehlisa ukulandelana</string>
+    <string name="filter_apply">Sebenzisa isihlungi</string>
+    <string name="sort_name">Igama</string>
+    <string name="sort_votes">Amavoti</string>
+    <string name="sort_clicks">Ukuchofoza</string>
+    <string name="sort_lastchange">Izinguquko Zokugcina</string>
+    <string name="filter_select_country">Khetha Izwe</string>
+    <string name="filter_select_language">Khetha Ulimi</string>
+    <string name="filter_type_tag">Bhala omaka…</string>
+    <string name="filter_tap_to_configure">Thinta ukuze ulungiselele</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Ilogo yesiteshi zomsakazo</string>
+    <string name="accessibility_favorite_selected">Okuthandayo, kukhethiwe</string>
+    <string name="accessibility_favorite_not_selected">Okuthandayo, akukhethiwe</string>
+    <string name="accessibility_category_icon">Isithonjana sesigaba</string>
+    <string name="accessibility_playing">Iyadlala njengamanje</string>
+    <string name="accessibility_menu">Vula imenyu</string>
+    <string name="accessibility_search_back">Vala ukusesha</string>
+    <string name="accessibility_filter_reverse">Hlehlisa ukuhleleka</string>
+    <string name="accessibility_clear_text">Sula umbhalo</string>
+    <string name="accessibility_back">Emuva</string>
+    <string name="accessibility_configure">Lungiselela</string>
+    <string name="accessibility_close">Vala</string>
+    <string name="accessibility_add_filter">Engeza isihlungi</string>
+    <string name="accessibility_station_options">Izinketho zesiteshi zomsakazo</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">Isiteshi: %1$s, Ulimi: %2$s, Omaka: %3$s</string>
+
+    <string name="error_no_file_manager">Ayikwazanga ukuthola isiphathi sefayela lesistimu. Sicela uqinisekise ukuthi isihloli sefayela sifakiwe futhi sinikwe amandla.</string>
+    <string name="error_no_browser">Ayikwazanga ukuthola isiphequluli sewebhu. Sicela ufake isiphequluli ukuze uvule lesi sixhumanisi.</string>
+    <string name="error_no_homepage">Alikho ikhasi eliyisiqalo elitholakalayo lalesi siteshi zomsakazo</string>
+    <string name="label_custom">Ezenziwe Ngokwezifiso</string>
+    <string name="action_add_custom">Engeza Isiteshi Zomsakazo Esingokwezifiso</string>
+    <string name="station_name">Igama Lesiteshi Zomsakazo</string>
+    <string name="stream_url">I-URL yokusakaza</string>
+    <string name="favicon_url">I-URL Yelogo Yesiteshi (Favicon)</string>
+    <string name="select_image">Khetha Isithombe</string>
+    <string name="error_invalid_url">Sicela ufake i-URL evumelekile</string>
+    <string name="action_save">Londoloza</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Izilawuli zesidlali ezisheshayo</string>
+    <string name="widget_description_full">Isidlali kanye nohlu lweziteshi zomsakazo</string>
+
+    <string name="settings_auto_db_update">Ukuvumelanisa Idatha Yasemuva</string>
+    <string name="settings_auto_db_update_desc">Buyekeza ngokuzenzakalela isizindalwazi sesiteshi ngeRadio-Browser API (kunconyiwe).</string>
+    <string name="settings_station_click_counter">Isibali sokuchofoza esiteshini zomsakazo</string>
+    <string name="settings_station_click_counter_desc">Sekela izibalo zeRadio-Browser ngokwabelana ngezenzakalo zokudlala umsindo ngokungaziwa.</string>
+
+    <string name="settings_remove_notification_on_stop">Susa isaziso uma ukudlala kumisiwe</string>
+    <string name="settings_remove_notification_on_stop_desc">Cashisa ngokuzenzakalelayo isaziso semidiya lapho ukudlala kumisiwe</string>
+    <string name="settings_auto_resume_audio_focus">Qalisa kabusha ngemva kokulahlekelwa ukugxila komsindo</string>
+    <string name="settings_auto_resume_audio_focus_desc">Qalisa kabusha ngokuzenzakalelayo ukudlala ngemva kwezingcingo, ama-alamu, noma okunye ukuma komsindo</string>
+
+    <string name="settings_backup_restore">Ukwenza ikhophi yasenqolobaneni nokubuyisela</string>
+    <string name="settings_export_backup">Dala ikhophi yasenqolobaneni egcwele (ZIP)</string>
+    <string name="settings_export_backup_desc">Igcina zonke ezithandwayo, iziteshi zangokwezifiso nezithonjana efayilini le-ZIP</string>
+    <string name="settings_import_backup">Buyisela ikhophi yasenqolobaneni (ZIP)</string>
+    <string name="settings_import_backup_desc">Ibuyisela ezithandwayo neziteshi zangokwezifiso kusuka efayilini le-ZIP</string>
+    <string name="backup_export_success">Ikhophi yasenqolobaneni ilondolozwe ngempumelelo</string>
+    <string name="backup_export_error">Akehlulekile ukulondoloza ikhophi yasenqolobaneni</string>
+    <string name="backup_import_success">Ikhophi yasenqolobaneni ibuyiselwe ngempumelelo</string>
+    <string name="backup_import_error">Akehlulekile ukubuyisela ikhophi yasenqolobaneni</string>
+
+    <string name="database_summary_title">Isizindalwazi sasendaweni</string>
+    <string name="database_total_stations">Isamba seziteshi zomsakazo</string>
+    <string name="database_last_sync">Ukubuyekezwa kwamuva</string>
+    <string name="database_update_now">Buyekeza isizindalwazi ngokushesha</string>
+    <string name="database_full_update">Buyekeza isizindalwazi</string>
+    <string name="database_syncing">Iyayivumelanisa…</string>
+    <string name="database_downloading">Iyalanda…</string>
+    <string name="database_stations_loaded">%1$s iziteshi zomsakazo</string>
+    <string name="database_sync_channel_name">Ukuvumelanisa isizindalwazi seziteshi zomsakazo</string>
+    <string name="database_sync_success">Ukubuyekezwa kwesizindalwazi seziteshi kuqedwe ngempumelelo</string>
+    <string name="database_error_no_connection">Alukho uxhumano lwe-inthanethi</string>
+    <string name="database_error_no_space">Isikhala sediski asenele</string>
+    <string name="database_error_failed">Ukubuyekezwa kwesizindalwazi kwehlulekile</string>
+
+    <string name="settings_disable_battery_optimization_desc">Ukuze uqhubeke udlala lapho isikrini sicinyiwe, seta ukusetshenziswa kwebhethri kokuthi \'Unrestricted\'.</string>
+    <string name="battery_opt_open_settings">Vula izilungiselelo</string>
+    <string name="battery_opt_later">Ngemuva kwesikhathi</string>
+
+    <string name="cast_network_title">Thola amadivayisi okusakaza</string>
+    <string name="cast_network_reason">Vumela ukufinyelela kwenethiwekhi yendawo ukuze uthole futhi uxhume kuzipikha zokusakaza nama-TV ku-Wi-Fi yakho. Ngemva kokuvumela ukufinyelela, cindezela u-Cast futhi ukuze ukhethe idivayisi.</string>
+    <string name="cast_network_denied">Ukufinyelela kwenethiwekhi yendawo kukhutshaziwe. Vumela amadivayisi aseduze kuzilungiselelo zohlelo lokusebenza, bese uthepha i-Cast futhi. Ukudlalwa kwerediyo kule foni kuhlala kutholakala.</string>
+    <string name="cast_network_settings">Vula izilungiselelo</string>
+    <string name="cast_network_continue">Qhubeka</string>
+
+    <string name="action_later">Kamuva</string>
+
+    <string name="action_open_file_location">Vula indawo yefayela</string>
+    <string name="action_record">Qopha</string>
+    <string name="tab_recordings">Okurekhodiwe</string>
+    <string name="chapters">Izahluko</string>
+    <string name="error_cannot_open_file">Ayikwazi ukuvula ifayela</string>
+    <string name="error_external_player_not_found">Alukho uhlelo lokusebenza lwesidlali somsindo lwangaphandle olutholiwe</string>
+    <string name="error_sharing">Iphutha ukwabelana</string>
+
+    <string name="accessibility_reorder">Hambisa isiteshi</string>
+    <string name="action_stop_recording">Misa ukurekhoda</string>
+    <string name="filter_all">Konke</string>
+    <string name="filter_date">Usuku</string>
+    <string name="filter_date_from">Kusuka</string>
+    <string name="filter_date_to">Kuze kube</string>
+    <string name="notify_recording_saved">Ukurekhoda kulondoloziwe</string>
+    <string name="timer_infinite">Akunamkhawulo</string>
+    <string name="accessibility_maximize_player">Khulisa isidlali</string>
+    <string name="accessibility_minimize_player">Nciphisa isidlali</string>
+    <string name="accessibility_reorder_station">Hlela kabusha i-%1$s</string>
+    <string name="action_move_down">Hambisa phansi</string>
+    <string name="action_move_to_top">Hambisa phezulu</string>
+    <string name="action_move_up">Hambisa phezulu</string>
+    <string name="action_pause_recording">Misa isikhashana ukurekhoda</string>
+    <string name="action_play_recording">Dlala ukurekhoda</string>
+    <string name="dialog_move_to_position_title">Hambisa "%1$s" endaweni</string>
+    <string name="label_current_position">(okwamanje)</string>
+    <string name="accessibility_filter_date_from">Kusuka kudethi: %1$s</string>
+    <string name="accessibility_filter_date_to">Kuze kube kudethi: %1$s</string>
+    <string name="accessibility_filter_station">Isihlungi sesiteshi: %1$s</string>
+    <string name="accessibility_playback_speed">Isivinini sokudlala %1$s</string>
+    <string name="accessibility_seek_slider">Indawo yokudlala</string>
+    <string name="accessibility_time_position">%1$s koku-%2$s</string>
+    <string name="action_change_playback_speed">Shintsha isivinini sokudlala</string>
+    <string name="action_clear_date_filter">Sula isihlungi sedethi</string>
+    <string name="action_clear_station_filter">Sula isihlungi sesiteshi</string>
+    <string name="action_forward_15s">Yisa phambili ngemizuzwana engu-15</string>
+    <string name="action_reset_playback_speed">Setha kabusha isivinini sokudlala sibe ngu-1x</string>
+    <string name="action_rewind_15s">Buyisela emuva ngemizuzwana engu-15</string>
+    <string name="action_scroll_to_top">Skrolela phezulu</string>
+    <string name="dialog_replace_recording_message">"%1$s" iyarekhodwa njengamanje. Ingabe ufuna ukumisa nokulondoloza okurekhodiwe kwamanje bese uqala ukurekhoda "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Ukurekhoda kuyaqhubeka</string>
+    <string name="filter_all_stations">Zonke iziteshi</string>
+    <string name="filter_date_any">Noma iyiphi idethi</string>
+    <string name="accessibility_sleep_timer_active_remaining">Iyasebenza, %1$s esele</string>
+    <string name="accessibility_filter_playlist">Isihlungi sohlu lwadlalwayo: %1$s</string>
+    <string name="accessibility_playlist_delete">Susa %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Hlela iziteshi ku-%1$s</string>
+    <string name="accessibility_playlist_rename">Qamba kabusha %1$s</string>
+    <string name="action_clear_playlist_filter">Sula isihlungi sohlu lwadlalwayo</string>
+    <string name="action_manage_station_playlists">Engeza ohlwini lwadlalwayo</string>
+    <string name="action_remove_from_playlist">Susa ku-"%1$s"</string>
+    <string name="action_scroll_to_bottom">Skrolela phansi</string>
+    <string name="favorite_list_add_stations">Engeza izintandokazi</string>
+    <string name="favorite_list_all">Zonke</string>
+    <string name="favorite_list_assign_title">Engeza ezinhlwini zokudlalwayo</string>
+    <string name="favorite_list_create">Uhlu olusha lwadlalwayo</string>
+    <string name="favorite_list_delete_message">Susa "%1$s"? Iziteshi zakho zizohlala ezintandokazini.</string>
+    <string name="favorite_list_delete_title">Susa uhlu lwadlalwayo</string>
+    <string name="favorite_list_edit_stations">Hlela iziteshi</string>
+    <string name="favorite_list_empty">Lolu hlu lwadlalwayo alunalutho</string>
+    <string name="favorite_list_manage">Phatha izinhla zokudlalwayo</string>
+    <string name="favorite_list_name_hint">Igama lohlu lwadlalwayo</string>
+    <string name="favorite_list_none_yet">Azikho izinhla zokudlalwayo okwamanje. Dala eyodwa ukuze uhlele izintandokazi zakho.</string>
+    <string name="favorite_list_rename">Qamba kabusha uhlu lwadlalwayo</string>
+    <string name="action_reset">Setha kabusha</string>
+    <string name="action_station_gain">Ivolumu yesiteshi</string>
+    <string name="cover_art_disabled_hint">Ukusesha ikhava ye-albhamu kuvaliwe. Thepha lapha ukuze ukuvule usebenzisa i-MusicBrainz noma i-Apple Music.</string>
+    <string name="cover_art_enable_label">Vula ukusesha ikhava ye-albhamu</string>
+    <string name="cover_art_privacy_notice">Ubumfihlo: Uma kuvuliwe, imethadatha yengoma yamanje (umculi, isihloko, i-albhamu) ithunyelwa kusevisi yangaphandle ekhethiwe (MusicBrainz / Apple Music) ukuze kulandwe ikhava. Uma kuvaliwe, ayikho idatha ethunyelwayo.</string>
+    <string name="cover_art_provider_off">Kuvaliwe (ilogo yesiteshi kuphela)</string>
+    <string name="eq_active_on_playback">Izilungiselelo zizosebenza uma ukudlala kuqala</string>
+    <string name="eq_enable">Vula isilinganisi (Equalizer)</string>
+    <string name="eq_not_supported">I-Equalizer ayisekelwe kule divayisi</string>
+    <string name="eq_station_override">I-Equalizer ekhethekile yalesi siteshi</string>
+    <string name="eq_using_global">Kusetshenziswa i-Equalizer jikelele</string>
+    <string name="fcast_connect">Xhuma</string>
+    <string name="fcast_connected_content_desc">Kuxhunywe kudivayisi ye-FCast</string>
+    <string name="fcast_connected_to">Kuxhunyiwe (%1$s)</string>
+    <string name="fcast_connecting_to">Kuxhunywa ku-%1$s…</string>
+    <string name="fcast_connection_failed">Uxhumano lwehlulekile: %1$s</string>
+    <string name="fcast_dialog_title">Amadivayisi e-FCast</string>
+    <string name="fcast_disconnect">Nqamula</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 noma host:46899</string>
+    <string name="fcast_manual_connect_label">Xhuma nge-IP noma igama le-host</string>
+    <string name="fcast_manual_invalid">Faka ikheli le-IP elivumelekile noma igama le-host</string>
+    <string name="fcast_no_devices_found">Abekho abamukeli be-FCast abatholakele kunethiwekhi yakho.</string>
+    <string name="fcast_searching">Kuseshwa abamukeli be-FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">I-Android idinga isaziso semidiya ukuze iqhubeke nokudlala ngemuva.</string>
+    <string name="settings_cast_backend">Iphrothokholi yokusakaza (Casting)</string>
+    <string name="settings_cover_art_lookup">Ukusesha ikhava ye-albhamu ku-inthanethi</string>
+    <string name="settings_volume_normalization">Ukulinganisa ivolumu</string>
+    <string name="settings_volume_normalization_desc">Linganisa ngokuzenzakalelayo umsindo phakathi kweziteshi zomsakazo</string>
+    <string name="station_gain_desc">Lungisa umsindo walesi siteshi (kusebenza noma ukulinganisa okuzenzakalelayo kuvuliwe noma kuvaliwe)</string>
+    <string name="fcast_volume">Ivolumu</string>
+    <string name="settings_android_auto_layout">Ukubukwa kwesiteshi kwe-Android Auto</string>
+    <string name="tab_player_cover">Ikhava</string>
+    <string name="track_search_group_commercial">Ezohwebo / I-akhawunti noma ukubhalisa</string>
+    <string name="track_search_group_free">Mahhala / Ngaphandle kokungena</string>
+    <string name="track_search_group_open">Vulekile / Izizinda zedatha zekhathalogi</string>
+    <string name="track_search_web">Usesho lwewebhu</string>
+    <string name="accessibility_playlist_export">Thumela i-%1$s</string>
+    <string name="action_replace">Faka esikhundleni</string>
+    <string name="favorite_list_export">Thumela uhlu lwadlalwayo</string>
+    <string name="favorite_list_import">Ngenisa uhlu lwadlalwayo</string>
+    <string name="favorite_list_import_copy">Ngenisa njengekhophi</string>
+    <string name="favorite_list_import_exists_message">Uhlu lwadlalwayo "%1$s" seluvele lukhona. Ingabe ufuna ukulufaka esikhundleni noma ukulungenisa njengekhophi entsha?</string>
+    <string name="favorite_list_import_exists_title">Uhlu lwadlalwayo seluvele lukhona</string>
+    <string name="favorite_list_import_target_message">Kutholakale iziteshi ezi-%1$d. Ngenisa Kuzo Zonke izintandokazi noma njengohlu lwadlalwayo olusha?</string>
+    <string name="favorite_list_imported_default_name">Uhlu lwadlalwayo olungenisiwe</string>
+    <string name="notify_playlist_imported">Kungeniswe "%1$s" (iziteshi ezi-%2$d)</string>
+    <string name="action_shuffle_play">Dlala isiteshi esingahleliwe</string>
+    <string name="radio_browser_unreachable">I-radio-browser.info ayitholakali okwamanje</string>
+    <string name="settings_show_scroll_buttons">Izinkinobho zokuzulazula zokuskrola</string>
+    <string name="settings_show_scroll_buttons_desc">Bonisa izinkinobho zokuskrola ngokushesha phezulu naphansi kubha yokuzulazula engezansi kwesokudla</string>
+    <string name="settings_show_shuffle_button">Inkinobho yokushova</string>
+    <string name="settings_show_shuffle_button_desc">Bonisa inkinobho yokudlala isiteshi esingahleliwe kubha yokuzulazula engezansi kwesokudla</string>
+    <string name="accessibility_recording_status_open_details">Bonisa imininingwane yokuqopha</string>
+    <string name="action_schedule_recording">Hlela ukuqopha</string>
+    <string name="dialog_replace_recording_remaining_info">Ukuqopha kwamanje: %1$s</string>
+    <string name="recording_end_tomorrow">Kusasa, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Kusasa (%1$s), %2$s</string>
+    <string name="recording_ends_at">Kuphela ngo-%1$s</string>
+    <string name="recording_ends_at_remaining">Kuphela ngo-%1$s (%2$s kusele)</string>
+    <string name="recording_failed">Ukuqopha kwehlulekile</string>
+    <string name="recording_failed_missed">Isikhathi esihleliwe siphuthelwe</string>
+    <string name="recording_remaining">%1$s kusele</string>
+    <string name="recording_status_elapsed">Isikhathi esidlulile: %1$s</string>
+    <string name="recording_status_ends_at">Kuphela ngo-: %1$s</string>
+    <string name="recording_status_remaining">Isikhathi esisele: %1$s</string>
+    <string name="recording_status_size">Usayizi: %1$s</string>
+    <string name="recording_status_unlimited_detail">Kuze kumiswe ngesandla</string>
+    <string name="recording_switching_notification">Kulungiselelwa ukuqopha okuhleliwe: %1$s</string>
+    <string name="schedule_recording_battery_message">Ukuthuthukiswa kwebhethri kungamisa ukuqopha okuhleliwe ngenkathi ifoni ikhiyiwe. Setha i-RadiOtter ibe Engakhawulelwe (Unrestricted) kuzilungiselelo zebhethri ukuze uthole ukuqopha okuthembekile ngemuva.</string>
+    <string name="schedule_recording_battery_title">Umkhawulo webhethri ongemuva uyasebenza</string>
+    <string name="schedule_recording_cancelled">Ukuqopha okuhleliwe kukhanseliwe</string>
+    <string name="action_choose_station">Khetha isiteshi</string>
+    <string name="label_duration_summary">Ubude besikhathi: %1$s</string>
+    <string name="label_end_time">Isikhathi sokuqeda</string>
+    <string name="schedule_recording_error_duration_long">Ukuqopha akukwazi ukweqa amahora angu-24.</string>
+    <string name="schedule_recording_error_duration_short">Ukuqopha kufanele kube okungenani umzuzu o-1 ubude.</string>
+    <string name="schedule_recording_error_failed">Akukwazanga ukuhlela ukuqopha.</string>
+    <string name="schedule_recording_error_no_station">Sicela ukhethe isiteshi kuqala.</string>
+    <string name="schedule_recording_error_past_time">Isikhathi sokuqala kufanele sibe ngokuzayo.</string>
+    <string name="schedule_recording_next_day_note">Kuphela ngosuku olulandelayo (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Asikho isiteshi esikhethiwe</string>
+    <string name="schedule_recording_no_stations_available">Azikho iziteshi eziyintandokazi noma zakamuva ezitholakalayo. Dlala noma ufake inkanyezi esiteshini kuqala.</string>
+    <string name="schedule_recording_permission_message">Ukuze uqale ukuqopha ngesikhathi esiqondile esihleliwe, vumela ama-alamu aqondile e-RadiOtter kuzilungiselelo zesistimu.</string>
+    <string name="schedule_recording_permission_title">Imvume ye-alamu eqondile iyadingeka</string>
+    <string name="schedule_recording_saved">Ukuqopha kuhleliwe: %1$s (%2$s)</string>
+    <string name="label_start_time">Isikhathi sokuqala</string>
+    <string name="label_station">Isiteshi</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Shintshela kokudayela kwewashi</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Shintshela kokufaka kwekhibhodi</string>
+    <string name="schedule_recording_upcoming_title">Okuqoshiwe okuhleliwe</string>
+    <string name="accessibility_date_disabled_repeat">Idethi ikhutshaziwe ngoba ukuphindaphinda kuyasebenza</string>
+    <string name="action_add_alarm">Engeza i-alamu</string>
+    <string name="action_alarm">I-alamu</string>
+    <string name="label_duration">Ubude besikhathi</string>
+    <string name="label_hours">Amahora</string>
+    <string name="label_minutes">Amaminithi</string>
+    <string name="label_play_audio">Dlala umsindo</string>
+    <string name="label_start_date">Usuku lokuqala</string>
+    <string name="alarm_fallback_tone_message">Ayikwazanga ukudlala isiteshi. Ithoni ye-alamu iyadlala.</string>
+    <string name="settings_skip_queue_after_restart">Okudlule/okulandelayo ngemva kokuqala kabusha</string>
+    <string name="settings_skip_queue_history">Umlando wokudlala (okwakudala)</string>
+    <string name="settings_skip_queue_source">Uhlu ekwadlalwe kulo isiteshi</string>
+    <string name="action_audio_output">Okukhipha umsindo</string>
+    <string name="action_exit_fullscreen">Phuma esikrinini esigcwele</string>
+    <string name="action_fullscreen_cover">Ikhava yesikrini esigcwele</string>
+    <string name="action_open_in_new_window">Vula efasiteleni elisha</string>
+    <string name="audio_output_open_system_settings">Izilungiselelo ze-Bluetooth nomsindo</string>
+    <string name="drc_mode_gentle">Kulinganiselwe</string>
+    <string name="drc_mode_gentle_desc">Ukucindezela okumaphakathi kokulalela kwansuku zonke</string>
+    <string name="drc_mode_night">Imodi yasebusuku</string>
+    <string name="drc_mode_night_desc">Ukucindezela okuqinile ngokumelene nokukhuphuka kwevolumu kungazelelwe</string>
+    <string name="drc_mode_off">Valiwe</string>
+    <string name="drc_mode_off_desc">Ibanga eliphelele langempela eliguquguqukayo</string>
+    <string name="drc_not_supported">Ukucindezelwa kwebanga eliguquguqukayo akusekelwe kule divayisi</string>
+    <string name="drc_station_use_global">Sebenzisa isilungiselelo somhlaba wonke</string>
+    <string name="drc_station_use_global_summary">Umhlaba wonke: %1$s</string>
+    <string name="settings_drc_desc">Kwehlisa ukukhuphuka kwevolumu kungazelelwe (isb. izikhangiso ezizwakala kakhulu ezinhlelweni ezithule)</string>
+    <string name="settings_drc_title">Ukucindezelwa kwebanga eliguquguqukayo</string>
+    <string name="label_high">Phezulu</string>
+    <string name="label_low">Phansi</string>
+    <string name="label_medium">Maphakathi</string>
+    <string name="label_sensitivity">Ukuzwela</string>
+    <string name="settings_shake_title">Isenzo sokuzamazamisa</string>
+    <string name="shake_action_next">Isiteshi esilandelayo</string>
+    <string name="shake_action_next_desc">Yeqela esiteshini esilandelayo ohlwini lwamanje</string>
+    <string name="shake_action_off">Valiwe</string>
+    <string name="shake_action_random">Isiteshi esingahleliwe</string>
+    <string name="shake_action_random_desc">Dlala isiteshi esingahleliwe (kuyasiza futhi ekuphequluleni okusheshayo nge-TalkBack)</string>
+    <string name="shake_haptic_feedback">Impendulo ye-haptic</string>
+    <string name="shake_haptic_feedback_desc">Ukudlidliza okufushane lapho kutholwa ukuzamazamisa</string>
+    <string name="shake_ignore_while_recording">Ziba ngenkathi kuqoshwa</string>
+    <string name="shake_ignore_while_recording_desc">Kuvimbela izinguquko zesiteshi ngephutha ngesikhathi sokuqopha okusebenzayo</string>
+    <string name="shake_ignored_recording_active">Ukuzamazamisa kuzitshiwe ngenkathi kuqoshwa</string>
+    <string name="shake_random_source_all_stations">Zonke iziteshi</string>
+    <string name="shake_random_source_all_stations_desc">Khetha njalo ngokungahleliwe kusizindalwazi sonke seziteshi</string>
+    <string name="shake_random_source_current_list">Uhlu lwamanje</string>
+    <string name="shake_random_source_current_list_desc">Khetha ezintandokazini ezisebenzayo, ohlwini lwadlalwayo, esihlungini, ekusesheni noma kusizindalwazi esigcwele</string>
+    <string name="shake_scope_background_short">Ingemuva</string>
+    <string name="shake_section_action">Isenzo</string>
+    <string name="shake_section_options">Izinketho</string>
+    <string name="shake_section_random_source">Umthombo wesiteshi ongahlleliwe</string>
+    <string name="shake_sensitivity_high_desc">Kusabela ekuzamazamiseni okuthambile</string>
+    <string name="shake_sensitivity_low_desc">Kudinga ukuzamazamisa okuqinile</string>
+    <string name="shake_sensitivity_medium_desc">Ukutholwa kokuzamazamisa okulinganiselayo</string>
+    <string name="shake_work_in_background">Futhi ngemuva / uma isikrini sicishiwe</string>
+    <string name="shake_work_in_background_desc">Kusebenza ngemuva kuphela ngenkathi ukudlala kusaqhubeka</string>
+</resources>

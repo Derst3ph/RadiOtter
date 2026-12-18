@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Nome</string>
+    <string name="detail_tags">Etichette</string>
+    <string name="detail_country">Nazione</string>
+    <string name="detail_create_shortcut">Aggiungi alla schermata iniziale</string>
+    <string name="detail_language">Lingua</string>
+    <string name="detail_weblink">Collegamento web</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Riproduci</string>
+    <string name="detail_pause">Pausa</string>
+    <string name="detail_stop">Interrompi</string>
+    <string name="detail_share">Condividi</string>
+    <string name="detail_play_in_AMARadio">Riproduci in RadiOtter</string>
+
+    <string name="action_links">Collegamenti</string>
+    <string name="action_homepage">Pagina iniziale</string>
+    <string name="action_favorite">Preferito</string>
+    <string name="action_starred_add">Aggiungi ai preferiti</string>
+    <string name="action_starred_remove">Rimuovi dai preferiti</string>
+
+    <string name="action_station_visit_website">Visita sito web</string>
+    <string name="action_station_copy_stream_url">Copia URL del flusso</string>
+    <string name="action_station_share">Condividi</string>
+
+    <string name="action_local">Locale</string>
+    <string name="action_skip_to_next">Seguinte</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_skip_to_previous">Precedente</string>
+    <string name="action_resume">Riprendi</string>
+    <string name="action_stop">Ferma</string>
+    <string name="action_search">Cerca</string>
+    <string name="action_delete">Cancella</string>
+    <string name="action_delete_history">Cancella cronologia</string>
+    <string name="action_delete_favorites">Cancella preferiti</string>
+    <string name="action_delete_stream_history">Svuota cronologia delle tracce</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="action_top_click">Maggiori clic</string>
+    <string name="action_toggle_view">Commuta vista</string>
+    <string name="action_top_vote">Maggiori voti</string>
+    <string name="action_changed_lately">Modificate recentemente</string>
+    <string name="action_currently_playing">In onda</string>
+    <string name="action_tags">Etichette</string>
+    <string name="action_countries">Nazioni/Regioni</string>
+    <string name="action_languages">Lingue</string>
+    <string name="action_edit">Modifica</string>
+    <string name="action_copy_info">Copia info</string>
+    <string name="action_rename_tab">Rinomina scheda</string>
+    <string name="error_filter_name_required">Inserire prima un nome per questa scheda di filtro</string>
+    <string name="confirm_delete_filter_tab">Sei sicuro di voler eliminare il filtro \"%1$s\"?</string>
+    <string name="filter_empty_title">Crea il tuo feed di stazioni radio personalizzato</string>
+    <string name="filter_empty_desc">Crea una vista personalizzata combinando più criteri. Puoi restringere la ricerca usando:</string>
+    <string name="filter_empty_filter_by">Filtra per</string>
+    <string name="filter_empty_filter_desc">Paese, Nome stazione radio, Tag o Lingua</string>
+    <string name="filter_empty_sort_by">Ordina per</string>
+    <string name="filter_empty_sort_desc">Clic, Alfabeto, Voti o Ultima modifica</string>
+    <string name="filter_empty_hint">Digita un nome nel campo sopra per salvare questa vista personalizzata!</string>
+    <string name="error_station_load">Impossibile connettersi alla stazione radio</string>
+    <string name="error_list_update">Impossibile connettersi al server Radio-Browser</string>
+
+    <string name="error_no_connection">Nessuna connessione Internet disponibile</string>
+    <string name="warning_volume_zero">Il volume è a zero. Potresti non sentire nulla.</string>
+
+    <string name="share_action">Condividi collegamento alla stazione radio con&#8230;</string>
+
+    <string name="nav_item_stations">Stazioni radio</string>
+    <string name="nav_item_starred">Preferiti</string>
+    <string name="nav_item_history">Cronologia</string>
+    <string name="nav_item_settings">Impostazioni</string>
+
+    <string name="about_version">Versione: %1$s</string>
+    <string name="detail_star">Aggiungi ai preferiti</string>
+    <string name="detail_unstar">Cancella dai favoriti</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Caricamento&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">Tempo di sonno: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Smetti la riproduzione dopo il minuto selezionato</string>
+    <string name="sleep_timer_apply">Applica</string>
+    <string name="sleep_timer_clear">Annulla</string>
+    <string name="nav_item_add_sleep">Tempo di sonno</string>
+
+    <string name="nav_item_save_playlist">Esporta preferiti come playlist</string>
+    <string name="nav_item_load_playlist">Importa preferiti dalla playlist</string>
+    <string name="nav_item_save_history_playlist">Esporta cronologia come playlist</string>
+    <string name="confirm_overwrite_file">Sovrascrivere il documento?</string>
+    <string name="dialog_hint_file_name">Indica il nome del documento</string>
+    <string name="error_empty_field">Questo campo è obbligatorio</string>
+    <string name="error_invalid_file_name">Nome del documento non valido</string>
+    <string name="label_button_cancel">Annulla</string>
+    <string name="label_button_overwrite">Sovrascrivi</string>
+    <string name="notify_load_playlist_nok">Impossibile importare la playlist</string>
+    <string name="notify_load_playlist_now">Importazione playlist in corso, attendere…</string>
+    <string name="notify_load_playlist_ok">%1$d stazioni importate</string>
+    <string name="notify_save_playlist_nok">Impossibile esportare la playlist</string>
+    <string name="notify_save_playlist_now">Esportazione playlist in corso, attendere…</string>
+    <string name="notify_save_playlist_ok">Playlist esportata con successo</string>
+    <string name="notify_sync_list_deleted_entries">%1$d su %2$d stazioni locali nella lista marcate come non esistenti sul server</string>
+
+    <string name="searchpreference_clear_history">Svuota cronologia</string>
+    <string name="searchpreference_no_results">Nessun risultato</string>
+    <string name="searchpreference_search">Cerca&#8230;</string>
+    <string name="settings_appearance">Aspetto</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="theme_system">Segui il sistema</string>
+    <string name="settings_compact_style">Modalità compatta</string>
+    <string name="settings_compact_style_desc_off">Icona grande con i dettagli della stazione radio</string>
+    <string name="settings_compact_style_desc_on">Icona piccola senza i dettagli della stazione radio</string>
+    <string name="settings_bottom_navigation">Navigazione in basso</string>
+    <string name="settings_ui_scale">Scala UI</string>
+    <string name="settings_language">Lingua</string>
+    <string name="ui_scale_compact">Compatta</string>
+    <string name="ui_scale_standard">Standard di sistema</string>
+    <string name="ui_scale_large">Grande</string>
+    <string name="ui_scale_extra_large">Molto grande</string>
+
+    <string name="settings_interaction">Interazione</string>
+    <string name="settings_single_use_tags">Mostra etichette poco usate</string>
+    <string name="settings_single_use_tags_desc_off">Le etichette poco usate non saranno mostrate</string>
+    <string name="settings_single_use_tags_desc_on">Le etichette poco usate saranno mostrate</string>
+
+    <string name="settings_show_broken">Stazioni radio rotte</string>
+    <string name="settings_show_broken_on">Mostra stazioni radio rotte nelle liste</string>
+    <string name="settings_show_broken_off">Non mostrare stazioni radio rotte nelle liste</string>
+
+    <string name="settings_startup_behaviour">Comportamento all\'avvio</string>
+    <string name="action_grid_view">Vista a griglia</string>
+    <string name="action_list_view">Vista a lista</string>
+
+    <string name="startup_action_title">Azione all\'avvio</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Mostra tutte le stazioni radio</string>
+    <string name="startup_show_favorites">Mostra preferiti</string>
+    <string name="startup_show_history">Mostra cronologia</string>
+    <string name="startup_show_last_view">Ultima vista</string>
+
+    <string name="settings_load_icons">Mostra icone delle stazioni radio</string>
+    <string name="settings_load_icons_on">Le icone saranno scaricate</string>
+    <string name="settings_load_icons_off">Le icone non saranno scaricate</string>
+
+    <string name="settings_auto_favorite">Auto-preferiti</string>
+    <string name="settings_auto_favorite_on">Aggiungi automaticamente le stazioni radio ai preferiti durante la riproduzione</string>
+    <string name="settings_auto_favorite_off">Non aggiungere automaticamente le stazioni radio ai preferiti durante la riproduzione</string>
+
+    <string name="settings_play">Riproduttore</string>
+    <string name="settings_auto_play_on_startup">Auto-riproduzione</string>
+    <string name="settings_auto_play_on_startup_on">Riproduci l\'ultima stazione radio all\'avvio</string>
+    <string name="settings_auto_play_on_startup_off">Non riprodurre l\'ultima stazione radio all\'avvio</string>
+    <string name="settings_auto_off_on_startup">Auto-stop</string>
+    <string name="settings_auto_off_on_startup_on">Usa timer auto-stop con auto-play</string>
+    <string name="settings_auto_off_on_startup_off">Non usare timer auto-stop con auto-play</string>
+    <string name="settings_auto_off_sleep_timer">Timer auto-stop</string>
+    <string name="settings_auto_off_sleep_timer_desc">Smetti di riprodurre dopo %1$s minuti</string>
+    <string name="settings_play_external">Apri riproduttore esterno</string>
+    <string name="settings_play_external_desc_on">Riproduci stazioni radio con riproduttore esterno</string>
+    <string name="settings_play_external_desc_off">Riproduci stazioni radio con RadiOtter</string>
+    <string name="settings_equalizer">Equalizzatore</string>
+
+    <string name="settings_connectivity">Connessione</string>
+    <string name="settings_connect_timeout">Timeout di connessione</string>
+    <string name="settings_read_timeout">Timeout di lettura</string>
+    <string name="settings_resume_timeout">Timeout di ripresa</string>
+    <string name="settings_retry_timeout">Timeout di riprova</string>
+    <string name="settings_retry_delay">Ritardo di riconnessione</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Utente</string>
+    <string name="settings_proxy_password">Password</string>
+    <string name="settings_proxy_action_test">Prova</string>
+    <string name="settings_proxy_working">Connesso con successo a %s</string>
+    <string name="settings_proxy_not_working">Connessione fallita a %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">I valori forniti per il proxy non sono validi</string>
+    <string name="ignore_proxy_settings_invalid">Ignorate impostazioni non valide del proxy</string>
+    <string name="settings_seconds_format">%d secondi</string>
+    <string name="settings_milliseconds_format">%d millisecondi</string>
+
+    <string name="settings_pause_when_noisy">Pausa alla disconnessione delle cuffie</string>
+
+    <string name="settings_auto_resume_do_not_resume">Non riprendere</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Riprendi con cavo connesso</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Riprendi la riproduzione alla connessione di auricolari cablati</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Riprendi con connessione Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Riprendi la riproduzione alla connessione di dispositivi A2DP Bluetooth</string>
+
+    <string name="settings_auto_resume_on_any_connected">Riprendi con qualsiasi connessione</string>
+
+    <string name="settings_warn_no_wifi">Avviso senza Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Avvisa quando si riproduce senza connessione Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Non avvisare quando non c\'è connessione Wi-Fi</string>
+
+    <string name="notify_pre_play">Connessione in corso</string>
+    <string name="notify_play">In riproduzione</string>
+    <string name="notify_paused">In pausa</string>
+    <string name="notify_metered_connection">Connessione a consumo</string>
+
+    <string name="notify_starred">La stazione radio è stata aggiunta ai preferiti</string>
+    <string name="notify_autostarred">La stazione radio è stata aggiunta automaticamente ai preferiti</string>
+    <string name="notify_unstarred">La stazione radio è stata rimossa dai preferiti</string>
+    <string name="notify_deleted_favorites">I preferiti sono stati cancellati</string>
+    <string name="notify_deleted_history">La cronologia è stata cancellata</string>
+
+    <string name="notify_open_link_failure">Nessuna applicazione trovata per aprire il collegamento</string>
+
+    <string name="notify_station_removed_from_list">1 cancellata</string>
+    <string name="action_station_removed_from_list_undo">ANNULLA</string>
+
+    <string name="alert_delete_history">Vuoi davvero cancellare la cronologia?</string>
+    <string name="alert_delete_favorites">Vuoi davvero cancellare tutti i preferiti?</string>
+    <string name="yes">Sì</string>
+    <string name="no">No</string>
+
+    <string name="alert_select_player">Scegli un riproduttore</string>
+    <string name="alert_select_player_name">Nome</string>
+    <string name="hostname">Indirizzo del server</string>
+    <string name="port">Porta di rete</string>
+
+    <string name="alert_press_back_to_exit">Premi indietro ancora una volta per uscire</string>
+
+    <string name="error_stream_url">Problema con l\'URL del flusso</string>
+    <string name="error_caching_stream">Problema con la cache del flusso</string>
+    <string name="error_play_stream">Impossibile riprodurre il flusso</string>
+    <string name="error_stream_reconnect_timeout">Impossibile riconnettersi al flusso: timeout</string>
+    <string name="warning_no_network_trying_resume">Nessuna connessione di rete. Provo a riprenderla quando la connessione torna.</string>
+    <string name="giving_up_resume">Abbandono il tentativo di riprendere la riproduzione</string>
+
+    <string name="error_grant_audiofocus">La richiesta di audio focus non è stata accettata dal sistema</string>
+
+    <string name="error_no_equalizer_found">Nessuna applicazione di equalizzazione trovata</string>
+
+    <string name="player_info_status">Stato:&#160;</string>
+    <string name="player_info_status_stopped">interrotto</string>
+    <string name="player_info_status_playing">riproduzione</string>
+    <string name="player_info_transferred">Dati trasferiti: %1$s</string>
+
+    <string name="tab_player_art">Copertina</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Cronologia tracce</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ROTTO</string>
+    <string name="station_detail_deleted_on_server">CANCELLATO</string>
+
+    <string name="station_details_clicks">%1$d clic</string>
+    <string name="station_details_votes">%1$d voti</string>
+
+    <string name="image_button_disable">Disabilita</string>
+    <string name="image_button_delete">Cancella</string>
+    <string name="image_button_more">Più</string>
+    <string name="image_button_less">Meno</string>
+    <string name="image_button_repeat">Ripeti</string>
+    <string name="image_button_dont_repeat">Non ripetere</string>
+    <string name="icon_click_trend_decreasing">Popolarità decrescente</string>
+    <string name="icon_click_trend_increasing">Popolarità crescente</string>
+    <string name="icon_click_trend_stable">Popolarità stabile</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% privo di pubblicità e privato</string>
+
+    <string name="action_play_in_external">Riproduci in riproduttore esterno</string>
+    <string name="action_choose_external_player">Scegli riproduttore esterno</string>
+
+    <string name="settings_disable_battery_optimization">Riproduzione in background</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Altro</string>
+    <string name="settings_rate_app">Valuta RadiOtter</string>
+    <string name="settings_rate_app_summary">Se ti piace l\'app, lascia una recensione sul Play Store!</string>
+    <string name="settings_rate_app_github">Ti piace RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Lascia una stella su GitHub! Aiuta gli altri a scoprire l\'app e supporta lo sviluppo futuro.</string>
+    <string name="settings_statistics">Statistiche</string>
+    <string name="settings_about">Info su RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Salta al seguente</string>
+    <string name="description_btn_skip_to_previous">Salta al precedente</string>
+
+    <string-array name="weekdays">
+        <item>D</item>
+        <item>L</item>
+        <item>M</item>
+        <item>M</item>
+        <item>G</item>
+        <item>V</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL del flusso copiato correttamente</string>
+    <string name="notify_track_info_copied">Info traccia copiate correttamente</string>
+
+    <string-array name="actions_station_link">
+        <item>Visita sito web</item>
+        <item>Copia URL del flusso</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Rilevata connessione a consumo</string>
+    <string name="alert_metered_connection_message">La connessione a consumo può comportare costi aggiuntivi, premi \'OK\' per continuare.</string>
+    <string name="nav_item_statistics">Statistiche</string>
+    <string name="nav_item_about">Info</string>
+    <string name="refresh">Aggiorna</string>
+    <string name="action_filter">Filtro</string>
+    <string name="filter_country">Nazione</string>
+    <string name="filter_tag">Etichetta</string>
+    <string name="filter_language">Lingua</string>
+    <string name="filter_sort_by">Ordina per</string>
+    <string name="filter_reverse">Inverti ordine</string>
+    <string name="filter_apply">Applica filtro</string>
+    <string name="sort_name">Nome</string>
+    <string name="sort_votes">Voti</string>
+    <string name="sort_clicks">Clic</string>
+    <string name="sort_lastchange">Ultima modifica</string>
+    <string name="filter_select_country">Seleziona nazione</string>
+    <string name="filter_select_language">Seleziona lingua</string>
+    <string name="filter_type_tag">Digita etichetta&#8230;</string>
+    <string name="filter_tap_to_configure">Tocca per configurare</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logo della stazione radio</string>
+    <string name="accessibility_favorite_selected">Preferito, selezionato</string>
+    <string name="accessibility_favorite_not_selected">Preferito, non selezionato</string>
+    <string name="accessibility_category_icon">Icona della categoria</string>
+    <string name="accessibility_playing">In riproduzione</string>
+    <string name="accessibility_menu">Apri menu</string>
+    <string name="accessibility_search_back">Chiudi ricerca</string>
+    <string name="accessibility_filter_reverse">Inverti l\'ordine di ordinamento</string>
+    <string name="accessibility_clear_text">Cancella testo</string>
+    <string name="accessibility_back">Indietro</string>
+    <string name="accessibility_configure">Configura</string>
+    <string name="accessibility_close">Chiudi</string>
+    <string name="accessibility_add_filter">Aggiungi filtro</string>
+    <string name="accessibility_station_options">Opzioni della stazione radio</string>
+    <string name="not_applicable">N/D</string>
+    <string name="accessibility_station_description">Stazione: %1$s, Lingua: %2$s, Tag: %3$s</string>
+
+    <string name="error_no_file_manager">Impossibile trovare un file manager di sistema. Assicurati che un esploratore di file sia installato e abilitato.</string>
+    <string name="error_no_browser">Impossibile trovare un browser web. Installa un browser per aprire questo collegamento.</string>
+    <string name="error_no_homepage">Nessuna home page disponibile per questa stazione radio</string>
+    <string name="label_custom">Personalizzate</string>
+    <string name="action_add_custom">Aggiungi stazione radio personalizzata</string>
+    <string name="station_name">Nome della stazione radio</string>
+    <string name="stream_url">URL dello streaming</string>
+    <string name="favicon_url">URL del logo della stazione (Favicon)</string>
+    <string name="select_image">Seleziona Immagine</string>
+    <string name="error_invalid_url">Inserisci un URL valido</string>
+    <string name="action_save">Salva</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Controlli rapidi del riproduttore</string>
+    <string name="widget_description_full">Riproduttore ed elenco delle stazioni radio</string>
+
+    <string name="settings_auto_db_update">Sincronizzazione dei dati in background</string>
+    <string name="settings_auto_db_update_desc">Aggiornamento automatico del database delle stazioni tramite API Radio-Browser (consigliato).</string>
+    <string name="settings_station_click_counter">Contatore clic della stazione radio</string>
+    <string name="settings_station_click_counter_desc">Supporta le statistiche di Radio-Browser condividendo in modo anonimo gli eventi di riproduzione.</string>
+
+    <string name="settings_remove_notification_on_stop">Rimuovi notifica all\'arresto</string>
+    <string name="settings_remove_notification_on_stop_desc">Rimuovi automaticamente la notifica multimediale quando la riproduzione viene interrotta</string>
+    <string name="settings_auto_resume_audio_focus">Riprendi dopo la perdita del focus audio</string>
+    <string name="settings_auto_resume_audio_focus_desc">Riprendi automaticamente la riproduzione dopo telefonate, allarmi o altre interruzioni audio</string>
+
+    <string name="settings_backup_restore">Backup e ripristino</string>
+    <string name="settings_export_backup">Crea un backup completo (ZIP)</string>
+    <string name="settings_export_backup_desc">Salva tutti i preferiti, le stazioni personalizzate e le icone in un file ZIP</string>
+    <string name="settings_import_backup">Ripristina backup (ZIP)</string>
+    <string name="settings_import_backup_desc">Ripristina preferiti e stazioni personalizzate da un file di backup ZIP</string>
+    <string name="backup_export_success">Backup salvato con successo</string>
+    <string name="backup_export_error">Impossibile salvare il backup</string>
+    <string name="backup_import_success">Backup ripristinato con successo</string>
+    <string name="backup_import_error">Impossibile ripristinare il backup</string>
+
+    <string name="database_summary_title">Database locale</string>
+    <string name="database_total_stations">Totale stazioni radio</string>
+    <string name="database_last_sync">Ultimo aggiornamento</string>
+    <string name="database_update_now">Aggiorna il database ora</string>
+    <string name="database_full_update">Aggiorna il database</string>
+    <string name="database_syncing">Sincronizzazione in corso…</string>
+    <string name="database_downloading">Download in corso…</string>
+    <string name="database_stations_loaded">%1$s stazioni radio</string>
+    <string name="database_sync_channel_name">Sincronizzazione del database delle stazioni radio</string>
+    <string name="database_sync_success">Aggiornamento del database delle stazioni completato con successo</string>
+    <string name="database_error_no_connection">Nessuna connessione Internet</string>
+    <string name="database_error_no_space">Spazio su disco insufficiente</string>
+    <string name="database_error_failed">Aggiornamento del database fallito</string>
+
+    <string name="settings_disable_battery_optimization_desc">Per mantenere la riproduzione con lo schermo spento, imposta l\'uso della batteria su \'Senza restrizioni\'.</string>
+    <string name="battery_opt_open_settings">Apri impostazioni</string>
+    <string name="battery_opt_later">Più tardi</string>
+
+    <string name="cast_network_title">Trova dispositivi di trasmissione</string>
+    <string name="cast_network_reason">Consenti l\'accesso alla rete locale per trovare e connetterti ad altoparlanti e TV Cast sulla tua rete Wi-Fi. Dopo aver consentito l\'accesso, tocca di nuovo Trasmetti per scegliere un dispositivo.</string>
+    <string name="cast_network_denied">L\'accesso alla rete locale è disabilitato. Consenti i dispositivi nelle vicinanze nelle impostazioni dell\'app, quindi tocca di nuovo Trasmetti. La riproduzione della radio su questo telefono rimane disponibile.</string>
+    <string name="cast_network_settings">Apri le impostazioni</string>
+    <string name="cast_network_continue">Continua</string>
+
+    <string name="action_later">Dopo</string>
+
+    <string name="action_open_file_location">Apri il percorso del file</string>
+    <string name="action_record">Registra</string>
+    <string name="tab_recordings">Registrazioni</string>
+    <string name="chapters">Capitoli</string>
+    <string name="error_cannot_open_file">Impossibile aprire il file</string>
+    <string name="error_external_player_not_found">Nessuna app per lettore audio esterno trovata</string>
+    <string name="error_sharing">Errore di condivisione</string>
+
+    <string name="accessibility_reorder">Sposta stazione</string>
+    <string name="action_stop_recording">Interrompi registrazione</string>
+    <string name="filter_all">Tutti</string>
+    <string name="filter_date">Data</string>
+    <string name="filter_date_from">Dal</string>
+    <string name="filter_date_to">Al</string>
+    <string name="notify_recording_saved">Registrazione salvata</string>
+    <string name="timer_infinite">Illimitato</string>
+    <string name="accessibility_maximize_player">Ingrandisci lettore</string>
+    <string name="accessibility_minimize_player">Riduci a icona lettore</string>
+    <string name="accessibility_reorder_station">Riordina %1$s</string>
+    <string name="action_move_down">Sposta giù</string>
+    <string name="action_move_to_top">Sposta in cima</string>
+    <string name="action_move_up">Sposta su</string>
+    <string name="action_pause_recording">Metti in pausa la registrazione</string>
+    <string name="action_play_recording">Riproduci registrazione</string>
+    <string name="dialog_move_to_position_title">Sposta "%1$s" nella posizione</string>
+    <string name="label_current_position">(attuale)</string>
+    <string name="accessibility_filter_date_from">Dalla data: %1$s</string>
+    <string name="accessibility_filter_date_to">Alla data: %1$s</string>
+    <string name="accessibility_filter_station">Filtro stazione: %1$s</string>
+    <string name="accessibility_playback_speed">Velocità di riproduzione %1$s</string>
+    <string name="accessibility_seek_slider">Posizione di riproduzione</string>
+    <string name="accessibility_time_position">%1$s di %2$s</string>
+    <string name="action_change_playback_speed">Cambia velocità di riproduzione</string>
+    <string name="action_clear_date_filter">Cancella filtro data</string>
+    <string name="action_clear_station_filter">Cancella filtro stazione</string>
+    <string name="action_forward_15s">Avanti di 15 secondi</string>
+    <string name="action_reset_playback_speed">Ripristina velocità di riproduzione a 1x</string>
+    <string name="action_rewind_15s">Indietro di 15 secondi</string>
+    <string name="action_scroll_to_top">Scorri fino in cima</string>
+    <string name="dialog_replace_recording_message">Registrazione di "%1$s" in corso. Vuoi interrompere e salvare la registrazione attuale e avviare la registrazione di "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Registrazione in corso</string>
+    <string name="filter_all_stations">Tutte le stazioni</string>
+    <string name="filter_date_any">Qualsiasi data</string>
+    <string name="accessibility_sleep_timer_active_remaining">Attivo, %1$s rimanente</string>
+    <string name="accessibility_filter_playlist">Filtro playlist: %1$s</string>
+    <string name="accessibility_playlist_delete">Elimina %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Modifica stazioni in %1$s</string>
+    <string name="accessibility_playlist_rename">Rinomina %1$s</string>
+    <string name="action_clear_playlist_filter">Cancella filtro playlist</string>
+    <string name="action_manage_station_playlists">Aggiungi alla playlist</string>
+    <string name="action_remove_from_playlist">Rimuovi da "%1$s"</string>
+    <string name="action_scroll_to_bottom">Scorri fino in fondo</string>
+    <string name="favorite_list_add_stations">Aggiungi preferiti</string>
+    <string name="favorite_list_all">Tutte</string>
+    <string name="favorite_list_assign_title">Aggiungi alle playlist</string>
+    <string name="favorite_list_create">Nuova playlist</string>
+    <string name="favorite_list_delete_message">Eliminare "%1$s"? Le tue stazioni rimarranno nei Preferiti.</string>
+    <string name="favorite_list_delete_title">Elimina playlist</string>
+    <string name="favorite_list_edit_stations">Modifica stazioni</string>
+    <string name="favorite_list_empty">Questa playlist è vuota</string>
+    <string name="favorite_list_manage">Gestisci playlist</string>
+    <string name="favorite_list_name_hint">Nome della playlist</string>
+    <string name="favorite_list_none_yet">Nessuna playlist ancora. Creane una per organizzare i tuoi preferiti.</string>
+    <string name="favorite_list_rename">Rinomina playlist</string>
+    <string name="action_reset">Ripristina</string>
+    <string name="action_station_gain">Volume stazione</string>
+    <string name="cover_art_disabled_hint">La ricerca delle copertine è disattivata. Tocca qui per attivarla tramite MusicBrainz o Apple Music.</string>
+    <string name="cover_art_enable_label">Attiva ricerca copertine album</string>
+    <string name="cover_art_privacy_notice">Privacy: se attivata, i metadati del brano corrente (artista, titolo, album) vengono inviati al servizio esterno selezionato (MusicBrainz / Apple Music) per recuperare la copertina. Se disattivata, non viene inviato alcun dato.</string>
+    <string name="cover_art_provider_off">Disattivato (solo logo stazione)</string>
+    <string name="eq_active_on_playback">Le impostazioni verranno applicate all\'avvio della riproduzione</string>
+    <string name="eq_enable">Attiva equalizzatore</string>
+    <string name="eq_not_supported">L\'equalizzatore non è supportato su questo dispositivo</string>
+    <string name="eq_station_override">Equalizzatore personalizzato per questa stazione</string>
+    <string name="eq_using_global">Equalizzatore globale in uso</string>
+    <string name="fcast_connect">Connetti</string>
+    <string name="fcast_connected_content_desc">Connesso al dispositivo FCast</string>
+    <string name="fcast_connected_to">Connesso (%1$s)</string>
+    <string name="fcast_connecting_to">Connessione a %1$s…</string>
+    <string name="fcast_connection_failed">Connessione non riuscita: %1$s</string>
+    <string name="fcast_dialog_title">Dispositivi FCast</string>
+    <string name="fcast_disconnect">Disconnetti</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 o host:46899</string>
+    <string name="fcast_manual_connect_label">Connetti tramite IP o nome host</string>
+    <string name="fcast_manual_invalid">Inserisci un indirizzo IP o un nome host valido</string>
+    <string name="fcast_no_devices_found">Nessun ricevitore FCast trovato nella tua rete.</string>
+    <string name="fcast_searching">Ricerca ricevitori FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android richiede la notifica multimediale per riprendere la riproduzione in background.</string>
+    <string name="settings_cast_backend">Protocollo di trasmissione (Casting)</string>
+    <string name="settings_cover_art_lookup">Ricerca online copertine album</string>
+    <string name="settings_volume_normalization">Normalizzazione volume</string>
+    <string name="settings_volume_normalization_desc">Bilancia automaticamente il volume tra le stazioni radio</string>
+    <string name="station_gain_desc">Regola il volume per questa stazione (funziona con o senza normalizzazione automatica)</string>
+    <string name="fcast_volume">Volume</string>
+    <string name="settings_android_auto_layout">Visualizzazione stazione Android Auto</string>
+    <string name="tab_player_cover">Copertina</string>
+    <string name="track_search_group_commercial">Commerciale / Account o abbonamento</string>
+    <string name="track_search_group_free">Gratuito / Nessun accesso</string>
+    <string name="track_search_group_open">Aperte / Database catalogo</string>
+    <string name="track_search_web">Ricerca web</string>
+    <string name="accessibility_playlist_export">Esporta %1$s</string>
+    <string name="action_replace">Sostituisci</string>
+    <string name="favorite_list_export">Esporta playlist</string>
+    <string name="favorite_list_import">Importa playlist</string>
+    <string name="favorite_list_import_copy">Importa come copia</string>
+    <string name="favorite_list_import_exists_message">La playlist "%1$s" esiste già. Vuoi sostituirla o importarla come nuova copia?</string>
+    <string name="favorite_list_import_exists_title">La playlist esiste già</string>
+    <string name="favorite_list_import_target_message">Trovate %1$d stazioni. Importare in Tutti i preferiti o come nuova playlist?</string>
+    <string name="favorite_list_imported_default_name">Playlist importata</string>
+    <string name="notify_playlist_imported">"%1$s" importata (%2$d stazioni)</string>
+    <string name="action_shuffle_play">Riproduci stazione casuale</string>
+    <string name="radio_browser_unreachable">radio-browser.info non è al momento raggiungibile</string>
+    <string name="settings_show_scroll_buttons">Pulsanti di navigazione a scorrimento</string>
+    <string name="settings_show_scroll_buttons_desc">Mostra i pulsanti di scorrimento rapido in alto e in basso nella barra di navigazione in basso a destra</string>
+    <string name="settings_show_shuffle_button">Pulsante casuale</string>
+    <string name="settings_show_shuffle_button_desc">Mostra il pulsante di riproduzione stazione casuale nella barra di navigazione in basso a destra</string>
+    <string name="accessibility_recording_status_open_details">Mostra dettagli registrazione</string>
+    <string name="action_schedule_recording">Pianifica registrazione</string>
+    <string name="dialog_replace_recording_remaining_info">Registrazione attuale: %1$s</string>
+    <string name="recording_end_tomorrow">Domani, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Domani (%1$s), %2$s</string>
+    <string name="recording_ends_at">Termina alle %1$s</string>
+    <string name="recording_ends_at_remaining">Termina alle %1$s (%2$s rimanenti)</string>
+    <string name="recording_failed">Registrazione non riuscita</string>
+    <string name="recording_failed_missed">Orario pianificato saltato</string>
+    <string name="recording_remaining">%1$s rimanenti</string>
+    <string name="recording_status_elapsed">Trascorso: %1$s</string>
+    <string name="recording_status_ends_at">Termina alle: %1$s</string>
+    <string name="recording_status_remaining">Rimanente: %1$s</string>
+    <string name="recording_status_size">Dimensione: %1$s</string>
+    <string name="recording_status_unlimited_detail">Finché non viene fermata manualmente</string>
+    <string name="recording_switching_notification">Preparazione registrazione pianificata: %1$s</string>
+    <string name="schedule_recording_battery_message">L\'ottimizzazione della batteria può interrompere le registrazioni pianificate a schermo bloccato. Imposta RadiOtter su Senza restrizioni nelle impostazioni batteria per registrazioni in background affidabili.</string>
+    <string name="schedule_recording_battery_title">Limitazione batteria in background attiva</string>
+    <string name="schedule_recording_cancelled">Registrazione pianificata annullata</string>
+    <string name="action_choose_station">Scegli stazione</string>
+    <string name="label_duration_summary">Durata: %1$s</string>
+    <string name="label_end_time">Ora di fine</string>
+    <string name="schedule_recording_error_duration_long">La registrazione non può superare le 24 ore.</string>
+    <string name="schedule_recording_error_duration_short">La registrazione deve durare almeno 1 minuto.</string>
+    <string name="schedule_recording_error_failed">Impossibile pianificare la registrazione.</string>
+    <string name="schedule_recording_error_no_station">Seleziona prima una stazione.</string>
+    <string name="schedule_recording_error_past_time">L\'ora di inizio deve essere nel futuro.</string>
+    <string name="schedule_recording_next_day_note">Termina il giorno successivo (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Nessuna stazione selezionata</string>
+    <string name="schedule_recording_no_stations_available">Nessuna stazione preferita o recente disponibile. Avvia o aggiungi ai preferiti una stazione prima.</string>
+    <string name="schedule_recording_permission_message">Per avviare le registrazioni all\'ora esatta pianificata, consenti gli allarmi esatti per RadiOtter nelle impostazioni di sistema.</string>
+    <string name="schedule_recording_permission_title">È richiesta l\'autorizzazione per allarmi esatti</string>
+    <string name="schedule_recording_saved">Registrazione pianificata: %1$s (%2$s)</string>
+    <string name="label_start_time">Ora di inizio</string>
+    <string name="label_station">Stazione</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Passa al quadrante dell\'orologio</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Passa alla tastiera</string>
+    <string name="schedule_recording_upcoming_title">Registrazioni pianificate</string>
+    <string name="accessibility_date_disabled_repeat">La data è disabilitata perché la ripetizione è attiva</string>
+    <string name="action_add_alarm">Aggiungi allarme</string>
+    <string name="action_alarm">Allarme</string>
+    <string name="label_duration">Durata</string>
+    <string name="label_hours">Ore</string>
+    <string name="label_minutes">Minuti</string>
+    <string name="label_play_audio">Riproduci audio</string>
+    <string name="label_start_date">Data di inizio</string>
+    <string name="alarm_fallback_tone_message">Impossibile riprodurre la stazione. Riproduzione del tono di allarme in corso.</string>
+    <string name="settings_skip_queue_after_restart">Precedente/successivo dopo il riavvio</string>
+    <string name="settings_skip_queue_history">Cronologia riproduzione (classica)</string>
+    <string name="settings_skip_queue_source">Elenco da cui è stata riprodotta la stazione</string>
+    <string name="action_audio_output">Uscita audio</string>
+    <string name="action_exit_fullscreen">Esci da schermo intero</string>
+    <string name="action_fullscreen_cover">Copertina a schermo intero</string>
+    <string name="action_open_in_new_window">Apri in una nuova finestra</string>
+    <string name="audio_output_open_system_settings">Impostazioni Bluetooth e audio</string>
+    <string name="drc_mode_gentle">Equilibrato</string>
+    <string name="drc_mode_gentle_desc">Compressione moderata per l\'ascolto quotidiano</string>
+    <string name="drc_mode_night">Modalità notturna</string>
+    <string name="drc_mode_night_desc">Compressione forte contro picchi improvvisi e forti</string>
+    <string name="drc_mode_off">Spento</string>
+    <string name="drc_mode_off_desc">Gamma dinamica originale completa</string>
+    <string name="drc_not_supported">La compressione della gamma dinamica non è supportata su questo dispositivo</string>
+    <string name="drc_station_use_global">Usa impostazione globale</string>
+    <string name="drc_station_use_global_summary">Globale: %1$s</string>
+    <string name="settings_drc_desc">Attenua gli sbalzi improvvisi di volume (es. pubblicità ad alto volume durante programmi tranquilli)</string>
+    <string name="settings_drc_title">Compressione della gamma dinamica</string>
+    <string name="label_high">Alta</string>
+    <string name="label_low">Bassa</string>
+    <string name="label_medium">Media</string>
+    <string name="label_sensitivity">Sensibilità</string>
+    <string name="settings_shake_title">Gesto di scuotimento</string>
+    <string name="shake_action_next">Stazione successiva</string>
+    <string name="shake_action_next_desc">Passa alla stazione successiva nell\'elenco attuale</string>
+    <string name="shake_action_off">Spento</string>
+    <string name="shake_action_random">Stazione casuale</string>
+    <string name="shake_action_random_desc">Riproduci una stazione casuale (utile anche per scorrere velocemente con TalkBack)</string>
+    <string name="shake_haptic_feedback">Feedback aptico</string>
+    <string name="shake_haptic_feedback_desc">Breve vibrazione quando viene rilevato uno scuotimento</string>
+    <string name="shake_ignore_while_recording">Ignora durante la registrazione</string>
+    <string name="shake_ignore_while_recording_desc">Evita cambi di stazione accidentali durante una registrazione attiva</string>
+    <string name="shake_ignored_recording_active">Scuotimento ignorato durante la registrazione</string>
+    <string name="shake_random_source_all_stations">Tutte le stazioni</string>
+    <string name="shake_random_source_all_stations_desc">Scegli sempre in modo casuale dall\'intero database delle stazioni</string>
+    <string name="shake_random_source_current_list">Elenco attuale</string>
+    <string name="shake_random_source_current_list_desc">Scegli tra preferiti attivi, playlist, filtro, ricerca o database completo</string>
+    <string name="shake_scope_background_short">Sfondo</string>
+    <string name="shake_section_action">Azione</string>
+    <string name="shake_section_options">Opzioni</string>
+    <string name="shake_section_random_source">Origine stazione casuale</string>
+    <string name="shake_sensitivity_high_desc">Risponde a uno scuotimento più leggero</string>
+    <string name="shake_sensitivity_low_desc">Richiede uno scuotimento più deciso</string>
+    <string name="shake_sensitivity_medium_desc">Rilevamento scuotimento bilanciato</string>
+    <string name="shake_work_in_background">Anche in background / a schermo spento</string>
+    <string name="shake_work_in_background_desc">Attivo in background solo mentre la riproduzione è in corso</string>
+</resources>

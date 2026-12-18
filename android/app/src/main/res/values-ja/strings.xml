@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">名前</string>
+    <string name="detail_tags">タグ</string>
+    <string name="detail_country">国</string>
+    <string name="detail_create_shortcut">ホーム画面に追加</string>
+    <string name="detail_language">言語</string>
+    <string name="detail_weblink">ウェブリンク</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">再生</string>
+    <string name="detail_pause">一時停止</string>
+    <string name="detail_stop">停止</string>
+    <string name="detail_share">共有</string>
+    <string name="detail_play_in_AMARadio">RadiOtterで再生</string>
+
+    <string name="action_links">リンク</string>
+    <string name="action_homepage">ホームページ</string>
+    <string name="action_favorite">お気に入り</string>
+    <string name="action_starred_add">お気に入りに追加</string>
+    <string name="action_starred_remove">お気に入りから削除</string>
+
+    <string name="action_station_visit_website">ウェブサイトを表示</string>
+    <string name="action_station_copy_stream_url">ストリームURLをコピー</string>
+    <string name="action_station_share">共有</string>
+
+    <string name="action_local">ローカル</string>
+    <string name="action_skip_to_next">次へ</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_skip_to_previous">前へ</string>
+    <string name="action_resume">再開</string>
+    <string name="action_stop">停止</string>
+    <string name="action_search">検索</string>
+    <string name="action_delete">削除</string>
+    <string name="action_delete_history">履歴を削除</string>
+    <string name="action_delete_favorites">お気に入りを削除</string>
+    <string name="action_delete_stream_history">トラック履歴を消去</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_top_click">トップクリック</string>
+    <string name="action_toggle_view">表示切替</string>
+    <string name="action_top_vote">トップ投票</string>
+    <string name="action_changed_lately">最近の変更</string>
+    <string name="action_currently_playing">再生中</string>
+    <string name="action_tags">タグ</string>
+    <string name="action_countries">国/地域</string>
+    <string name="action_languages">言語</string>
+    <string name="action_edit">編集</string>
+    <string name="action_copy_info">情報をコピー</string>
+    <string name="action_rename_tab">タブ名の変更</string>
+    <string name="error_filter_name_required">まずこのフィルタータブの名前を入力してください</string>
+    <string name="confirm_delete_filter_tab">フィルター「%1$s」を削除してもよろしいですか？</string>
+    <string name="filter_empty_title">カスタムラジオ局フィードを作成</string>
+    <string name="filter_empty_desc">複数の条件を組み合わせて、自分専用の表示を作成できます。以下の項目で検索を絞り込めます：</string>
+    <string name="filter_empty_filter_by">フィルター条件</string>
+    <string name="filter_empty_filter_desc">国、ラジオ局名、タグ、または言語</string>
+    <string name="filter_empty_sort_by">並べ替え</string>
+    <string name="filter_empty_sort_desc">クリック数、アルファベット順、投票数、または最終更新日</string>
+    <string name="filter_empty_hint">上のフィールドに名前を入力して、このカスタム表示を保存しましょう！</string>
+    <string name="error_station_load">ラジオ局に接続できませんでした</string>
+    <string name="error_list_update">Radio-Browserサーバーに接続できませんでした</string>
+
+    <string name="error_no_connection">インターネット接続がありません。</string>
+    <string name="warning_volume_zero">音量がゼロです。何も聞こえない可能性があります。</string>
+
+    <string name="share_action">ラジオ局のリンクを共有&#8230;</string>
+
+    <string name="nav_item_stations">ラジオ局</string>
+    <string name="nav_item_starred">お気に入り</string>
+    <string name="nav_item_history">履歴</string>
+    <string name="nav_item_settings">設定</string>
+
+    <string name="about_version">バージョン: %1$s</string>
+    <string name="detail_star">お気に入りに追加</string>
+    <string name="detail_unstar">お気に入りから削除</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">読み込み中&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">スリープタイマー: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">指定した時間後に再生を停止</string>
+    <string name="sleep_timer_apply">適用</string>
+    <string name="sleep_timer_clear">解除</string>
+    <string name="nav_item_add_sleep">スリープタイマー</string>
+
+    <string name="nav_item_save_playlist">お気に入りをプレイリストとして書き出し</string>
+    <string name="nav_item_load_playlist">プレイリストからお気に入りを読み込み</string>
+    <string name="nav_item_save_history_playlist">履歴をプレイリストとして書き出し</string>
+    <string name="confirm_overwrite_file">ファイルを上書きしますか？</string>
+    <string name="dialog_hint_file_name">ファイル名を入力</string>
+    <string name="error_empty_field">この項目は必須です</string>
+    <string name="error_invalid_file_name">無効なファイル名です</string>
+    <string name="label_button_cancel">キャンセル</string>
+    <string name="label_button_overwrite">上書き</string>
+    <string name="notify_load_playlist_nok">プレイリストを読み込めませんでした</string>
+    <string name="notify_load_playlist_now">プレイリストを読み込み中、しばらくお待ちください…</string>
+    <string name="notify_load_playlist_ok">%1$d 局を読み込みました</string>
+    <string name="notify_save_playlist_nok">プレイリストの書き出しに失敗しました</string>
+    <string name="notify_save_playlist_now">プレイリストを書き出し中、しばらくお待ちください…</string>
+    <string name="notify_save_playlist_ok">プレイリストを書き出しました</string>
+    <string name="notify_sync_list_deleted_entries">リスト内のローカル局 %2$d 局のうち %1$d 局がサーバー上に存在しないとマークされました</string>
+
+    <string name="searchpreference_clear_history">履歴を消去</string>
+    <string name="searchpreference_no_results">結果なし</string>
+    <string name="searchpreference_search">検索&#8230;</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme_selection_title">テーマ</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_system">システムの設定に従う</string>
+    <string name="settings_compact_style">コンパクトモード</string>
+    <string name="settings_compact_style_desc_off">大きなアイコンとラジオ局の詳細を表示</string>
+    <string name="settings_compact_style_desc_on">小さなアイコンのみ表示</string>
+    <string name="settings_bottom_navigation">ボトムナビゲーション</string>
+    <string name="settings_ui_scale">UIのスケーリング</string>
+    <string name="settings_language">言語</string>
+    <string name="ui_scale_compact">コンパクト</string>
+    <string name="ui_scale_standard">システム標準</string>
+    <string name="ui_scale_large">大きく</string>
+    <string name="ui_scale_extra_large">非常に大きく</string>
+
+    <string name="settings_interaction">操作</string>
+    <string name="settings_single_use_tags">使用頻度の低いタグを表示</string>
+    <string name="settings_single_use_tags_desc_off">使用頻度の低いタグは表示されません</string>
+    <string name="settings_single_use_tags_desc_on">使用頻度の低いタグも表示されます</string>
+
+    <string name="settings_show_broken">動作しないラジオ局</string>
+    <string name="settings_show_broken_on">リストに動作しないラジオ局を表示する</string>
+    <string name="settings_show_broken_off">リストに動作しないラジオ局を表示しない</string>
+
+    <string name="settings_startup_behaviour">起動時の動作</string>
+    <string name="action_grid_view">グリッド表示</string>
+    <string name="action_list_view">リスト表示</string>
+
+    <string name="startup_action_title">起動時のアクション</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">すべてのラジオ局を表示</string>
+    <string name="startup_show_favorites">お気に入りを表示</string>
+    <string name="startup_show_history">履歴を表示</string>
+    <string name="startup_show_last_view">前回の画面を表示</string>
+
+    <string name="settings_load_icons">ラジオ局のアイコンを表示</string>
+    <string name="settings_load_icons_on">アイコンをダウンロードします</string>
+    <string name="settings_load_icons_off">アイコンをダウンロードしません</string>
+
+    <string name="settings_auto_favorite">自動お気に入り</string>
+    <string name="settings_auto_favorite_on">再生時にラジオ局を自動的にお気に入りに追加する</string>
+    <string name="settings_auto_favorite_off">再生時にラジオ局を自動的にお気に入りに追加しない</string>
+
+    <string name="settings_play">プレイヤー</string>
+    <string name="settings_auto_play_on_startup">自動再生</string>
+    <string name="settings_auto_play_on_startup_on">起動時に最後に聴いたラジオ局を再生する</string>
+    <string name="settings_auto_play_on_startup_off">起動時に最後に聴いたラジオ局を再生しない</string>
+    <string name="settings_auto_off_on_startup">自動停止</string>
+    <string name="settings_auto_off_on_startup_on">自動再生時に自動停止タイマーを使用する</string>
+    <string name="settings_auto_off_on_startup_off">自動再生時に自動停止タイマーを使用しない</string>
+    <string name="settings_auto_off_sleep_timer">自動停止タイマー</string>
+    <string name="settings_auto_off_sleep_timer_desc">%1$s 分後に再生を停止</string>
+    <string name="settings_play_external">外部プレイヤーを有効にする</string>
+    <string name="settings_play_external_desc_on">ラジオ局を外部プレイヤーで再生する</string>
+    <string name="settings_play_external_desc_off">ラジオ局をRadiOtterで再生する</string>
+    <string name="settings_equalizer">イコライザー</string>
+
+    <string name="settings_connectivity">接続</string>
+    <string name="settings_connect_timeout">接続タイムアウト</string>
+    <string name="settings_read_timeout">読み込みタイムアウト</string>
+    <string name="settings_resume_timeout">再開タイムアウト</string>
+    <string name="settings_retry_timeout">再試行タイムアウト</string>
+    <string name="settings_retry_delay">再接続の遅延</string>
+    <string name="settings_proxy">プロキシ</string>
+    <string name="settings_proxy_login">ユーザー名</string>
+    <string name="settings_proxy_password">パスワード</string>
+    <string name="settings_proxy_action_test">テスト</string>
+    <string name="settings_proxy_working">%s への接続に成功しました</string>
+    <string name="settings_proxy_not_working">%1$s への接続に失敗しました\n%2$s</string>
+    <string name="settings_proxy_invalid">プロキシの値が無効です</string>
+    <string name="ignore_proxy_settings_invalid">無効なプロキシ設定を無視しました</string>
+    <string name="settings_seconds_format">%d 秒</string>
+    <string name="settings_milliseconds_format">%d ミリ秒</string>
+
+    <string name="settings_pause_when_noisy">ヘッドセット切断時に一時停止</string>
+
+    <string name="settings_auto_resume_do_not_resume">再開しない</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">有線接続時に再開</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">有線ヘッドセット接続時に再生を再開する</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Bluetooth接続時に再開</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Bluetooth A2DPデバイス接続時に再生を再開する</string>
+
+    <string name="settings_auto_resume_on_any_connected">あらゆる接続時に再開</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi未接続時の警告</string>
+    <string name="settings_warn_no_wifi_on">Wi-Fi未接続での再生時に警告を表示する</string>
+    <string name="settings_warn_no_wifi_off">Wi-Fi未接続でも警告を表示しない</string>
+
+    <string name="notify_pre_play">接続中</string>
+    <string name="notify_play">再生中</string>
+    <string name="notify_paused">一時停止中</string>
+    <string name="notify_metered_connection">従量制接続</string>
+
+    <string name="notify_starred">ラジオ局をお気に入りに追加しました</string>
+    <string name="notify_autostarred">ラジオ局を自動的にお気に入りに追加しました</string>
+    <string name="notify_unstarred">ラジオ局をお気に入りから削除しました</string>
+    <string name="notify_deleted_favorites">お気に入りを削除しました</string>
+    <string name="notify_deleted_history">履歴を削除しました</string>
+
+    <string name="notify_open_link_failure">リンクを開くためのアプリが見つかりません</string>
+
+    <string name="notify_station_removed_from_list">1局削除しました</string>
+    <string name="action_station_removed_from_list_undo">元に戻す</string>
+
+    <string name="alert_delete_history">履歴を本当に削除しますか？</string>
+    <string name="alert_delete_favorites">すべてのお気に入りを本当に削除しますか？</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+
+    <string name="alert_select_player">プレイヤーを選択してください</string>
+    <string name="alert_select_player_name">名前</string>
+    <string name="hostname">サーバーアドレス</string>
+    <string name="port">ネットワークポート</string>
+
+    <string name="alert_press_back_to_exit">終了するにはもう一度「戻る」を押してください</string>
+
+    <string name="error_stream_url">ストリームURLの問題</string>
+    <string name="error_caching_stream">ストリームのキャッシュの問題</string>
+    <string name="error_play_stream">ストリームを再生できません</string>
+    <string name="error_stream_reconnect_timeout">ストリームへの再接続ができませんでした：タイムアウト</string>
+    <string name="warning_no_network_trying_resume">ネットワーク接続がありません。接続回復時に再開を試みます。</string>
+    <string name="giving_up_resume">再生の再開を断念しました</string>
+
+    <string name="error_grant_audiofocus">システムからオーディオフォーカスの権限が得られませんでした</string>
+
+    <string name="error_no_equalizer_found">イコライザーアプリが見つかりません</string>
+
+    <string name="player_info_status">ステータス：&#160;</string>
+    <string name="player_info_status_stopped">停止</string>
+    <string name="player_info_status_playing">再生中</string>
+    <string name="player_info_transferred">転送済みデータ: %1$s</string>
+
+    <string name="tab_player_art">アルバムアート</string>
+    <string name="tab_player_info">情報</string>
+    <string name="tab_player_history">トラック履歴</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">エラー</string>
+    <string name="station_detail_deleted_on_server">削除済み</string>
+
+    <string name="station_details_clicks">%1$d クリック</string>
+    <string name="station_details_votes">%1$d 投票</string>
+
+    <string name="image_button_disable">無効</string>
+    <string name="image_button_delete">削除</string>
+    <string name="image_button_more">詳細</string>
+    <string name="image_button_less">簡略</string>
+    <string name="image_button_repeat">リピート</string>
+    <string name="image_button_dont_repeat">リピートしない</string>
+    <string name="icon_click_trend_decreasing">人気下降中</string>
+    <string name="icon_click_trend_increasing">人気上昇中</string>
+    <string name="icon_click_trend_stable">人気安定</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% 広告なし ＆ プライバシー重視</string>
+
+    <string name="action_play_in_external">外部プレイヤーで再生</string>
+    <string name="action_choose_external_player">外部プレイヤーを選択</string>
+
+    <string name="settings_disable_battery_optimization">バックグラウンド再生</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">その他</string>
+    <string name="settings_rate_app">RadiOtterを評価</string>
+    <string name="settings_rate_app_summary">アプリが気に入ったら、Play ストアでレビューをお願いします！</string>
+    <string name="settings_rate_app_github">RadiOtterをお楽しみですか?</string>
+    <string name="settings_rate_app_github_summary">GitHub にスターを残してください!他の人がアプリを発見するのに役立ち、将来の開発をサポートします。</string>
+    <string name="settings_statistics">統計</string>
+    <string name="settings_about">RadiOtterについて</string>
+
+    <string name="description_btn_skip_to_next">次へスキップ</string>
+    <string name="description_btn_skip_to_previous">前へスキップ</string>
+
+    <string-array name="weekdays">
+        <item>日</item>
+        <item>月</item>
+        <item>火</item>
+        <item>水</item>
+        <item>木</item>
+        <item>金</item>
+        <item>土</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">ストリームURLをコピーしました</string>
+    <string name="notify_track_info_copied">トラック情報をコピーしました</string>
+
+    <string-array name="actions_station_link">
+        <item>ウェブサイトを表示</item>
+        <item>ストリームURLをコピー</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">従量制接続を検出</string>
+    <string name="alert_metered_connection_message">従量制接続では追加料金が発生する場合があります。「OK」を押して続行してください。</string>
+    <string name="nav_item_statistics">統計</string>
+    <string name="nav_item_about">について</string>
+    <string name="refresh">更新</string>
+    <string name="action_filter">フィルター</string>
+    <string name="filter_country">国</string>
+    <string name="filter_tag">タグ</string>
+    <string name="filter_language">言語</string>
+    <string name="filter_sort_by">並べ替え</string>
+    <string name="filter_reverse">逆順</string>
+    <string name="filter_apply">フィルターを適用</string>
+    <string name="sort_name">名前</string>
+    <string name="sort_votes">投票数</string>
+    <string name="sort_clicks">クリック数</string>
+    <string name="sort_lastchange">最終更新日</string>
+    <string name="filter_select_country">国を選択</string>
+    <string name="filter_select_language">言語を選択</string>
+    <string name="filter_type_tag">タグを入力&#8230;</string>
+    <string name="filter_tap_to_configure">タップして設定</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">ラジオ局のロゴ</string>
+    <string name="accessibility_favorite_selected">お気に入り、選択済み</string>
+    <string name="accessibility_favorite_not_selected">お気に入り、未選択</string>
+    <string name="accessibility_category_icon">カテゴリーアイコン</string>
+    <string name="accessibility_playing">再生中</string>
+    <string name="accessibility_menu">メニューを開く</string>
+    <string name="accessibility_search_back">検索を閉じる</string>
+    <string name="accessibility_filter_reverse">並べ替え順序を反転</string>
+    <string name="accessibility_clear_text">テキストを消去</string>
+    <string name="accessibility_back">戻る</string>
+    <string name="accessibility_configure">設定</string>
+    <string name="accessibility_close">閉じる</string>
+    <string name="accessibility_add_filter">フィルターを追加</string>
+    <string name="accessibility_station_options">ラジオ局のオプション</string>
+    <string name="not_applicable">該当なし</string>
+    <string name="accessibility_station_description">放送局：%1$s、言語：%2$s、タグ：%3$s</string>
+
+    <string name="error_no_file_manager">システム ファイル マネージャーが見つかりませんでした。ファイル エクスプローラーがインストールされ、有効になっていることを確認してください。</string>
+    <string name="error_no_browser">Web ブラウザが見つかりませんでした。このリンクを開くにはブラウザをインストールしてください。</string>
+    <string name="error_no_homepage">このラジオ局にはホームページがありません</string>
+    <string name="label_custom">カスタム</string>
+    <string name="action_add_custom">カスタムラジオ局の追加</string>
+    <string name="station_name">ラジオ局名</string>
+    <string name="stream_url">ストリームURL</string>
+    <string name="favicon_url">ラジオ局のロゴURL (Favicon)</string>
+    <string name="select_image">画像の選択</string>
+    <string name="error_invalid_url">有効な URL を入力してください</string>
+    <string name="action_save">保存</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">プレーヤーのクイックコントロール</string>
+    <string name="widget_description_full">ラジオプレーヤーとラジオ局リスト</string>
+
+    <string name="settings_auto_db_update">バックグラウンドデータ同期</string>
+    <string name="settings_auto_db_update_desc">Radio-Browser API 経由でラジオ局データベースを自動更新します (推奨)。</string>
+    <string name="settings_station_click_counter">ラジオ局クリックカウンター</string>
+    <string name="settings_station_click_counter_desc">再生イベントを匿名で共有することで、Radio-Browser 統計をサポートします。</string>
+
+    <string name="settings_remove_notification_on_stop">停止時に通知を削除する</string>
+    <string name="settings_remove_notification_on_stop_desc">再生が停止したときにメディア通知を自動的に削除します</string>
+    <string name="settings_auto_resume_audio_focus">音声フォーカスが失われた後に再開する</string>
+    <string name="settings_auto_resume_audio_focus_desc">電話、アラーム、その他の音声が停止した後、自動的に再生を再開します</string>
+
+    <string name="settings_backup_restore">バックアップと復元</string>
+    <string name="settings_export_backup">完全なバックアップを作成 (ZIP)</string>
+    <string name="settings_export_backup_desc">すべてのお気に入り、カスタム局、アイコンをZIPファイルに保存します</string>
+    <string name="settings_import_backup">バックアップを復元 (ZIP)</string>
+    <string name="settings_import_backup_desc">ZIPバックアップファイルからお気に入りとカスタム局を復元します</string>
+    <string name="backup_export_success">バックアップが正常に保存されました</string>
+    <string name="backup_export_error">バックアップの保存に失敗しました</string>
+    <string name="backup_import_success">バックアップが正常に復元されました</string>
+    <string name="backup_import_error">バックアップの復元に失敗しました</string>
+
+    <string name="database_summary_title">ローカルデータベース</string>
+    <string name="database_total_stations">ラジオ局の合計数</string>
+    <string name="database_last_sync">最終更新</string>
+    <string name="database_update_now">データベースを今すぐ更新</string>
+    <string name="database_full_update">データベースを更新</string>
+    <string name="database_syncing">同期中…</string>
+    <string name="database_downloading">ダウンロード中…</string>
+    <string name="database_stations_loaded">%1$s 局</string>
+    <string name="database_sync_channel_name">ラジオ局データベースの同期</string>
+    <string name="database_sync_success">ラジオ局データベースの更新が正常に完了しました</string>
+    <string name="database_error_no_connection">インターネット接続がありません</string>
+    <string name="database_error_no_space">ストレージの空き容量が不足しています</string>
+    <string name="database_error_failed">データベースの更新に失敗しました</string>
+
+    <string name="settings_disable_battery_optimization_desc">画面がオフの状態でも再生を継続するには、バッテリー使用量を「制限なし」に設定してください。</string>
+    <string name="battery_opt_open_settings">設定を開く</string>
+    <string name="battery_opt_later">後で</string>
+
+    <string name="cast_network_title">キャスト デバイスを探す</string>
+    <string name="cast_network_reason">Wi-Fi 上のキャスト スピーカーとテレビを検索して接続するためのローカル ネットワーク アクセスを許可します。アクセスを許可した後、もう一度「キャスト」をタップしてデバイスを選択します。</string>
+    <string name="cast_network_denied">ローカルネットワークアクセスが無効になっています。アプリ設定で近くのデバイスを許可し、もう一度「キャスト」をタップします。この電話機でのラジオ再生は引き続き利用できます。</string>
+    <string name="cast_network_settings">設定を開く</string>
+    <string name="cast_network_continue">続行</string>
+
+    <string name="action_later">後で</string>
+
+    <string name="action_open_file_location">ファイルの場所を開く</string>
+    <string name="action_record">録音</string>
+    <string name="tab_recordings">録音</string>
+    <string name="chapters">章</string>
+    <string name="error_cannot_open_file">ファイルを開けません</string>
+    <string name="error_external_player_not_found">外部オーディオプレーヤーアプリが見つかりません</string>
+    <string name="error_sharing">共有エラー</string>
+
+    <string name="accessibility_reorder">ラジオ局を移動</string>
+    <string name="action_stop_recording">録音を停止</string>
+    <string name="filter_all">すべて</string>
+    <string name="filter_date">日付</string>
+    <string name="filter_date_from">開始日</string>
+    <string name="filter_date_to">終了日</string>
+    <string name="notify_recording_saved">録音を保存しました</string>
+    <string name="timer_infinite">無制限</string>
+    <string name="accessibility_maximize_player">プレーヤーを最大化</string>
+    <string name="accessibility_minimize_player">プレーヤーを最小化</string>
+    <string name="accessibility_reorder_station">%1$s を並べ替え</string>
+    <string name="action_move_down">下へ移動</string>
+    <string name="action_move_to_top">一番上へ移動</string>
+    <string name="action_move_up">上へ移動</string>
+    <string name="action_pause_recording">録音を一時停止</string>
+    <string name="action_play_recording">録音を再生</string>
+    <string name="dialog_move_to_position_title">「%1$s」を位置に移動</string>
+    <string name="label_current_position">(現在)</string>
+    <string name="accessibility_filter_date_from">開始日: %1$s</string>
+    <string name="accessibility_filter_date_to">終了日: %1$s</string>
+    <string name="accessibility_filter_station">放送局フィルター: %1$s</string>
+    <string name="accessibility_playback_speed">再生速度 %1$s</string>
+    <string name="accessibility_seek_slider">再生位置</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">再生速度を変更</string>
+    <string name="action_clear_date_filter">日付フィルターをクリア</string>
+    <string name="action_clear_station_filter">放送局フィルターをクリア</string>
+    <string name="action_forward_15s">15秒早送り</string>
+    <string name="action_reset_playback_speed">再生速度を 1x にリセット</string>
+    <string name="action_rewind_15s">15秒巻き戻し</string>
+    <string name="action_scroll_to_top">一番上へスクロール</string>
+    <string name="dialog_replace_recording_message">「%1$s」を録音中です。現在の録音を停止して保存し、「%2$s」の録音を開始しますか？</string>
+    <string name="dialog_replace_recording_title">録音中</string>
+    <string name="filter_all_stations">すべての放送局</string>
+    <string name="filter_date_any">すべての日付</string>
+    <string name="accessibility_sleep_timer_active_remaining">有効、残り %1$s</string>
+    <string name="accessibility_filter_playlist">プレイリストフィルター: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s を削除</string>
+    <string name="accessibility_playlist_edit_stations">%1$s の放送局を編集</string>
+    <string name="accessibility_playlist_rename">%1$s の名前を変更</string>
+    <string name="action_clear_playlist_filter">プレイリストフィルターをクリア</string>
+    <string name="action_manage_station_playlists">プレイリストに追加</string>
+    <string name="action_remove_from_playlist">「%1$s」から削除</string>
+    <string name="action_scroll_to_bottom">一番下へスクロール</string>
+    <string name="favorite_list_add_stations">お気に入りを追加</string>
+    <string name="favorite_list_all">すべて</string>
+    <string name="favorite_list_assign_title">プレイリストに追加</string>
+    <string name="favorite_list_create">新しいプレイリスト</string>
+    <string name="favorite_list_delete_message">「%1$s」を削除しますか？放送局はお気に入りに残ります。</string>
+    <string name="favorite_list_delete_title">プレイリストを削除</string>
+    <string name="favorite_list_edit_stations">放送局を編集</string>
+    <string name="favorite_list_empty">このプレイリストは空です</string>
+    <string name="favorite_list_manage">プレイリストを管理</string>
+    <string name="favorite_list_name_hint">プレイリスト名</string>
+    <string name="favorite_list_none_yet">プレイリストはまだありません。お気に入りを整理するために作成しましょう。</string>
+    <string name="favorite_list_rename">プレイリスト名を変更</string>
+    <string name="action_reset">リセット</string>
+    <string name="action_station_gain">放送局の音量</string>
+    <string name="cover_art_disabled_hint">アルバムアート検索はオフです。ここをタップして MusicBrainz または Apple Music で有効にします。</string>
+    <string name="cover_art_enable_label">アルバムアート検索を有効にする</string>
+    <string name="cover_art_privacy_notice">プライバシー: 有効にすると、カバーアート取得のため現在の曲のメタデータ（アーティスト、タイトル、アルバム）が選択した外部サービス（MusicBrainz / Apple Music）に送信されます。オフにすると送信されません。</string>
+    <string name="cover_art_provider_off">オフ（放送局ロゴのみ）</string>
+    <string name="eq_active_on_playback">設定は再生開始時に適用されます</string>
+    <string name="eq_enable">イコライザーを有効にする</string>
+    <string name="eq_not_supported">このデバイスではイコライザーに対応していません</string>
+    <string name="eq_station_override">この放送局専用のイコライザー</string>
+    <string name="eq_using_global">グローバルイコライザーを使用中</string>
+    <string name="fcast_connect">接続</string>
+    <string name="fcast_connected_content_desc">FCast デバイスに接続済み</string>
+    <string name="fcast_connected_to">接続済み (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s に接続中…</string>
+    <string name="fcast_connection_failed">接続失敗: %1$s</string>
+    <string name="fcast_dialog_title">FCast デバイス</string>
+    <string name="fcast_disconnect">切断</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 または host:46899</string>
+    <string name="fcast_manual_connect_label">IP またはホスト名で接続</string>
+    <string name="fcast_manual_invalid">有効な IP アドレスまたはホスト名を入力してください</string>
+    <string name="fcast_no_devices_found">ネットワーク上に FCast レシーバーが見つかりません。</string>
+    <string name="fcast_searching">FCast レシーバーを検索中…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android でバックグラウンド再生を再開するにはメディア通知が必要です。</string>
+    <string name="settings_cast_backend">キャストプロトコル</string>
+    <string name="settings_cover_art_lookup">オンラインアルバムアート検索</string>
+    <string name="settings_volume_normalization">音量の正規化</string>
+    <string name="settings_volume_normalization_desc">ラジオ局間の音量を自動で均一化します</string>
+    <string name="station_gain_desc">この放送局の音量を調整します（自動正規化の有無に関わらず動作）</string>
+    <string name="fcast_volume">音量</string>
+    <string name="settings_android_auto_layout">Android Auto 放送局ビュー</string>
+    <string name="tab_player_cover">カバー</string>
+    <string name="track_search_group_commercial">商用 / アカウントまたはサブスクリプション</string>
+    <string name="track_search_group_free">無料 / ログイン不要</string>
+    <string name="track_search_group_open">オープン / カタログデータベース</string>
+    <string name="track_search_web">ウェブ検索</string>
+    <string name="accessibility_playlist_export">%1$s をエクスポート</string>
+    <string name="action_replace">置換</string>
+    <string name="favorite_list_export">プレイリストをエクスポート</string>
+    <string name="favorite_list_import">プレイリストをインポート</string>
+    <string name="favorite_list_import_copy">コピーとしてインポート</string>
+    <string name="favorite_list_import_exists_message">プレイリスト「%1$s」はすでに存在します。置き換えますか、それとも新しいコピーとしてインポートしますか？</string>
+    <string name="favorite_list_import_exists_title">プレイリストはすでに存在します</string>
+    <string name="favorite_list_import_target_message">%1$d 件の放送局が見つかりました。すべてのお気に入りにインポートしますか、それとも新しいプレイリストとしてインポートしますか？</string>
+    <string name="favorite_list_imported_default_name">インポートされたプレイリスト</string>
+    <string name="notify_playlist_imported">「%1$s」をインポートしました（%2$d 件の放送局）</string>
+    <string name="action_shuffle_play">ランダムな放送局を再生</string>
+    <string name="radio_browser_unreachable">現在 radio-browser.info に接続できません</string>
+    <string name="settings_show_scroll_buttons">スクロールナビゲーションボタン</string>
+    <string name="settings_show_scroll_buttons_desc">右下のナビゲーションバーに素早く上へ・下へスクロールするボタンを表示</string>
+    <string name="settings_show_shuffle_button">シャッフルボタン</string>
+    <string name="settings_show_shuffle_button_desc">右下のナビゲーションバーにランダムな放送局の再生ボタンを表示</string>
+    <string name="accessibility_recording_status_open_details">録音の詳細を表示</string>
+    <string name="action_schedule_recording">録音を予約</string>
+    <string name="dialog_replace_recording_remaining_info">現在の録音: %1$s</string>
+    <string name="recording_end_tomorrow">明日 %1$s</string>
+    <string name="recording_end_tomorrow_with_date">明日 (%1$s) %2$s</string>
+    <string name="recording_ends_at">%1$s に終了</string>
+    <string name="recording_ends_at_remaining">%1$s に終了（残り %2$s）</string>
+    <string name="recording_failed">録音に失敗しました</string>
+    <string name="recording_failed_missed">予定時刻を過ぎました</string>
+    <string name="recording_remaining">残り %1$s</string>
+    <string name="recording_status_elapsed">経過時間: %1$s</string>
+    <string name="recording_status_ends_at">終了時刻: %1$s</string>
+    <string name="recording_status_remaining">残り時間: %1$s</string>
+    <string name="recording_status_size">サイズ: %1$s</string>
+    <string name="recording_status_unlimited_detail">手動で停止するまで</string>
+    <string name="recording_switching_notification">予約録音を準備中: %1$s</string>
+    <string name="schedule_recording_battery_message">画面ロック中、バッテリー最適化によって予約録音が停止されることがあります。安定したバックグラウンド録音のため、バッテリー設定で RadiOtter を「制限なし」に設定してください。</string>
+    <string name="schedule_recording_battery_title">バックグラウンドのバッテリー制限が有効です</string>
+    <string name="schedule_recording_cancelled">予約録音をキャンセルしました</string>
+    <string name="action_choose_station">放送局を選択</string>
+    <string name="label_duration_summary">長さ: %1$s</string>
+    <string name="label_end_time">終了時刻</string>
+    <string name="schedule_recording_error_duration_long">録音時間は 24 時間を超えることはできません。</string>
+    <string name="schedule_recording_error_duration_short">録音時間は 1 分以上にしてください。</string>
+    <string name="schedule_recording_error_failed">録音を予約できませんでした。</string>
+    <string name="schedule_recording_error_no_station">先に放送局を選択してください。</string>
+    <string name="schedule_recording_error_past_time">開始時刻は未来に設定してください。</string>
+    <string name="schedule_recording_next_day_note">翌日終了 (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">放送局が選択されていません</string>
+    <string name="schedule_recording_no_stations_available">お気に入りまたは最近の放送局がありません。先に放送局を再生するか、お気に入りに追加してください。</string>
+    <string name="schedule_recording_permission_message">予約した正確な時刻に録音を開始するには、システム設定で RadiOtter の正確なアラームを許可してください。</string>
+    <string name="schedule_recording_permission_title">正確なアラームの許可が必要です</string>
+    <string name="schedule_recording_saved">録音を予約しました: %1$s (%2$s)</string>
+    <string name="label_start_time">開始時刻</string>
+    <string name="label_station">放送局</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">時計の文字盤に切り替え</string>
+    <string name="schedule_recording_time_picker_switch_to_input">キーボード入力に切り替え</string>
+    <string name="schedule_recording_upcoming_title">予約済みの録音</string>
+    <string name="accessibility_date_disabled_repeat">リピートが有効なため、日付は無効です</string>
+    <string name="action_add_alarm">アラームを追加</string>
+    <string name="action_alarm">アラーム</string>
+    <string name="label_duration">長さ</string>
+    <string name="label_hours">時間</string>
+    <string name="label_minutes">分</string>
+    <string name="label_play_audio">オーディオを再生</string>
+    <string name="label_start_date">開始日</string>
+    <string name="alarm_fallback_tone_message">放送局を再生できませんでした。アラーム音を再生しています。</string>
+    <string name="settings_skip_queue_after_restart">再起動後の前へ/次へ</string>
+    <string name="settings_skip_queue_history">再生履歴（クラシック）</string>
+    <string name="settings_skip_queue_source">放送局が再生されたリスト</string>
+    <string name="action_audio_output">音声出力</string>
+    <string name="action_exit_fullscreen">全画面表示を終了</string>
+    <string name="action_fullscreen_cover">全画面カバー</string>
+    <string name="action_open_in_new_window">新しいウィンドウで開く</string>
+    <string name="audio_output_open_system_settings">Bluetooth とオーディオの設定</string>
+    <string name="drc_mode_gentle">バランス</string>
+    <string name="drc_mode_gentle_desc">日常のリスニングに適した控えめなコンプレッション</string>
+    <string name="drc_mode_night">ナイトモード</string>
+    <string name="drc_mode_night_desc">突然の大音量への強いコンプレッション</string>
+    <string name="drc_mode_off">オフ</string>
+    <string name="drc_mode_off_desc">元のダイナミックレンジをそのまま維持</string>
+    <string name="drc_not_supported">この端末はダイナミックレンジ圧縮に対応していません</string>
+    <string name="drc_station_use_global">全体設定を使用</string>
+    <string name="drc_station_use_global_summary">全体: %1$s</string>
+    <string name="settings_drc_desc">突然の音量の急上昇を滑らかにします（静かな番組中の大音量のCMなど）</string>
+    <string name="settings_drc_title">ダイナミックレンジ圧縮</string>
+    <string name="label_high">高</string>
+    <string name="label_low">低</string>
+    <string name="label_medium">中</string>
+    <string name="label_sensitivity">感度</string>
+    <string name="settings_shake_title">シェイクジェスチャー</string>
+    <string name="shake_action_next">次の放送局</string>
+    <string name="shake_action_next_desc">現在のリストの次の放送局に移動します</string>
+    <string name="shake_action_off">オフ</string>
+    <string name="shake_action_random">ランダムな放送局</string>
+    <string name="shake_action_random_desc">ランダムな放送局を再生します（TalkBack での高速な移動にも役立ちます）</string>
+    <string name="shake_haptic_feedback">触覚フィードバック</string>
+    <string name="shake_haptic_feedback_desc">シェイクを検知したときに短い振動で知らせます</string>
+    <string name="shake_ignore_while_recording">録音中は無視</string>
+    <string name="shake_ignore_while_recording_desc">録音中の誤った放送局変更を防ぎます</string>
+    <string name="shake_ignored_recording_active">録音中のためシェイクは無視されました</string>
+    <string name="shake_random_source_all_stations">すべての放送局</string>
+    <string name="shake_random_source_all_stations_desc">常にすべての放送局データベースからランダムに選択します</string>
+    <string name="shake_random_source_current_list">現在のリスト</string>
+    <string name="shake_random_source_current_list_desc">現在のお気に入り、プレイリスト、フィルター、検索、または全データベースから選択します</string>
+    <string name="shake_scope_background_short">バックグラウンド</string>
+    <string name="shake_section_action">アクション</string>
+    <string name="shake_section_options">オプション</string>
+    <string name="shake_section_random_source">ランダム放送局の選択元</string>
+    <string name="shake_sensitivity_high_desc">より軽い揺れにも反応します</string>
+    <string name="shake_sensitivity_low_desc">よりしっかりとした揺れが必要です</string>
+    <string name="shake_sensitivity_medium_desc">バランスの取れたシェイク検知</string>
+    <string name="shake_work_in_background">バックグラウンド / 画面オフ時も有効</string>
+    <string name="shake_work_in_background_desc">再生中の場合のみバックグラウンドで有効になります</string>
+</resources>

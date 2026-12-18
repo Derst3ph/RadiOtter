@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Аталышы</string>
+    <string name="detail_tags">Тегдер</string>
+    <string name="detail_country">Өлкө</string>
+    <string name="detail_create_shortcut">Башкы экранга кошуу</string>
+    <string name="detail_language">Тিল</string>
+    <string name="detail_weblink">Веб-шилтеме</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Ойнотуу</string>
+    <string name="detail_pause">Тыныгуу</string>
+    <string name="detail_stop">Токтотуу</string>
+    <string name="detail_share">Бөлүшүү</string>
+    <string name="detail_play_in_AMARadio">RadiOtter аркылуу ойнотуу</string>
+
+    <string name="action_links">Шилтемелер</string>
+    <string name="action_homepage">Башкы бет</string>
+    <string name="action_favorite">Тандалған</string>
+    <string name="action_starred_add">Тандалгандарга кошуу</string>
+    <string name="action_starred_remove">Тандалгандардан өчүрүү</string>
+
+    <string name="action_station_visit_website">Веб-сайтка өтүү</string>
+    <string name="action_station_copy_stream_url">Агым URL\'ин көчүрүү</string>
+    <string name="action_station_share">Бөлүшүү</string>
+
+    <string name="action_local">Жергиликтүү</string>
+    <string name="action_skip_to_next">Кийинки</string>
+    <string name="action_pause">Тыныгуу</string>
+    <string name="action_skip_to_previous">Мурунку</string>
+    <string name="action_resume">Улантуу</string>
+    <string name="action_stop">Токтотуу</string>
+    <string name="action_search">Издөө</string>
+    <string name="action_delete">Өчүрүү</string>
+    <string name="action_delete_history">Тарыхты өчүрүү</string>
+    <string name="action_delete_favorites">Бардык тандалгандарды өчүрүү</string>
+    <string name="action_delete_stream_history">Ырлар тарыхын тазалоо</string>
+    <string name="action_ok">ОК</string>
+    <string name="action_cancel">Баш тартуу</string>
+    <string name="action_top_click">Эң көп угулгандар</string>
+    <string name="action_toggle_view">Көрүнүштү алмаштыруу</string>
+    <string name="action_top_vote">Эң көп добуш алгандар</string>
+    <string name="action_changed_lately">Акыркы өзгөртүлгөндөр</string>
+    <string name="action_currently_playing">Азыр ойноп жатат</string>
+    <string name="action_tags">Тегдер</string>
+    <string name="action_countries">Өлкөлөр/Аймактар</string>
+    <string name="action_languages">Тилдер</string>
+    <string name="action_edit">Өзгөртүү</string>
+    <string name="action_copy_info">Маалыматты көчүрүү</string>
+    <string name="action_rename_tab">Өтмөк атын өзгөртүү</string>
+
+    <string name="error_filter_name_required">Адегенде бул чыпка өтмөгүнүн атын киргизиңиз</string>
+    <string name="confirm_delete_filter_tab">\"%1$s\" чыпкасын өчүрүүнү каалайсызбы?</string>
+    <string name="filter_empty_title">Өзүңүздүн радиостанциялар тизмесин түзүңүз</string>
+    <string name="filter_empty_desc">Бир нече критерийлерди бириктирүү аркылуу жекелештирилген көрүнүш түзүңүз. Издөөнү төмөнкүлөр боюнча чектесеңиз болот:</string>
+    <string name="filter_empty_filter_by">Чыпкалоо:</string>
+    <string name="filter_empty_filter_desc">Өлкө, Радиостанция аты, Тегдер же Тил</string>
+    <string name="filter_empty_sort_by">Сорттоо:</string>
+    <string name="filter_empty_sort_desc">Чиртүүлөр, Алфавит, Добуштар же Акыркы өзгөрүү</string>
+    <string name="filter_empty_hint">Бул көрүнүштү сактоо үчүн жогорудагы талаага ат киргизиңиз!</string>
+
+    <string name="error_station_load">Радиостанцияга туташуу мүмкүн болбоду</string>
+    <string name="error_list_update">Radio-Browser серверине туташуу мүмкүн болбоду</string>
+
+    <string name="error_no_connection">Интернет байланышы жок.</string>
+    <string name="warning_volume_zero">Үн деңгээли нөлгө барабар. Эч нерсе угулбай калышы мүмкүн.</string>
+
+    <string name="share_action">Радиостанция шилтемесин бөлүшүү…</string>
+
+    <string name="nav_item_stations">Радиостанциялар</string>
+    <string name="nav_item_starred">Тандалгандар</string>
+    <string name="nav_item_history">Тарых</string>
+    <string name="nav_item_settings">Орнотуулар</string>
+
+    <string name="about_version">Версия: %1$s</string>
+    <string name="detail_star">Тандалгандарга кошуу</string>
+    <string name="detail_unstar">Тандалгандардан өчүрүү</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Жүктөлүүдө…</string>
+
+    <string name="sleep_timer" formatted="true">Уктоо таймери: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Тандалган убакыттан кийин ойнотууну токтотуу</string>
+    <string name="sleep_timer_apply">Колдонуу</string>
+    <string name="sleep_timer_clear">Тазалоо</string>
+    <string name="nav_item_add_sleep">Уктоо таймери</string>
+
+    <string name="nav_item_save_playlist">Тандалгандарды плейлист катары экспорттоо</string>
+    <string name="nav_item_load_playlist">Плейлисттен тандалгандарды импорттоо</string>
+    <string name="nav_item_save_history_playlist">Тарыхты плейлист катары экспорттоо</string>
+    <string name="confirm_overwrite_file">Файлды кайра жазуу керекпи?</string>
+    <string name="dialog_hint_file_name">Файл атын киргизиңиз</string>
+    <string name="error_empty_field">Бул талаа милдеттүү түрдө толтурулуусу керек</string>
+    <string name="error_invalid_file_name">Жараксыз файл аты</string>
+    <string name="label_button_cancel">Баш тартуу</string>
+    <string name="label_button_overwrite">Кайра жазуу</string>
+    <string name="notify_load_playlist_nok">%1$s&#47;%2$s ичинен импорттоо мүмкүн болбоду</string>
+    <string name="notify_load_playlist_now">%1$s&#47;%2$s ичинен импорттолууда, күтө туруңуз.</string>
+    <string name="notify_load_playlist_ok">%2$s&#47;%3$s ичинен %1$d радиостанция импорттолду</string>
+    <string name="notify_save_playlist_nok">%1$s&#47;%2$s ичине экспорттоо мүмкүн болбоду</string>
+    <string name="notify_save_playlist_now">%1$s&#47;%2$s ичине экспорттолууда, күтө туруңуз.</string>
+    <string name="notify_save_playlist_ok">%1$s&#47;%2$s ичине ийгиликтүү экспорттолду</string>
+    <string name="notify_sync_list_deleted_entries">Тизмедеги %2$d жергиликтүү радиостанциянын %1$d серверде жок деп белгиленди</string>
+
+    <string name="searchpreference_clear_history">Тарыхты тазалоо</string>
+    <string name="searchpreference_no_results">Натыйжалар жок</string>
+    <string name="searchpreference_search">Издөө…</string>
+    <string name="settings_appearance">Тышкы көрүнүшү</string>
+    <string name="settings_theme_selection_title">Тема</string>
+    <string name="theme_light">Жарык</string>
+    <string name="theme_dark">Карангы</string>
+    <string name="theme_system">Жүйө боюнча</string>
+    <string name="settings_compact_style">Чакан режим</string>
+    <string name="settings_compact_style_desc_off">Радиостанция маалыматтары бар чоң сөлөкөт</string>
+    <string name="settings_compact_style_desc_on">Маалыматтарсыз кичинекей сөлөкөт</string>
+    <string name="settings_bottom_navigation">Төмөнкү навигация</string>
+    <string name="settings_ui_scale">UI масштабдоо</string>
+    <string name="settings_language">Тил</string>
+    <string name="ui_scale_compact">Чакан</string>
+    <string name="ui_scale_standard">Жүйөлүк стандарт</string>
+    <string name="ui_scale_large">Чоң</string>
+    <string name="ui_scale_extra_large">Өтө чоң</string>
+
+    <string name="settings_interaction">Өз ара аракеттенүү</string>
+    <string name="settings_single_use_tags">Сейрек колдонулган тегдерди көрсөтүү</string>
+    <string name="settings_single_use_tags_desc_off">Сейрек колдонулган тегдер көрсөтүлбөйт</string>
+    <string name="settings_single_use_tags_desc_on">Сейрек колдонулган тегдер көрсөтүлөт</string>
+
+    <string name="settings_show_broken">Иштебеген радиостанциялар</string>
+    <string name="settings_show_broken_on">Тизмелерде иштебеген радиостанцияларды көрсөтүү</string>
+    <string name="settings_show_broken_off">Тизмелерде иштебеген радиостанцияларды көрсөтпөө</string>
+
+    <string name="settings_startup_behaviour">Иске қосу аракеттери</string>
+    <string name="action_grid_view">Торчо көрүнүшү</string>
+    <string name="action_list_view">Тизме көрүнүшү</string>
+
+    <string name="startup_action_title">Иске қосу аракеттери</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Бардык радиостанцияларды көрсөтүү</string>
+    <string name="startup_show_favorites">Тандалгандарды көрсөтүү</string>
+    <string name="startup_show_history">Тарыхты көрсөтүү</string>
+    <string name="startup_show_last_view">Акыркы көрүнүш</string>
+
+    <string name="settings_load_icons">Радиостанция сөлөкөттөрүн көрсөтүү</string>
+    <string name="settings_load_icons_on">Сөлөкөттөр жүктөлөт</string>
+    <string name="settings_load_icons_off">Сөлөкөттөр жүктөлбөйт</string>
+
+    <string name="settings_auto_favorite">Авто-тандалган</string>
+    <string name="settings_auto_favorite_on">Ойнотуу учурунда радиостанцияларды автоматтык түрдө тандалгандарга кошуу</string>
+    <string name="settings_auto_favorite_off">Ойнотуу учурунда радиостанцияларды автоматтык түрдө тандалгандарга кошпоо</string>
+
+    <string name="settings_play">Ойноткуч</string>
+    <string name="settings_auto_play_on_startup">Авто-ойнотуу</string>
+    <string name="settings_auto_play_on_startup_on">Иске кошууда акыркы радиостанцияны ойнотуу</string>
+    <string name="settings_auto_play_on_startup_off">Иске кошууда акыркы радиостанцияны ойнотпоо</string>
+    <string name="settings_auto_off_on_startup">Авто-токтотуу</string>
+    <string name="settings_auto_off_on_startup_on">Авто-ойнотуу менен бирге авто-токтотуу таймерин колдонуу</string>
+    <string name="settings_auto_off_on_startup_off">Авто-ойнотуу менен бирге авто-токтотуу таймерин колдонбоо</string>
+    <string name="settings_auto_off_sleep_timer">Авто-токтотуу таймери</string>
+    <string name="settings_auto_off_sleep_timer_desc">%1$s минуттан кийин ойнотууну токтотуу</string>
+    <string name="settings_play_external">Тышкы ойноткучту күйгүзүү</string>
+    <string name="settings_play_external_desc_on">Радиостанцияларды тышкы ойноткуч менен ойнотуу</string>
+    <string name="settings_play_external_desc_off">Радиостанцияларды RadiOtter аркылуу ойнотуу</string>
+    <string name="settings_equalizer">Эквалайзер</string>
+
+    <string name="settings_connectivity">Байланыш</string>
+    <string name="settings_connect_timeout">Байланыш күтүү убактысы</string>
+    <string name="settings_read_timeout">Окуу күтүү убактысы</string>
+    <string name="settings_resume_timeout">Улантуу күтүү убактысы</string>
+    <string name="settings_retry_timeout">Кайра аракет кылуу күтүү убактысы</string>
+    <string name="settings_retry_delay">Кайра туташуу кечигүүсү</string>
+    <string name="settings_proxy">Прокси</string>
+    <string name="settings_proxy_login">Колдонуучу аты</string>
+    <string name="settings_proxy_password">Сыр сөз</string>
+    <string name="settings_proxy_action_test">Сыноо</string>
+    <string name="settings_proxy_working">%s туташуусу ийгиликтүү болду</string>
+    <string name="settings_proxy_not_working">%1$s туташуусу оңунан чыкпады\n%2$s</string>
+    <string name="settings_proxy_invalid">Прокси үчүн киргизилген маанилер жараксыз</string>
+    <string name="ignore_proxy_settings_invalid">Жараксыз прокси параметрлери этибарга алынбады</string>
+    <string name="settings_seconds_format">%d секунд</string>
+    <string name="settings_milliseconds_format">%d миллисекунд</string>
+
+    <string name="settings_pause_when_noisy">Кулакчын ажыратылганда тыныгуу</string>
+
+    <string name="settings_auto_resume_do_not_resume">Улантпоо</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Симдүү байланышта улантуу</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Симдүү кулакчын туташтырылганда ойнотууну улантуу</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Bluetooth байланышында улантуу</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Bluetooth A2DP түзмөгү туташтырылганда ойнотууну улантуу</string>
+
+    <string name="settings_auto_resume_on_any_connected">Каалаган байланышта улантуу</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi жок кезде ескертүү</string>
+    <string name="settings_warn_no_wifi_on">Wi-Fi байланышысыз ойноткондо ескертүү</string>
+    <string name="settings_warn_no_wifi_off">Wi-Fi байланышы жок болсо да ескертүү бербөө</string>
+
+    <string name="notify_pre_play">Туташууда</string>
+    <string name="notify_play">Ойноп жатат</string>
+    <string name="notify_paused">Тыныгууда</string>
+    <string name="notify_metered_connection">Лимиттелген байланыш</string>
+
+    <string name="notify_starred">Радиостанция тандалгандарга кошулду</string>
+    <string name="notify_autostarred">Радиостанция автоматтык түрдө тандалгандарга кошулду</string>
+    <string name="notify_unstarred">Радиостанция тандалгандардан өчүрүлдү</string>
+    <string name="notify_deleted_favorites">Тандалгандар өчүрүлдү</string>
+    <string name="notify_deleted_history">Тарых өчүрүлдү</string>
+
+    <string name="notify_open_link_failure">Шилтемени ачуу үчүн тиркеме табылбады</string>
+
+    <string name="notify_station_removed_from_list">1 радиостанция өчүрүлдү</string>
+    <string name="action_station_removed_from_list_undo">БАРДЫГЫН ИЗИНЕ КАЙТАРУУ</string>
+
+    <string name="alert_delete_history">Чын эле тарыхты өчүрүүнү каалайсызбы?</string>
+    <string name="alert_delete_favorites">Чын эле бардык тандалгандарды өчүрүүнү каалайсызбы?</string>
+    <string name="yes">Ооба</string>
+    <string name="no">Жок</string>
+
+    <string name="alert_select_player">Ойноткучту тандаңыз</string>
+    <string name="alert_select_player_name">Аталышы</string>
+    <string name="hostname">Сервер дареги</string>
+    <string name="port">Тармактык порт</string>
+
+    <string name="alert_press_back_to_exit">Çыгуу үчүн \"Артка\" баскычын дагы бир жолу басыңыз</string>
+
+    <string name="error_stream_url">Агым URL дарегинде ката бар</string>
+    <string name="error_caching_stream">Агымды кэштоодо ката бар</string>
+    <string name="error_play_stream">Агымды ойнотуу мүмкүн эмес</string>
+    <string name="error_stream_reconnect_timeout">Агымга кайра туташуу мүмкүн болбоду: убакыт бүттү</string>
+    <string name="warning_no_network_trying_resume">Тармактык байланыш жок. Байланыш калыбына келгенде улантууга аракет кылынат.</string>
+    <string name="giving_up_resume">Ойнотууну улантуу аракетинен баш тартуу</string>
+
+    <string name="error_grant_audiofocus">Жүйө аудио фокус сурамдамасын кабыл албады</string>
+
+    <string name="error_no_equalizer_found">Эквалайзер тиркемеси табылбады</string>
+
+    <string name="player_info_status">Абалы:&#160;</string>
+    <string name="player_info_status_stopped">токтотулду</string>
+    <string name="player_info_status_playing">ойноп жатат</string>
+    <string name="player_info_transferred">Берилген деректер: %1$s</string>
+
+    <string name="tab_player_art">Альбом мукабасы</string>
+    <string name="tab_player_info">Маалымат</string>
+    <string name="tab_player_history">Ырлар тарыхы</string>
+
+    <string name="station_detail_bitrate">%1$d kbps</string>
+    <string name="station_detail_broken">ИШТЕБЕЙТ</string>
+    <string name="station_detail_deleted_on_server">ӨЧҮРҮЛГӨН</string>
+
+    <string name="station_details_clicks">%1$d чиртүү</string>
+    <string name="station_details_votes">%1$d добуш</string>
+
+    <string name="image_button_disable">Өчүрүү</string>
+    <string name="image_button_delete">Өчүрүү</string>
+    <string name="image_button_more">Көбүрөөк</string>
+    <string name="image_button_less">Азыраак</string>
+    <string name="image_button_repeat">Каайталоо</string>
+    <string name="image_button_dont_repeat">Каайталабоо</string>
+    <string name="icon_click_trend_decreasing">Популярдуулугу төмөндөөдө</string>
+    <string name="icon_click_trend_increasing">Популярдуулугу өсүүдө</string>
+    <string name="icon_click_trend_stable">Популярдуулугу туруктуу</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Жарнамасыз &amp; Купуя</string>
+
+    <string name="action_play_in_external">Тышкы ойноткучта ойнотуу</string>
+    <string name="action_choose_external_player">Тышкы ойноткучту тандоо</string>
+
+    <string name="settings_disable_battery_optimization">Фондук режимде ойнотуу</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Башкалар</string>
+    <string name="settings_rate_app">RadiOtter\'го баа берүү</string>
+    <string name="settings_rate_app_summary">Эгер тиркеме сизге жакса, Play Store\'до пикир калтырыңыз!</string>
+    <string name="settings_rate_app_github">RadiOtter жагып жатабы?</string>
+    <string name="settings_rate_app_github_summary">GitHub\'до жылдызча калтырыңыз! Бул башкаларга тиркемени табууга жардам берет жана келечектеги өнүгүүнү колдойт.</string>
+    <string name="settings_statistics">Статистика</string>
+    <string name="settings_about">RadiOtter жөнүндө</string>
+
+    <string name="description_btn_skip_to_next">Кийинкиге өтүү</string>
+    <string name="description_btn_skip_to_previous">Мурункуга өтүү</string>
+
+    <string-array name="weekdays">
+        <item>Жш</item>
+        <item>Дш</item>
+        <item>Шш</item>
+        <item>Шр</item>
+        <item>Бш</item>
+        <item>Жм</item>
+        <item>Иш</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Агым URL дареги ийгиликтүү көчүрүлдү</string>
+    <string name="notify_track_info_copied">Ыр маалыматы сәтті көчүрүлдү</string>
+
+    <string-array name="actions_station_link">
+        <item>Веб-сайтка өтүү</item>
+        <item>Агым URL\'ин көчүрүү</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Лимиттелген байланыш аныкталды</string>
+    <string name="alert_metered_connection_message">Лимиттелген байланыш кошумча акы алып келиши мүмкүн, улантуу үчүн \'ОК\' басыңыз.</string>
+    <string name="nav_item_statistics">Статистика</string>
+    <string name="nav_item_about">Жөнүндө</string>
+    <string name="refresh">Жаңыртуу</string>
+    <string name="action_filter">Чыпка</string>
+    <string name="filter_country">Өлкө</string>
+    <string name="filter_tag">Тег</string>
+    <string name="filter_language">Тил</string>
+    <string name="filter_sort_by">Сорттоо</string>
+    <string name="filter_reverse">Тескери тартипте</string>
+    <string name="filter_apply">Чыпканы колдонуу</string>
+    <string name="sort_name">Аталышы</string>
+    <string name="sort_votes">Добуштар</string>
+    <string name="sort_clicks">Чиртүүлөр</string>
+    <string name="sort_lastchange">Акыркы өзгөрүү</string>
+    <string name="filter_select_country">Өлкөнү тандаңыз</string>
+    <string name="filter_select_language">Тилди тандаңыз</string>
+    <string name="filter_type_tag">Тегди киргизиңиз…</string>
+    <string name="filter_tap_to_configure">Орнотуу үчүн басыңыз</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Радиостанция логотиби</string>
+    <string name="accessibility_favorite_selected">Тандалган, тандалды</string>
+    <string name="accessibility_favorite_not_selected">Тандалган, тандалган жок</string>
+    <string name="accessibility_category_icon">Категория сөлөкөтү</string>
+    <string name="accessibility_playing">Азыр ойноп жатат</string>
+    <string name="accessibility_menu">Мენიну ачуу</string>
+    <string name="accessibility_search_back">Издөөнү жабуу</string>
+    <string name="accessibility_filter_reverse">Сорттоо тартибин өзгөртүү</string>
+    <string name="accessibility_clear_text">Текстти тазалоо</string>
+    <string name="accessibility_back">Артқа</string>
+    <string name="accessibility_configure">Конфигурациялоо</string>
+    <string name="accessibility_close">Жабуу</string>
+    <string name="accessibility_add_filter">Чыпка кошуу</string>
+    <string name="accessibility_station_options">Радиостанция параметрлери</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">Радиостанция: %1$s, Тил: %2$s, Тегдер: %3$s</string>
+
+    <string name="error_no_file_manager">Жүйөлүк файл менеджери табылбады. Файл издегич орнотулганын текшериңиз.</string>
+    <string name="error_no_browser">Веб-браузер табылбады. Шилтемени ачуу үчүн браузер орнотуңуз.</string>
+    <string name="error_no_homepage">Бул радиостанциянын башкы бети жок</string>
+    <string name="label_custom">Колдонуучу</string>
+    <string name="action_add_custom">Колдонуучу радиостанциясын кошуу</string>
+    <string name="station_name">Радиостанция аты</string>
+    <string name="stream_url">Ағым URL</string>
+    <string name="favicon_url">Станция логотибинин URL-и (Favicon)</string>
+    <string name="select_image">Сүрөттү тандаңыз</string>
+    <string name="error_invalid_url">Жарактуу URL киргизиңиз</string>
+    <string name="action_save">Сактоо</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Жылдам ойноткучту башкаруу</string>
+    <string name="widget_description_full">Ойноткуч жана радиостанциялар тизмеси</string>
+
+    <string name="settings_auto_db_update">Фондук маалыматтарды синхрондоштуруу</string>
+    <string name="settings_auto_db_update_desc">Radio-Browser API аркылуу радиостанциялар маалымат базасын автоматтык түрдө жаңыртуу (сунушталат).</string>
+    <string name="settings_station_click_counter">Радиостанция басуу эсептегичи</string>
+    <string name="settings_station_click_counter_desc">Ойнотуу окуяларын анонимдүү түрдө бөлүшүү аркылуу Radio-Browser статистикасын колдоңуз.</string>
+
+    <string name="settings_remove_notification_on_stop">Токтотулганда эскертмени өчүрүү</string>
+    <string name="settings_remove_notification_on_stop_desc">Ойнотуу токтотулганда медиа эскертмесин автоматтык түрдө жабуу</string>
+    <string name="settings_auto_resume_audio_focus">Аудио фокусун жоготкондон кийин улантуу</string>
+    <string name="settings_auto_resume_audio_focus_desc">Телефон чалууларынан, ойготкучтардан кийин ойнотууну автоматтык түрдө улантуу</string>
+
+    <string name="settings_backup_restore">Резервдик көчүрүү жана калыбына келтирүү</string>
+    <string name="settings_export_backup">Толук резервдик көчүрмө түзүү (ZIP)</string>
+    <string name="settings_export_backup_desc">Бардык тандалгандарды, колдонуучу станцияларын жана сөлөкөттөрдү ZIP файлына сактайт</string>
+    <string name="settings_import_backup">Резервдик көчүрмөнү калыбына келтирүү (ZIP)</string>
+    <string name="settings_import_backup_desc">ZIP резервдик көчүрмө файлынан тандалгандарды жана колдонуучу станцияларын калыбына келтирет</string>
+    <string name="backup_export_success">Резервдик көчүрмө ийгиликтүү сакталды</string>
+    <string name="backup_export_error">Резервдик көчүрмөнү сактоо мүмкүн болбоду</string>
+    <string name="backup_import_success">Резервдик көчүрмө ийгиликтүү калыбына келтирилди</string>
+    <string name="backup_import_error">Резервдик көчүрмөнү калыбына келтирүү мүмкүн болбоду</string>
+
+    <string name="database_summary_title">Жергиликтүү маалымат базасы</string>
+    <string name="database_total_stations">Бардыгы радиостанциялар</string>
+    <string name="database_last_sync">Акыркы жаңыртуу</string>
+    <string name="database_update_now">Маалымат базасын азыр жаңыртуу</string>
+    <string name="database_full_update">Маалымат базасын жаңыртуу</string>
+    <string name="database_syncing">Синхрондоштурулууда…</string>
+    <string name="database_downloading">Жүктөлүүдө…</string>
+    <string name="database_stations_loaded">%1$s радиостанция</string>
+    <string name="database_sync_channel_name">Радиостанциялар маалымат базасын синхрондоштуруу</string>
+    <string name="database_sync_success">Станциялар маалымат базасын жаңыртуу ийгиликтүү аяктады</string>
+    <string name="database_error_no_connection">Интернет байланышы жок</string>
+    <string name="database_error_no_space">Дискте бош орун жетишсиз</string>
+    <string name="database_error_failed">Маалымат базасын жаңыртуу оңунан чыкпады</string>
+
+    <string name="settings_disable_battery_optimization_desc">Экран өчүк кезде ойнотууну улантуу үчүн батареяны колдонууну \'Unrestricted\' абалына коюңуз.</string>
+    <string name="battery_opt_open_settings">Орнотууларды ачуу</string>
+    <string name="battery_opt_later">Кийинчерээк</string>
+
+    <string name="cast_network_title">Cast түзмөктөрүн табыңыз</string>
+    <string name="cast_network_reason">Wi-Fi аркылуу Cast динамиктерин жана сыналгыларын таап, аларга туташуу үчүн жергиликтүү тармакка кирүүгө уруксат бериңиз. Кирүүгө уруксат бергенден кийин, түзмөктү тандоо үчүн Тышкы экранга чыгарууну кайра таптаңыз.</string>
+    <string name="cast_network_denied">Жергиликтүү тармакка кирүү өчүрүлгөн. Колдонмонун жөндөөлөрүнөн Nearby түзмөктөрүнө уруксат берип, андан соң Тышкы экранга чыгарууга кайра таптаңыз. Бул телефондо радио ойнотуу жеткиликтүү бойдон калууда.</string>
+    <string name="cast_network_settings">Жөндөөлөрдү ачыңыз</string>
+    <string name="cast_network_continue">Улантуу</string>
+
+    <string name="action_later">Кийинчерээк</string>
+
+    <string name="action_open_file_location">Файлдын жайгашкан жерин ачуу</string>
+    <string name="action_record">Жаздыруу</string>
+    <string name="tab_recordings">Жазуулар</string>
+    <string name="chapters">Бөлүмдөр</string>
+    <string name="error_cannot_open_file">Файлды ачуу мүмкүн эмес</string>
+    <string name="error_external_player_not_found">Тышкы аудио ойноткуч колдонмо табылган жок</string>
+    <string name="error_sharing">Бөлүшүү катасы</string>
+
+    <string name="accessibility_reorder">Станцияны жылдыруу</string>
+    <string name="action_stop_recording">Жаздырууну токтотуу</string>
+    <string name="filter_all">Баары</string>
+    <string name="filter_date">Күнү</string>
+    <string name="filter_date_from">Баштап</string>
+    <string name="filter_date_to">Чейин</string>
+    <string name="notify_recording_saved">Жаздыруу сакталды</string>
+    <string name="timer_infinite">Чексиз</string>
+    <string name="accessibility_maximize_player">Ойноткучту чоңойтуу</string>
+    <string name="accessibility_minimize_player">Ойноткучту кичирейтүү</string>
+    <string name="accessibility_reorder_station">%1$s иретин өзгөртүү</string>
+    <string name="action_move_down">Төмөн жылдыруу</string>
+    <string name="action_move_to_top">Эң жогоруга жылдыруу</string>
+    <string name="action_move_up">Жогору жылдыруу</string>
+    <string name="action_pause_recording">Жаздырууну тындыруу</string>
+    <string name="action_play_recording">Жаздырууну ойнотуу</string>
+    <string name="dialog_move_to_position_title">"%1$s" абалына жылдыруу</string>
+    <string name="label_current_position">(учурдагы)</string>
+    <string name="accessibility_filter_date_from">Датадан баштап: %1$s</string>
+    <string name="accessibility_filter_date_to">Датага чейин: %1$s</string>
+    <string name="accessibility_filter_station">Станция чыпкасы: %1$s</string>
+    <string name="accessibility_playback_speed">Ойнотуу ылдамдыгы %1$s</string>
+    <string name="accessibility_seek_slider">Ойнотуу абалы</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Ойнотуу ылдамдыгын өзгөртүү</string>
+    <string name="action_clear_date_filter">Дата чыпкасын тазалоо</string>
+    <string name="action_clear_station_filter">Станция чыпкасын тазалоо</string>
+    <string name="action_forward_15s">15 секунд алдыга</string>
+    <string name="action_reset_playback_speed">Ойнотуу ылдамдыгын 1x абалына келтирүү</string>
+    <string name="action_rewind_15s">15 секунд артка</string>
+    <string name="action_scroll_to_top">Эң жогоруга сыдыруу</string>
+    <string name="dialog_replace_recording_message">Учурда "%1$s" жазылып жатат. Учурдагы жаздырууну токтотуп, сактап, "%2$s" жаздырууну баштагыңыз келеби?</string>
+    <string name="dialog_replace_recording_title">Жаздыруу жүрүп жатат</string>
+    <string name="filter_all_stations">Бардык станциялар</string>
+    <string name="filter_date_any">Каалаган дата</string>
+    <string name="accessibility_sleep_timer_active_remaining">Активдүү, %1$s калды</string>
+    <string name="accessibility_filter_playlist">Ойнотмо тизме чыпкасы: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s өчүрүү</string>
+    <string name="accessibility_playlist_edit_stations">%1$s ичиндеги станцияларды түзөтүү</string>
+    <string name="accessibility_playlist_rename">%1$s атын өзгөртүү</string>
+    <string name="action_clear_playlist_filter">Ойнотмо тизме чыпкасын тазалоо</string>
+    <string name="action_manage_station_playlists">Ойнотмо тизмеге кошуу</string>
+    <string name="action_remove_from_playlist">"%1$s" тизмесинен алып салуу</string>
+    <string name="action_scroll_to_bottom">Төмөнгө сыдыруу</string>
+    <string name="favorite_list_add_stations">Сүйүктүүлөрдү кошуу</string>
+    <string name="favorite_list_all">Баары</string>
+    <string name="favorite_list_assign_title">Ойнотмо тизмелерге кошуу</string>
+    <string name="favorite_list_create">Жаңы ойнотмо тизме</string>
+    <string name="favorite_list_delete_message">"%1$s" өчүрүлсүнбү? Станцияларыңыз Сүйүктүүлөрдө кала берет.</string>
+    <string name="favorite_list_delete_title">Ойнотмо тизмени өчүрүү</string>
+    <string name="favorite_list_edit_stations">Станцияларды түзөтүү</string>
+    <string name="favorite_list_empty">Бул ойнотмо тизме бош</string>
+    <string name="favorite_list_manage">Ойнотмо тизмелерди башкаруу</string>
+    <string name="favorite_list_name_hint">Ойнотмо тизменин аталышы</string>
+    <string name="favorite_list_none_yet">Азырынча ойнотмо тизмелер жок. Сүйүктүүлөрдү иреттөө үчүн бирин түзүңүз.</string>
+    <string name="favorite_list_rename">Ойнотмо тизменин атын өзгөртүү</string>
+    <string name="action_reset">Калыбына келтирүү</string>
+    <string name="action_station_gain">Станциянын үн деңгээли</string>
+    <string name="cover_art_disabled_hint">Альбом мукабасын издөө өчүрүлгөн. MusicBrainz же Apple Music аркылуу иштетүү үчүн бул жерди басыңыз.</string>
+    <string name="cover_art_enable_label">Альбом мукабасын издөөнү иштетүү</string>
+    <string name="cover_art_privacy_notice">Купуялуулук: Иштетилгенде, мукабаны жүктөө үчүн учурдагы ырдын метадайындары (аткаруучу, аталыш, альбом) тандалган тышкы кызматка (MusicBrainz / Apple Music) жөнөтүлөт. Өчүрүлгөндө метадайындар жөнөтүлбөйт.</string>
+    <string name="cover_art_provider_off">Өчүк (станциянын логотиби гана)</string>
+    <string name="eq_active_on_playback">Орнотуулар ойнотуу башталганда колдонулат</string>
+    <string name="eq_enable">Эквалайзерди иштетүү</string>
+    <string name="eq_not_supported">Эквалайзер бул түзмөктө колдоого алынбайт</string>
+    <string name="eq_station_override">Бул станция үчүн ыңгайлаштырылган эквалайзер</string>
+    <string name="eq_using_global">Глобалдык эквалайзер колдонулууда</string>
+    <string name="fcast_connect">Туташуу</string>
+    <string name="fcast_connected_content_desc">FCast түзмөгүнө туташты</string>
+    <string name="fcast_connected_to">Туташты (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s менен туташууда…</string>
+    <string name="fcast_connection_failed">Туташуу ишке ашкан жок: %1$s</string>
+    <string name="fcast_dialog_title">FCast түзмөктөрү</string>
+    <string name="fcast_disconnect">Ажыратуу</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 же host:46899</string>
+    <string name="fcast_manual_connect_label">IP же хост аты менен туташуу</string>
+    <string name="fcast_manual_invalid">Жарактуу IP дарегин же хост атын киргизиңиз</string>
+    <string name="fcast_no_devices_found">Тармагыңызда FCast кабыл алгычтары табылган жок.</string>
+    <string name="fcast_searching">FCast кабыл алгычтары изделүүдө…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Фондо ойнотууну улантуу үчүн Android медиа эскертмесин талап кылат.</string>
+    <string name="settings_cast_backend">Трансляция протоколу (Casting)</string>
+    <string name="settings_cover_art_lookup">Альбом мукабасын онлайн издөө</string>
+    <string name="settings_volume_normalization">Үндү нормалдаштыруу</string>
+    <string name="settings_volume_normalization_desc">Радиостанциялар арасында үн деңгээлин автоматтык түрдө теңдөө</string>
+    <string name="station_gain_desc">Бул станция үчүн үн деңгээлин тууралоо (автоматтык нормалдаштыруу менен же ансыз иштейт)</string>
+    <string name="fcast_volume">Үн деңгээли</string>
+    <string name="settings_android_auto_layout">Android Auto станциясынын көрүнүшү</string>
+    <string name="tab_player_cover">Мукаба</string>
+    <string name="track_search_group_commercial">Коммерциялык / Аккаунт же жазылуу</string>
+    <string name="track_search_group_free">Акысыз / Кирүүсүз</string>
+    <string name="track_search_group_open">Ачык / Каталог маалымат базалары</string>
+    <string name="track_search_web">Веб издөө</string>
+    <string name="accessibility_playlist_export">%1$s экспорттоо</string>
+    <string name="action_replace">Алмаштыруу</string>
+    <string name="favorite_list_export">Ойнотмо тизмени экспорттоо</string>
+    <string name="favorite_list_import">Ойнотмо тизмени импорттоо</string>
+    <string name="favorite_list_import_copy">Көчүрмө катары импорттоо</string>
+    <string name="favorite_list_import_exists_message">"%1$s" ойнотмо тизмеси мурунтан эле бар. Аны алмаштыргыңыз келеби же жаңы көчүрмө катары импорттогуңуз келеби?</string>
+    <string name="favorite_list_import_exists_title">Ойнотмо тизме мурунтан эле бар</string>
+    <string name="favorite_list_import_target_message">%1$d станция табылды. Бардык сүйүктүүлөргө же жаңы ойнотмо тизме катары импорттолсунбу?</string>
+    <string name="favorite_list_imported_default_name">Импорттолгон ойнотмо тизме</string>
+    <string name="notify_playlist_imported">"%1$s" импорттолду (%2$d станция)</string>
+    <string name="action_shuffle_play">Кокус станцияны ойнотуу</string>
+    <string name="radio_browser_unreachable">radio-browser.info учурда жеткиликсиз</string>
+    <string name="settings_show_scroll_buttons">Жылдыруу навигация баскычтары</string>
+    <string name="settings_show_scroll_buttons_desc">Төмөнкү оң навигация тилкесинде өйдө жана ылдый тез жылдыруу баскычтарын көрсөтүү</string>
+    <string name="settings_show_shuffle_button">Аралаштыруу баскычы</string>
+    <string name="settings_show_shuffle_button_desc">Төмөнкү оң навигация тилкесинде кокус станцияны ойнотуу баскычын көрсөтүү</string>
+    <string name="accessibility_recording_status_open_details">Жаздыруу чоо-жайын көрсөтүү</string>
+    <string name="action_schedule_recording">Жаздырууну пландаштыруу</string>
+    <string name="dialog_replace_recording_remaining_info">Учурдагы жаздыруу: %1$s</string>
+    <string name="recording_end_tomorrow">Эртең, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Эртең (%1$s), %2$s</string>
+    <string name="recording_ends_at">%1$s убакта аяктайт</string>
+    <string name="recording_ends_at_remaining">%1$s убакта аяктайт (%2$s калды)</string>
+    <string name="recording_failed">Жаздыруу ишке ашкан жок</string>
+    <string name="recording_failed_missed">Пландаштырылган убакыт өтүп кетти</string>
+    <string name="recording_remaining">%1$s калды</string>
+    <string name="recording_status_elapsed">Өткөн убакыт: %1$s</string>
+    <string name="recording_status_ends_at">Аяктоо убактысы: %1$s</string>
+    <string name="recording_status_remaining">Калган убакыт: %1$s</string>
+    <string name="recording_status_size">Көлөмү: %1$s</string>
+    <string name="recording_status_unlimited_detail">Кол менен токтотулганга чейин</string>
+    <string name="recording_switching_notification">Пландаштырылган жаздыруу даярдалууда: %1$s</string>
+    <string name="schedule_recording_battery_message">Телефон кулпуланып турганда батареяны оптималдаштыруу пландаштырылган жаздырууларды токтотушу мүмкүн. Фондо ишенимдүү жаздыруу үчүн батарея жөндөөлөрүнөн RadiOtterну «Чексиз» деп коюңуз.</string>
+    <string name="schedule_recording_battery_title">Фондук батарея чектөөсү активдүү</string>
+    <string name="schedule_recording_cancelled">Пландаштырылган жаздыруу жокко чыгарылды</string>
+    <string name="action_choose_station">Станцияны тандоо</string>
+    <string name="label_duration_summary">Узактыгы: %1$s</string>
+    <string name="label_end_time">Аяктоо убактысы</string>
+    <string name="schedule_recording_error_duration_long">Жаздыруу 24 сааттан ашпашы керек.</string>
+    <string name="schedule_recording_error_duration_short">Жаздыруунун узактыгы кеминде 1 мүнөт болушу керек.</string>
+    <string name="schedule_recording_error_failed">Жаздырууну пландаштыруу мүмкүн болгон жок.</string>
+    <string name="schedule_recording_error_no_station">Сураныч, алгач станцияны тандаңыз.</string>
+    <string name="schedule_recording_error_past_time">Башталуу убактысы келечекте болушу керек.</string>
+    <string name="schedule_recording_next_day_note">Кийинки күнү аяктайт (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Станция тандалган жок</string>
+    <string name="schedule_recording_no_stations_available">Тандалма же акыркы станциялар жок. Алгач станцияны ойнотуңуз же жылдызча менен белгилеңиз.</string>
+    <string name="schedule_recording_permission_message">Жаздырууларды так пландаштырылган убакта баштоо үчүн тутум жөндөөлөрүнөн RadiOtter үчүн так ойготкучтарга уруксат бериңиз.</string>
+    <string name="schedule_recording_permission_title">Так ойготкуч уруксаты талап кылынат</string>
+    <string name="schedule_recording_saved">Жаздыруу пландаштырылды: %1$s (%2$s)</string>
+    <string name="label_start_time">Башталуу убактысы</string>
+    <string name="label_station">Станция</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Саат циферблатына которулуу</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Баскычтоп киргизүүгө которулуу</string>
+    <string name="schedule_recording_upcoming_title">Пландаштырылган жаздыруулар</string>
+    <string name="accessibility_date_disabled_repeat">Кайталоо активдүү болгондуктан күн өчүрүлдү</string>
+    <string name="action_add_alarm">Ойготкуч кошуу</string>
+    <string name="action_alarm">Ойготкуч</string>
+    <string name="label_duration">Узактыгы</string>
+    <string name="label_hours">Саат</string>
+    <string name="label_minutes">Мүнөт</string>
+    <string name="label_play_audio">Аудио ойнотуу</string>
+    <string name="label_start_date">Башталуу күнү</string>
+    <string name="alarm_fallback_tone_message">Станцияны ойнотуу мүмкүн болгон жок. Ойготкучтун үнү жаңырууда.</string>
+    <string name="settings_skip_queue_after_restart">Кайра иштетилгенден кийинки мурунку/кийинки</string>
+    <string name="settings_skip_queue_history">Ойнотуу тарыхы (классикалык)</string>
+    <string name="settings_skip_queue_source">Станция ойнотулган тизме</string>
+    <string name="action_audio_output">Аудио чыгышы</string>
+    <string name="action_exit_fullscreen">Толук экрандан чыгуу</string>
+    <string name="action_fullscreen_cover">Толук экран мукабасы</string>
+    <string name="action_open_in_new_window">Жаңы терезеде ачуу</string>
+    <string name="audio_output_open_system_settings">Bluetooth жана аудио жөндөөлөрү</string>
+    <string name="drc_mode_gentle">Салмактуу</string>
+    <string name="drc_mode_gentle_desc">Күнүмдүк угуу үчүн орточо кысуу</string>
+    <string name="drc_mode_night">Түнкү режим</string>
+    <string name="drc_mode_night_desc">Капыстан катуу секирүүлөргө каршы күчтүү кысуу</string>
+    <string name="drc_mode_off">Өчүк</string>
+    <string name="drc_mode_off_desc">Толук баштапкы динамикалык диапазон</string>
+    <string name="drc_not_supported">Бул түзмөктө динамикалык диапазонду кысуу колдоого алынбайт</string>
+    <string name="drc_station_use_global">Глобалдык жөндөөнү колдонуу</string>
+    <string name="drc_station_use_global_summary">Глобалдык: %1$s</string>
+    <string name="settings_drc_desc">Үндүн кескин секирүүлөрүн тегиздейт (мис., тынч берүүлөр учурундагы катуу жарнамалар)</string>
+    <string name="settings_drc_title">Динамикалык диапазонду кысуу</string>
+    <string name="label_high">Жогору</string>
+    <string name="label_low">Төмөн</string>
+    <string name="label_medium">Орточо</string>
+    <string name="label_sensitivity">Сезимталдык</string>
+    <string name="settings_shake_title">Силкитүү жаңсоосу</string>
+    <string name="shake_action_next">Кийинки станция</string>
+    <string name="shake_action_next_desc">Учурдагы тизмедеги кийинки станцияга өтүү</string>
+    <string name="shake_action_off">Өчүк</string>
+    <string name="shake_action_random">Кокус станция</string>
+    <string name="shake_action_random_desc">Кокус станцияны ойнотуу (TalkBack менен тез барактаганда да ыңгайлуу)</string>
+    <string name="shake_haptic_feedback">Тактилдик пикир</string>
+    <string name="shake_haptic_feedback_desc">Силкинүү аныкталганда кыска титирөө</string>
+    <string name="shake_ignore_while_recording">Жазуу учурунда этибар албоо</string>
+    <string name="shake_ignore_while_recording_desc">Активдүү жазуу учурунда станциянын кокусунан өзгөрүшүн алдын алат</string>
+    <string name="shake_ignored_recording_active">Жазуу учурунда силкитүү эске алынган жок</string>
+    <string name="shake_random_source_all_stations">Бардык станциялар</string>
+    <string name="shake_random_source_all_stations_desc">Ар дайым бардык станциялар базасынан кокус тандалат</string>
+    <string name="shake_random_source_current_list">Учурдагы тизме</string>
+    <string name="shake_random_source_current_list_desc">Активдүү тандалмалардан, ойнотмо тизмеден, чыпкадан, издөөдөн же толук базадан тандоо</string>
+    <string name="shake_scope_background_short">Фон</string>
+    <string name="shake_section_action">Аракет</string>
+    <string name="shake_section_options">Параметрлер</string>
+    <string name="shake_section_random_source">Кокус станция булагы</string>
+    <string name="shake_sensitivity_high_desc">Жеңилирээк силкитүүгө жооп берет</string>
+    <string name="shake_sensitivity_low_desc">Катуураак силкитүүнү талап кылат</string>
+    <string name="shake_sensitivity_medium_desc">Салмактуу силкинүүнү аныктоо</string>
+    <string name="shake_work_in_background">Фондо / экран өчүк болгондо да</string>
+    <string name="shake_work_in_background_desc">Ойнотуу жүрүп жатканда гана фондо активдүү</string>
+</resources>

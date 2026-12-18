@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">ስም</string>
+    <string name="detail_tags">መለያዎች</string>
+    <string name="detail_country">ሀገር</string>
+    <string name="detail_create_shortcut">ወደ መነሻ ስክሪን አክል</string>
+    <string name="detail_language">ቋንቋ</string>
+    <string name="detail_weblink">የድር አገናኝ</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">አጫውት</string>
+    <string name="detail_pause">አቁም</string>
+    <string name="detail_stop">አቁም</string>
+    <string name="detail_share">አጋራ</string>
+    <string name="detail_play_in_AMARadio">በRadiOtter አጫውት</string>
+
+    <string name="action_links">አገናኞች</string>
+    <string name="action_homepage">መነሻ ገጽ</string>
+    <string name="action_favorite">ተወዳጅ</string>
+    <string name="action_starred_add">ወደ ተወዳጆች አክል</string>
+    <string name="action_starred_remove">ከተወዳጆች አስወግድ</string>
+
+    <string name="action_station_visit_website">ድህረ ገጽ ይጎብኙ</string>
+    <string name="action_station_copy_stream_url">የዥረት ዩአርኤል ቅዳ</string>
+    <string name="action_station_share">አጋራ</string>
+
+    <string name="action_local">አካባቢያዊ</string>
+    <string name="action_skip_to_next">ቀጣይ</string>
+    <string name="action_pause">አቁም</string>
+    <string name="action_skip_to_previous">ቀዳሚ</string>
+    <string name="action_resume">ቀጥል</string>
+    <string name="action_stop">አቁም</string>
+    <string name="action_search">ፈልግ</string>
+    <string name="action_delete">ሰርዝ</string>
+    <string name="action_delete_history">ታሪክ ሰርዝ</string>
+    <string name="action_delete_favorites">ሁሉንም ተወዳጆች ሰርዝ</string>
+    <string name="action_delete_stream_history">የዘፈን ታሪክ አጽዳ</string>
+    <string name="action_ok">እሺ</string>
+    <string name="action_cancel">ሰርዝ</string>
+    <string name="action_top_click">ከፍተኛ ጠቅታ</string>
+    <string name="action_toggle_view">እይታ ቀይር</string>
+    <string name="action_top_vote">ከፍተኛ ድምጽ</string>
+    <string name="action_changed_lately">በቅርብ የተለወጠ</string>
+    <string name="action_currently_playing">አሁን በመጫወት ላይ</string>
+    <string name="action_tags">መለያዎች</string>
+    <string name="action_countries">ሀገራት/ክልሎች</string>
+    <string name="action_languages">ቋንቋዎች</string>
+    <string name="action_edit">አስተካክል</string>
+    <string name="action_copy_info">መረጃ ቅዳ</string>
+    <string name="action_rename_tab">ታብ ስም ቀይር</string>
+    <string name="error_filter_name_required">እባክዎ መጀመሪያ ለዚህ ማጣሪያ ስም ያስገቡ</string>
+    <string name="confirm_delete_filter_tab">ማጣሪያውን \"%1$s\" ለመሰረዝ እርግጠኛ ነዎት?</string>
+    <string name="filter_empty_title">የራስዎን የሬዲዮ ጣቢያ ዝርዝር ይገንቡ</string>
+    <string name="filter_empty_desc">በርካታ መስፈርቶችን በማጣመር ግላዊ እይታ ይፍጠሩ። ፍለጋዎን በሚከተሉት ማጥበብ ይችላሉ፡</string>
+    <string name="filter_empty_filter_by">አጣራ በ፡</string>
+    <string name="filter_empty_filter_desc">ሀገር፣ የሬዲዮ ጣቢያ ስም፣ መለያዎች ወይም ቋንቋ</string>
+    <string name="filter_empty_sort_by">ደርድር በ፡</string>
+    <string name="filter_empty_sort_desc">ጠቅታዎች፣ ፊደላት፣ ድምጾች ወይም የመጨረሻ ለውጥ</string>
+    <string name="filter_empty_hint">ይህንን እይታ ለማስቀመጥ ከላይ ባለው ሳጥን ውስጥ ስም ይተይቡ!</string>
+    <string name="error_station_load">ከሬዲዮ ጣቢያው ጋር መገናኘት አልተቻለም</string>
+    <string name="error_list_update">ከ Radio-Browser አገልጋይ ጋር መገናኘት አልተቻለም</string>
+
+    <string name="error_no_connection">የኢንተርኔት ግንኙነት የለም</string>
+    <string name="warning_volume_zero">ድምጹ ዜሮ ላይ ነው። ምንም ላይሰማዎት ይችላል።</string>
+
+    <string name="share_action">የሬዲዮ ጣቢያ አገናኝ አጋራ ከ…</string>
+
+    <string name="nav_item_stations">የሬዲዮ ጣቢያዎች</string>
+    <string name="nav_item_starred">ተወዳጆች</string>
+    <string name="nav_item_history">ታሪክ</string>
+    <string name="nav_item_settings">ቅንብሮች</string>
+
+    <string name="about_version">ስሪት፡ %1$s</string>
+    <string name="detail_star">ወደ ተወዳጆች አክል</string>
+    <string name="detail_unstar">ከተወዳጆች ሰርዝ</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">በመጫን ላይ…</string>
+
+    <string name="sleep_timer" formatted="true">የእንቅልፍ ሰዓት ቆጣሪ፡ %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">ከተመረጠው ደቂቃ በኋላ መጫወቱን አቁም</string>
+    <string name="sleep_timer_apply">ተግብር</string>
+    <string name="sleep_timer_clear">አጽዳ</string>
+    <string name="nav_item_add_sleep">የእንቅልፍ ሰዓት ቆጣሪ</string>
+
+    <string name="nav_item_save_playlist">ተወዳጆችን እንደ አጫዋች ዝርዝር ላክ</string>
+    <string name="nav_item_load_playlist">ተወዳጆችን ከአጫዋች ዝርዝር አስገባ</string>
+    <string name="nav_item_save_history_playlist">ታሪክን እንደ አጫዋች ዝርዝር ላክ</string>
+    <string name="confirm_overwrite_file">ፋይሉን ልተካው?</string>
+    <string name="dialog_hint_file_name">የፋይል ስም ያስገቡ</string>
+    <string name="error_empty_field">ይህ ቦታ መሞላት አለበት</string>
+    <string name="error_invalid_file_name">ልክ ያልሆነ የፋይል ስም</string>
+    <string name="label_button_cancel">ሰርዝ</string>
+    <string name="label_button_overwrite">ተካ</string>
+    <string name="notify_load_playlist_nok">አጫዋች ዝርዝር ማስገባት አልተቻለም</string>
+    <string name="notify_load_playlist_now">አጫዋች ዝርዝር በማስገባት ላይ፣ እባክዎ ይጠብቁ…</string>
+    <string name="notify_load_playlist_ok">%1$d ጣቢያዎች ገብተዋል</string>
+    <string name="notify_save_playlist_nok">አጫዋች ዝርዝር መላክ አልተቻለም</string>
+    <string name="notify_save_playlist_now">አጫዋች ዝርዝር በመላክ ላይ፣ እባክዎ ይጠብቁ…</string>
+    <string name="notify_save_playlist_ok">አጫዋች ዝርዝር በተሳካ ሁኔታ ተልኳል</string>
+    <string name="notify_sync_list_deleted_entries">በዝርዝሩ ውስጥ ካሉት %2$d የአካባቢ ጣቢያዎች %1$d በአገልጋዩ ላይ እንደሌሉ ተለይተዋል</string>
+
+    <string name="searchpreference_clear_history">ታሪክ አጽዳ</string>
+    <string name="searchpreference_no_results">ምንም ውጤት አልተገኘም</string>
+    <string name="searchpreference_search">ፈልግ…</string>
+    <string name="settings_appearance">መልክ</string>
+    <string name="settings_theme_selection_title">ጭብጥ</string>
+    <string name="theme_light">ብርሃን</string>
+    <string name="theme_dark">ጨለማ</string>
+    <string name="theme_system">የስርዓቱን ተከተል</string>
+    <string name="settings_compact_style">አነስተኛ ሁነታ</string>
+    <string name="settings_compact_style_desc_off">ትልቅ አዶ ከየሬዲዮ ጣቢያ ዝርዝሮች ጋር</string>
+    <string name="settings_compact_style_desc_on">ትንሽ አዶ ያለ የሬዲዮ ጣቢያ ዝርዝሮች</string>
+    <string name="settings_bottom_navigation">የታችኛው ዳሰሳ</string>
+    <string name="settings_ui_scale">የተጠቃሚ በይነገጽ መጠን</string>
+    <string name="settings_language">ቋንቋ</string>
+    <string name="ui_scale_compact">አነስተኛ</string>
+    <string name="ui_scale_standard">የስርዓት ደረጃ</string>
+    <string name="ui_scale_large">ትልቅ</string>
+    <string name="ui_scale_extra_large">በጣም ትልቅ</string>
+
+    <string name="settings_interaction">መስተጋብር</string>
+    <string name="settings_single_use_tags">አልፎ አልፎ ጥቅም ላይ የሚውሉ መለያዎችን አሳይ</string>
+    <string name="settings_single_use_tags_desc_off">አልፎ አልፎ ጥቅም ላይ የሚውሉ መለያዎች አይታዩም</string>
+    <string name="settings_single_use_tags_desc_on">አልፎ አልፎ ጥቅም ላይ የሚውሉ መለያዎች ይታያሉ</string>
+
+    <string name="settings_show_broken">የተበላሹ የሬዲዮ ጣቢያዎች</string>
+    <string name="settings_show_broken_on">የተበላሹ የሬዲዮ ጣቢያዎችን በዝርዝሮች ውስጥ አሳይ</string>
+    <string name="settings_show_broken_off">የተበላሹ የሬዲዮ ጣቢያዎችን በዝርዝሮች ውስጥ አታሳይ</string>
+
+    <string name="settings_startup_behaviour">የመጀመሪያ ባህሪ</string>
+    <string name="action_grid_view">የፍርግርግ እይታ</string>
+    <string name="action_list_view">የዝርዝር እይታ</string>
+
+    <string name="startup_action_title">የመጀመሪያ ተግባር</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">ሁሉንም የሬዲዮ ጣቢያዎች አሳይ</string>
+    <string name="startup_show_favorites">ተወዳጆችን አሳይ</string>
+    <string name="startup_show_history">ታሪክን አሳይ</string>
+    <string name="startup_show_last_view">የመጨረሻ እይታ</string>
+
+    <string name="settings_load_icons">የጣቢያ አዶዎችን አሳይ</string>
+    <string name="settings_load_icons_on">አዶዎች ይወርዳሉ</string>
+    <string name="settings_load_icons_off">አዶዎች አይወርዱም</string>
+
+    <string name="settings_auto_favorite">ራስ-ተወዳጅ</string>
+    <string name="settings_auto_favorite_on">ጣቢያዎች በሚጫወቱበት ጊዜ በራስ-ሰር ወደ ተወዳጆች ይታከላሉ</string>
+    <string name="settings_auto_favorite_off">ጣቢያዎች በሚጫወቱበት ጊዜ በራስ-ሰር ወደ ተወዳጆች አይታከሉም</string>
+
+    <string name="settings_play">ማጫወቻ</string>
+    <string name="settings_auto_play_on_startup">ራስ-አጫውት</string>
+    <string name="settings_auto_play_on_startup_on">መተግበሪያው ሲጀምር የመጨረሻውን የሬዲዮ ጣቢያ አጫውት</string>
+    <string name="settings_auto_play_on_startup_off">መተግበሪያው ሲጀምር የመጨረሻውን የሬዲዮ ጣቢያ አታጫውት</string>
+    <string name="settings_auto_off_on_startup">ራስ-አቁም</string>
+    <string name="settings_auto_off_on_startup_on">ከራስ-አጫውት ጋር የራስ-አቁም ሰዓት ቆጣሪን ተጠቀም</string>
+    <string name="settings_auto_off_on_startup_off">ከራስ-አጫውት ጋር የራስ-አቁም ሰዓት ቆጣሪን አትጠቀም</string>
+    <string name="settings_auto_off_sleep_timer">የራስ-አቁም ሰዓት ቆጣሪ</string>
+    <string name="settings_auto_off_sleep_timer_desc">ከ %1$s ደቂቃዎች በኋላ መጫወቱን አቁም</string>
+    <string name="settings_play_external">ውጫዊ ማጫወቻን አንቃ</string>
+    <string name="settings_play_external_desc_on">የሬዲዮ ጣቢያዎችን በውጫዊ ማጫወቻ አጫውት</string>
+    <string name="settings_play_external_desc_off">የሬዲዮ ጣቢያዎችን በRadiOtter አጫውት</string>
+    <string name="settings_equalizer">ኢኳላይዘር</string>
+
+    <string name="settings_connectivity">ግንኙነት</string>
+    <string name="settings_connect_timeout">የግንኙነት ጊዜ ማብቂያ</string>
+    <string name="settings_read_timeout">የንባብ ጊዜ ማብቂያ</string>
+    <string name="settings_resume_timeout">የመቀጠል ጊዜ ማብቂያ</string>
+    <string name="settings_retry_timeout">የድጋሚ ሙከራ ጊዜ ማብቂያ</string>
+    <string name="settings_retry_delay">የድጋሚ ግንኙነት መዘግየት</string>
+    <string name="settings_proxy">ፕሮክሲ</string>
+    <string name="settings_proxy_login">የተጠቃሚ ስም</string>
+    <string name="settings_proxy_password">የይለፍ ቃል</string>
+    <string name="settings_proxy_action_test">ሙከራ</string>
+    <string name="settings_proxy_working">በተሳካ ሁኔታ ከ %s ጋር ተገናኝቷል</string>
+    <string name="settings_proxy_not_working">ከ %1$s ጋር መገናኘት አልተቻለም\n%2$s</string>
+    <string name="settings_proxy_invalid">ለፕሮክሲው የሰጡት እሴቶች ልክ አይደሉም</string>
+    <string name="ignore_proxy_settings_invalid">ልክ ያልሆኑ የፕሮክሲ ቅንብሮች ችላ ተብለዋል</string>
+    <string name="settings_seconds_format">%d ሰከንዶች</string>
+    <string name="settings_milliseconds_format">%d ሚሊሰከንዶች</string>
+
+    <string name="settings_pause_when_noisy">የጆሮ ማዳመጫ ሲነቀል አቁም</string>
+
+    <string name="settings_auto_resume_do_not_resume">አትቀጥል</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">በባለገመድ ግንኙነት ላይ ቀጥል</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">ባለገመድ የጆሮ ማዳመጫ ሲሰካ መልሶ ማጫወትን ቀጥል</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">በብሉቱዝ ግንኙነት ላይ ቀጥል</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">የብሉቱዝ A2DP መሳሪያ ሲገናኝ መልሶ ማጫወትን ቀጥል</string>
+
+    <string name="settings_auto_resume_on_any_connected">በማንኛውም ግንኙነት ላይ ቀጥል</string>
+
+    <string name="settings_warn_no_wifi">ያለ ዋይፋይ ማስጠንቀቂያ</string>
+    <string name="settings_warn_no_wifi_on">ያለ ዋይፋይ ግንኙነት ሲጫወት አስጠንቅቅ</string>
+    <string name="settings_warn_no_wifi_off">የዋይፋይ ግንኙነት በማይኖርበት ጊዜ ማስጠንቀቂያ የለም</string>
+
+    <string name="notify_pre_play">በመገናኘት ላይ</string>
+    <string name="notify_play">በመጫወት ላይ</string>
+    <string name="notify_paused">ቆሟል</string>
+    <string name="notify_metered_connection">የተገደበ ግንኙነት</string>
+
+    <string name="notify_starred">የሬዲዮ ጣቢያ ወደ ተወዳጆች ታክሏል</string>
+    <string name="notify_autostarred">የሬዲዮ ጣቢያ በራስ-ሰር ወደ ተወዳጆች ታክሏል</string>
+    <string name="notify_unstarred">የሬዲዮ ጣቢያ ከተወዳጆች ተወግዷል</string>
+    <string name="notify_deleted_favorites">ተወዳጆቹ ተሰርዘዋል</string>
+    <string name="notify_deleted_history">ታሪኩ ተሰርዟል</string>
+
+    <string name="notify_open_link_failure">አገናኙን ለመክፈት ምንም መተግበሪያ አልተገኘም</string>
+
+    <string name="notify_station_removed_from_list">1 ተወግዷል</string>
+    <string name="action_station_removed_from_list_undo">መልስ</string>
+
+    <string name="alert_delete_history">በእርግጥ ታሪኩን መሰረዝ ይፈልጋሉ?</string>
+    <string name="alert_delete_favorites">በእርግጥ ሁሉንም ተወዳጆች መሰረዝ ይፈልጋሉ?</string>
+    <string name="yes">አዎ</string>
+    <string name="no">አይ</string>
+
+    <string name="alert_select_player">እባክዎ ማጫወቻ ይምረጡ</string>
+    <string name="alert_select_player_name">ስም</string>
+    <string name="hostname">የአገልጋይ አድራሻ</string>
+    <string name="port">የአውታረ መረብ ወደብ</string>
+
+    <string name="alert_press_back_to_exit">ለመውጣት አንዴ ድጋሚ የኋሊት ቁልፍን ይጫኑ</string>
+
+    <string name="error_stream_url">የዥረት ዩአርኤል ችግር</string>
+    <string name="error_caching_stream">የዥረት መሸጎጫ ችግር</string>
+    <string name="error_play_stream">ዥረቱን ማጫወት አልተቻለም</string>
+    <string name="error_stream_reconnect_timeout">ከዥረቱ ጋር እንደገና መገናኘት አልተቻለም፡ ጊዜው አልቋል</string>
+    <string name="warning_no_network_trying_resume">ምንም የአውታረ መረብ ግንኙነት የለም። ግንኙነቱ ሲመለስ ለመቀጠል እየሞከረ ነው።</string>
+    <string name="giving_up_resume">መልሶ ማጫወትን ለመቀጠል የሚደረገው ሙከራ ተቋርጧል</string>
+
+    <string name="error_grant_audiofocus">የኦዲዮ ፎከስ ጥያቄ በስርዓቱ አልተፈቀደም</string>
+
+    <string name="error_no_equalizer_found">ምንም የኢኳላይዘር መተግበሪያ አልተገኘም</string>
+
+    <string name="player_info_status">ሁኔታ፡&#160;</string>
+    <string name="player_info_status_stopped">ቆሟል</string>
+    <string name="player_info_status_playing">በመጫወት ላይ</string>
+    <string name="player_info_transferred">የተላለፈ ውሂብ፡ %1$s</string>
+
+    <string name="tab_player_art">የአልበም ምስል</string>
+    <string name="tab_player_info">መረጃ</string>
+    <string name="tab_player_history">የዘፈን ታሪክ</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">የተበላሸ</string>
+    <string name="station_detail_deleted_on_server">ተሰርዟል</string>
+
+    <string name="station_details_clicks">%1$d ጠቅታዎች</string>
+    <string name="station_details_votes">%1$d ድምጾች</string>
+
+    <string name="image_button_disable">አሰናክል</string>
+    <string name="image_button_delete">ሰርዝ</string>
+    <string name="image_button_more">ተጨማሪ</string>
+    <string name="image_button_less">ያነሰ</string>
+    <string name="image_button_repeat">ድገም</string>
+    <string name="image_button_dont_repeat">አትድገም</string>
+    <string name="icon_click_trend_decreasing">ተወዳጅነት እየቀነሰ ነው</string>
+    <string name="icon_click_trend_increasing">ተወዳጅነት እየጨመረ ነው</string>
+    <string name="icon_click_trend_stable">ተወዳጅነት የተረጋጋ ነው</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% ከማስታወቂያ ነጻ እና ግላዊ</string>
+
+    <string name="action_play_in_external">በውጫዊ ማጫወቻ አጫውት</string>
+    <string name="action_choose_external_player">ውጫዊ ማጫወቻ ይምረጡ</string>
+
+    <string name="settings_disable_battery_optimization">የበስተጀርባ መልሶ ማጫወት</string>
+    <string name="settings_ignore_battery_optimization_summary_on">የባትሪ ማመቻቸት ችላ ተብሏል፣ RadiOtter ሁልጊዜ ፎከስን መልሶ ማግኘት መቻል አለበት።</string>
+    <string name="settings_ignore_battery_optimization_summary_off">የባትሪ ማመቻቸት ነቅቷል፣ RadiOtter ከበስተጀርባ ከሆነ ፎከስን መልሶ ማግኘት ላይችል ይችላል።</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">ሌላ</string>
+    <string name="settings_rate_app">RadiOtter ደረጃ ይስጡ</string>
+    <string name="settings_rate_app_summary">መተግበሪያውን ከወደዱ እባክዎን በPlay መደብር ላይ ግምገማ ይተው!</string>
+    <string name="settings_statistics">ስታቲስቲክስ</string>
+    <string name="settings_about">ስለ RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">ወደ ቀጣዩ ዝለል</string>
+    <string name="description_btn_skip_to_previous">ወደ ቀዳሚው ዝለል</string>
+
+    <string-array name="weekdays">
+        <item>እ</item>
+        <item>ሰ</item>
+        <item>ማ</item>
+        <item>ረ</item>
+        <item>ሐ</item>
+        <item>ዓ</item>
+        <item>ቅ</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">የዥረት ዩአርኤል በተሳካ ሁኔታ ተቀድቷል</string>
+    <string name="notify_track_info_copied">የዘፈን መረጃ በተሳካ ሁኔታ ተቀድቷል</string>
+
+    <string-array name="actions_station_link">
+        <item>ድህረ ገጽ ይጎብኙ</item>
+        <item>የዥረት ዩአርኤል ቅዳ</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">የተገደበ ግንኙነት ተገኝቷል</string>
+    <string name="alert_metered_connection_message">የተገደበ ግንኙነት ተጨማሪ ክፍያ ሊያስከትል ይችላል፣ ለመቀጠል \'እሺ\' ይጫኑ።</string>
+    <string name="nav_item_statistics">ስታቲስቲክስ</string>
+    <string name="nav_item_about">ስለ</string>
+    <string name="refresh">አድስ</string>
+    <string name="action_filter">ማጣሪያ</string>
+    <string name="filter_country">ሀገር</string>
+    <string name="filter_tag">መለያ</string>
+    <string name="filter_language">ቋንቋ</string>
+    <string name="filter_sort_by">ደርድር በ</string>
+    <string name="filter_reverse">ተገላቢጦሽ ቅደም ተከተል</string>
+    <string name="filter_apply">ማጣሪያን ተግብር</string>
+    <string name="sort_name">ስም</string>
+    <string name="sort_votes">ድምጾች</string>
+    <string name="sort_clicks">ጠቅታዎች</string>
+    <string name="sort_lastchange">የመጨረሻ ለውጥ</string>
+    <string name="filter_select_country">ሀገር ይምረጡ</string>
+    <string name="filter_select_language">ቋንቋ ይምረጡ</string>
+    <string name="filter_type_tag">መለያ ይተይቡ…</string>
+    <string name="filter_tap_to_configure">ለማዋቀር ይንኩ</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">የሬዲዮ ጣቢያ አርማ</string>
+    <string name="accessibility_favorite_selected">ተወዳጅ፣ ተመርጧል</string>
+    <string name="accessibility_favorite_not_selected">ተወዳጅ፣ አልተመረጠም</string>
+    <string name="accessibility_category_icon">የምድብ አዶ</string>
+    <string name="accessibility_playing">አሁን በመጫወት ላይ</string>
+    <string name="accessibility_menu">ምናሌ ክፈት</string>
+    <string name="accessibility_search_back">ፍለጋ ዝጋ</string>
+    <string name="accessibility_filter_reverse">የአደራደር ቅደም ተከተል ይቀይሩ</string>
+    <string name="accessibility_clear_text">ጽሑፍ አጽዳ</string>
+    <string name="accessibility_back">ተመለስ</string>
+    <string name="accessibility_configure">አዋቅር</string>
+    <string name="accessibility_close">ዝጋ</string>
+    <string name="accessibility_add_filter">ማጣሪያ ያክሉ</string>
+    <string name="accessibility_station_options">የሬዲዮ ጣቢያ አማራጮች</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">ጣቢያ፡ %1$s፣ ቋንቋ፡ %2$s፣ መለያዎች፡ %3$s</string>
+
+    <string name="error_no_file_manager">የስርዓት ፋይል አቀናባሪ ማግኘት አልተቻለም። እባክዎ የፋይል አሳሽ መጫኑን እና መንቃቱን ያረጋግጡ።</string>
+    <string name="error_no_browser">የድር አሳሽ ማግኘት አልተቻለም። እባክዎ ይህን ሊንክ ለመክፈት አሳሽ ይጫኑ።</string>
+    <string name="error_no_homepage">ለዚህ ጣቢያ ምንም መነሻ ገጽ የለም።</string>
+    <string name="label_custom">ብጁ</string>
+    <string name="action_add_custom">ብጁ የሬዲዮ ጣቢያ ያክሉ</string>
+    <string name="station_name">የሬዲዮ ጣቢያ ስም</string>
+    <string name="stream_url">የዥረት URL</string>
+    <string name="favicon_url">የጣቢያ አርማ URL (Favicon)</string>
+    <string name="select_image">ምስል ይምረጡ</string>
+    <string name="error_invalid_url">እባክህ የሚሰራ URL አስገባ</string>
+    <string name="action_save">አስቀምጥ</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">ፈጣን የተጫዋች መቆጣጠሪያዎች</string>
+    <string name="widget_description_full">የተጫዋች እና የጣቢያ ዝርዝር</string>
+
+    <string name="settings_auto_db_update">የበስተጀርባ ውሂብ ማመሳሰል</string>
+    <string name="settings_auto_db_update_desc">በ Radio-Browser ኤፒአይ በኩል የጣቢያ ዳታቤዝ በራስ-አዘምን (የሚመከር)።</string>
+    <string name="settings_station_click_counter">የሬዲዮ ጣቢያ ጠቅታ ቆጣሪ</string>
+    <string name="settings_station_click_counter_desc">ማንነታቸው ሳይታወቅ የመልሶ ማጫወት ክስተቶችን በማጋራት የ Radio-Browser ስታቲስቲክስን ይደግፉ።</string>
+    <string name="settings_rate_app_github">በRadiOtter እየተዝናኑ ነው?</string>
+    <string name="settings_rate_app_github_summary">በ GitHub ላይ ኮከብ ይተው! ሌሎች መተግበሪያውን እንዲያገኙ ያግዛል እና የወደፊት እድገትን ይደግፋል።</string>
+
+    <string name="settings_remove_notification_on_stop">ሲቆም ማሳወቂያን ያስወግዱ</string>
+    <string name="settings_remove_notification_on_stop_desc">መልሶ ማጫወት ሲቆም የማህደረ መረጃ ማሳወቂያውን በራስ-ሰር ያሰናብቱ።</string>
+    <string name="settings_auto_resume_audio_focus">የኦዲዮ ትኩረት ከጠፋ በኋላ ከቆመበት ቀጥል</string>
+    <string name="settings_auto_resume_audio_focus_desc">ከስልክ ጥሪዎች፣ ማንቂያዎች ወይም ሌላ የድምጽ ማቆሚያዎች በኋላ መልሶ ማጫወትን በራስ-ሰር ይቀጥሉ</string>
+
+    <string name="settings_backup_restore">ምትኬ እና እነበረበት መልስ</string>
+    <string name="settings_export_backup">ሙሉ የመጠባበቂያ ፍጠር (ZIP)</string>
+    <string name="settings_export_backup_desc">ሁሉንም ተወዳጆች፣ ብጁ ጣቢያዎችን እና የአካባቢ አዶዎችን በአንድ የ ZIP ፋይል ውስጥ ያስቀምጣል</string>
+    <string name="settings_import_backup">የመጠባበቂያ እነበረበት መልስ (ZIP)</string>
+    <string name="settings_import_backup_desc">ተወዳጆችን፣ ብጁ ጣቢያዎችን እና አዶዎችን ከመጠባበቂያ ZIP ፋይል ይመልሳል</string>
+    <string name="backup_export_success">ምትኬ በተሳካ ሁኔታ ተቀምጧል</string>
+    <string name="backup_export_error">ምትኬ ማስቀመጥ አልተቻለም</string>
+    <string name="backup_import_success">ምትኬ በተሳካ ሁኔታ ተመልሷል</string>
+    <string name="backup_import_error">የመጠባበቂያ ወደነበረበት መመለስ አልተሳካም</string>
+
+    <string name="database_summary_title">የአካባቢ ዳታቤዝ</string>
+    <string name="database_total_stations">ጠቅላላ የሬዲዮ ጣቢያዎች</string>
+    <string name="database_last_sync">የመጨረሻው ማመሳሰል</string>
+    <string name="database_update_now">የውሂብ ጎታውን አሁን ያዘምኑ</string>
+    <string name="database_full_update">የውሂብ ጎታውን ያዘምኑ</string>
+    <string name="database_syncing">በማመሳሰል ላይ…</string>
+    <string name="database_downloading">በማውረድ ላይ…</string>
+    <string name="database_stations_loaded">%1$s የሬዲዮ ጣቢያዎች</string>
+    <string name="database_sync_channel_name">የሬዲዮ ጣቢያ ዳታቤዝ ማመሳሰል</string>
+    <string name="database_sync_success">የጣቢያ ዳታቤዝ ማዘመን በተሳካ ሁኔታ ተጠናቋል</string>
+    <string name="database_error_no_connection">የበይነመረብ ግንኙነት የለም</string>
+    <string name="database_error_no_space">በቂ የዲስክ ቦታ የለም</string>
+    <string name="database_error_failed">የውሂብ ጎታ ማዘመን አልተሳካም</string>
+
+    <string name="settings_disable_battery_optimization_desc">ማያ ገጹ ጠፍቶ መልሶ ማጫወትን ለማስቀጠል የባትሪ አጠቃቀምን ወደ \'ያልተገደበ\' ያዘጋጁ።</string>
+    <string name="battery_opt_open_settings">ቅንብሮችን ይክፈቱ</string>
+    <string name="battery_opt_later">በኋላ</string>
+    <string name="cast_network_title">የCast መሣሪያዎችን ያግኙ</string>
+    <string name="cast_network_reason">በእርስዎ ዋይ ፋይ ላይ የCast ድምጽ ማጉያዎችን እና ቲቪዎችን እንዲያገኝ እና እንዲገናኝ የአካባቢ አውታረ መረብ መዳረሻ ፍቀድ። መዳረሻን ከፈቀዱ በኋላ መሣሪያን ለመምረጥ እንደገና Castን ነካ ያድርጉ።</string>
+    <string name="cast_network_denied">የአካባቢ አውታረ መረብ መዳረሻ ተሰናክሏል። በአቅራቢያ ያሉ መሣሪያዎችን በመተግበሪያ ቅንብሮች ውስጥ ይፍቀዱ፣ ከዚያ Castን እንደገና ይንኩ። በዚህ ስልክ ላይ የሬዲዮ መልሶ ማጫወት እንዳለ ይቆያል።</string>
+    <string name="cast_network_settings">ቅንብሮችን ይክፈቱ</string>
+    <string name="cast_network_continue">ቀጥል</string>
+
+    <string name="action_later">በኋላ</string>
+
+    <string name="action_open_file_location">የፋይል ቦታን ክፈት</string>
+    <string name="action_record">ቅዳ</string>
+    <string name="tab_recordings">ቅጂዎች</string>
+    <string name="chapters">ምዕራፎች</string>
+    <string name="error_cannot_open_file">ፋይል መክፈት አልተቻለም</string>
+    <string name="error_external_player_not_found">ምንም ውጫዊ የድምጽ ማጫወቻ መተግበሪያ አልተገኘም</string>
+    <string name="error_sharing">ማጋራት ላይ ስህተት</string>
+
+    <string name="accessibility_reorder">ጣቢያ አንቀሳቅስ</string>
+    <string name="action_stop_recording">ቀረጻ አቁም</string>
+    <string name="filter_all">ሁሉም</string>
+    <string name="filter_date">ቀን</string>
+    <string name="filter_date_from">ከ</string>
+    <string name="filter_date_to">እስከ</string>
+    <string name="notify_recording_saved">ቀረጻ ተቀምጧል</string>
+    <string name="timer_infinite">ያልተገደበ</string>
+    <string name="accessibility_maximize_player">ማጫወቻውን አሳድግ</string>
+    <string name="accessibility_minimize_player">ማጫወቻውን አሳንስ</string>
+    <string name="accessibility_reorder_station">%1$s እንደገና ደርድር</string>
+    <string name="action_move_down">ወደ ታች ውሰድ</string>
+    <string name="action_move_to_top">ወደ ላይ ውሰድ</string>
+    <string name="action_move_up">ወደ ላይ ውሰድ</string>
+    <string name="action_pause_recording">ቀረጻውን ለአፍታ አቁም</string>
+    <string name="action_play_recording">ቀረጻውን አጫውት</string>
+    <string name="dialog_move_to_position_title">"%1$s" ወደ ቦታው ውሰድ</string>
+    <string name="label_current_position">(የአሁኑ)</string>
+    <string name="accessibility_filter_date_from">ከቀን፦ %1$s</string>
+    <string name="accessibility_filter_date_to">እስከ ቀን፦ %1$s</string>
+    <string name="accessibility_filter_station">የጣቢያ ማጣሪያ፦ %1$s</string>
+    <string name="accessibility_playback_speed">የመልሶ ማጫወት ፍጥነት %1$s</string>
+    <string name="accessibility_seek_slider">የመልሶ ማጫወት ቦታ</string>
+    <string name="accessibility_time_position">%1$s ከ %2$s</string>
+    <string name="action_change_playback_speed">የመልሶ ማጫወት ፍጥነት ቀይር</string>
+    <string name="action_clear_date_filter">የቀን ማጣሪያ አጽዳ</string>
+    <string name="action_clear_station_filter">የጣቢያ ማጣሪያ አጽዳ</string>
+    <string name="action_forward_15s">15 ሰከንድ ወደፊት</string>
+    <string name="action_reset_playback_speed">የመልሶ ማጫወት ፍጥነት ወደ 1x ዳግም አስጀምር</string>
+    <string name="action_rewind_15s">15 ሰከንድ ወደኋላ</string>
+    <string name="action_scroll_to_top">ወደ ላይ ሸብልል</string>
+    <string name="dialog_replace_recording_message">"%1$s" በአሁኑ ጊዜ እየተቀዳ ነው። የአሁኑን ቀረጻ አቁመህ ማስቀመጥ እና "%2$s" መቅዳት መጀመር ትፈልጋለህ?</string>
+    <string name="dialog_replace_recording_title">ቀረጻ በሂደት ላይ</string>
+    <string name="filter_all_stations">ሁሉም ጣቢያዎች</string>
+    <string name="filter_date_any">ማንኛውም ቀን</string>
+    <string name="accessibility_sleep_timer_active_remaining">ንቁ፣ %1$s ይቀራል</string>
+    <string name="accessibility_filter_playlist">የአጫዋች ዝርዝር ማጣሪያ፦ %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s ን ሰርዝ</string>
+    <string name="accessibility_playlist_edit_stations">በ%1$s ውስጥ ጣቢያዎችን አርትዕ</string>
+    <string name="accessibility_playlist_rename">%1$s ን እንደገና ሰይም</string>
+    <string name="action_clear_playlist_filter">የአጫዋች ዝርዝር ማጣሪያ አጽዳ</string>
+    <string name="action_manage_station_playlists">ወደ አጫዋች ዝርዝር አክል</string>
+    <string name="action_remove_from_playlist">ከ "%1$s" አስወግድ</string>
+    <string name="action_scroll_to_bottom">ወደ ታች ሸብልል</string>
+    <string name="favorite_list_add_stations">ተወዳጆችን አክል</string>
+    <string name="favorite_list_all">ሁሉም</string>
+    <string name="favorite_list_assign_title">ወደ አጫዋች ዝርዝሮች አክል</string>
+    <string name="favorite_list_create">አዲስ አጫዋች ዝርዝር</string>
+    <string name="favorite_list_delete_message">"%1$s" ይሰረዝ? ጣቢያዎችዎ በተወዳጆች ውስጥ ይቆያሉ።</string>
+    <string name="favorite_list_delete_title">አጫዋች ዝርዝር ሰርዝ</string>
+    <string name="favorite_list_edit_stations">ጣቢያዎችን አርትዕ</string>
+    <string name="favorite_list_empty">ይህ አጫዋች ዝርዝር ባዶ ነው</string>
+    <string name="favorite_list_manage">አጫዋች ዝርዝሮችን አስተዳድር</string>
+    <string name="favorite_list_name_hint">የአጫዋች ዝርዝር ስም</string>
+    <string name="favorite_list_none_yet">እስካሁን ምንም አጫዋች ዝርዝሮች የሉም። ተወዳጆችዎን ለማደራጀት አንድ ይፍጠሩ።</string>
+    <string name="favorite_list_rename">አጫዋች ዝርዝር እንደገና ሰይም</string>
+    <string name="action_reset">ዳግም አስጀምር</string>
+    <string name="action_station_gain">የጣቢያ ድምጽ</string>
+    <string name="cover_art_disabled_hint">የአልበም ሽፋን ፍለጋ ጠፍቷል። MusicBrainz ወይም Apple Music በመጠቀም ለማንቃት እዚህ ይንኩ።</string>
+    <string name="cover_art_enable_label">የአልበም ሽፋን ፍለጋን አንቃ</string>
+    <string name="cover_art_privacy_notice">ግላዊነት፦ ሲነቃ የአሁኑ የዘፈን ዲበ ዳታ (አርቲስት፣ ርዕስ፣ አልበም) የሽፋን ምስል ለማምጣት ወደ ተመረጠው የውጪ አገልግሎት (MusicBrainz / Apple Music) ይላካል። ሲጠፋ ምንም የዘፈን ዲበ ዳታ አይላክም።</string>
+    <string name="cover_art_provider_off">ጠፍቷል (የጣቢያ አርማ ብቻ)</string>
+    <string name="eq_active_on_playback">መልሶ ማጫወት ሲጀምር ቅንብሮች ይተገበራሉ</string>
+    <string name="eq_enable">ኢኳላይዘር አንቃ</string>
+    <string name="eq_not_supported">ኢኳላይዘር በዚህ መሳሪያ ላይ አይደገፍም</string>
+    <string name="eq_station_override">ለዚህ ጣቢያ ብጁ ኢኳላይዘር</string>
+    <string name="eq_using_global">ዓለም አቀፍ ኢኳላይዘር በመጠቀም ላይ</string>
+    <string name="fcast_connect">አገናኝ</string>
+    <string name="fcast_connected_content_desc">ከ FCast መሣሪያ ጋር ተገናኝቷል</string>
+    <string name="fcast_connected_to">ተገናኝቷል (%1$s)</string>
+    <string name="fcast_connecting_to">ከ %1$s ጋር በመገናኘት ላይ…</string>
+    <string name="fcast_connection_failed">ግንኙነት አልተሳካም፦ %1$s</string>
+    <string name="fcast_dialog_title">FCast መሣሪያዎች</string>
+    <string name="fcast_disconnect">ግንኙነት አቋርጥ</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ወይም host:46899</string>
+    <string name="fcast_manual_connect_label">በIP ወይም በሆስት ስም አገናኝ</string>
+    <string name="fcast_manual_invalid">ትክክለኛ የIP አድራሻ ወይም የሆስት ስም ያስገቡ</string>
+    <string name="fcast_no_devices_found">በአውታረ መረብዎ ላይ ምንም የFCast ተቀባዮች አልተገኙም።</string>
+    <string name="fcast_searching">የFCast ተቀባዮችን በመፈለግ ላይ…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android ከበስተጀርባ መልሶ ማጫወትን ለመቀጠል የሚዲያ ማሳወቂያ ያስፈልገዋል።</string>
+    <string name="settings_cast_backend">የካስቲንግ ፕሮቶኮል</string>
+    <string name="settings_cover_art_lookup">የመስመር ላይ የአልበም ሽፋን ፍለጋ</string>
+    <string name="settings_volume_normalization">የድምጽ ማመጣጠን</string>
+    <string name="settings_volume_normalization_desc">በሬዲዮ ጣቢያዎች መካከል ያለውን ድምጽ በራስ-ሰር ያመጣጥኑ</string>
+    <string name="station_gain_desc">ለዚህ ጣቢያ ድምጽን ያስተካክሉ (ከራስ-ሰር ማመጣጠን ጋር ወይም ያለሱ ይሰራል)</string>
+    <string name="fcast_volume">ድምጽ</string>
+    <string name="settings_android_auto_layout">የAndroid Auto ጣቢያ እይታ</string>
+    <string name="tab_player_cover">ሽፋን</string>
+    <string name="track_search_group_commercial">የንግድ / መለያ ወይም የደንበኝነት ምዝገባ</string>
+    <string name="track_search_group_free">ነጻ / ያለ መግቢያ</string>
+    <string name="track_search_group_open">ክፍት / የካታሎግ ዳታቤዞች</string>
+    <string name="track_search_web">የድር ፍለጋ</string>
+    <string name="accessibility_playlist_export">%1$s ን ወደ ውጭ ላክ</string>
+    <string name="action_replace">ተካ</string>
+    <string name="favorite_list_export">አጫዋች ዝርዝር ወደ ውጭ ላክ</string>
+    <string name="favorite_list_import">አጫዋች ዝርዝር አስመጣ</string>
+    <string name="favorite_list_import_copy">እንደ ቅጂ አስመጣ</string>
+    <string name="favorite_list_import_exists_message">አጫዋች ዝርዝሩ "%1$s" አስቀድሞ አለ። ልትተካው ወይም እንደ አዲስ ቅጂ ልታስመጣው ትፈልጋለህ?</string>
+    <string name="favorite_list_import_exists_title">አጫዋች ዝርዝር አስቀድሞ አለ</string>
+    <string name="favorite_list_import_target_message">%1$d ጣቢያዎች ተገኝተዋል። ወደ ሁሉም ተወዳጆች ይመጡ ወይስ እንደ አዲስ አጫዋች ዝርዝር?</string>
+    <string name="favorite_list_imported_default_name">የገባ አጫዋች ዝርዝር</string>
+    <string name="notify_playlist_imported">"%1$s" ገብቷል (%2$d ጣቢያዎች)</string>
+    <string name="action_shuffle_play">የዘፈቀደ ጣቢያ አጫውት</string>
+    <string name="radio_browser_unreachable">radio-browser.info በአሁኑ ጊዜ ተደራሽ አይደለም</string>
+    <string name="settings_show_scroll_buttons">የማሸብለያ አሰሳ አዝራሮች</string>
+    <string name="settings_show_scroll_buttons_desc">በታችኛው ቀኝ የአሰሳ አሞሌ ላይ ወደ ላይ እና ወደ ታች በፍጥነት የማሸብለያ አዝራሮችን አሳይ</string>
+    <string name="settings_show_shuffle_button">የማshuffle አዝራር</string>
+    <string name="settings_show_shuffle_button_desc">በታችኛው ቀኝ የአሰሳ አሞሌ ላይ የዘፈቀደ ጣቢያ ማጫወቻ አዝራር አሳይ</string>
+    <string name="accessibility_recording_status_open_details">የቀረጻ ዝርዝሮችን አሳይ</string>
+    <string name="action_schedule_recording">ቀረጻ መርሐግብር ያዝ</string>
+    <string name="dialog_replace_recording_remaining_info">የአሁኑ ቀረጻ፦ %1$s</string>
+    <string name="recording_end_tomorrow">ነገ፣ %1$s</string>
+    <string name="recording_end_tomorrow_with_date">ነገ (%1$s)፣ %2$s</string>
+    <string name="recording_ends_at">በ%1$s ያበቃል</string>
+    <string name="recording_ends_at_remaining">%1$s ያበቃል (%2$s ይቀራል)</string>
+    <string name="recording_failed">ቀረጻ አልተሳካም</string>
+    <string name="recording_failed_missed">የታቀደው ሰዓት አልፏል</string>
+    <string name="recording_remaining">%1$s ይቀራል</string>
+    <string name="recording_status_elapsed">ያለፈው፦ %1$s</string>
+    <string name="recording_status_ends_at">የሚያበቃው፦ %1$s</string>
+    <string name="recording_status_remaining">የቀረው፦ %1$s</string>
+    <string name="recording_status_size">መጠን፦ %1$s</string>
+    <string name="recording_status_unlimited_detail">በእጅ እስኪቆም ድረስ</string>
+    <string name="recording_switching_notification">መርሐግብር የተያዘለት ቀረጻ በመዘጋጀት ላይ፦ %1$s</string>
+    <string name="schedule_recording_battery_message">ስልኩ ሲቆለፍ የባትሪ ማመቻቸት የታቀዱ ቀረጻዎችን ሊያቆም ይችላል። አስተማማኝ የጀርባ ቀረጻ ለማግኘት በባትሪ ቅንብሮች ውስጥ RadiOtterን ወደ ያልተገደበ ያቀናብሩ።</string>
+    <string name="schedule_recording_battery_title">የበስተጀርባ የባትሪ ገደብ ንቁ ነው</string>
+    <string name="schedule_recording_cancelled">የታቀደ ቀረጻ ተሰርዟል</string>
+    <string name="action_choose_station">ጣቢያ ይምረጡ</string>
+    <string name="label_duration_summary">ቆይታ፦ %1$s</string>
+    <string name="label_end_time">የማብቂያ ሰዓት</string>
+    <string name="schedule_recording_error_duration_long">ቀረጻ ከ24 ሰዓታት መብለጥ አይችልም።</string>
+    <string name="schedule_recording_error_duration_short">ቀረጻ ቢያንስ 1 ደቂቃ ርዝመት ሊኖረው ይገባል።</string>
+    <string name="schedule_recording_error_failed">ቀረጻን መርሐግብር ማስያዝ አልተቻለም።</string>
+    <string name="schedule_recording_error_no_station">እባክዎ መጀመሪያ ጣቢያ ይምረጡ።</string>
+    <string name="schedule_recording_error_past_time">የመጀመሪያ ሰዓት ወደፊት መሆን አለበት።</string>
+    <string name="schedule_recording_next_day_note">በሚቀጥለው ቀን ያበቃል (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">ምንም ጣቢያ አልተመረጠም</string>
+    <string name="schedule_recording_no_stations_available">ምንም ተወዳጅ ወይም የቅርብ ጊዜ ጣቢያዎች የሉም። መጀመሪያ ጣቢያ ያጫውቱ ወይም ኮከብ ያድርጉ።</string>
+    <string name="schedule_recording_permission_message">ቀረጻዎችን በትክክለኛው መርሐግብር ለመጀመር በስርዓት ቅንብሮች ውስጥ ለRadiOtter ትክክለኛ ማንቂያዎችን ይፍቀዱ።</string>
+    <string name="schedule_recording_permission_title">ትክክለኛ የማንቂያ ፈቃድ ያስፈልጋል</string>
+    <string name="schedule_recording_saved">ቀረጻ መርሐግብር ተይዞለታል፦ %1$s (%2$s)</string>
+    <string name="label_start_time">የመጀመሪያ ሰዓት</string>
+    <string name="label_station">ጣቢያ</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">ወደ ሰዓት መደወያ ቀይር</string>
+    <string name="schedule_recording_time_picker_switch_to_input">ወደ ቁልፍ ሰሌዳ ግቤት ቀይር</string>
+    <string name="schedule_recording_upcoming_title">የታቀዱ ቀረጻዎች</string>
+    <string name="accessibility_date_disabled_repeat">መድገም ገቢር ስለሆነ ቀኑ ተሰናክሏል</string>
+    <string name="action_add_alarm">ማንቂያ ያክሉ</string>
+    <string name="action_alarm">ማንቂያ</string>
+    <string name="label_duration">ቆይታ</string>
+    <string name="label_hours">ሰዓታት</string>
+    <string name="label_minutes">ደቂቃዎች</string>
+    <string name="label_play_audio">ኦዲዮ አጫውት</string>
+    <string name="label_start_date">የመጀመሪያ ቀን</string>
+    <string name="alarm_fallback_tone_message">ጣቢያውን ማጫወት አልተቻለም። የማንቂያ ድምጽ እየተሰማ ነው።</string>
+    <string name="settings_skip_queue_after_restart">ቀዳሚ/ቀጣይ እንደገና ከተጀመረ በኋላ</string>
+    <string name="settings_skip_queue_history">የመልሶ ማጫወት ታሪክ (ክላሲክ)</string>
+    <string name="settings_skip_queue_source">ጣቢያው የተጫወተበት ዝርዝር</string>
+    <string name="action_audio_output">የድምጽ ውፅዓት</string>
+    <string name="action_exit_fullscreen">ከሙሉ ማያ ገጽ ውጣ</string>
+    <string name="action_fullscreen_cover">የሙሉ ማያ ገጽ ሽፋን</string>
+    <string name="action_open_in_new_window">በአዲስ መስኮት ክፈት</string>
+    <string name="audio_output_open_system_settings">የብሉቱዝ እና የድምጽ ቅንብሮች</string>
+    <string name="drc_mode_gentle">ሚዛናዊ</string>
+    <string name="drc_mode_gentle_desc">ለዕለታዊ ማዳመጥ መጠነኛ መጨናነቅ</string>
+    <string name="drc_mode_night">የምሽት ሁነታ</string>
+    <string name="drc_mode_night_desc">በድንገተኛ ኃይለኛ ዝላይዎች ላይ ጠንካራ መጨናነቅ</string>
+    <string name="drc_mode_off">ጠፍቷል</string>
+    <string name="drc_mode_off_desc">ሙሉ ኦሪጅናል ተለዋዋጭ ክልል</string>
+    <string name="drc_not_supported">ተለዋዋጭ ክልል መጭመቅ በዚህ መሳሪያ ላይ አይደገፍም</string>
+    <string name="drc_station_use_global">ዓለም አቀፍ ቅንብርን ተጠቀም</string>
+    <string name="drc_station_use_global_summary">ዓለም አቀፍ፦ %1$s</string>
+    <string name="settings_drc_desc">ድንገተኛ የድምጽ ዝላይዎችን ያለስላሳ ያድርጉ (ለምሳሌ በጸጥታ ፕሮግራሞች ወቅት ጮክ ያሉ ማስታወቂያዎች)</string>
+    <string name="settings_drc_title">ተለዋዋጭ ክልል መጭመቂያ</string>
+    <string name="label_high">ከፍተኛ</string>
+    <string name="label_low">ዝቅተኛ</string>
+    <string name="label_medium">መካከለኛ</string>
+    <string name="label_sensitivity">ስሜታዊነት</string>
+    <string name="settings_shake_title">የመንቀጥቀጥ ምልክት</string>
+    <string name="shake_action_next">ቀጣይ ጣቢያ</string>
+    <string name="shake_action_next_desc">አሁን ባለው ዝርዝር ውስጥ ወደሚቀጥለው ጣቢያ ይዝለሉ</string>
+    <string name="shake_action_off">ጠፍቷል</string>
+    <string name="shake_action_random">የዘፈቀደ ጣቢያ</string>
+    <string name="shake_action_random_desc">የዘፈቀደ ጣቢያ ያጫውቱ (በTalkBack ለፈጣን አሰሳም ጠቃሚ ነው)</string>
+    <string name="shake_haptic_feedback">ሃፕቲክ ግብረመልስ</string>
+    <string name="shake_haptic_feedback_desc">መንቀጥቀጥ ሲታወቅ አጭር ንዝረት</string>
+    <string name="shake_ignore_while_recording">በሚቀዳበት ጊዜ ችላ ይበሉ</string>
+    <string name="shake_ignore_while_recording_desc">ንቁ በሆነ ቀረጻ ወቅት ድንገተኛ የጣቢያ ለውጦችን ይከላከሉ</string>
+    <string name="shake_ignored_recording_active">በመቅረጽ ላይ እያለ መንቀጥቀጥ ችላ ተብሏል</string>
+    <string name="shake_random_source_all_stations">ሁሉም ጣቢያዎች</string>
+    <string name="shake_random_source_all_stations_desc">ሁልጊዜ በዘፈቀደ ከመላው የጣቢያ ዳታቤዝ ይምረጡ</string>
+    <string name="shake_random_source_current_list">የአሁኑ ዝርዝር</string>
+    <string name="shake_random_source_current_list_desc">ከንቁ ተወዳጆች፣ አጫዋች ዝርዝር፣ ማጣሪያ፣ ፍለጋ ወይም ሙሉ ዳታቤዝ ይምረጡ</string>
+    <string name="shake_scope_background_short">ዳራ</string>
+    <string name="shake_section_action">ድርጊት</string>
+    <string name="shake_section_options">አማራጮች</string>
+    <string name="shake_section_random_source">የዘፈቀደ ጣቢያ ምንጭ</string>
+    <string name="shake_sensitivity_high_desc">ለቀላል መንቀጥቀጥ ምላሽ ይሰጣል</string>
+    <string name="shake_sensitivity_low_desc">ጠንከር ያለ መንቀጥቀጥ ይጠይቃል</string>
+    <string name="shake_sensitivity_medium_desc">ሚዛኑን የጠበቀ መንቀጥቀጥ መለየት</string>
+    <string name="shake_work_in_background">እንዲሁም ከበስተጀርባ / ማያ ገጽ ጠፍቷል</string>
+    <string name="shake_work_in_background_desc">መልሶ ማጫወት በሚሰራበት ጊዜ ብቻ ከበስተጀርባ ንቁ ነው</string>
+</resources>

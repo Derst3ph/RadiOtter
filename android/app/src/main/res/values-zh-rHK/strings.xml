@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">名稱</string>
+    <string name="detail_tags">標籤</string>
+    <string name="detail_country">國家/地區</string>
+    <string name="detail_create_shortcut">新增至主畫面</string>
+    <string name="detail_language">語言</string>
+    <string name="detail_weblink">網頁連結</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">播放</string>
+    <string name="detail_pause">暫停</string>
+    <string name="detail_stop">停止</string>
+    <string name="detail_share">分享</string>
+    <string name="detail_play_in_AMARadio">在 RadiOtter 中播放</string>
+
+    <string name="action_links">連結</string>
+    <string name="action_homepage">首頁</string>
+    <string name="action_favorite">收藏</string>
+    <string name="action_starred_add">加入收藏</string>
+    <string name="action_starred_remove">從收藏中移除</string>
+
+    <string name="action_station_visit_website">造訪網站</string>
+    <string name="action_station_copy_stream_url">複製串流網址</string>
+    <string name="action_station_share">分享</string>
+
+    <string name="action_local">本地</string>
+    <string name="action_skip_to_next">下一首</string>
+    <string name="action_pause">暫停</string>
+    <string name="action_skip_to_previous">上一首</string>
+    <string name="action_resume">繼續</string>
+    <string name="action_stop">停止</string>
+    <string name="action_search">搜尋</string>
+    <string name="action_delete">刪除</string>
+    <string name="action_delete_history">刪除歷史記錄</string>
+    <string name="action_delete_favorites">刪除所有收藏</string>
+    <string name="action_delete_stream_history">清除曲目歷史</string>
+    <string name="action_ok">確定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_top_click">熱門點擊</string>
+    <string name="action_toggle_view">切換檢視</string>
+    <string name="action_top_vote">熱門投票</string>
+    <string name="action_changed_lately">最近變更</string>
+    <string name="action_currently_playing">正在播放</string>
+    <string name="action_tags">標籤</string>
+    <string name="action_countries">國家/地區</string>
+    <string name="action_languages">語言</string>
+    <string name="action_edit">編輯</string>
+    <string name="action_copy_info">複製資訊</string>
+    <string name="action_rename_tab">重新命名標籤頁</string>
+    <string name="error_filter_name_required">請先輸入此篩選標籤頁的名稱</string>
+    <string name="confirm_delete_filter_tab">您確定要刪除篩選器 \"%1$s\" 嗎？</string>
+    <string name="filter_empty_title">建立您的自定義電台資訊流</string>
+    <string name="filter_empty_desc">結合多個標準建立個人化檢視。您可以使用以下方式縮小搜尋範圍：</string>
+    <string name="filter_empty_filter_by">篩選依據</string>
+    <string name="filter_empty_filter_desc">國家、電台名稱、標籤或語言</string>
+    <string name="filter_empty_sort_by">排序依據</string>
+    <string name="filter_empty_sort_desc">點擊次數、字母順序、得票數或最後變更</string>
+    <string name="filter_empty_hint">在上方欄位輸入名稱以儲存此檢視！</string>
+    <string name="error_station_load">無法連線至電台</string>
+    <string name="error_list_update">無法連線至 Radio-Browser 伺服器</string>
+
+    <string name="error_no_connection">無可用網絡連線</string>
+    <string name="warning_volume_zero">音量為零。你可能聽不到任何聲音。</string>
+
+    <string name="share_action">分享電台連結至…</string>
+
+    <string name="nav_item_stations">電台</string>
+    <string name="nav_item_starred">收藏</string>
+    <string name="nav_item_history">歷史</string>
+    <string name="nav_item_settings">設定</string>
+
+    <string name="about_version">版本：%1$s</string>
+    <string name="detail_star">加入收藏</string>
+    <string name="detail_unstar">從收藏中移除</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">載入中…</string>
+
+    <string name="sleep_timer" formatted="true">睡眠定時器：%1$02d:%2$02d</string>
+    <string name="sleep_timer_title">在所選分鐘後停止播放</string>
+    <string name="sleep_timer_apply">套用</string>
+    <string name="sleep_timer_clear">清除</string>
+    <string name="nav_item_add_sleep">睡眠定時器</string>
+
+    <string name="nav_item_save_playlist">將收藏匯出為播放清單</string>
+    <string name="nav_item_load_playlist">從播放清單匯入收藏</string>
+    <string name="nav_item_save_history_playlist">將歷史匯出為播放清單</string>
+    <string name="confirm_overwrite_file">是否覆蓋文件？</string>
+    <string name="dialog_hint_file_name">輸入檔案名稱</string>
+    <string name="error_empty_field">此欄位為必填項</string>
+    <string name="error_invalid_file_name">檔案名稱無效</string>
+    <string name="label_button_cancel">取消</string>
+    <string name="label_button_overwrite">覆蓋</string>
+    <string name="notify_load_playlist_nok">無法匯入播放清單</string>
+    <string name="notify_load_playlist_now">正在匯入播放清單，請稍候…</string>
+    <string name="notify_load_playlist_ok">已匯入 %1$d 個電台</string>
+    <string name="notify_save_playlist_nok">無法匯出播放清單</string>
+    <string name="notify_save_playlist_now">正在匯出播放清單，請稍候…</string>
+    <string name="notify_save_playlist_ok">已成功匯出播放清單</string>
+    <string name="notify_sync_list_deleted_entries">清單中 %2$d 個本地電台中的 %1$d 個已被伺服器標記為不存在</string>
+
+    <string name="searchpreference_clear_history">清除歷史記錄</string>
+    <string name="searchpreference_no_results">無結果</string>
+    <string name="searchpreference_search">搜尋…</string>
+    <string name="settings_appearance">外觀設定</string>
+    <string name="settings_theme_selection_title">主題</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system">跟隨系統設定</string>
+    <string name="settings_compact_style">精簡模式</string>
+    <string name="settings_compact_style_desc_off">採用大圖示及電台詳情</string>
+    <string name="settings_compact_style_desc_on">採用小圖示且不含電台詳情</string>
+    <string name="settings_bottom_navigation">底部導覽列</string>
+    <string name="settings_ui_scale">介面縮放</string>
+    <string name="settings_language">語言</string>
+    <string name="ui_scale_compact">精簡</string>
+    <string name="ui_scale_standard">系統標準</string>
+    <string name="ui_scale_large">大</string>
+    <string name="ui_scale_extra_large">超大</string>
+
+    <string name="settings_interaction">互動設定</string>
+    <string name="settings_single_use_tags">顯示罕用標籤</string>
+    <string name="settings_single_use_tags_desc_off">不顯示鮮少使用的標籤</string>
+    <string name="settings_single_use_tags_desc_on">顯示鮮少使用的標籤</string>
+
+    <string name="settings_show_broken">損壞的電台</string>
+    <string name="settings_show_broken_on">在清單中顯示損壞的電台</string>
+    <string name="settings_show_broken_off">不在清單中顯示損壞的電台</string>
+
+    <string name="settings_startup_behaviour">啟動行為</string>
+    <string name="action_grid_view">網格檢視</string>
+    <string name="action_list_view">清單檢視</string>
+
+    <string name="startup_action_title">啟動動作</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">顯示所有電台</string>
+    <string name="startup_show_favorites">顯示收藏</string>
+    <string name="startup_show_history">顯示歷史</string>
+    <string name="startup_show_last_view">上次檢視</string>
+
+    <string name="settings_load_icons">顯示電台圖示</string>
+    <string name="settings_load_icons_on">將下載圖示</string>
+    <string name="settings_load_icons_off">將不下載圖示</string>
+
+    <string name="settings_auto_favorite">自動收藏</string>
+    <string name="settings_auto_favorite_on">播放時自動將電台加入收藏</string>
+    <string name="settings_auto_favorite_off">播放時不自動將電台加入收藏</string>
+
+    <string name="settings_play">播放器</string>
+    <string name="settings_auto_play_on_startup">自動播放</string>
+    <string name="settings_auto_play_on_startup_on">啟動時播放最後一個電台</string>
+    <string name="settings_auto_play_on_startup_off">啟動時不播放最後一個電台</string>
+    <string name="settings_auto_off_on_startup">自動停止</string>
+    <string name="settings_auto_off_on_startup_on">自動播放時使用自動停止定時器</string>
+    <string name="settings_auto_off_on_startup_off">自動播放時不使用自動停止定時器</string>
+    <string name="settings_auto_off_sleep_timer">自動停止定時器</string>
+    <string name="settings_auto_off_sleep_timer_desc">在 %1$s 分鐘後停止播放</string>
+    <string name="settings_play_external">啟用外部播放器</string>
+    <string name="settings_play_external_desc_on">使用外部播放器播放電台</string>
+    <string name="settings_play_external_desc_off">使用 RadiOtter 播放電台</string>
+    <string name="settings_equalizer">等化器</string>
+
+    <string name="settings_connectivity">連線設定</string>
+    <string name="settings_connect_timeout">連線逾時</string>
+    <string name="settings_read_timeout">讀取逾時</string>
+    <string name="settings_resume_timeout">恢復逾時</string>
+    <string name="settings_retry_timeout">重試逾時</string>
+    <string name="settings_retry_delay">重新連線延遲</string>
+    <string name="settings_proxy">代理伺服器</string>
+    <string name="settings_proxy_login">使用者名稱</string>
+    <string name="settings_proxy_password">密碼</string>
+    <string name="settings_proxy_action_test">測試</string>
+    <string name="settings_proxy_working">成功連線至 %s</string>
+    <string name="settings_proxy_not_working">無法連線至 %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">您提供的代理伺服器數值無效</string>
+    <string name="ignore_proxy_settings_invalid">已忽略無效的代理伺服器設定</string>
+    <string name="settings_seconds_format">%d 秒</string>
+    <string name="settings_milliseconds_format">%d 毫秒</string>
+
+    <string name="settings_pause_when_noisy">耳機斷開時暫停</string>
+
+    <string name="settings_auto_resume_do_not_resume">不恢復播放</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">有線連接時恢復</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">插入有線耳機時恢復播放</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">藍牙連接時恢復</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">連接藍牙 A2DP 裝置時恢復播放</string>
+
+    <string name="settings_auto_resume_on_any_connected">任何連線時恢復</string>
+
+    <string name="settings_warn_no_wifi">非 Wi-Fi 警示</string>
+    <string name="settings_warn_no_wifi_on">在沒有 Wi-Fi 連線下播放時警示</string>
+    <string name="settings_warn_no_wifi_off">在沒有 Wi-Fi 連線下播放時不警示</string>
+
+    <string name="notify_pre_play">連線中</string>
+    <string name="notify_play">播放中</string>
+    <string name="notify_paused">已暫停</string>
+    <string name="notify_metered_connection">計量付費連線</string>
+
+    <string name="notify_starred">電台已加入收藏</string>
+    <string name="notify_autostarred">電台已自動加入收藏</string>
+    <string name="notify_unstarred">電台已從收藏中移除</string>
+    <string name="notify_deleted_favorites">收藏已刪除</string>
+    <string name="notify_deleted_history">歷史記錄已刪除</string>
+
+    <string name="notify_open_link_failure">找不到可開啟連結的應用程式</string>
+
+    <string name="notify_station_removed_from_list">已移除 1 個</string>
+    <string name="action_station_removed_from_list_undo">復原</string>
+
+    <string name="alert_delete_history">您確定要刪除歷史記錄嗎？</string>
+    <string name="alert_delete_favorites">您確定要刪除所有收藏嗎？</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+
+    <string name="alert_select_player">請選擇播放器</string>
+    <string name="alert_select_player_name">名稱</string>
+    <string name="hostname">伺服器位址</string>
+    <string name="port">網絡端口</string>
+
+    <string name="alert_press_back_to_exit">再按一次返回鍵以退出</string>
+
+    <string name="error_stream_url">串流網址問題</string>
+    <string name="error_caching_stream">串流緩存問題</string>
+    <string name="error_play_stream">無法播放串流</string>
+    <string name="error_stream_reconnect_timeout">無法重新連線至串流：逾時</string>
+    <string name="warning_no_network_trying_resume">無網路連線。嘗試在恢復連線時繼續播放。</string>
+    <string name="giving_up_resume">放棄恢復播放嘗試</string>
+
+    <string name="error_grant_audiofocus">系統未授予音訊焦點請求</string>
+
+    <string name="error_no_equalizer_found">找不到等化器應用程式</string>
+
+    <string name="player_info_status">狀態：&#160;</string>
+    <string name="player_info_status_stopped">已停止</string>
+    <string name="player_info_status_playing">播放中</string>
+    <string name="player_info_transferred">傳輸數據：%1$s</string>
+
+    <string name="tab_player_art">專輯封面</string>
+    <string name="tab_player_info">資訊</string>
+    <string name="tab_player_history">曲目歷史</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">損壞</string>
+    <string name="station_detail_deleted_on_server">已刪除</string>
+
+    <string name="station_details_clicks">%1$d 次點擊</string>
+    <string name="station_details_votes">%1$d 次投票</string>
+
+    <string name="image_button_disable">停用</string>
+    <string name="image_button_delete">刪除</string>
+    <string name="image_button_more">更多</string>
+    <string name="image_button_less">較少</string>
+    <string name="image_button_repeat">重複</string>
+    <string name="image_button_dont_repeat">不重複</string>
+    <string name="icon_click_trend_decreasing">熱度下降中</string>
+    <string name="icon_click_trend_increasing">熱度上升中</string>
+    <string name="icon_click_trend_stable">熱度穩定</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% 無廣告且重視隱私</string>
+
+    <string name="action_play_in_external">使用外部播放器播放</string>
+    <string name="action_choose_external_player">選擇外部播放器</string>
+
+    <string name="settings_disable_battery_optimization">背景播放</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">其他</string>
+    <string name="settings_rate_app">評價 RadiOtter</string>
+    <string name="settings_rate_app_summary">如果您喜歡這個應用，請在 Play 商店留下評價！</string>
+    <string name="settings_rate_app_github">喜歡 RadiOtter 嗎？</string>
+    <string name="settings_rate_app_github_summary">在 GitHub 上留下一個星星吧！它可以幫助其他人發現該應用程式並支援未來的開發。</string>
+    <string name="settings_statistics">統計資料</string>
+    <string name="settings_about">關於 RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">跳至下一首</string>
+    <string name="description_btn_skip_to_previous">跳至上一首</string>
+
+    <string-array name="weekdays">
+        <item>日</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">串流網址已成功複製</string>
+    <string name="notify_track_info_copied">曲目資訊已成功複製</string>
+
+    <string-array name="actions_station_link">
+        <item>造訪網站</item>
+        <item>複製串流網址</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">偵測到計量付費連線</string>
+    <string name="alert_metered_connection_message">計量付費連線可能會產生額外費用，按「確定」繼續。</string>
+    <string name="nav_item_statistics">統計資料</string>
+    <string name="nav_item_about">關於</string>
+    <string name="refresh">重新整理</string>
+    <string name="action_filter">篩選器</string>
+    <string name="filter_country">國家/地區</string>
+    <string name="filter_tag">標籤</string>
+    <string name="filter_language">語言</string>
+    <string name="filter_sort_by">排序方式</string>
+    <string name="filter_reverse">反向排序</string>
+    <string name="filter_apply">套用篩選器</string>
+    <string name="sort_name">名稱</string>
+    <string name="sort_votes">投票數</string>
+    <string name="sort_clicks">點擊數</string>
+    <string name="sort_lastchange">最後變更</string>
+    <string name="filter_select_country">選擇國家/地區</string>
+    <string name="filter_select_language">選擇語言</string>
+    <string name="filter_type_tag">輸入標籤…</string>
+    <string name="filter_tap_to_configure">輕觸以設定</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">電台圖示</string>
+    <string name="accessibility_favorite_selected">收藏，已選擇</string>
+    <string name="accessibility_favorite_not_selected">收藏，未選擇</string>
+    <string name="accessibility_category_icon">類別圖示</string>
+    <string name="accessibility_playing">正在播放</string>
+    <string name="accessibility_menu">打開選單</string>
+    <string name="accessibility_search_back">關閉搜尋</string>
+    <string name="accessibility_filter_reverse">反向排序</string>
+    <string name="accessibility_clear_text">清除文本</string>
+    <string name="accessibility_back">返回</string>
+    <string name="accessibility_configure">配置</string>
+    <string name="accessibility_close">關閉</string>
+    <string name="accessibility_add_filter">添加過濾器</string>
+    <string name="accessibility_station_options">電台選項</string>
+    <string name="not_applicable">無</string>
+    <string name="accessibility_station_description">電台：%1$s，語言：%2$s，標籤：%3$s</string>
+
+    <string name="error_no_file_manager">找不到系統檔案管理器。請確保已安裝並啟用文件瀏覽器。</string>
+    <string name="error_no_browser">找不到網頁瀏覽器。請安裝瀏覽器來開啟此連結。</string>
+    <string name="error_no_homepage">該電台沒有可用的首頁</string>
+    <string name="label_custom">自訂</string>
+    <string name="action_add_custom">新增自訂電台</string>
+    <string name="station_name">電台名稱</string>
+    <string name="stream_url">串流網址</string>
+    <string name="favicon_url">電台圖示 URL (Favicon)</string>
+    <string name="select_image">選擇影像</string>
+    <string name="error_invalid_url">請輸入有效的網址</string>
+    <string name="action_save">儲存</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">快速播放器控制</string>
+    <string name="widget_description_full">播放器與電台清單</string>
+
+    <string name="settings_auto_db_update">後台資料同步</string>
+    <string name="settings_auto_db_update_desc">透過 Radio-Browser API 自動更新電台資料庫（建議）。</string>
+    <string name="settings_station_click_counter">電台點擊計數器</string>
+    <string name="settings_station_click_counter_desc">透過匿名共享播放事件支援 Radio-Browser 統計。</string>
+
+    <string name="settings_remove_notification_on_stop">停止播放時移除通知</string>
+    <string name="settings_remove_notification_on_stop_desc">停止播放時自動關閉媒體通知</string>
+    <string name="settings_auto_resume_audio_focus">音訊焦點遺失後恢復</string>
+    <string name="settings_auto_resume_audio_focus_desc">電話、鬧鐘或其他音訊停止後自動恢復播放</string>
+
+    <string name="settings_backup_restore">備份與還原</string>
+    <string name="settings_export_backup">建立完整備份 (ZIP)</string>
+    <string name="settings_export_backup_desc">將所有收藏、自訂電台和圖示儲存至 ZIP 檔案</string>
+    <string name="settings_import_backup">還原備份 (ZIP)</string>
+    <string name="settings_import_backup_desc">從 ZIP 備份檔案還原收藏與自訂電台</string>
+    <string name="backup_export_success">備份儲存成功</string>
+    <string name="backup_export_error">儲存備份失敗</string>
+    <string name="backup_import_success">備份還原成功</string>
+    <string name="backup_import_error">還原備份失敗</string>
+
+    <string name="database_summary_title">本地資料庫</string>
+    <string name="database_total_stations">電台總數</string>
+    <string name="database_last_sync">上次更新</string>
+    <string name="database_update_now">立即更新資料庫</string>
+    <string name="database_full_update">更新資料庫</string>
+    <string name="database_syncing">正在同步…</string>
+    <string name="database_downloading">正在下載…</string>
+    <string name="database_stations_loaded">%1$s 個電台</string>
+    <string name="database_sync_channel_name">電台資料庫同步</string>
+    <string name="database_sync_success">電台資料庫更新成功完成</string>
+    <string name="database_error_no_connection">無網絡連線</string>
+    <string name="database_error_no_space">磁碟空間不足</string>
+    <string name="database_error_failed">資料庫更新失敗</string>
+
+    <string name="settings_disable_battery_optimization_desc">要在螢幕關閉時繼續播放，請將電池使用量設定為 \'Unrestricted\'（無限制）。</string>
+    <string name="battery_opt_open_settings">開啟設定</string>
+    <string name="battery_opt_later">稍後</string>
+
+    <string name="cast_network_title">尋找 Cast 設備</string>
+    <string name="cast_network_reason">允許本地網路存取以在 Wi-Fi 上尋找並連接到 Cast 揚聲器和電視。允許存取後，再次點擊“投射”以選擇裝置。</string>
+    <string name="cast_network_denied">本地網路存取已停用。在應用程式設定中允許“附近的裝置”，然後再次點擊“投射”。此手機上的廣播播放仍可使用。</string>
+    <string name="cast_network_settings">開啟設定</string>
+    <string name="cast_network_continue">繼續</string>
+
+    <string name="action_later">之後</string>
+
+    <string name="action_open_file_location">開啟文件位置</string>
+    <string name="action_record">錄音</string>
+    <string name="tab_recordings">錄音</string>
+    <string name="chapters">章節</string>
+    <string name="error_cannot_open_file">無法開啟文件</string>
+    <string name="error_external_player_not_found">找不到外部音訊播放器應用程式</string>
+    <string name="error_sharing">分享時出錯</string>
+
+    <string name="accessibility_reorder">移動電台</string>
+    <string name="action_stop_recording">停止錄音</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_date">日期</string>
+    <string name="filter_date_from">開始日期</string>
+    <string name="filter_date_to">結束日期</string>
+    <string name="notify_recording_saved">錄音已儲存</string>
+    <string name="timer_infinite">無限制</string>
+    <string name="accessibility_maximize_player">最大化播放器</string>
+    <string name="accessibility_minimize_player">最小化播放器</string>
+    <string name="accessibility_reorder_station">重新排列 %1$s</string>
+    <string name="action_move_down">下移</string>
+    <string name="action_move_to_top">移至頂部</string>
+    <string name="action_move_up">上移</string>
+    <string name="action_pause_recording">暫停錄音</string>
+    <string name="action_play_recording">播放錄音</string>
+    <string name="dialog_move_to_position_title">將「%1$s」移至位置</string>
+    <string name="label_current_position">（目前）</string>
+    <string name="accessibility_filter_date_from">開始日期：%1$s</string>
+    <string name="accessibility_filter_date_to">結束日期：%1$s</string>
+    <string name="accessibility_filter_station">電台篩選：%1$s</string>
+    <string name="accessibility_playback_speed">播放速度 %1$s</string>
+    <string name="accessibility_seek_slider">播放位置</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">變更播放速度</string>
+    <string name="action_clear_date_filter">清除日期篩選</string>
+    <string name="action_clear_station_filter">清除電台篩選</string>
+    <string name="action_forward_15s">快轉 15 秒</string>
+    <string name="action_reset_playback_speed">將播放速度重設為 1x</string>
+    <string name="action_rewind_15s">倒轉 15 秒</string>
+    <string name="action_scroll_to_top">捲動到頂部</string>
+    <string name="dialog_replace_recording_message">目前正在錄製「%1$s」。是否停止並儲存目前錄音，然後開始錄製「%2$s」？</string>
+    <string name="dialog_replace_recording_title">正在錄音</string>
+    <string name="filter_all_stations">所有電台</string>
+    <string name="filter_date_any">任何日期</string>
+    <string name="accessibility_sleep_timer_active_remaining">已開啟，剩餘 %1$s</string>
+    <string name="accessibility_filter_playlist">播放清單篩選：%1$s</string>
+    <string name="accessibility_playlist_delete">刪除 %1$s</string>
+    <string name="accessibility_playlist_edit_stations">編輯 %1$s 中的電台</string>
+    <string name="accessibility_playlist_rename">重新命名 %1$s</string>
+    <string name="action_clear_playlist_filter">清除播放清單篩選</string>
+    <string name="action_manage_station_playlists">新增至播放清單</string>
+    <string name="action_remove_from_playlist">從「%1$s」移除</string>
+    <string name="action_scroll_to_bottom">捲動到底部</string>
+    <string name="favorite_list_add_stations">新增最愛</string>
+    <string name="favorite_list_all">全部</string>
+    <string name="favorite_list_assign_title">新增至播放清單</string>
+    <string name="favorite_list_create">新增播放清單</string>
+    <string name="favorite_list_delete_message">刪除「%1$s」？您的電台仍會保留在最愛中。</string>
+    <string name="favorite_list_delete_title">刪除播放清單</string>
+    <string name="favorite_list_edit_stations">編輯電台</string>
+    <string name="favorite_list_empty">此播放清單為空</string>
+    <string name="favorite_list_manage">管理播放清單</string>
+    <string name="favorite_list_name_hint">播放清單名稱</string>
+    <string name="favorite_list_none_yet">尚無播放清單。建立一個來整理您的最愛。</string>
+    <string name="favorite_list_rename">重新命名播放清單</string>
+    <string name="action_reset">重設</string>
+    <string name="action_station_gain">電台音量</string>
+    <string name="cover_art_disabled_hint">專輯封面搜尋已關閉。點按此處即可透過 MusicBrainz 或 Apple Music 啟用。</string>
+    <string name="cover_art_enable_label">啟用專輯封面搜尋</string>
+    <string name="cover_art_privacy_notice">私隱說明：啟用後，目前歌曲的詮釋資料（演出者、標題、專輯）會傳送至所選的外部服務（MusicBrainz / Apple Music）以擷取封面圖片。關閉後不會傳送任何資料。</string>
+    <string name="cover_art_provider_off">關閉（僅顯示電台圖示）</string>
+    <string name="eq_active_on_playback">設定將於開始播放時套用</string>
+    <string name="eq_enable">啟用等化器</string>
+    <string name="eq_not_supported">此裝置不支援等化器</string>
+    <string name="eq_station_override">為此電台自訂等化器</string>
+    <string name="eq_using_global">正在使用全域等化器</string>
+    <string name="fcast_connect">連線</string>
+    <string name="fcast_connected_content_desc">已連線至 FCast 裝置</string>
+    <string name="fcast_connected_to">已連線 (%1$s)</string>
+    <string name="fcast_connecting_to">正在連線至 %1$s…</string>
+    <string name="fcast_connection_failed">連線失敗：%1$s</string>
+    <string name="fcast_dialog_title">FCast 裝置</string>
+    <string name="fcast_disconnect">中斷連線</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 或 host:46899</string>
+    <string name="fcast_manual_connect_label">透過 IP 或主機名稱連線</string>
+    <string name="fcast_manual_invalid">請輸入有效的 IP 位址或主機名稱</string>
+    <string name="fcast_no_devices_found">在您的網路上找不到 FCast 接收器。</string>
+    <string name="fcast_searching">正在搜尋 FCast 接收器…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android 需要媒體通知才能在背景恢復播放。</string>
+    <string name="settings_cast_backend">投放通訊協定 (Casting)</string>
+    <string name="settings_cover_art_lookup">線上專輯封面搜尋</string>
+    <string name="settings_volume_normalization">音量標準化</string>
+    <string name="settings_volume_normalization_desc">自動平衡不同廣播電台之間的音量</string>
+    <string name="station_gain_desc">調整此電台的音量（無論是否開啟自動標準化均有效）</string>
+    <string name="fcast_volume">音量</string>
+    <string name="settings_android_auto_layout">Android Auto 電台視圖</string>
+    <string name="tab_player_cover">封面</string>
+    <string name="track_search_group_commercial">商業 / 帳戶或訂閱</string>
+    <string name="track_search_group_free">免費 / 無需登入</string>
+    <string name="track_search_group_open">開放 / 目錄資料庫</string>
+    <string name="track_search_web">網頁搜尋</string>
+    <string name="accessibility_playlist_export">匯出 %1$s</string>
+    <string name="action_replace">取代</string>
+    <string name="favorite_list_export">匯出播放清單</string>
+    <string name="favorite_list_import">匯入播放清單</string>
+    <string name="favorite_list_import_copy">作為複本匯入</string>
+    <string name="favorite_list_import_exists_message">播放清單「%1$s」已存在。要取代它還是作為新複本匯入？</string>
+    <string name="favorite_list_import_exists_title">播放清單已存在</string>
+    <string name="favorite_list_import_target_message">找到 %1$d 個電台。匯入至全部最愛還是作為新播放清單？</string>
+    <string name="favorite_list_imported_default_name">已匯入的播放清單</string>
+    <string name="notify_playlist_imported">已匯入「%1$s」（%2$d 個電台）</string>
+    <string name="action_shuffle_play">播放隨機電台</string>
+    <string name="radio_browser_unreachable">目前無法連線至 radio-browser.info</string>
+    <string name="settings_show_scroll_buttons">捲動導覽按鈕</string>
+    <string name="settings_show_scroll_buttons_desc">在右下角導覽列中顯示快速向上和向下捲動按鈕</string>
+    <string name="settings_show_shuffle_button">隨機播放按鈕</string>
+    <string name="settings_show_shuffle_button_desc">在右下角導覽列中顯示隨機電台播放按鈕</string>
+    <string name="accessibility_recording_status_open_details">顯示錄音詳情</string>
+    <string name="action_schedule_recording">排程錄音</string>
+    <string name="dialog_replace_recording_remaining_info">目前錄音：%1$s</string>
+    <string name="recording_end_tomorrow">明天，%1$s</string>
+    <string name="recording_end_tomorrow_with_date">明天 (%1$s)，%2$s</string>
+    <string name="recording_ends_at">於 %1$s 結束</string>
+    <string name="recording_ends_at_remaining">於 %1$s 結束（剩餘 %2$s）</string>
+    <string name="recording_failed">錄音失敗</string>
+    <string name="recording_failed_missed">已錯過排程時間</string>
+    <string name="recording_remaining">剩餘 %1$s</string>
+    <string name="recording_status_elapsed">已用時間：%1$s</string>
+    <string name="recording_status_ends_at">結束時間：%1$s</string>
+    <string name="recording_status_remaining">剩餘時間：%1$s</string>
+    <string name="recording_status_size">大小：%1$s</string>
+    <string name="recording_status_unlimited_detail">直至手動停止</string>
+    <string name="recording_switching_notification">正在準備排程錄音：%1$s</string>
+    <string name="schedule_recording_battery_message">螢幕鎖定時，電池最佳化可能會停止排程錄音。為確保背景穩定錄音，請在電池設定中將 RadiOtter 設為「不受限制」。</string>
+    <string name="schedule_recording_battery_title">背景電池限制已啟用</string>
+    <string name="schedule_recording_cancelled">已取消排程錄音</string>
+    <string name="action_choose_station">選擇電台</string>
+    <string name="label_duration_summary">時長：%1$s</string>
+    <string name="label_end_time">結束時間</string>
+    <string name="schedule_recording_error_duration_long">錄音時長不能超過 24 小時。</string>
+    <string name="schedule_recording_error_duration_short">錄音時長必須至少為 1 分鐘。</string>
+    <string name="schedule_recording_error_failed">無法安排錄音。</string>
+    <string name="schedule_recording_error_no_station">請先選擇一個電台。</string>
+    <string name="schedule_recording_error_past_time">開始時間必須在未來。</string>
+    <string name="schedule_recording_next_day_note">翌日結束 (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">未選擇電台</string>
+    <string name="schedule_recording_no_stations_available">沒有可用的最愛或最近電台。請先播放或加星號標記電台。</string>
+    <string name="schedule_recording_permission_message">若要在準確的排程時間開始錄音，請在系統設定中允許 RadiOtter 使用精確鬧鐘。</string>
+    <string name="schedule_recording_permission_title">需要精確鬧鐘權限</string>
+    <string name="schedule_recording_saved">已排程錄音：%1$s (%2$s)</string>
+    <string name="label_start_time">開始時間</string>
+    <string name="label_station">電台</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">切換至時鐘錶盤</string>
+    <string name="schedule_recording_time_picker_switch_to_input">切換至鍵盤輸入</string>
+    <string name="schedule_recording_upcoming_title">排程錄音</string>
+    <string name="accessibility_date_disabled_repeat">由於重複處於啟用狀態，日期已停用</string>
+    <string name="action_add_alarm">新增鬧鐘</string>
+    <string name="action_alarm">鬧鐘</string>
+    <string name="label_duration">時長</string>
+    <string name="label_hours">小時</string>
+    <string name="label_minutes">分鐘</string>
+    <string name="label_play_audio">播放音訊</string>
+    <string name="label_start_date">開始日期</string>
+    <string name="alarm_fallback_tone_message">無法播放電台。正在播放鬧鐘提示音。</string>
+    <string name="settings_skip_queue_after_restart">重啟後上一首/下一首</string>
+    <string name="settings_skip_queue_history">播放紀錄（經典）</string>
+    <string name="settings_skip_queue_source">播放該電台所在的清單</string>
+    <string name="action_audio_output">音訊輸出</string>
+    <string name="action_exit_fullscreen">退出全螢幕</string>
+    <string name="action_fullscreen_cover">全螢幕封面</string>
+    <string name="action_open_in_new_window">在新視窗中開啟</string>
+    <string name="audio_output_open_system_settings">藍牙和音訊設定</string>
+    <string name="drc_mode_gentle">均衡</string>
+    <string name="drc_mode_gentle_desc">適度壓縮，適合日常收聽</string>
+    <string name="drc_mode_night">夜間模式</string>
+    <string name="drc_mode_night_desc">強力壓縮，抑制突然的音量暴增</string>
+    <string name="drc_mode_off">關閉</string>
+    <string name="drc_mode_off_desc">完整的原始動態範圍</string>
+    <string name="drc_not_supported">此裝置不支援動態範圍壓縮</string>
+    <string name="drc_station_use_global">使用全域設定</string>
+    <string name="drc_station_use_global_summary">全域：%1$s</string>
+    <string name="settings_drc_desc">平滑突然的音量跳變（例如安靜節目中響亮的廣告）</string>
+    <string name="settings_drc_title">動態範圍壓縮</string>
+    <string name="label_high">高</string>
+    <string name="label_low">低</string>
+    <string name="label_medium">中</string>
+    <string name="label_sensitivity">靈敏度</string>
+    <string name="settings_shake_title">搖晃手勢</string>
+    <string name="shake_action_next">下一個電台</string>
+    <string name="shake_action_next_desc">跳至目前清單中的下一個電台</string>
+    <string name="shake_action_off">關閉</string>
+    <string name="shake_action_random">隨機電台</string>
+    <string name="shake_action_random_desc">播放隨機電台（配合 TalkBack 快速瀏覽也很實用）</string>
+    <string name="shake_haptic_feedback">觸覺回饋</string>
+    <string name="shake_haptic_feedback_desc">偵測到搖晃時短暫震動</string>
+    <string name="shake_ignore_while_recording">錄音時忽略</string>
+    <string name="shake_ignore_while_recording_desc">防止錄音期間意外切換電台</string>
+    <string name="shake_ignored_recording_active">錄音時已忽略搖晃</string>
+    <string name="shake_random_source_all_stations">所有電台</string>
+    <string name="shake_random_source_all_stations_desc">一律從整個電台資料庫中隨機選取</string>
+    <string name="shake_random_source_current_list">目前清單</string>
+    <string name="shake_random_source_current_list_desc">從目前最愛、播放清單、篩選、搜尋或完整資料庫中選取</string>
+    <string name="shake_scope_background_short">背景</string>
+    <string name="shake_section_action">操作</string>
+    <string name="shake_section_options">選項</string>
+    <string name="shake_section_random_source">隨機電台來源</string>
+    <string name="shake_sensitivity_high_desc">對較輕的搖晃也會回應</string>
+    <string name="shake_sensitivity_low_desc">需要較用力地搖晃</string>
+    <string name="shake_sensitivity_medium_desc">均衡的搖晃偵測</string>
+    <string name="shake_work_in_background">也在背景 / 螢幕關閉時生效</string>
+    <string name="shake_work_in_background_desc">僅在正在播放時於背景生效</string>
+</resources>

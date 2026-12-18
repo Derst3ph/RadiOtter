@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Nama</string>
+    <string name="detail_tags">Tag</string>
+    <string name="detail_country">Negara</string>
+    <string name="detail_create_shortcut">Tambah ke skrin utama</string>
+    <string name="detail_language">Bahasa</string>
+    <string name="detail_weblink">Pautan web</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Main</string>
+    <string name="detail_pause">Jeda</string>
+    <string name="detail_stop">Berhenti</string>
+    <string name="detail_share">Kongsi</string>
+    <string name="detail_play_in_AMARadio">Main dalam RadiOtter</string>
+
+    <string name="action_links">Pautan</string>
+    <string name="action_homepage">Laman utama</string>
+    <string name="action_favorite">Kegemaran</string>
+    <string name="action_starred_add">Tambah ke kegemaran</string>
+    <string name="action_starred_remove">Buang daripada kegemaran</string>
+
+    <string name="action_station_visit_website">Lawati Laman Web</string>
+    <string name="action_station_copy_stream_url">Salin URL Penstriman</string>
+    <string name="action_station_share">Kongsi</string>
+
+    <string name="action_local">Tempatan</string>
+    <string name="action_skip_to_next">Seterusnya</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_skip_to_previous">Sebelumnya</string>
+    <string name="action_resume">Sambung</string>
+    <string name="action_stop">Berhenti</string>
+    <string name="action_search">Cari</string>
+    <string name="action_delete">Padam</string>
+    <string name="action_delete_history">Padam sejarah</string>
+    <string name="action_delete_favorites">Padam semua kegemaran</string>
+    <string name="action_delete_stream_history">Padam sejarah trek</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_top_click">Klik Teratas</string>
+    <string name="action_toggle_view">Tukar paparan</string>
+    <string name="action_top_vote">Undian Teratas</string>
+    <string name="action_changed_lately">Baru Diubah</string>
+    <string name="action_currently_playing">Sedang dimainkan</string>
+    <string name="action_tags">Tag</string>
+    <string name="action_countries">Negara/Rantau</string>
+    <string name="action_languages">Bahasa</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_copy_info">Salin Info</string>
+    <string name="action_rename_tab">Tukar Nama Tab</string>
+    <string name="error_filter_name_required">Sila masukkan nama untuk tab penapis ini terlebih dahulu</string>
+    <string name="confirm_delete_filter_tab">Adakah anda pasti mahu memadam penapis \"%1$s\"?</string>
+    <string name="filter_empty_title">Bina Suapan Stesen Radio Tersuai Anda</string>
+    <string name="filter_empty_desc">Cipta paparan diperibadikan dengan menggabungkan pelbagai kriteria. Anda boleh mengecilkan carian anda menggunakan:</string>
+    <string name="filter_empty_filter_by">Tapis mengikut</string>
+    <string name="filter_empty_filter_desc">Negara, Nama Stesen Radio, Tag, atau Bahasa</string>
+    <string name="filter_empty_sort_by">Susun mengikut</string>
+    <string name="filter_empty_sort_desc">Klik, Abjad, Undian, atau Perubahan Terakhir</string>
+    <string name="filter_empty_hint">Taip nama dalam medan di atas untuk menyimpan paparan ini!</string>
+    <string name="error_station_load">Tidak dapat menyambung ke stesen radio</string>
+    <string name="error_list_update">Tidak dapat menyambung ke pelayan Radio-Browser</string>
+
+    <string name="error_no_connection">Tiada sambungan internet tersedia.</string>
+    <string name="warning_volume_zero">Kelantangan berada pada tahap sifar. Anda mungkin tidak mendengar apa-apa.</string>
+
+    <string name="share_action">Kongsi pautan stesen radio dengan…</string>
+
+    <string name="nav_item_stations">Stesen Radio</string>
+    <string name="nav_item_starred">Kegemaran</string>
+    <string name="nav_item_history">Sejarah</string>
+    <string name="nav_item_settings">Tetapan</string>
+
+    <string name="about_version">Versi: %1$s</string>
+    <string name="detail_star">Tambah ke kegemaran</string>
+    <string name="detail_unstar">Buang daripada kegemaran</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Memuatkan…</string>
+
+    <string name="sleep_timer" formatted="true">Pemasa tidur: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Hentikan mainan selepas minit yang dipilih</string>
+    <string name="sleep_timer_apply">Guna</string>
+    <string name="sleep_timer_clear">Kosongkan</string>
+    <string name="nav_item_add_sleep">Pemasa tidur</string>
+
+    <string name="nav_item_save_playlist">Eksport kegemaran sebagai senarai main</string>
+    <string name="nav_item_load_playlist">Import kegemaran daripada senarai main</string>
+    <string name="nav_item_save_history_playlist">Eksport sejarah sebagai senarai main</string>
+    <string name="confirm_overwrite_file">Tulis ganti fail?</string>
+    <string name="dialog_hint_file_name">Masukkan nama fail</string>
+    <string name="error_empty_field">Medan ini diperlukan</string>
+    <string name="error_invalid_file_name">Nama fail tidak sah</string>
+    <string name="label_button_cancel">Batal</string>
+    <string name="label_button_overwrite">Tulis ganti</string>
+    <string name="notify_load_playlist_nok">Tidak dapat mengimport daripada %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Mengimport daripada %1$s&#47;%2$s, sila tunggu.</string>
+    <string name="notify_load_playlist_ok">Diimport %1$d stesen daripada %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Tidak dapat mengeksport ke %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Mengeksport ke %1$s&#47;%2$s, sila tunggu.</string>
+    <string name="notify_save_playlist_ok">Berjaya dieksport ke %1$s&#47;%2$s</string>
+    <string name="notify_sync_list_deleted_entries">%1$d daripada %2$d stesen tempatan dalam senarai ditandakan sebagai tidak wujud pada pelayan</string>
+
+    <string name="searchpreference_clear_history">Kosongkan sejarah</string>
+    <string name="searchpreference_no_results">Tiada hasil</string>
+    <string name="searchpreference_search">Cari…</string>
+    <string name="settings_appearance">Rupa Bentuk</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Cerah</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_system">Ikut sistem</string>
+    <string name="settings_compact_style">Mod kompak</string>
+    <string name="settings_compact_style_desc_off">Ikon besar digunakan dengan butiran stesen radio</string>
+    <string name="settings_compact_style_desc_on">Ikon kecil digunakan tanpa butiran stesen radio</string>
+    <string name="settings_bottom_navigation">Navigasi bawah</string>
+    <string name="settings_ui_scale">Penskalaan UI</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="ui_scale_compact">Kompak</string>
+    <string name="ui_scale_standard">Standard Sistem</string>
+    <string name="ui_scale_large">Besar</string>
+    <string name="ui_scale_extra_large">Sangat Besar</string>
+
+    <string name="settings_interaction">Interaksi</string>
+    <string name="settings_single_use_tags">Tunjukkan tag yang jarang digunakan</string>
+    <string name="settings_single_use_tags_desc_off">Tag yang jarang digunakan tidak akan ditunjukkan</string>
+    <string name="settings_single_use_tags_desc_on">Tag yang jarang digunakan akan ditunjukkan</string>
+
+    <string name="settings_show_broken">Stesen radio yang rosak</string>
+    <string name="settings_show_broken_on">Tunjukkan stesen radio yang rosak dalam senarai</string>
+    <string name="settings_show_broken_off">Jangan tunjukkan stesen radio yang rosak dalam senarai</string>
+
+    <string name="settings_startup_behaviour">Gelagat Mula</string>
+    <string name="action_grid_view">Paparan Grid</string>
+    <string name="action_list_view">Paparan Senarai</string>
+
+    <string name="startup_action_title">Tindakan mula</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Tunjukkan semua stesen radio</string>
+    <string name="startup_show_favorites">Tunjukkan kegemaran</string>
+    <string name="startup_show_history">Tunjukkan sejarah</string>
+    <string name="startup_show_last_view">Paparan terakhir</string>
+
+    <string name="settings_load_icons">Tunjukkan ikon stesen radio</string>
+    <string name="settings_load_icons_on">Ikon akan dimuat turun</string>
+    <string name="settings_load_icons_off">Ikon tidak akan dimuat turun</string>
+
+    <string name="settings_auto_favorite">Kegemaran automatik</string>
+    <string name="settings_auto_favorite_on">Tambah stesen radio secara automatik ke kegemaran apabila dimainkan</string>
+    <string name="settings_auto_favorite_off">Jangan tambah stesen radio secara automatik ke kegemaran apabila dimainkan</string>
+
+    <string name="settings_play">Pemain</string>
+    <string name="settings_auto_play_on_startup">Main automatik</string>
+    <string name="settings_auto_play_on_startup_on">Main stesen radio terakhir semasa mula</string>
+    <string name="settings_auto_play_on_startup_off">Jangan main stesen radio terakhir semasa mula</string>
+    <string name="settings_auto_off_on_startup">Berhenti automatik</string>
+    <string name="settings_auto_off_on_startup_on">Gunakan pemasa henti automatik dengan main automatik</string>
+    <string name="settings_auto_off_on_startup_off">Jangan gunakan pemasa henti automatik dengan main automatik</string>
+    <string name="settings_auto_off_sleep_timer">Pemasa henti automatik</string>
+    <string name="settings_auto_off_sleep_timer_desc">Berhenti bermain selepas %1$s minit</string>
+    <string name="settings_play_external">Dayakan pemain luaran</string>
+    <string name="settings_play_external_desc_on">Main stesen radio dengan pemain luaran</string>
+    <string name="settings_play_external_desc_off">Main stesen radio dengan RadiOtter</string>
+    <string name="settings_equalizer">Penyama</string>
+
+    <string name="settings_connectivity">Ketersambungan</string>
+    <string name="settings_connect_timeout">Masa tamat sambungan</string>
+    <string name="settings_read_timeout">Masa tamat bacaan</string>
+    <string name="settings_resume_timeout">Masa tamat sambung semula</string>
+    <string name="settings_retry_timeout">Masa tamat percubaan semula</string>
+    <string name="settings_retry_delay">Lengah penyambungan semula</string>
+    <string name="settings_proxy">Proksi</string>
+    <string name="settings_proxy_login">Nama pengguna</string>
+    <string name="settings_proxy_password">Kata laluan</string>
+    <string name="settings_proxy_action_test">Uji</string>
+    <string name="settings_proxy_working">Berjaya disambungkan ke %s</string>
+    <string name="settings_proxy_not_working">Gagal menyambung ke %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Nilai yang anda berikan untuk proksi adalah tidak sah</string>
+    <string name="ignore_proxy_settings_invalid">Mengabaikan tetapan proksi yang tidak sah</string>
+    <string name="settings_seconds_format">%d saat</string>
+    <string name="settings_milliseconds_format">%d milisaat</string>
+
+    <string name="settings_pause_when_noisy">Jeda apabila set kepala dicabut</string>
+
+    <string name="settings_auto_resume_do_not_resume">Jangan sambung semula</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Sambung semula pada sambungan berwayar</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Sambung semula mainan apabila set kepala berwayar dipasang</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Sambung semula pada sambungan Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Sambung semula mainan apabila peranti Bluetooth A2DP disambungkan</string>
+
+    <string name="settings_auto_resume_on_any_connected">Sambung semula pada sebarang sambungan</string>
+
+    <string name="settings_warn_no_wifi">Amaran luar Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Beri amaran apabila bermain tanpa sambungan Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Tiada amaran apabila tiada sambungan Wi-Fi</string>
+
+    <string name="notify_pre_play">Menyambung</string>
+    <string name="notify_play">Dimainkan</string>
+    <string name="notify_paused">Dijeda</string>
+    <string name="notify_metered_connection">Sambungan bermeter</string>
+
+    <string name="notify_starred">Stesen radio telah ditambahkan ke kegemaran</string>
+    <string name="notify_autostarred">Stesen radio telah ditambahkan secara automatik ke kegemaran</string>
+    <string name="notify_unstarred">Stesen radio telah dibuang daripada kegemaran</string>
+    <string name="notify_deleted_favorites">Kegemaran telah dipadamkan</string>
+    <string name="notify_deleted_history">Sejarah telah dipadamkan</string>
+
+    <string name="notify_open_link_failure">Tiada aplikasi ditemui untuk membuka pautan</string>
+
+    <string name="notify_station_removed_from_list">1 Dibuang</string>
+    <string name="action_station_removed_from_list_undo">BATAL</string>
+
+    <string name="alert_delete_history">Adakah anda benar-benar mahu memadamkan sejarah?</string>
+    <string name="alert_delete_favorites">Adakah anda benar-benar mahu memadamkan semua kegemaran?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    <string name="alert_select_player">Sila pilih pemain</string>
+    <string name="alert_select_player_name">Nama</string>
+    <string name="hostname">Alamat Pelayan</string>
+    <string name="port">Port Rangkaian</string>
+
+    <string name="alert_press_back_to_exit">Tekan kembali sekali lagi untuk keluar</string>
+
+    <string name="error_stream_url">Masalah URL penstriman</string>
+    <string name="error_caching_stream">Masalah caching penstriman</string>
+    <string name="error_play_stream">Tidak dapat memainkan aliran</string>
+    <string name="error_stream_reconnect_timeout">Tidak dapat menyambung semula ke penstriman: masa tamat</string>
+    <string name="warning_no_network_trying_resume">Tiada sambungan rangkaian. Cuba menyambung semula apabila sambungan kembali.</string>
+    <string name="giving_up_resume">Berhenti cuba untuk menyambung semula mainan</string>
+
+    <string name="error_grant_audiofocus">Permintaan untuk fokus audio tidak diberikan oleh sistem</string>
+
+    <string name="error_no_equalizer_found">Tiada aplikasi penyama ditemui</string>
+
+    <string name="player_info_status">Status:&#160;</string>
+    <string name="player_info_status_stopped">berhenti</string>
+    <string name="player_info_status_playing">bermain</string>
+    <string name="player_info_transferred">Data dipindahkan: %1$s</string>
+
+    <string name="tab_player_art">Seni album</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Sejarah trek</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ROSAK</string>
+    <string name="station_detail_deleted_on_server">DIPADAM</string>
+
+    <string name="station_details_clicks">%1$d klik</string>
+    <string name="station_details_votes">%1$d undian</string>
+
+    <string name="image_button_disable">Lumpuhkan</string>
+    <string name="image_button_delete">Padam</string>
+    <string name="image_button_more">Lagi</string>
+    <string name="image_button_less">Kurang</string>
+    <string name="image_button_repeat">Ulang</string>
+    <string name="image_button_dont_repeat">Jangan ulang</string>
+    <string name="icon_click_trend_decreasing">Populariti menurun</string>
+    <string name="icon_click_trend_increasing">Populariti meningkat</string>
+    <string name="icon_click_trend_stable">Populariti stabil</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Bebas Iklan &amp; Peribadi</string>
+
+    <string name="action_play_in_external">Main dalam pemain luaran</string>
+    <string name="action_choose_external_player">Pilih pemain luaran</string>
+
+    <string name="settings_disable_battery_optimization">Main Balik Latar Belakang</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Lain-lain</string>
+    <string name="settings_rate_app">Nilai RadiOtter</string>
+    <string name="settings_rate_app_summary">Jika anda suka aplikasi ini, sila tinggalkan ulasan di Play Store!</string>
+    <string name="settings_rate_app_github">Menikmati RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Tinggalkan bintang di GitHub! Ia membantu orang lain menemui apl dan menyokong pembangunan masa hadapan.</string>
+    <string name="settings_statistics">Statistik</string>
+    <string name="settings_about">Mengenai RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Langkau ke seterusnya</string>
+    <string name="description_btn_skip_to_previous">Langkau ke sebelumnya</string>
+
+    <string-array name="weekdays">
+        <item>A</item>
+        <item>I</item>
+        <item>S</item>
+        <item>R</item>
+        <item>K</item>
+        <item>J</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">URL Penstriman berjaya disalin</string>
+    <string name="notify_track_info_copied">Info trek berjaya disalin</string>
+
+    <string-array name="actions_station_link">
+        <item>Lawati Laman Web</item>
+        <item>Salin URL Penstriman</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Sambungan bermeter dikesan</string>
+    <string name="alert_metered_connection_message">Sambungan bermeter mungkin mengenakan caj tambahan, tekan \'OK\' untuk meneruskan.</string>
+    <string name="nav_item_statistics">Statistik</string>
+    <string name="nav_item_about">Mengenai</string>
+    <string name="refresh">Segar semula</string>
+    <string name="action_filter">Penapis</string>
+    <string name="filter_country">Negara</string>
+    <string name="filter_tag">Tag</string>
+    <string name="filter_language">Bahasa</string>
+    <string name="filter_sort_by">Susun mengikut</string>
+    <string name="filter_reverse">Urutan terbalik</string>
+    <string name="filter_apply">Guna Penapis</string>
+    <string name="sort_name">Nama</string>
+    <string name="sort_votes">Undian</string>
+    <string name="sort_clicks">Klik</string>
+    <string name="sort_lastchange">Perubahan Terakhir</string>
+    <string name="filter_select_country">Pilih Negara</string>
+    <string name="filter_select_language">Pilih Bahasa</string>
+    <string name="filter_type_tag">Taip Tag…</string>
+    <string name="filter_tap_to_configure">Ketik untuk mengkonfigurasi</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logo stesen radio</string>
+    <string name="accessibility_favorite_selected">Kegemaran, dipilih</string>
+    <string name="accessibility_favorite_not_selected">Kegemaran, tidak dipilih</string>
+    <string name="accessibility_category_icon">Ikon kategori</string>
+    <string name="accessibility_playing">Sedang dimainkan</string>
+    <string name="accessibility_menu">Buka menu</string>
+    <string name="accessibility_search_back">Tutup carian</string>
+    <string name="accessibility_filter_reverse">Balikkan susunan isihan</string>
+    <string name="accessibility_clear_text">Kosongkan teks</string>
+    <string name="accessibility_back">Kembali</string>
+    <string name="accessibility_configure">Konfigur</string>
+    <string name="accessibility_close">Tutup</string>
+    <string name="accessibility_add_filter">Tambah penapis</string>
+    <string name="accessibility_station_options">Pilihan stesen radio</string>
+    <string name="not_applicable">t/a</string>
+    <string name="accessibility_station_description">Stesen: %1$s, Bahasa: %2$s, Tag: %3$s</string>
+
+    <string name="error_no_file_manager">Tidak dapat mencari pengurus fail sistem. Sila pastikan penjelajah fail dipasang dan didayakan.</string>
+    <string name="error_no_browser">Tidak dapat mencari pelayar web. Sila pasang pelayar untuk membuka pautan ini.</string>
+    <string name="error_no_homepage">Tiada halaman utama tersedia untuk stesen radio ini</string>
+    <string name="label_custom">Tersuai</string>
+    <string name="action_add_custom">Tambah stesen radio tersuai</string>
+    <string name="station_name">Nama stesen radio</string>
+    <string name="stream_url">URL strim</string>
+    <string name="favicon_url">URL Logo Stesen (Favicon)</string>
+    <string name="select_image">Pilih Imej</string>
+    <string name="error_invalid_url">Sila masukkan URL yang sah</string>
+    <string name="action_save">Simpan</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Kawalan pemain pantas</string>
+    <string name="widget_description_full">Pemain dan senarai stesen radio</string>
+
+    <string name="settings_auto_db_update">Penyegerakan Data Latar Belakang</string>
+    <string name="settings_auto_db_update_desc">Autokemas kini pangkalan data stesen melalui Radio-Browser API (disyorkan).</string>
+    <string name="settings_station_click_counter">Kaunter klik stesen radio</string>
+    <string name="settings_station_click_counter_desc">Sokong statistik Radio-Browser dengan berkongsi acara main balik secara tanpa nama.</string>
+
+    <string name="settings_remove_notification_on_stop">Alih keluar pemberitahuan apabila dihentikan</string>
+    <string name="settings_remove_notification_on_stop_desc">Alih keluar pemberitahuan media secara automatik apabila main balik dihentikan</string>
+    <string name="settings_auto_resume_audio_focus">Sambung semula selepas kehilangan fokus audio</string>
+    <string name="settings_auto_resume_audio_focus_desc">Sambung semula main balik secara automatik selepas panggilan telefon, penggera atau audio berhenti</string>
+
+    <string name="settings_backup_restore">Sandaran dan Pulihkan</string>
+    <string name="settings_export_backup">Cipta Sandaran Penuh (ZIP)</string>
+    <string name="settings_export_backup_desc">Menyimpan semua kegemaran, stesen tersuai dan ikon dalam fail ZIP</string>
+    <string name="settings_import_backup">Pulihkan Sandaran (ZIP)</string>
+    <string name="settings_import_backup_desc">Memulihkan kegemaran dan stesen tersuai daripada fail sandaran ZIP</string>
+    <string name="backup_export_success">Sandaran berjaya disimpan</string>
+    <string name="backup_export_error">Gagal menyimpan sandaran</string>
+    <string name="backup_import_success">Sandaran berjaya dipulihkan</string>
+    <string name="backup_import_error">Gagal memulihkan sandaran</string>
+
+    <string name="database_summary_title">Pangkalan Data Tempatan</string>
+    <string name="database_total_stations">Jumlah Stesen Radio</string>
+    <string name="database_last_sync">Kemas Kini Terakhir</string>
+    <string name="database_update_now">Kemas Kini Pangkalan Data Sekarang</string>
+    <string name="database_full_update">Kemas Kini Pangkalan Data</string>
+    <string name="database_syncing">Menyegerak…</string>
+    <string name="database_downloading">Memuat turun…</string>
+    <string name="database_stations_loaded">%1$s stesen radio</string>
+    <string name="database_sync_channel_name">Penyegerakan Pangkalan Data Stesen Radio</string>
+    <string name="database_sync_success">Kemas kini pangkalan data stesen berjaya diselesaikan</string>
+    <string name="database_error_no_connection">Tiada sambungan internet</string>
+    <string name="database_error_no_space">Ruang storan tidak mencukupi</string>
+    <string name="database_error_failed">Kemas kini pangkalan data gagal</string>
+
+    <string name="settings_disable_battery_optimization_desc">Untuk meneruskan main balik semasa skrin dimatikan, tetapkan penggunaan bateri kepada \'Unrestricted\'.</string>
+    <string name="battery_opt_open_settings">Buka Tetapan</string>
+    <string name="battery_opt_later">Kemudian</string>
+
+    <string name="cast_network_title">Cari peranti Cast</string>
+    <string name="cast_network_reason">Benarkan akses rangkaian setempat untuk mencari dan menyambung ke Cast pembesar suara dan TV pada Wi-Fi anda. Selepas membenarkan akses, ketik Hantar sekali lagi untuk memilih peranti.</string>
+    <string name="cast_network_denied">Akses rangkaian tempatan dilumpuhkan. Benarkan peranti Berdekatan dalam tetapan apl, kemudian ketik Hantar sekali lagi. Main balik radio pada telefon ini masih tersedia.</string>
+    <string name="cast_network_settings">Buka tetapan</string>
+    <string name="cast_network_continue">Teruskan</string>
+
+    <string name="action_later">Nanti</string>
+
+    <string name="action_open_file_location">Buka lokasi fail</string>
+    <string name="action_record">Rekod</string>
+    <string name="tab_recordings">Rakaman</string>
+    <string name="chapters">Bab</string>
+    <string name="error_cannot_open_file">Tidak boleh membuka fail</string>
+    <string name="error_external_player_not_found">Tiada apl pemain audio luaran ditemui</string>
+    <string name="error_sharing">Ralat berkongsi</string>
+
+    <string name="accessibility_reorder">Pindah stesen</string>
+    <string name="action_stop_recording">Hentikan rakaman</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_date">Tarikh</string>
+    <string name="filter_date_from">Dari</string>
+    <string name="filter_date_to">Hingga</string>
+    <string name="notify_recording_saved">Rakaman disimpan</string>
+    <string name="timer_infinite">Tanpa had</string>
+    <string name="accessibility_maximize_player">Maksimumkan pemain media</string>
+    <string name="accessibility_minimize_player">Minimumkan pemain media</string>
+    <string name="accessibility_reorder_station">Susun semula %1$s</string>
+    <string name="action_move_down">Alih ke bawah</string>
+    <string name="action_move_to_top">Alih ke paling atas</string>
+    <string name="action_move_up">Alih ke atas</string>
+    <string name="action_pause_recording">Jeda rakaman</string>
+    <string name="action_play_recording">Mainkan rakaman</string>
+    <string name="dialog_move_to_position_title">Alihkan "%1$s" ke kedudukan</string>
+    <string name="label_current_position">(semasa)</string>
+    <string name="accessibility_filter_date_from">Dari tarikh: %1$s</string>
+    <string name="accessibility_filter_date_to">Hingga tarikh: %1$s</string>
+    <string name="accessibility_filter_station">Penapis stesen: %1$s</string>
+    <string name="accessibility_playback_speed">Kelajuan main balik %1$s</string>
+    <string name="accessibility_seek_slider">Kedudukan main balik</string>
+    <string name="accessibility_time_position">%1$s daripada %2$s</string>
+    <string name="action_change_playback_speed">Tukar kelajuan main balik</string>
+    <string name="action_clear_date_filter">Kosongkan penapis tarikh</string>
+    <string name="action_clear_station_filter">Kosongkan penapis stesen</string>
+    <string name="action_forward_15s">Maju 15 saat</string>
+    <string name="action_reset_playback_speed">Tetapkan semula kelajuan main balik ke 1x</string>
+    <string name="action_rewind_15s">Undur 15 saat</string>
+    <string name="action_scroll_to_top">Tatal ke paling atas</string>
+    <string name="dialog_replace_recording_message">"%1$s" sedang dirakam. Adakah anda mahu menghentikan dan menyimpan rakaman semasa serta mula merakam "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Rakaman sedang berlangsung</string>
+    <string name="filter_all_stations">Semua stesen</string>
+    <string name="filter_date_any">Sebarang tarikh</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktif, berbaki %1$s</string>
+    <string name="accessibility_filter_playlist">Penapis senarai main: %1$s</string>
+    <string name="accessibility_playlist_delete">Padam %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Edit stesen dalam %1$s</string>
+    <string name="accessibility_playlist_rename">Namakan semula %1$s</string>
+    <string name="action_clear_playlist_filter">Kosongkan penapis senarai main</string>
+    <string name="action_manage_station_playlists">Tambah ke senarai main</string>
+    <string name="action_remove_from_playlist">Alih keluar daripada "%1$s"</string>
+    <string name="action_scroll_to_bottom">Tatal ke paling bawah</string>
+    <string name="favorite_list_add_stations">Tambah kegemaran</string>
+    <string name="favorite_list_all">Semua</string>
+    <string name="favorite_list_assign_title">Tambah ke senarai main</string>
+    <string name="favorite_list_create">Senarai main baharu</string>
+    <string name="favorite_list_delete_message">Padamkan "%1$s"? Stesen anda akan kekal dalam Kegemaran.</string>
+    <string name="favorite_list_delete_title">Padam senarai main</string>
+    <string name="favorite_list_edit_stations">Edit stesen</string>
+    <string name="favorite_list_empty">Senarai main ini kosong</string>
+    <string name="favorite_list_manage">Urus senarai main</string>
+    <string name="favorite_list_name_hint">Nama senarai main</string>
+    <string name="favorite_list_none_yet">Belum ada senarai main. Cipta satu untuk menyusun kegemaran anda.</string>
+    <string name="favorite_list_rename">Namakan semula senarai main</string>
+    <string name="action_reset">Tetapkan semula</string>
+    <string name="action_station_gain">Kelantangan stesen</string>
+    <string name="cover_art_disabled_hint">Carian seni album dimatikan. Ketik di sini untuk mengaktifkannya menggunakan MusicBrainz atau Apple Music.</string>
+    <string name="cover_art_enable_label">Aktifkan carian seni album</string>
+    <string name="cover_art_privacy_notice">Privasi: Apabila diaktifkan, metadata lagu semasa (artis, tajuk, album) dihantar ke perkhidmatan luaran yang dipilih (MusicBrainz / Apple Music) untuk mendapatkan kulit album. Apabila dimatikan, tiada metadata dihantar.</string>
+    <string name="cover_art_provider_off">Mati (logo stesen sahaja)</string>
+    <string name="eq_active_on_playback">Tetapan akan digunakan apabila main balik bermula</string>
+    <string name="eq_enable">Aktifkan penyama</string>
+    <string name="eq_not_supported">Penyama tidak disokong pada peranti ini</string>
+    <string name="eq_station_override">Penyama tersuai untuk stesen ini</string>
+    <string name="eq_using_global">Menggunakan penyama global</string>
+    <string name="fcast_connect">Sambung</string>
+    <string name="fcast_connected_content_desc">Disambungkan ke peranti FCast</string>
+    <string name="fcast_connected_to">Disambungkan (%1$s)</string>
+    <string name="fcast_connecting_to">Menyambung ke %1$s…</string>
+    <string name="fcast_connection_failed">Sambungan gagal: %1$s</string>
+    <string name="fcast_dialog_title">Peranti FCast</string>
+    <string name="fcast_disconnect">Putuskan sambungan</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 atau host:46899</string>
+    <string name="fcast_manual_connect_label">Sambung melalui IP atau nama hos</string>
+    <string name="fcast_manual_invalid">Masukkan alamat IP atau nama hos yang sah</string>
+    <string name="fcast_no_devices_found">Tiada penerima FCast ditemui pada rangkaian anda.</string>
+    <string name="fcast_searching">Mencari penerima FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android memerlukan pemberitahuan media untuk menyambung semula main balik di latar belakang.</string>
+    <string name="settings_cast_backend">Protokol penghantaran (Casting)</string>
+    <string name="settings_cover_art_lookup">Carian seni album dalam talian</string>
+    <string name="settings_volume_normalization">Penormalan kelantangan</string>
+    <string name="settings_volume_normalization_desc">Seimbangkan kelantangan secara automatik antara stesen radio</string>
+    <string name="station_gain_desc">Laraskan kelantangan untuk stesen ini (berfungsi dengan atau tanpa penormalan automatik)</string>
+    <string name="fcast_volume">Kelantangan</string>
+    <string name="settings_android_auto_layout">Paparan stesen Android Auto</string>
+    <string name="tab_player_cover">Kulit</string>
+    <string name="track_search_group_commercial">Komersial / Akaun atau langganan</string>
+    <string name="track_search_group_free">Percuma / Tanpa log masuk</string>
+    <string name="track_search_group_open">Terbuka / Pangkalan data katalog</string>
+    <string name="track_search_web">Carian web</string>
+    <string name="accessibility_playlist_export">Eksport %1$s</string>
+    <string name="action_replace">Ganti</string>
+    <string name="favorite_list_export">Eksport senarai main</string>
+    <string name="favorite_list_import">Import senarai main</string>
+    <string name="favorite_list_import_copy">Import sebagai salinan</string>
+    <string name="favorite_list_import_exists_message">Senarai main "%1$s" sudah wujud. Adakah anda mahu menggantikannya atau mengimportnya sebagai salinan baharu?</string>
+    <string name="favorite_list_import_exists_title">Senarai main sudah wujud</string>
+    <string name="favorite_list_import_target_message">%1$d stesen ditemui. Import ke Semua kegemaran atau sebagai senarai main baharu?</string>
+    <string name="favorite_list_imported_default_name">Senarai main diimport</string>
+    <string name="notify_playlist_imported">"%1$s" diimport (%2$d stesen)</string>
+    <string name="action_shuffle_play">Mainkan stesen rawak</string>
+    <string name="radio_browser_unreachable">radio-browser.info tidak dapat dihubungi buat masa ini</string>
+    <string name="settings_show_scroll_buttons">Butang navigasi tatal</string>
+    <string name="settings_show_scroll_buttons_desc">Tunjukkan butang tatal pantas ke atas dan ke bawah di bar navigasi kanan bawah</string>
+    <string name="settings_show_shuffle_button">Butang kocok</string>
+    <string name="settings_show_shuffle_button_desc">Tunjukkan butang main balik stesen rawak di bar navigasi kanan bawah</string>
+    <string name="accessibility_recording_status_open_details">Tunjukkan butiran rakaman</string>
+    <string name="action_schedule_recording">Jadualkan rakaman</string>
+    <string name="dialog_replace_recording_remaining_info">Rakaman semasa: %1$s</string>
+    <string name="recording_end_tomorrow">Esok, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Esok (%1$s), %2$s</string>
+    <string name="recording_ends_at">Tamat pada %1$s</string>
+    <string name="recording_ends_at_remaining">Tamat pada %1$s (%2$s berbaki)</string>
+    <string name="recording_failed">Rakaman gagal</string>
+    <string name="recording_failed_missed">Masa berjadual terlepas</string>
+    <string name="recording_remaining">%1$s berbaki</string>
+    <string name="recording_status_elapsed">Masa berlalu: %1$s</string>
+    <string name="recording_status_ends_at">Tamat pada: %1$s</string>
+    <string name="recording_status_remaining">Baki: %1$s</string>
+    <string name="recording_status_size">Saiz: %1$s</string>
+    <string name="recording_status_unlimited_detail">Sehingga dihentikan secara manual</string>
+    <string name="recording_switching_notification">Menyediakan rakaman berjadual: %1$s</string>
+    <string name="schedule_recording_battery_message">Pengoptimuman bateri boleh menghentikan rakaman berjadual semasa telefon dikunci. Tetapkan RadiOtter kepada Tanpa Had dalam tetapan bateri untuk rakaman latar belakang yang boleh dipercayai.</string>
+    <string name="schedule_recording_battery_title">Sekatan bateri latar belakang aktif</string>
+    <string name="schedule_recording_cancelled">Rakaman berjadual dibatalkan</string>
+    <string name="action_choose_station">Pilih stesen</string>
+    <string name="label_duration_summary">Tempoh: %1$s</string>
+    <string name="label_end_time">Masa tamat</string>
+    <string name="schedule_recording_error_duration_long">Rakaman tidak boleh melebihi 24 jam.</string>
+    <string name="schedule_recording_error_duration_short">Rakaman mestilah sekurang-kurangnya 1 minit panjang.</string>
+    <string name="schedule_recording_error_failed">Tidak dapat menjadualkan rakaman.</string>
+    <string name="schedule_recording_error_no_station">Sila pilih stesen dahulu.</string>
+    <string name="schedule_recording_error_past_time">Masa mula mestilah pada masa hadapan.</string>
+    <string name="schedule_recording_next_day_note">Tamat pada hari berikutnya (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Tiada stesen dipilih</string>
+    <string name="schedule_recording_no_stations_available">Tiada stesen kegemaran atau terkini tersedia. Mainkan atau tandakan bintang pada stesen dahulu.</string>
+    <string name="schedule_recording_permission_message">Untuk memulakan rakaman pada masa berjadual yang tepat, benarkan penggera tepat untuk RadiOtter dalam tetapan sistem.</string>
+    <string name="schedule_recording_permission_title">Kebenaran penggera tepat diperlukan</string>
+    <string name="schedule_recording_saved">Rakaman dijadualkan: %1$s (%2$s)</string>
+    <string name="label_start_time">Masa mula</string>
+    <string name="label_station">Stesen</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Tukar kepada dail jam</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Tukar kepada input papan kekunci</string>
+    <string name="schedule_recording_upcoming_title">Rakaman berjadual</string>
+    <string name="accessibility_date_disabled_repeat">Tarikh dilumpuhkan kerana ulangan aktif</string>
+    <string name="action_add_alarm">Tambah penggera</string>
+    <string name="action_alarm">Penggera</string>
+    <string name="label_duration">Tempoh</string>
+    <string name="label_hours">Jam</string>
+    <string name="label_minutes">Minit</string>
+    <string name="label_play_audio">Mainkan audio</string>
+    <string name="label_start_date">Tarikh mula</string>
+    <string name="alarm_fallback_tone_message">Tidak dapat memainkan stesen. Nada penggera sedang dimainkan.</string>
+    <string name="settings_skip_queue_after_restart">Sebelum/seterusnya selepas mula semula</string>
+    <string name="settings_skip_queue_history">Sejarah main balik (klasik)</string>
+    <string name="settings_skip_queue_source">Senarai tempat stesen dimainkan</string>
+    <string name="action_audio_output">Output audio</string>
+    <string name="action_exit_fullscreen">Keluar dari skrin penuh</string>
+    <string name="action_fullscreen_cover">Kulit skrin penuh</string>
+    <string name="action_open_in_new_window">Buka dalam tetingkap baharu</string>
+    <string name="audio_output_open_system_settings">Tetapan Bluetooth &amp; audio</string>
+    <string name="drc_mode_gentle">Seimbang</string>
+    <string name="drc_mode_gentle_desc">Pemampatan sederhana untuk mendengar harian</string>
+    <string name="drc_mode_night">Mod malam</string>
+    <string name="drc_mode_night_desc">Pemampatan kuat terhadap lonjakan kuat secara tiba-tiba</string>
+    <string name="drc_mode_off">Mati</string>
+    <string name="drc_mode_off_desc">Julat dinamik asal penuh</string>
+    <string name="drc_not_supported">Pemampatan julat dinamik tidak disokong pada peranti ini</string>
+    <string name="drc_station_use_global">Gunakan tetapan global</string>
+    <string name="drc_station_use_global_summary">Global: %1$s</string>
+    <string name="settings_drc_desc">Lancar lonjakan kelantangan secara tiba-tiba (cth. iklan kuat semasa rancangan tenang)</string>
+    <string name="settings_drc_title">Pemampatan julat dinamik</string>
+    <string name="label_high">Tinggi</string>
+    <string name="label_low">Rendah</string>
+    <string name="label_medium">Sederhana</string>
+    <string name="label_sensitivity">Kepekaan</string>
+    <string name="settings_shake_title">Gerak isyarat goncang</string>
+    <string name="shake_action_next">Stesen seterusnya</string>
+    <string name="shake_action_next_desc">Langkau ke stesen seterusnya dalam senarai semasa</string>
+    <string name="shake_action_off">Mati</string>
+    <string name="shake_action_random">Stesen rawak</string>
+    <string name="shake_action_random_desc">Mainkan stesen rawak (juga membantu untuk melayari pantas dengan TalkBack)</string>
+    <string name="shake_haptic_feedback">Maklum balas haptik</string>
+    <string name="shake_haptic_feedback_desc">Getaran pendek apabila goncangan dikesan</string>
+    <string name="shake_ignore_while_recording">Abaikan semasa merakam</string>
+    <string name="shake_ignore_while_recording_desc">Elakkan pertukaran stesen tidak sengaja semasa rakaman aktif</string>
+    <string name="shake_ignored_recording_active">Goncangan diabaikan semasa merakam</string>
+    <string name="shake_random_source_all_stations">Semua stesen</string>
+    <string name="shake_random_source_all_stations_desc">Sentiasa pilih secara rawak daripada keseluruhan pangkalan data stesen</string>
+    <string name="shake_random_source_current_list">Senarai semasa</string>
+    <string name="shake_random_source_current_list_desc">Pilih daripada kegemaran aktif, senarai main, penapis, carian atau pangkalan data penuh</string>
+    <string name="shake_scope_background_short">Latar belakang</string>
+    <string name="shake_section_action">Tindakan</string>
+    <string name="shake_section_options">Pilihan</string>
+    <string name="shake_section_random_source">Sumber stesen rawak</string>
+    <string name="shake_sensitivity_high_desc">Bertindak balas terhadap goncangan yang lebih lembut</string>
+    <string name="shake_sensitivity_low_desc">Memerlukan goncangan yang lebih kuat</string>
+    <string name="shake_sensitivity_medium_desc">Pengesanan goncangan seimbang</string>
+    <string name="shake_work_in_background">Juga di latar belakang / skrin dimatikan</string>
+    <string name="shake_work_in_background_desc">Aktif di latar belakang hanya semasa main balik berjalan</string>
+</resources>

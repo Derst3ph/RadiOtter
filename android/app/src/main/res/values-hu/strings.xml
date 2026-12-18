@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Név</string>
+    <string name="detail_tags">Címkék</string>
+    <string name="detail_country">Ország</string>
+    <string name="detail_create_shortcut">Hozzáadás a kezdőképernyőhöz</string>
+    <string name="detail_language">Nyelv</string>
+    <string name="detail_weblink">Webhivatkozás</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Lejátszás</string>
+    <string name="detail_pause">Szünet</string>
+    <string name="detail_stop">Leállítás</string>
+    <string name="detail_share">Megosztás</string>
+    <string name="detail_play_in_AMARadio">Lejátszás RadiOtter-val</string>
+
+    <string name="action_links">Hivatkozások</string>
+    <string name="action_homepage">Kezdőlap</string>
+    <string name="action_favorite">Kedvenc</string>
+    <string name="action_starred_add">Hozzáadás a kedvencekhez</string>
+    <string name="action_starred_remove">Eltávolítás a kedvencekből</string>
+
+    <string name="action_station_visit_website">Webhely felkeresése</string>
+    <string name="action_station_copy_stream_url">Adatfolyam URL másolása</string>
+    <string name="action_station_share">Megosztás</string>
+
+    <string name="action_local">Helyi</string>
+    <string name="action_skip_to_next">Következő</string>
+    <string name="action_pause">Szünet</string>
+    <string name="action_skip_to_previous">Előző</string>
+    <string name="action_resume">Folytatás</string>
+    <string name="action_stop">Leállítás</string>
+    <string name="action_search">Keresés</string>
+    <string name="action_delete">Törlés</string>
+    <string name="action_delete_history">Előzmények törlése</string>
+    <string name="action_delete_favorites">Kedvencek törlése</string>
+    <string name="action_delete_stream_history">Számelőzmények törlése</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="action_top_click">Felkapott</string>
+    <string name="action_toggle_view">Nézet váltása</string>
+    <string name="action_top_vote">Legnépszerűbb</string>
+    <string name="action_changed_lately">Nemrég változott</string>
+    <string name="action_currently_playing">Lejátszás</string>
+    <string name="action_tags">Címkék</string>
+    <string name="action_countries">Országok/Régiók</string>
+    <string name="action_languages">Nyelvek</string>
+    <string name="action_edit">Szerkesztés</string>
+    <string name="action_copy_info">Infó másolása</string>
+    <string name="action_rename_tab">Lap átnevezése</string>
+    <string name="error_filter_name_required">Kérjük, először adjon meg egy nevet ennek a szűrőlapnak</string>
+    <string name="confirm_delete_filter_tab">Biztosan törölni szeretné a \"%1$s\" szűrőt?</string>
+    <string name="filter_empty_title">Készítse el saját rádióállomás-hírfolyamát</string>
+    <string name="filter_empty_desc">Hozzon létre egy személyre szabott nézetet több feltétel kombinálásával. A keresést a következőkkel szűkítheti:</string>
+    <string name="filter_empty_filter_by">Szűrés alapja</string>
+    <string name="filter_empty_filter_desc">Ország, rádióállomás neve, címkék vagy nyelv</string>
+    <string name="filter_empty_sort_by">Rendezés alapja</string>
+    <string name="filter_empty_sort_desc">Kattintások, Ábécé, Szavazatok vagy Utolsó módosítás</string>
+    <string name="filter_empty_hint">Írjon be egy nevet a fenti mezőbe a nézet mentéséhez!</string>
+    <string name="error_station_load">Nem lehet kapcsolódni a rádióállomáshoz</string>
+    <string name="error_list_update">Nem lehet kapcsolódni a Radio-Browser szerverhez</string>
+
+    <string name="error_no_connection">Nincs elérhető internetkapcsolat.</string>
+    <string name="warning_volume_zero">A hangerő nullán van. Előfordulhat, hogy semmit sem hall.</string>
+
+    <string name="share_action">Rádióállomás hivatkozásának megosztása&#8230;</string>
+
+    <string name="nav_item_stations">Rádióállomások</string>
+    <string name="nav_item_starred">Kedvencek</string>
+    <string name="nav_item_history">Előzmények</string>
+    <string name="nav_item_settings">Beállítások</string>
+
+    <string name="about_version">Verzió: %1$s</string>
+    <string name="detail_star">Hozzáadás a kedvencekhez</string>
+    <string name="detail_unstar">Eltávolítás a kedvencekből</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Betöltés&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">Alvási időzítő: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Lejátszás leállítása a kiválasztott perc után</string>
+    <string name="sleep_timer_apply">Alkalmaz</string>
+    <string name="sleep_timer_clear">Törlés</string>
+    <string name="nav_item_add_sleep">Alvási időzítő</string>
+
+    <string name="nav_item_save_playlist">Kedvencek exportálása lejátszási listaként</string>
+    <string name="nav_item_load_playlist">Kedvencek importálása lejátszási listából</string>
+    <string name="nav_item_save_history_playlist">Előzmények exportálása lejátszási listaként</string>
+    <string name="confirm_overwrite_file">Felülírja a fájlt?</string>
+    <string name="dialog_hint_file_name">Adja meg a fájlnevet</string>
+    <string name="error_empty_field">Ez a mező kötelező</string>
+    <string name="error_invalid_file_name">Érvénytelen fájlnév</string>
+    <string name="label_button_cancel">Mégse</string>
+    <string name="label_button_overwrite">Felülírás</string>
+    <string name="notify_load_playlist_nok">Nem sikerült a lejátszási lista importálása</string>
+    <string name="notify_load_playlist_now">Lejátszási lista importálása, kérem várjon…</string>
+    <string name="notify_load_playlist_ok">%1$d állomás importálva</string>
+    <string name="notify_save_playlist_nok">Nem sikerült a lejátszási lista exportálása</string>
+    <string name="notify_save_playlist_now">Lejátszási lista exportálása, kérem várjon…</string>
+    <string name="notify_save_playlist_ok">Lejátszási lista sikeresen exportálva</string>
+    <string name="notify_sync_list_deleted_entries">%1$d/%2$d helyi állomás a listában nem létezőként megjelölve a szerveren</string>
+
+    <string name="searchpreference_clear_history">Előzmények törlése</string>
+    <string name="searchpreference_no_results">Nincs találat</string>
+    <string name="searchpreference_search">Keresés&#8230;</string>
+    <string name="settings_appearance">Megjelenés</string>
+    <string name="settings_theme_selection_title">Téma</string>
+    <string name="theme_light">Világos</string>
+    <string name="theme_dark">Sötét</string>
+    <string name="theme_system">Rendszer követése</string>
+    <string name="settings_compact_style">Kompakt mód</string>
+    <string name="settings_compact_style_desc_off">Nagy ikon rádióállomás-adatokkal</string>
+    <string name="settings_compact_style_desc_on">Kis ikon rádióállomás-adatok nélkül</string>
+    <string name="settings_bottom_navigation">Alsó navigáció</string>
+    <string name="settings_ui_scale">UI skálázás</string>
+    <string name="settings_language">Nyelv</string>
+    <string name="ui_scale_compact">Kompakt</string>
+    <string name="ui_scale_standard">Rendszer alapértelmezett</string>
+    <string name="ui_scale_large">Nagy</string>
+    <string name="ui_scale_extra_large">Nagyon nagy</string>
+
+    <string name="settings_interaction">Interakció</string>
+    <string name="settings_single_use_tags">Ritka címkék megjelenítése</string>
+    <string name="settings_single_use_tags_desc_off">A ritkán használt címkék rejtve maradnak</string>
+    <string name="settings_single_use_tags_desc_on">A ritkán használt címkék megjelennek</string>
+
+    <string name="settings_show_broken">Hibás rádióállomások</string>
+    <string name="settings_show_broken_on">Hibás rádióállomások megjelenítése a listákban</string>
+    <string name="settings_show_broken_off">Hibás rádióállomások elrejtése a listákban</string>
+
+    <string name="settings_startup_behaviour">Indítási viselkedés</string>
+    <string name="action_grid_view">Rácsnézet</string>
+    <string name="action_list_view">Listanézet</string>
+
+    <string name="startup_action_title">Indítási művelet</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Összes rádióállomás megjelenítése</string>
+    <string name="startup_show_favorites">Kedvencek megjelenítése</string>
+    <string name="startup_show_history">Előzmények megjelenítése</string>
+    <string name="startup_show_last_view">Legutóbbi nézet</string>
+
+    <string name="settings_load_icons">Rádióállomás-ikonok megjelenítése</string>
+    <string name="settings_load_icons_on">Ikonok letöltése</string>
+    <string name="settings_load_icons_off">Ikonok letöltésének mellőzése</string>
+
+    <string name="settings_auto_favorite">Automatikus kedvencek</string>
+    <string name="settings_auto_favorite_on">Rádióállomások automatikus hozzáadása a kedvencekhez lejátszáskor</string>
+    <string name="settings_auto_favorite_off">Rádióállomások kézi hozzáadása a kedvencekhez lejátszáskor</string>
+
+    <string name="settings_play">Lejátszó</string>
+    <string name="settings_auto_play_on_startup">Automatikus lejátszás</string>
+    <string name="settings_auto_play_on_startup_on">Utolsó rádióállomás lejátszása indításkor</string>
+    <string name="settings_auto_play_on_startup_off">Nincs automatikus lejátszás indításkor</string>
+    <string name="settings_auto_off_on_startup">Automatikus leállítás</string>
+    <string name="settings_auto_off_on_startup_on">Auto-leállítás időzítő használata auto-lejátszással</string>
+    <string name="settings_auto_off_on_startup_off">Auto-leállítás időzítő mellőzése auto-lejátszással</string>
+    <string name="settings_auto_off_sleep_timer">Auto-leállítás időzítő</string>
+    <string name="settings_auto_off_sleep_timer_desc">Lejátszás leállítása %1$s perc után</string>
+    <string name="settings_play_external">Külső lejátszó használata</string>
+    <string name="settings_play_external_desc_on">Rádióállomások lejátszása külső lejátszóval</string>
+    <string name="settings_play_external_desc_off">Rádióállomások lejátszása az RadiOtter-val</string>
+    <string name="settings_equalizer">Hangszínszabályzó</string>
+
+    <string name="settings_connectivity">Kapcsolódás</string>
+    <string name="settings_connect_timeout">Kapcsolódási időtúllépés</string>
+    <string name="settings_read_timeout">Olvasási időtúllépés</string>
+    <string name="settings_resume_timeout">Folytatási időtúllépés</string>
+    <string name="settings_retry_timeout">Újrapróbálkozási időtúllépés</string>
+    <string name="settings_retry_delay">Újrakapcsolódási késleltetés</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Felhasználónév</string>
+    <string name="settings_proxy_password">Jelszó</string>
+    <string name="settings_proxy_action_test">Teszt</string>
+    <string name="settings_proxy_working">Sikeresen kapcsolódva: %s</string>
+    <string name="settings_proxy_not_working">Nem sikerült kapcsolódni ide: %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">A megadott proxy értékek érvénytelenek</string>
+    <string name="ignore_proxy_settings_invalid">Érvénytelen proxy beállítások figyelmen kívül hagyva</string>
+    <string name="settings_seconds_format">%d másodperc</string>
+    <string name="settings_milliseconds_format">%d ezredmásodperc</string>
+
+    <string name="settings_pause_when_noisy">Szüneteltetés fejhallgató kihúzásakor</string>
+
+    <string name="settings_auto_resume_do_not_resume">Nincs folytatás</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Folytatás vezetékes kapcsolaton</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Lejátszás folytatása vezetékes fejhallgató csatlakoztatásakor</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Folytatás Bluetooth kapcsolaton</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Lejátszás folytatása Bluetooth A2DP eszköz csatlakoztatásakor</string>
+
+    <string name="settings_auto_resume_on_any_connected">Folytatás bármilyen kapcsolat esetén</string>
+
+    <string name="settings_warn_no_wifi">Wifi-hiány figyelmeztetés</string>
+    <string name="settings_warn_no_wifi_on">Figyelmeztetés wifi-kapcsolat nélküli lejátszáskor</string>
+    <string name="settings_warn_no_wifi_off">Nincs figyelmeztetés wifi-kapcsolat hiányában</string>
+
+    <string name="notify_pre_play">Kapcsolódás</string>
+    <string name="notify_play">Lejátszás</string>
+    <string name="notify_paused">Szüneteltetve</string>
+    <string name="notify_metered_connection">Forgalmi díjas kapcsolat</string>
+
+    <string name="notify_starred">Rádióállomás hozzáadva a kedvencekhez</string>
+    <string name="notify_autostarred">Rádióállomás automatikusan hozzáadva a kedvencekhez</string>
+    <string name="notify_unstarred">Rádióállomás eltávolítva a kedvencek közül</string>
+    <string name="notify_deleted_favorites">Kedvencek törölve</string>
+    <string name="notify_deleted_history">Előzmények törölve</string>
+
+    <string name="notify_open_link_failure">Nem található alkalmazás a hivatkozás megnyitásához</string>
+
+    <string name="notify_station_removed_from_list">1 eltávolítva</string>
+    <string name="action_station_removed_from_list_undo">VISSZAVONÁS</string>
+
+    <string name="alert_delete_history">Valóban törölni szeretné az előzményeket?</string>
+    <string name="alert_delete_favorites">Valóban törölni szeretné az összes kedvencet?</string>
+    <string name="yes">Igen</string>
+    <string name="no">Nem</string>
+
+    <string name="alert_select_player">Kérjük, válasszon egy lejátszót</string>
+    <string name="alert_select_player_name">Név</string>
+    <string name="hostname">Szervercím</string>
+    <string name="port">Hálózati port</string>
+
+    <string name="alert_press_back_to_exit">Nyomja meg még egyszer a visszát a kilépéshez</string>
+
+    <string name="error_stream_url">Adatfolyam URL probléma</string>
+    <string name="error_caching_stream">Adatfolyam gyorsítótárazási probléma</string>
+    <string name="error_play_stream">Nem sikerült az adatfolyam lejátszása</string>
+    <string name="error_stream_reconnect_timeout">Nem sikerült az újrakapcsolódás: időtúllépés</string>
+    <string name="warning_no_network_trying_resume">Nincs hálózati kapcsolat. Folytatás próbálkozás visszatéréskor.</string>
+    <string name="giving_up_resume">Folytatási kísérlet feladva</string>
+
+    <string name="error_grant_audiofocus">A hangfókusz kérést a rendszer elutasította</string>
+
+    <string name="error_no_equalizer_found">Nem található hangszínszabályzó alkalmazás</string>
+
+    <string name="player_info_status">Állapot:&#160;</string>
+    <string name="player_info_status_stopped">leállítva</string>
+    <string name="player_info_status_playing">lejátszás</string>
+    <string name="player_info_transferred">Átvitt adatok: %1$s</string>
+
+    <string name="tab_player_art">Albumborító</string>
+    <string name="tab_player_info">Infó</string>
+    <string name="tab_player_history">Számelőzmények</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">HIBÁS</string>
+    <string name="station_detail_deleted_on_server">TÖRÖLVE</string>
+
+    <string name="station_details_clicks">%1$d kattintás</string>
+    <string name="station_details_votes">%1$d szavazat</string>
+
+    <string name="image_button_disable">Letiltás</string>
+    <string name="image_button_delete">Törlés</string>
+    <string name="image_button_more">Több</string>
+    <string name="image_button_less">Kevesebb</string>
+    <string name="image_button_repeat">Ismétlés</string>
+    <string name="image_button_dont_repeat">Nincs ismétlés</string>
+    <string name="icon_click_trend_decreasing">Csökkenő népszerűség</string>
+    <string name="icon_click_trend_increasing">Növekvő népszerűség</string>
+    <string name="icon_click_trend_stable">Stabil népszerűség</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% reklámmentes &amp; privát</string>
+
+    <string name="action_play_in_external">Lejátszás külső lejátszóval</string>
+    <string name="action_choose_external_player">Válasszon külső lejátszót</string>
+
+    <string name="settings_disable_battery_optimization">Háttérben történő lejátszás</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Egyéb</string>
+    <string name="settings_rate_app">RadiOtter értékelése</string>
+    <string name="settings_rate_app_summary">Ha tetszik az alkalmazás, kérjük, írjon véleményt a Play Áruházban!</string>
+    <string name="settings_statistics">Statisztika</string>
+    <string name="settings_about">Az RadiOtter-ról</string>
+
+    <string name="description_btn_skip_to_next">Ugrás a következőre</string>
+    <string name="description_btn_skip_to_previous">Ugrás az előzőre</string>
+
+    <string-array name="weekdays">
+        <item>V</item>
+        <item>H</item>
+        <item>K</item>
+        <item>Sz</item>
+        <item>Cs</item>
+        <item>P</item>
+        <item>Sz</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Adatfolyam URL sikeresen másolva</string>
+    <string name="notify_track_info_copied">Száminfó sikeresen másolva</string>
+
+    <string-array name="actions_station_link">
+        <item>Webhely felkeresése</item>
+        <item>Adatfolyam URL másolása</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Forgalmi díjas kapcsolat észlelve</string>
+    <string name="alert_metered_connection_message">A forgalmi díjas kapcsolat többletköltséget okozhat, nyomja meg az \'OK\' gombot a folytatáshoz.</string>
+    <string name="nav_item_statistics">Statisztika</string>
+    <string name="nav_item_about">Névjegy</string>
+    <string name="refresh">Frissítés</string>
+    <string name="action_filter">Szűrő</string>
+    <string name="filter_country">Ország</string>
+    <string name="filter_tag">Címke</string>
+    <string name="filter_language">Nyelv</string>
+    <string name="filter_sort_by">Rendezés</string>
+    <string name="filter_reverse">Fordított sorrend</string>
+    <string name="filter_apply">Szűrő alkalmazása</string>
+    <string name="sort_name">Név</string>
+    <string name="sort_votes">Szavazatok</string>
+    <string name="sort_clicks">Kattintások</string>
+    <string name="sort_lastchange">Utolsó módosítás</string>
+    <string name="filter_select_country">Ország kiválasztása</string>
+    <string name="filter_select_language">Nyelv kiválasztása</string>
+    <string name="filter_type_tag">Címke beírása&#8230;</string>
+    <string name="filter_tap_to_configure">Koppintson a konfiguráláshoz</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Rádióállomás logója</string>
+    <string name="accessibility_favorite_selected">Kedvenc, kiválasztva</string>
+    <string name="accessibility_favorite_not_selected">Kedvenc, nincs kiválasztva</string>
+    <string name="accessibility_category_icon">Kategória ikon</string>
+    <string name="accessibility_playing">Jelenleg játszott</string>
+    <string name="accessibility_menu">Menü megnyitása</string>
+    <string name="accessibility_search_back">Keresés bezárása</string>
+    <string name="accessibility_filter_reverse">Rendezési sorrend megfordítása</string>
+    <string name="accessibility_clear_text">Szöveg törlése</string>
+    <string name="accessibility_back">Vissza</string>
+    <string name="accessibility_configure">Konfigurálás</string>
+    <string name="accessibility_close">Bezárás</string>
+    <string name="accessibility_add_filter">Szűrő hozzáadása</string>
+    <string name="accessibility_station_options">Rádióállomás beállításai</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Állomás: %1$s, Nyelv: %2$s, Címkék: %3$s</string>
+
+    <string name="error_no_file_manager">Nem található rendszerfájlkezelő. Győződjön meg róla, hogy a fájlkezelő telepítve van és engedélyezve van.</string>
+    <string name="error_no_browser">Nem található webböngésző. Kérjük, telepítsen egy böngészőt a hivatkozás megnyitásához.</string>
+    <string name="error_no_homepage">Ehhez a rádióállomáshoz nem érhető el honlap</string>
+    <string name="label_custom">Egyéni</string>
+    <string name="action_add_custom">Egyéni rádióállomás hozzáadása</string>
+    <string name="station_name">Rádióállomás neve</string>
+    <string name="stream_url">Stream URL</string>
+    <string name="favicon_url">Állomáslogó URL-je (Favicon)</string>
+    <string name="select_image">Kép kiválasztása</string>
+    <string name="error_invalid_url">Adjon meg egy érvényes URL-t</string>
+    <string name="action_save">Mentés</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Gyors lejátszó vezérlők</string>
+    <string name="widget_description_full">Lejátszó és rádióállomások listája</string>
+
+    <string name="settings_auto_db_update">Háttéradatok szinkronizálása</string>
+    <string name="settings_auto_db_update_desc">Rádióállomás-adatbázis automatikus frissítése a Radio-Browser API-n keresztül (ajánlott).</string>
+    <string name="settings_station_click_counter">Rádióállomás kattintásszámláló</string>
+    <string name="settings_station_click_counter_desc">Támogassa a Radio-Browser statisztikákat a lejátszási események névtelen megosztásával.</string>
+    <string name="settings_rate_app_github">Élvezed az AMARadiót?</string>
+    <string name="settings_rate_app_github_summary">Hagyj csillagot a GitHubon! Segít másoknak felfedezni az alkalmazást, és támogatja a jövőbeli fejlesztést.</string>
+
+    <string name="settings_remove_notification_on_stop">Értesítés eltávolítása leállításkor</string>
+    <string name="settings_remove_notification_on_stop_desc">A médiaértesítés automatikus elvetése, amikor a lejátszást leállítják</string>
+    <string name="settings_auto_resume_audio_focus">Folytatás a hangfókusz elvesztése után</string>
+    <string name="settings_auto_resume_audio_focus_desc">A lejátszás automatikus folytatása telefonhívások, riasztások vagy egyéb hangjelzések leállása után</string>
+
+    <string name="settings_backup_restore">Biztonsági mentés és visszaállítás</string>
+    <string name="settings_export_backup">Teljes biztonsági mentés készítése (ZIP)</string>
+    <string name="settings_export_backup_desc">Elmenti az összes kedvencet, egyéni állomást és ikont egy ZIP-fájlba</string>
+    <string name="settings_import_backup">Biztonsági mentés visszaállítása (ZIP)</string>
+    <string name="settings_import_backup_desc">Visszaállítja a kedvenceket és az egyéni állomásokat egy ZIP-fájlból</string>
+    <string name="backup_export_success">Biztonsági mentés sikeresen elmentve</string>
+    <string name="backup_export_error">A biztonsági mentés mentése nem sikerült</string>
+    <string name="backup_import_success">Biztonsági mentés sikeresen visszaállítva</string>
+    <string name="backup_import_error">A biztonsági mentés visszaállítása nem sikerült</string>
+
+    <string name="database_summary_title">Helyi adatbázis</string>
+    <string name="database_total_stations">Rádióállomások összesen</string>
+    <string name="database_last_sync">Utolsó frissítés</string>
+    <string name="database_update_now">Adatbázis frissítése most</string>
+    <string name="database_full_update">Adatbázis frissítése</string>
+    <string name="database_syncing">Szinkronizálás…</string>
+    <string name="database_downloading">Letöltés…</string>
+    <string name="database_stations_loaded">%1$s rádióállomás</string>
+    <string name="database_sync_channel_name">Rádióállomás-adatbázis szinkronizálása</string>
+    <string name="database_sync_success">Az állomásadatbázis frissítése sikeresen befejeződött</string>
+    <string name="database_error_no_connection">Nincs internetkapcsolat</string>
+    <string name="database_error_no_space">Nincs elegendő lemezterület</string>
+    <string name="database_error_failed">Az adatbázis frissítése nem sikerült</string>
+
+    <string name="settings_disable_battery_optimization_desc">A lejátszás kikapcsolt képernyő melletti folytatásához állítsa az akkumulátorhasználatot \'Korlátlan\' értékre.</string>
+    <string name="battery_opt_open_settings">Beállítások megnyitása</string>
+    <string name="battery_opt_later">Később</string>
+
+    <string name="cast_network_title">Keresse meg a Cast-eszközöket</string>
+    <string name="cast_network_reason">Engedélyezze a helyi hálózati hozzáférést a Cast-hangszórók és tévék megtalálásához és csatlakozásához Wi-Fi-hálózatán. A hozzáférés engedélyezése után koppintson ismét az Átküldés lehetőségre az eszköz kiválasztásához.</string>
+    <string name="cast_network_denied">A helyi hálózati hozzáférés le van tiltva. Engedélyezze a Közeli eszközök funkciót az alkalmazásbeállításokban, majd koppintson ismét az Átküldésre. A rádió lejátszása ezen a telefonon továbbra is elérhető.</string>
+    <string name="cast_network_settings">Nyissa meg a beállításokat</string>
+    <string name="cast_network_continue">Folytatás</string>
+
+    <string name="action_later">Később</string>
+
+    <string name="action_open_file_location">Nyissa meg a fájl helyét</string>
+    <string name="action_record">Rekord</string>
+    <string name="tab_recordings">Felvételek</string>
+    <string name="chapters">Fejezetek</string>
+    <string name="error_cannot_open_file">A fájl nem nyitható meg</string>
+    <string name="error_external_player_not_found">Nem található külső audiolejátszó alkalmazás</string>
+    <string name="error_sharing">Megosztási hiba</string>
+
+    <string name="accessibility_reorder">Állomás áthelyezése</string>
+    <string name="action_stop_recording">Felvétel leállítása</string>
+    <string name="filter_all">Összes</string>
+    <string name="filter_date">Dátum</string>
+    <string name="filter_date_from">Ettől</string>
+    <string name="filter_date_to">Eddig</string>
+    <string name="notify_recording_saved">A felvétel mentve</string>
+    <string name="timer_infinite">Korlátlan</string>
+    <string name="accessibility_maximize_player">Lejátszó maximalizálása</string>
+    <string name="accessibility_minimize_player">Lejátszó minimalizálása</string>
+    <string name="accessibility_reorder_station">%1$s átrendezése</string>
+    <string name="action_move_down">Mozgatás lefelé</string>
+    <string name="action_move_to_top">Mozgatás legfelülre</string>
+    <string name="action_move_up">Mozgatás felfelé</string>
+    <string name="action_pause_recording">Felvétel szüneteltetése</string>
+    <string name="action_play_recording">Felvétel lejátszása</string>
+    <string name="dialog_move_to_position_title">"%1$s" áthelyezése pozícióra</string>
+    <string name="label_current_position">(jelenlegi)</string>
+    <string name="accessibility_filter_date_from">Dátumtól: %1$s</string>
+    <string name="accessibility_filter_date_to">Dátumig: %1$s</string>
+    <string name="accessibility_filter_station">Állomásszűrő: %1$s</string>
+    <string name="accessibility_playback_speed">Lejátszási sebesség %1$s</string>
+    <string name="accessibility_seek_slider">Lejátszási pozíció</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Lejátszási sebesség módosítása</string>
+    <string name="action_clear_date_filter">Dátumszűrő törlése</string>
+    <string name="action_clear_station_filter">Állomásszűrő törlése</string>
+    <string name="action_forward_15s">Előre 15 másodperccel</string>
+    <string name="action_reset_playback_speed">Lejátszási sebesség visszaállítása 1x-re</string>
+    <string name="action_rewind_15s">Vissza 15 másodperccel</string>
+    <string name="action_scroll_to_top">Görgetés legfelülre</string>
+    <string name="dialog_replace_recording_message">"%1$s" felvétele jelenleg folyamatban van. Leállítja és menti az aktuális felvételt, majd elindítja a(z) "%2$s" felvételét?</string>
+    <string name="dialog_replace_recording_title">Felvétel folyamatban</string>
+    <string name="filter_all_stations">Összes állomás</string>
+    <string name="filter_date_any">Bármilyen dátum</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktív, %1$s van hátra</string>
+    <string name="accessibility_filter_playlist">Lejátszási lista szűrő: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s törlése</string>
+    <string name="accessibility_playlist_edit_stations">Állomások szerkesztése itt: %1$s</string>
+    <string name="accessibility_playlist_rename">%1$s átnevezése</string>
+    <string name="action_clear_playlist_filter">Lejátszási lista szűrő törlése</string>
+    <string name="action_manage_station_playlists">Hozzáadás lejátszási listához</string>
+    <string name="action_remove_from_playlist">Eltávolítás innen: "%1$s"</string>
+    <string name="action_scroll_to_bottom">Görgetés az aljára</string>
+    <string name="favorite_list_add_stations">Kedvencek hozzáadása</string>
+    <string name="favorite_list_all">Összes</string>
+    <string name="favorite_list_assign_title">Hozzáadás lejátszási listákhoz</string>
+    <string name="favorite_list_create">Új lejátszási lista</string>
+    <string name="favorite_list_delete_message">Törli a(z) "%1$s" listát? Az állomásai a Kedvencek között maradnak.</string>
+    <string name="favorite_list_delete_title">Lejátszási lista törlése</string>
+    <string name="favorite_list_edit_stations">Állomások szerkesztése</string>
+    <string name="favorite_list_empty">Ez a lejátszási lista üres</string>
+    <string name="favorite_list_manage">Lejátszási listák kezelése</string>
+    <string name="favorite_list_name_hint">Lejátszási lista neve</string>
+    <string name="favorite_list_none_yet">Még nincsenek lejátszási listák. Hozzon létre egyet a kedvencek rendszerezéséhez.</string>
+    <string name="favorite_list_rename">Lejátszási lista átnevezése</string>
+    <string name="action_reset">Visszaállítás</string>
+    <string name="action_station_gain">Állomás hangereje</string>
+    <string name="cover_art_disabled_hint">Az albumborítók keresése ki van kapcsolva. Koppintson ide a MusicBrainz vagy Apple Music használatával történő engedélyezéshez.</string>
+    <string name="cover_art_enable_label">Albumborító-keresés engedélyezése</string>
+    <string name="cover_art_privacy_notice">Adatvédelem: Ha engedélyezve van, az aktuális dal metaadatait (előadó, cím, album) a rendszer elküldi a kiválasztott külső szolgáltatásnak (MusicBrainz / Apple Music) a borítókép letöltéséhez. Kikapcsolva nem küld metaadatokat.</string>
+    <string name="cover_art_provider_off">Ki (csak állomáslogó)</string>
+    <string name="eq_active_on_playback">A beállítások a lejátszás indításakor lépnek életbe</string>
+    <string name="eq_enable">Hangszínszabályzó engedélyezése</string>
+    <string name="eq_not_supported">A hangszínszabályzó nem támogatott ezen az eszközön</string>
+    <string name="eq_station_override">Egyéni hangszínszabályzó ehhez az állomáshoz</string>
+    <string name="eq_using_global">Globális hangszínszabályzó aktív</string>
+    <string name="fcast_connect">Csatlakozás</string>
+    <string name="fcast_connected_content_desc">Csatlakoztatva FCast eszközhöz</string>
+    <string name="fcast_connected_to">Csatlakoztatva (%1$s)</string>
+    <string name="fcast_connecting_to">Csatlakozás ehhez: %1$s…</string>
+    <string name="fcast_connection_failed">Csatlakozás sikertelen: %1$s</string>
+    <string name="fcast_dialog_title">FCast eszközök</string>
+    <string name="fcast_disconnect">Leválasztás</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 vagy host:46899</string>
+    <string name="fcast_manual_connect_label">Csatlakozás IP vagy állomásnév alapján</string>
+    <string name="fcast_manual_invalid">Adjon meg érvényes IP-címet vagy állomásnevet</string>
+    <string name="fcast_no_devices_found">Nem található FCast vevő a hálózaton.</string>
+    <string name="fcast_searching">FCast vevők keresése…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Az Android médiaértesítést igényel a háttérben történő lejátszás folytatásához.</string>
+    <string name="settings_cast_backend">Átküldési protokoll (Casting)</string>
+    <string name="settings_cover_art_lookup">Online albumborító-keresés</string>
+    <string name="settings_volume_normalization">Hangerő normalizálása</string>
+    <string name="settings_volume_normalization_desc">A rádióállomások hangerejének automatikus kiegyenlítése</string>
+    <string name="station_gain_desc">Állítsa be az állomás hangerejét (automatikus normalizálással és anélkül is működik)</string>
+    <string name="fcast_volume">Hangerő</string>
+    <string name="settings_android_auto_layout">Android Auto állomásnézet</string>
+    <string name="tab_player_cover">Borító</string>
+    <string name="track_search_group_commercial">Kereskedelmi / Fiók vagy előfizetés</string>
+    <string name="track_search_group_free">Ingyenes / Bejelentkezés nélkül</string>
+    <string name="track_search_group_open">Nyílt / Katalógus-adatbázisok</string>
+    <string name="track_search_web">Webes keresés</string>
+    <string name="accessibility_playlist_export">%1$s exportálása</string>
+    <string name="action_replace">Csere</string>
+    <string name="favorite_list_export">Lejátszási lista exportálása</string>
+    <string name="favorite_list_import">Lejátszási lista importálása</string>
+    <string name="favorite_list_import_copy">Importálás másolatként</string>
+    <string name="favorite_list_import_exists_message">A(z) "%1$s" lejátszási lista már létezik. Le szeretné cserélni, vagy új másolatként importálja?</string>
+    <string name="favorite_list_import_exists_title">A lejátszási lista már létezik</string>
+    <string name="favorite_list_import_target_message">%1$d állomás található. Importálja az Összes kedvenc közé vagy új lejátszási listaként?</string>
+    <string name="favorite_list_imported_default_name">Importált lejátszási lista</string>
+    <string name="notify_playlist_imported">"%1$s" importálva (%2$d állomás)</string>
+    <string name="action_shuffle_play">Véletlenszerű állomás lejátszása</string>
+    <string name="radio_browser_unreachable">A radio-browser.info jelenleg nem érhető el</string>
+    <string name="settings_show_scroll_buttons">Görgető navigációs gombok</string>
+    <string name="settings_show_scroll_buttons_desc">Gyors görgetés fel és le gombok megjelenítése a jobb alsó navigációs sávban</string>
+    <string name="settings_show_shuffle_button">Véletlenszerű gomb</string>
+    <string name="settings_show_shuffle_button_desc">Véletlenszerű állomás lejátszása gomb megjelenítése a jobb alsó navigációs sávban</string>
+    <string name="accessibility_recording_status_open_details">Felvétel részleteinek megjelenítése</string>
+    <string name="action_schedule_recording">Felvétel ütemezése</string>
+    <string name="dialog_replace_recording_remaining_info">Jelenlegi felvétel: %1$s</string>
+    <string name="recording_end_tomorrow">Holnap, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Holnap (%1$s), %2$s</string>
+    <string name="recording_ends_at">Vége ekkor: %1$s</string>
+    <string name="recording_ends_at_remaining">Vége ekkor: %1$s (%2$s van hátra)</string>
+    <string name="recording_failed">A felvétel sikertelen</string>
+    <string name="recording_failed_missed">Az ütemezett időpont elmaradt</string>
+    <string name="recording_remaining">%1$s van hátra</string>
+    <string name="recording_status_elapsed">Eltelt: %1$s</string>
+    <string name="recording_status_ends_at">Vége: %1$s</string>
+    <string name="recording_status_remaining">Hátralévő: %1$s</string>
+    <string name="recording_status_size">Méret: %1$s</string>
+    <string name="recording_status_unlimited_detail">Kézi leállításig</string>
+    <string name="recording_switching_notification">Ütemezett felvétel előkészítése: %1$s</string>
+    <string name="schedule_recording_battery_message">Az akkumulátor-optimalizálás leállíthatja az ütemezett felvételeket, amíg a telefon zárolva van. A megbízható háttérfelvételhez állítsa az RadiOtter alkalmazást Korlátlan módra az akkumulátorbeállításokban.</string>
+    <string name="schedule_recording_battery_title">Háttér-akkumulátorkorlátozás aktív</string>
+    <string name="schedule_recording_cancelled">Ütemezett felvétel törölve</string>
+    <string name="action_choose_station">Állomás kiválasztása</string>
+    <string name="label_duration_summary">Időtartam: %1$s</string>
+    <string name="label_end_time">Befejezési időpont</string>
+    <string name="schedule_recording_error_duration_long">A felvétel nem haladhatja meg a 24 órát.</string>
+    <string name="schedule_recording_error_duration_short">A felvételnek legalább 1 perc hosszúnak kell lennie.</string>
+    <string name="schedule_recording_error_failed">Nem sikerült ütemezni a felvételt.</string>
+    <string name="schedule_recording_error_no_station">Kérjük, először válasszon ki egy állomást.</string>
+    <string name="schedule_recording_error_past_time">A kezdési időpontnak a jövőben kell lennie.</string>
+    <string name="schedule_recording_next_day_note">Másnap ér véget (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Nincs állomás kiválasztva</string>
+    <string name="schedule_recording_no_stations_available">Nincsenek elérhető kedvenc vagy legutóbbi állomások. Először játsszon le vagy jelöljön be csillaggal egy állomást.</string>
+    <string name="schedule_recording_permission_message">A felvételek pontos ütemezett időpontban történő indításához engedélyezze a pontos riasztásokat az RadiOtter számára a rendszerbeállításokban.</string>
+    <string name="schedule_recording_permission_title">Pontos riasztási engedély szükséges</string>
+    <string name="schedule_recording_saved">Felvétel ütemezve: %1$s (%2$s)</string>
+    <string name="label_start_time">Kezdési időpont</string>
+    <string name="label_station">Állomás</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Váltás óralapra</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Váltás billentyűzetes bevitelre</string>
+    <string name="schedule_recording_upcoming_title">Ütemezett felvételek</string>
+    <string name="accessibility_date_disabled_repeat">A dátum le van tiltva, mert az ismétlés aktív</string>
+    <string name="action_add_alarm">Riasztás hozzáadása</string>
+    <string name="action_alarm">Riasztás</string>
+    <string name="label_duration">Időtartam</string>
+    <string name="label_hours">Óra</string>
+    <string name="label_minutes">Perc</string>
+    <string name="label_play_audio">Hang lejátszása</string>
+    <string name="label_start_date">Kezdés dátuma</string>
+    <string name="alarm_fallback_tone_message">Nem sikerült lejátszani az állomást. Riasztási hang szól.</string>
+    <string name="settings_skip_queue_after_restart">Előző/következő újraindítás után</string>
+    <string name="settings_skip_queue_history">Lejátszási előzmények (klasszikus)</string>
+    <string name="settings_skip_queue_source">Lista, amelyből az állomást lejátszották</string>
+    <string name="action_audio_output">Hangkimenet</string>
+    <string name="action_exit_fullscreen">Kilépés a teljes képernyőből</string>
+    <string name="action_fullscreen_cover">Teljes képernyős borító</string>
+    <string name="action_open_in_new_window">Megnyitás új ablakban</string>
+    <string name="audio_output_open_system_settings">Bluetooth- és hangbeállítások</string>
+    <string name="drc_mode_gentle">Kiegyensúlyozott</string>
+    <string name="drc_mode_gentle_desc">Mérsékelt tömörítés a mindennapi hallgatáshoz</string>
+    <string name="drc_mode_night">Éjszakai mód</string>
+    <string name="drc_mode_night_desc">Erős tömörítés a hirtelen hangos ugrások ellen</string>
+    <string name="drc_mode_off">Ki</string>
+    <string name="drc_mode_off_desc">Teljes eredeti dinamikatartomány</string>
+    <string name="drc_not_supported">A dinamikatartomány-tömörítés nem támogatott ezen az eszközön</string>
+    <string name="drc_station_use_global">Globális beállítás használata</string>
+    <string name="drc_station_use_global_summary">Globális: %1$s</string>
+    <string name="settings_drc_desc">Kisímítja a hirtelen hangerőugrásokat (pl. hangos reklámok halk műsorok alatt)</string>
+    <string name="settings_drc_title">Dinamikatartomány-tömörítés</string>
+    <string name="label_high">Magas</string>
+    <string name="label_low">Alacsony</string>
+    <string name="label_medium">Közepes</string>
+    <string name="label_sensitivity">Érzékenység</string>
+    <string name="settings_shake_title">Rázómozdulat</string>
+    <string name="shake_action_next">Következő állomás</string>
+    <string name="shake_action_next_desc">Ugrás a következő állomásra az aktuális listában</string>
+    <string name="shake_action_off">Ki</string>
+    <string name="shake_action_random">Véletlenszerű állomás</string>
+    <string name="shake_action_random_desc">Véletlenszerű állomás lejátszása (a TalkBackkel való gyors böngészéshez is hasznos)</string>
+    <string name="shake_haptic_feedback">Haptikus visszajelzés</string>
+    <string name="shake_haptic_feedback_desc">Rövid rezgés rázás észlelésekor</string>
+    <string name="shake_ignore_while_recording">Figyelmen kívül hagyás felvétel közben</string>
+    <string name="shake_ignore_while_recording_desc">Megakadályozza a véletlen állomásváltást aktív felvétel közben</string>
+    <string name="shake_ignored_recording_active">Rázás figyelmen kívül hagyva felvétel közben</string>
+    <string name="shake_random_source_all_stations">Minden állomás</string>
+    <string name="shake_random_source_all_stations_desc">Mindig véletlenszerűen válasszon a teljes állomás-adatbázisból</string>
+    <string name="shake_random_source_current_list">Aktuális lista</string>
+    <string name="shake_random_source_current_list_desc">Válasszon az aktív kedvencek, lejátszási lista, szűrő, keresés vagy a teljes adatbázis közül</string>
+    <string name="shake_scope_background_short">Háttér</string>
+    <string name="shake_section_action">Művelet</string>
+    <string name="shake_section_options">Beállítások</string>
+    <string name="shake_section_random_source">Véletlenszerű állomásforrás</string>
+    <string name="shake_sensitivity_high_desc">Enyhébb rázásra reagál</string>
+    <string name="shake_sensitivity_low_desc">Erősebb rázást igényel</string>
+    <string name="shake_sensitivity_medium_desc">Kiegyensúlyozott rázásérzékelés</string>
+    <string name="shake_work_in_background">A háttérben / kikapcsolt képernyőnél is</string>
+    <string name="shake_work_in_background_desc">Csak lejátszás közben aktív a háttérben</string>
+</resources>

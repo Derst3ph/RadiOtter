@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">სახელი</string>
+    <string name="detail_tags">ტეგები</string>
+    <string name="detail_country">ქვეყანა</string>
+    <string name="detail_create_shortcut">მთავარ ეკრანზე დამატება</string>
+    <string name="detail_language">ენა</string>
+    <string name="detail_weblink">ვებ-ბმული</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">დაკვრა</string>
+    <string name="detail_pause">პაუზა</string>
+    <string name="detail_stop">შეწყვეტა</string>
+    <string name="detail_share">გაზიარება</string>
+    <string name="detail_play_in_AMARadio">RadiOtter-ში დაკვრა</string>
+
+    <string name="action_links">ბმულები</string>
+    <string name="action_homepage">მთავარი გვერდი</string>
+    <string name="action_favorite">ფავორიტი</string>
+    <string name="action_starred_add">ფავორიტებში დამატება</string>
+    <string name="action_starred_remove">ფავორიტებიდან ამოშლა</string>
+
+    <string name="action_station_visit_website">ვებ-საიტზე გადასვლა</string>
+    <string name="action_station_copy_stream_url">ნაკადის URL-ის კოპირება</string>
+    <string name="action_station_share">გაზიარება</string>
+
+    <string name="action_local">ლოკალური</string>
+    <string name="action_skip_to_next">შემდეგი</string>
+    <string name="action_pause">პაუზა</string>
+    <string name="action_skip_to_previous">წინა</string>
+    <string name="action_resume">გაგრძელება</string>
+    <string name="action_stop">შეწყვეტა</string>
+    <string name="action_search">ძიება</string>
+    <string name="action_delete">წაშლა</string>
+    <string name="action_delete_history">ისტორიის წაშლა</string>
+    <string name="action_delete_favorites">ყველა ფავორიტის წაშლა</string>
+    <string name="action_delete_stream_history">ტრეკების ისტორიის გასუფთავება</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">გაუქმება</string>
+    <string name="action_top_click">ყველაზე პოპულარული</string>
+    <string name="action_toggle_view">ხედვის შეცვლა</string>
+    <string name="action_top_vote">ყველაზე მეტი ხმა</string>
+    <string name="action_changed_lately">ბოლოს შეცვლილი</string>
+    <string name="action_currently_playing">ახლა უკრავს</string>
+    <string name="action_tags">ტეგები</string>
+    <string name="action_countries">ქვეყნები/რეგიონები</string>
+    <string name="action_languages">ენები</string>
+    <string name="action_edit">რედაქტირება</string>
+    <string name="action_copy_info">ინფოს კოპირება</string>
+    <string name="action_rename_tab">ჩანართის სახელის შეცვლა</string>
+    <string name="error_filter_name_required">გთხოვთ, ჯერ შეიყვანოთ ამ ფილტრის ჩანართის სახელი</string>
+    <string name="confirm_delete_filter_tab">დარწმუნებული ხართ, რომ გსურთ ფილტრის \"%1$s\" წაშლა?</string>
+    <string name="filter_empty_title">შექმენით თქვენი რადიოსადგურების არხი</string>
+    <string name="filter_empty_desc">შექმენით პერსონალიზებული ხედი რამდენიმე კრიტერიუმის კომბინაციით. შეგიძლიათ შეამციროთ ძიება შემდეგით:</string>
+    <string name="filter_empty_filter_by">ფილტრაცია:</string>
+    <string name="filter_empty_filter_desc">ქვეყანა, რადიოსადგურის სახელი, ტეგები ან ენა</string>
+    <string name="filter_empty_sort_by">სორტირება:</string>
+    <string name="filter_empty_sort_desc">კლიკები, ანბანი, ხმები ან ბოლო ცვლილება</string>
+    <string name="filter_empty_hint">ჩაწერეთ სახელი ზედა ველში ამ ხედის შესანახად!</string>
+    <string name="error_station_load">რადიოსადგურთან დაკავშირება ვერ მოხერხდა</string>
+    <string name="error_list_update">Radio-Browser სერვერთან დაკავშირება ვერ მოხერხდა</string>
+
+    <string name="error_no_connection">ინტერნეტ კავშირი მიუწვდომელია.</string>
+    <string name="warning_volume_zero">ხმა ნულზეა. შესაძლოა ვერაფერი გაიგონოთ.</string>
+
+    <string name="share_action">რადიოსადგურის ბმულის გაზიარება…</string>
+
+    <string name="nav_item_stations">რადიოსადგურები</string>
+    <string name="nav_item_starred">ფავორიტები</string>
+    <string name="nav_item_history">ისტორია</string>
+    <string name="nav_item_settings">პარამეტრები</string>
+
+    <string name="about_version">ვერსია: %1$s</string>
+    <string name="detail_star">ფავორიტებში დამატება</string>
+    <string name="detail_unstar">ფავორიტებიდან ამოშლა</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">იტვირთება…</string>
+
+    <string name="sleep_timer" formatted="true">ძილის ტაიმერი: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">დაკვრის შეწყვეტა არჩეული დროის შემდეგ</string>
+    <string name="sleep_timer_apply">გამოყენება</string>
+    <string name="sleep_timer_clear">გაუქმება</string>
+    <string name="nav_item_add_sleep">ძილის ტაიმერი</string>
+
+    <string name="nav_item_save_playlist">ფავორიტების ექსპორტი პლეილისტად</string>
+    <string name="nav_item_load_playlist">ფავორიტების იმპორტი პლეილისტიდან</string>
+    <string name="nav_item_save_history_playlist">ისტორიის ექსპორტი პლეილისტად</string>
+    <string name="confirm_overwrite_file">გსურთ ფაილის გადაწერა?</string>
+    <string name="dialog_hint_file_name">შეიყვანეთ ფაილის სახელი</string>
+    <string name="error_empty_field">ეს ველი აუცილებელია</string>
+    <string name="error_invalid_file_name">ფაილის არასწორი სახელი</string>
+    <string name="label_button_cancel">გაუქმება</string>
+    <string name="label_button_overwrite">გადაწერა</string>
+    <string name="notify_load_playlist_nok">პლეილისტის იმპორტი ვერ მოხერხდა</string>
+    <string name="notify_load_playlist_now">მიმდინარეობს პლეილისტის იმპორტი, გთხოვთ დაელოდოთ…</string>
+    <string name="notify_load_playlist_ok">იმპორტირებულია %1$d სადგური</string>
+    <string name="notify_save_playlist_nok">პლეილისტის ექსპორტი ვერ მოხერხდა</string>
+    <string name="notify_save_playlist_now">მიმდინარეობს პლეილისტის ექსპორტი, გთხოვთ დაელოდოთ…</string>
+    <string name="notify_save_playlist_ok">პლეილისტი წარმატებით ექსპორტირዳ</string>
+    <string name="notify_sync_list_deleted_entries">სიიდან %2$d ლოკალური სადგურიდან %1$d მონიშნულია როგორც სერვერზე არარსებული</string>
+
+    <string name="searchpreference_clear_history">ისტორიის გასუფთავება</string>
+    <string name="searchpreference_no_results">შედეგი ვერ მოიძებნა</string>
+    <string name="searchpreference_search">ძიება…</string>
+    <string name="settings_appearance">გარეგნობა</string>
+    <string name="settings_theme_selection_title">თემა</string>
+    <string name="theme_light">ნათელი</string>
+    <string name="theme_dark">ბნელი</string>
+    <string name="theme_system">სისტემის მიხედვით</string>
+    <string name="settings_compact_style">კომპაქტური რეჟიმი</string>
+    <string name="settings_compact_style_desc_off">დიდი ხატულა რადიოსადგურის დეტალებით</string>
+    <string name="settings_compact_style_desc_on">პატარა ხატულა რადიოსადგურის დეტალების გარეშე</string>
+    <string name="settings_bottom_navigation">ქვედა ნავიგაცია</string>
+    <string name="settings_ui_scale">ინტერფეისის მასშტაბირება</string>
+    <string name="settings_language">ენა</string>
+    <string name="ui_scale_compact">კომპაქტური</string>
+    <string name="ui_scale_standard">სისტემური სტანდარტი</string>
+    <string name="ui_scale_large">დიდი</string>
+    <string name="ui_scale_extra_large">ძალიან დიდი</string>
+
+    <string name="settings_interaction">ინტერაქცია</string>
+    <string name="settings_single_use_tags">იშვიათი ტეგების ჩვენება</string>
+    <string name="settings_single_use_tags_desc_off">იშვიათი ტეგები არ გამოჩნდება</string>
+    <string name="settings_single_use_tags_desc_on">იშვიათი ტეგები გამოჩნდება</string>
+
+    <string name="settings_show_broken">გაუმართავი რადიოსადგურები</string>
+    <string name="settings_show_broken_on">გაუმართავი რადიოსადგურების ჩვენება სიებში</string>
+    <string name="settings_show_broken_off">გაუმართავი რადიოსადგურების დამალვა სიებში</string>
+
+    <string name="settings_startup_behaviour">ქცევა გაშვებისას</string>
+    <string name="action_grid_view">ბადისებრი ხედი</string>
+    <string name="action_list_view">სიისებრი ხედი</string>
+
+    <string name="startup_action_title">მოქმედება გაშვებისას</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">ყველა რადიოსადგურის ჩვენება</string>
+    <string name="startup_show_favorites">ფავორიტების ჩვენება</string>
+    <string name="startup_show_history">ისტორიის ჩვენება</string>
+    <string name="startup_show_last_view">ბოლო ხედი</string>
+
+    <string name="settings_load_icons">რადიოსადგურის ხატულების ჩვენება</string>
+    <string name="settings_load_icons_on">ხატულები ჩამოიტვირთება</string>
+    <string name="settings_load_icons_off">ხატულები არ ჩამოიტვირთება</string>
+
+    <string name="settings_auto_favorite">ავტო-ფავორიტი</string>
+    <string name="settings_auto_favorite_on">რადიოსადგურების ავტომატური დამატება ფავორიტებში დაკვრისას</string>
+    <string name="settings_auto_favorite_off">რადიოსადგურების ავტომატური დამატების გამორთვა</string>
+
+    <string name="settings_play">ფლეიერი</string>
+    <string name="settings_auto_play_on_startup">ავტო-დაკვრა</string>
+    <string name="settings_auto_play_on_startup_on">ბოლო რადიოსადგურის დაკვრა გაშვებისას</string>
+    <string name="settings_auto_play_on_startup_off">ბოლო რადიოსადგურის დაკვრის გამორთვა გაშვებისას</string>
+    <string name="settings_auto_off_on_startup">ავტო-შეწყვეტა</string>
+    <string name="settings_auto_off_on_startup_on">ავტო-შეწყვეტის ტაიმერის გამოყენება ავტო-დაკვრასთან ერთად</string>
+    <string name="settings_auto_off_on_startup_off">ავტო-შეწყვეტის ტაიმერის გამორთვა</string>
+    <string name="settings_auto_off_sleep_timer">ავტო-შეწყვეტის ტაიმერი</string>
+    <string name="settings_auto_off_sleep_timer_desc">შეწყვიტე დაკვრა %1$s წუთის შემდეგ</string>
+    <string name="settings_play_external">გარე ფლეიერის ჩართვა</string>
+    <string name="settings_play_external_desc_on">რადიოსადგურების დაკვრა გარე ფლეიერით</string>
+    <string name="settings_play_external_desc_off">რადიოსადგურების დაკვრა RadiOtter-თი</string>
+    <string name="settings_equalizer">ეკვალაიზერი</string>
+
+    <string name="settings_connectivity">კავშირი</string>
+    <string name="settings_connect_timeout">კავშირის მოლოდინის დრო</string>
+    <string name="settings_read_timeout">კითხვის მოლოდინის დრო</string>
+    <string name="settings_resume_timeout">გაგრძელების მოლოდინის დრო</string>
+    <string name="settings_retry_timeout">ხელახალი მცდელობის დრო</string>
+    <string name="settings_retry_delay">ხელახალი კავშირის დაყოვნება</string>
+    <string name="settings_proxy">პროქსი</string>
+    <string name="settings_proxy_login">მომხმარებლის სახელი</string>
+    <string name="settings_proxy_password">პაროლი</string>
+    <string name="settings_proxy_action_test">ტესტი</string>
+    <string name="settings_proxy_working">წარმატებით დაუკავშირდა: %s</string>
+    <string name="settings_proxy_not_working">ვერ დაუკავშირდა: %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">პროქსისთვის შეყვანილი მნიშვნელობები არასწორია</string>
+    <string name="ignore_proxy_settings_invalid">არასწორი პროქსი პარამეტრები იგნორირებულია</string>
+    <string name="settings_seconds_format">%d წამი</string>
+    <string name="settings_milliseconds_format">%d მილიწამი</string>
+
+    <string name="settings_pause_when_noisy">პაუზა ყურსასმენების გამორთვისას</string>
+
+    <string name="settings_auto_resume_do_not_resume">არ გააგრძელო</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">გააგრძელე კაბელიან კავშირზე</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">დაკვრის გაგრძელება ყურსასმენების შეერთებისას</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">გააგრძელე Bluetooth კავშირზე</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">დაკვრის გაგრძელება Bluetooth A2DP მოწყობილობის შეერთებისას</string>
+
+    <string name="settings_auto_resume_on_any_connected">გააგრძელე ნებისმიერ კავშირზე</string>
+
+    <string name="settings_warn_no_wifi">გაფრთხილება Wi-Fi-ს გარეშე</string>
+    <string name="settings_warn_no_wifi_on">გაფრთხილება Wi-Fi-ს გარეშე დაკვრისას</string>
+    <string name="settings_warn_no_wifi_off">გაფრთხილების გარეშე Wi-Fi-ს გარეშე</string>
+
+    <string name="notify_pre_play">მიმდინარეობს დაკავშირება</string>
+    <string name="notify_play">უკრავს</string>
+    <string name="notify_paused">პაუზა</string>
+    <string name="notify_metered_connection">ლიმიტირებული კავშირი</string>
+
+    <string name="notify_starred">რადიოსადგური დაემატა ფავორიტებში</string>
+    <string name="notify_autostarred">რადიოსადგური ავტომატურად დაემატა ფავორიტებში</string>
+    <string name="notify_unstarred">რადიოსადგური ამოიშალა ფავორიტებიდან</string>
+    <string name="notify_deleted_favorites">ფავორიტები წაიშალა</string>
+    <string name="notify_deleted_history">ისტორია წაიშალა</string>
+
+    <string name="notify_open_link_failure">ბმულის გასახსნელი აპლიკაცია ვერ მოიძებნა</string>
+
+    <string name="notify_station_removed_from_list">1 ამოშლილია</string>
+    <string name="action_station_removed_from_list_undo">დაბრუნება</string>
+
+    <string name="alert_delete_history">ნამდვილად გსურთ ისტორიის წაშლა?</string>
+    <string name="alert_delete_favorites">ნამდვილად გსურთ ყველა ფავორიტის წაშლა?</string>
+    <string name="yes">დიახ</string>
+    <string name="no">არა</string>
+
+    <string name="alert_select_player">გთხოვთ აირჩიოთ ფლეიერი</string>
+    <string name="alert_select_player_name">სახელი</string>
+    <string name="hostname">სერვერის მისამართი</string>
+    <string name="port">ქსელური პორტი</string>
+
+    <string name="alert_press_back_to_exit">გასასვლელად კიდევ ერთხელ დააჭირეთ „უკან“ ღილაკს</string>
+
+    <string name="error_stream_url">ნაკადის URL-ის პრობლემა</string>
+    <string name="error_caching_stream">ნაკადის კეშირების პრობლემა</string>
+    <string name="error_play_stream">ნაკადის დაკვრა ვერ მოხერხდა</string>
+    <string name="error_stream_reconnect_timeout">ნაკადთან ხელახალი დაკავშირება ვერ მოხერხდა: დრო ამოიწურა</string>
+    <string name="warning_no_network_trying_resume">ინტერნეტი არ არის. კავშირის აღდგენისას დაკვრა გაგრძელდება.</string>
+    <string name="giving_up_resume">დაკვრის გაგრძელების მცდელობა შეწყვეტილია</string>
+
+    <string name="error_grant_audiofocus">სისტემამ აუდიო ფოკუსზე უარი თქვა</string>
+
+    <string name="error_no_equalizer_found">ეკვალაიზერის აპლიკაცია ვერ მოიძებნა</string>
+
+    <string name="player_info_status">სტატუსი:&#160;</string>
+    <string name="player_info_status_stopped">შეჩერებული</string>
+    <string name="player_info_status_playing">უკრავს</string>
+    <string name="player_info_transferred">გადაცემული მონაცემები: %1$s</string>
+
+    <string name="tab_player_art">ალბომის ყდა</string>
+    <string name="tab_player_info">ინფო</string>
+    <string name="tab_player_history">ტრეკების ისტორია</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">გაუმართავი</string>
+    <string name="station_detail_deleted_on_server">წაშლილია</string>
+
+    <string name="station_details_clicks">%1$d კლიკი</string>
+    <string name="station_details_votes">%1$d ხმა</string>
+
+    <string name="image_button_disable">გამორთვა</string>
+    <string name="image_button_delete">წაშლა</string>
+    <string name="image_button_more">მეტი</string>
+    <string name="image_button_less">ნაკლები</string>
+    <string name="image_button_repeat">გამეორება</string>
+    <string name="image_button_dont_repeat">არ გაიმეორო</string>
+    <string name="icon_click_trend_decreasing">პოპულარობა იკლებს</string>
+    <string name="icon_click_trend_increasing">პოპულარობა იმატებს</string>
+    <string name="icon_click_trend_stable">პოპულარობა სტაბილურია</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100%-ით რეკლამის გარეშე</string>
+
+    <string name="action_play_in_external">დაკვრა გარე ფლეიერში</string>
+    <string name="action_choose_external_player">გარე ფლეიერის არჩევა</string>
+
+    <string name="settings_disable_battery_optimization">ფონური დაკვრა</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">სხვა</string>
+    <string name="settings_rate_app">შეაფასეთ RadiOtter</string>
+    <string name="settings_rate_app_summary">თუ მოგწონთ აპი, გთხოვთ დატოვოთ მიმოხილვა Play Store-ში!</string>
+    <string name="settings_rate_app_github">მოგწონთ RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">დატოვე ვარსკვლავი GitHub-ზე! ის ეხმარება სხვებს აპის აღმოჩენაში და მხარს უჭერს მომავალ განვითარებას.</string>
+    <string name="settings_statistics">სტატისტიკა</string>
+    <string name="settings_about">RadiOtter-ს შესახებ</string>
+
+    <string name="description_btn_skip_to_next">შემდეგზე გადასვლა</string>
+    <string name="description_btn_skip_to_previous">წინაზე გადასვლა</string>
+
+    <string-array name="weekdays">
+        <item>კვ</item>
+        <item>ორ</item>
+        <item>სამ</item>
+        <item>ოთხ</item>
+        <item>ხუთ</item>
+        <item>პარ</item>
+        <item>შაბ</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">ნაკადის URL კოპირებულია</string>
+    <string name="notify_track_info_copied">ტრეკის ინფორმაცია კოპირებულია</string>
+
+    <string-array name="actions_station_link">
+        <item>ვებ-საიტზე გადასვლა</item>
+        <item>ნაკადის URL-ის კოპირება</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">აღმოჩენილია ლიმიტირებული კავშირი</string>
+    <string name="alert_metered_connection_message">ლიმიტირებულმა კავშირმა შესაძლოა გამოიწვიოს დამატებითი ხარჯები, გასაგრძელებლად დააჭირეთ „OK“-ს.</string>
+    <string name="nav_item_statistics">სტატისტიკა</string>
+    <string name="nav_item_about">შესახებ</string>
+    <string name="refresh">განახლება</string>
+    <string name="action_filter">ფილტრი</string>
+    <string name="filter_country">ქვეყანა</string>
+    <string name="filter_tag">ტეგი</string>
+    <string name="filter_language">ენა</string>
+    <string name="filter_sort_by">სორტირება</string>
+    <string name="filter_reverse">უკუთანმიმდევრობა</string>
+    <string name="filter_apply">ფილტრის გამოყენება</string>
+    <string name="sort_name">სახელი</string>
+    <string name="sort_votes">ხმები</string>
+    <string name="sort_clicks">კლიკები</string>
+    <string name="sort_lastchange">ბოლო ცვლილება</string>
+    <string name="filter_select_country">აირჩიეთ ქვეყანა</string>
+    <string name="filter_select_language">აირჩიეთ ენა</string>
+    <string name="filter_type_tag">ჩაწერეთ ტეგი…</string>
+    <string name="filter_tap_to_configure">შეეხეთ პარამეტრებისთვის</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">რადიოსადგურის ლოგო</string>
+    <string name="accessibility_favorite_selected">ფავორიტი, არჩეულია</string>
+    <string name="accessibility_favorite_not_selected">ფავორიტი, არ არის არჩეული</string>
+    <string name="accessibility_category_icon">კატეგორიის ხატულა</string>
+    <string name="accessibility_playing">ახლა უკრავს</string>
+    <string name="accessibility_menu">მენიუს გახსნა</string>
+    <string name="accessibility_search_back">ძიების დახურვა</string>
+    <string name="accessibility_filter_reverse">სორტირების რიგის შეცვლა</string>
+    <string name="accessibility_clear_text">ტექსტის გასუფთავება</string>
+    <string name="accessibility_back">უკան</string>
+    <string name="accessibility_configure">კონფიგურაცია</string>
+    <string name="accessibility_close">დახურვა</string>
+    <string name="accessibility_add_filter">ფილტრის დამატება</string>
+    <string name="accessibility_station_options">რადიოსადგურის პარამეტრები</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">სადგური: %1$s, ენა: %2$s, ტეგები: %3$s</string>
+
+    <string name="error_no_file_manager">ვერ ვიპოვე სისტემის ფაილების მენეჯერი. გთხოვთ, დარწმუნდეთ, რომ ფაილების მკვლევარი დაინსტალირებული და ჩართულია.</string>
+    <string name="error_no_browser">ვებ ბრაუზერი ვერ ვიპოვე. გთხოვთ დააინსტალიროთ ბრაუზერი ამ ბმულის გასახსნელად.</string>
+    <string name="error_no_homepage">ამ რადიოსადგურისთვის მთავარი გვერდი არ არის ხელმისაწვდომი</string>
+    <string name="label_custom">საკუთარი</string>
+    <string name="action_add_custom">დაამატეთ საკუთარი რადიოსადგური</string>
+    <string name="station_name">რადიოსადგურის სახელი</string>
+    <string name="stream_url">ნაკადის URL</string>
+    <string name="favicon_url">სადგურის ლოგოს URL (Favicon)</string>
+    <string name="select_image">აირჩიეთ სურათი</string>
+    <string name="error_invalid_url">გთხოვთ, შეიყვანოთ სწორი URL</string>
+    <string name="action_save">შენახვა</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">დაკვრის სწრაფი მართვა</string>
+    <string name="widget_description_full">ფლეიერი და რადიოსადგურების სია</string>
+
+    <string name="settings_auto_db_update">ფონური მონაცემთა სინქრონიზაცია</string>
+    <string name="settings_auto_db_update_desc">სადგურის მონაცემთა ბაზის ავტომატური განახლება Radio-Browser API-ით (რეკომენდებულია).</string>
+    <string name="settings_station_click_counter">რადიოსადგურის დაწკაპუნების მრიცხველი</string>
+    <string name="settings_station_click_counter_desc">მხარი დაუჭირეთ Radio-Browser-ის სტატისტიკას დაკვრის მოვლენების ანონიმურად გაზიარებით.</string>
+
+    <string name="settings_remove_notification_on_stop">შეტყობინების წაშლა შეჩერებისას</string>
+    <string name="settings_remove_notification_on_stop_desc">მედიის შეტყობინების ავტომატურად გაუქმება, როდესაც დაკვრა შეჩერდება</string>
+    <string name="settings_auto_resume_audio_focus">განაახლეთ აუდიო ფოკუსის დაკარგვის შემდეგ</string>
+    <string name="settings_auto_resume_audio_focus_desc">ავტომატურად განაახლეთ დაკვრა სატელეფონო ზარების, სიგნალიზაციის ან სხვა აუდიო გაჩერების შემდეგ</string>
+
+    <string name="settings_backup_restore">სარეზერვო კოპირება და აღდგენა</string>
+    <string name="settings_export_backup">სრული სარეზერვო ასლის შექმნა (ZIP)</string>
+    <string name="settings_export_backup_desc">ინახავს ყველა ფავორიტს, საკუთარ სადგურს და ხატულას ZIP ფაილში</string>
+    <string name="settings_import_backup">სარეზერვო ასლის აღდგენა (ZIP)</string>
+    <string name="settings_import_backup_desc">აღადგენს ფავორიტებს და საკუთარ სადგურებს ZIP ფაილიდან</string>
+    <string name="backup_export_success">სარეზერვო ასლი წარმატებით შენახულია</string>
+    <string name="backup_export_error">სარეზერვო ასლის შენახვა ვერ მოხერხდა</string>
+    <string name="backup_import_success">სარეზერვო ასლი წარმატებით აღდგენილია</string>
+    <string name="backup_import_error">სარეზერვო ასლის აღდგენა ვერ მოხერხდა</string>
+
+    <string name="database_summary_title">ლოკალური მონაცემთა ბაზა</string>
+    <string name="database_total_stations">სულ რადიოსადგური</string>
+    <string name="database_last_sync">ბოლო განახლება</string>
+    <string name="database_update_now">მონაცემთა ბაზის განახლება ახლავე</string>
+    <string name="database_full_update">მონაცემთა ბაზის განახლება</string>
+    <string name="database_syncing">სინქრონიზაცია…</string>
+    <string name="database_downloading">ჩამოტვირთვა…</string>
+    <string name="database_stations_loaded">%1$s რადიოსადგური</string>
+    <string name="database_sync_channel_name">რადიოსადგურების მონაცემთა ბაზის სინქრონიზაცია</string>
+    <string name="database_sync_success">სადგურების მონაცემთა ბაზის განახლება წარმატებით დასრულდა</string>
+    <string name="database_error_no_connection">ინტერნეტ კავშირი არ არის</string>
+    <string name="database_error_no_space">მეხსიერებაში საკმარისი ადგილი არ არის</string>
+    <string name="database_error_failed">მონაცემთა ბაზის განახლება ვერ მოხერხდა</string>
+
+    <string name="settings_disable_battery_optimization_desc">გამორთული ეკრანის დროს დაკვრის გასაგრძელებლად დააყენეთ ბატარეის მოხმარება რეჟიმზე \'შეუზღუდავი\'.</string>
+    <string name="battery_opt_open_settings">პარამეტრების გახსნა</string>
+    <string name="battery_opt_later">მოგვიანებით</string>
+
+    <string name="cast_network_title">იპოვეთ Cast მოწყობილობები</string>
+    <string name="cast_network_reason">მიეცით ადგილობრივ ქსელზე წვდომის ნებართვა, რომ იპოვოთ და დაუკავშირდეთ Cast დინამიკებსა და ტელევიზორებს თქვენს Wi-Fi-ზე. წვდომის დაშვების შემდეგ, მოწყობილობის ასარჩევად ხელახლა შეეხეთ ტრანსლაციას.</string>
+    <string name="cast_network_denied">ლოკალურ ქსელზე წვდომა გათიშულია. დაუშვით Nearby მოწყობილობები აპის პარამეტრებში, შემდეგ კვლავ შეეხეთ ტრანსლირებას. ამ ტელეფონზე რადიოს დაკვრა ხელმისაწვდომი რჩება.</string>
+    <string name="cast_network_settings">გახსენით პარამეტრები</string>
+    <string name="cast_network_continue">განაგრძეთ</string>
+
+    <string name="action_later">მოგვიანებით</string>
+
+    <string name="action_open_file_location">გახსენით ფაილის ადგილმდებარეობა</string>
+    <string name="action_record">ჩანაწერი</string>
+    <string name="tab_recordings">ჩანაწერები</string>
+    <string name="chapters">თავები</string>
+    <string name="error_cannot_open_file">ფაილის გახსნა შეუძლებელია</string>
+    <string name="error_external_player_not_found">გარე აუდიო დამკვრელის აპი ვერ მოიძებნა</string>
+    <string name="error_sharing">შეცდომის გაზიარება</string>
+
+    <string name="accessibility_reorder">სადგურის გადატანა</string>
+    <string name="action_stop_recording">ჩაწერის შეჩერება</string>
+    <string name="filter_all">ყველა</string>
+    <string name="filter_date">თარიღი</string>
+    <string name="filter_date_from">დან</string>
+    <string name="filter_date_to">მდე</string>
+    <string name="notify_recording_saved">ჩანაწერი შენახულია</string>
+    <string name="timer_infinite">შეუზღუდავი</string>
+    <string name="accessibility_maximize_player">დამკვრელის გაშლა</string>
+    <string name="accessibility_minimize_player">დამკვრელის ჩაკეცვა</string>
+    <string name="accessibility_reorder_station">%1$s-ის გადალაგება</string>
+    <string name="action_move_down">ქვემოთ გადატანა</string>
+    <string name="action_move_to_top">თავში გადატანა</string>
+    <string name="action_move_up">ზემოთ გადატანა</string>
+    <string name="action_pause_recording">ჩაწერის დაპაუზება</string>
+    <string name="action_play_recording">ჩანაწერის დაკვრა</string>
+    <string name="dialog_move_to_position_title">"%1$s"-ის გადატანა პოზიციაზე</string>
+    <string name="label_current_position">(მიმდინარე)</string>
+    <string name="accessibility_filter_date_from">თარიღიდან: %1$s</string>
+    <string name="accessibility_filter_date_to">თარიღამდე: %1$s</string>
+    <string name="accessibility_filter_station">სადგურის ფილტრი: %1$s</string>
+    <string name="accessibility_playback_speed">დაკვრის სიჩქარე %1$s</string>
+    <string name="accessibility_seek_slider">დაკვრის პოზიცია</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">დაკვრის სიჩქარის შეცვლა</string>
+    <string name="action_clear_date_filter">თარიღის ფილტრის გასუფთავება</string>
+    <string name="action_clear_station_filter">სადგურის ფილტრის გასუფთავება</string>
+    <string name="action_forward_15s">15 წამით წინ</string>
+    <string name="action_reset_playback_speed">დაკვრის სიჩქარის 1x-ზე დაბრუნება</string>
+    <string name="action_rewind_15s">15 წამით უკან</string>
+    <string name="action_scroll_to_top">თავში ასვლა</string>
+    <string name="dialog_replace_recording_message">ამჟამად მიმდინარეობს "%1$s"-ის ჩაწერა. გსურთ შეაჩეროთ და შეინახოთ მიმდინარე ჩანაწერი და დაიწყოთ "%2$s"-ის ჩაწერა?</string>
+    <string name="dialog_replace_recording_title">მიმდინარეობს ჩაწერა</string>
+    <string name="filter_all_stations">ყველა სადგური</string>
+    <string name="filter_date_any">ნებისმიერი თარიღი</string>
+    <string name="accessibility_sleep_timer_active_remaining">აქტიურია, დარჩენილია %1$s</string>
+    <string name="accessibility_filter_playlist">დასაკრავი სიის ფილტრი: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s-ის წაშლა</string>
+    <string name="accessibility_playlist_edit_stations">სადგურების რედაქტირება სიაში %1$s</string>
+    <string name="accessibility_playlist_rename">%1$s-ის გადარქმევა</string>
+    <string name="action_clear_playlist_filter">დასაკრავი სიის ფილტრის გასუფთავება</string>
+    <string name="action_manage_station_playlists">დასაკრავ სიაში დამატება</string>
+    <string name="action_remove_from_playlist">წაშლა სიიდან "%1$s"</string>
+    <string name="action_scroll_to_bottom">ბოლოში ჩასვლა</string>
+    <string name="favorite_list_add_stations">რჩეულების დამატება</string>
+    <string name="favorite_list_all">ყველა</string>
+    <string name="favorite_list_assign_title">დასაკრავ სიებში დამატება</string>
+    <string name="favorite_list_create">ახალი დასაკრავი სია</string>
+    <string name="favorite_list_delete_message">წაიშალოს "%1$s"? თქვენი სადგურები რჩეულებში დარჩება.</string>
+    <string name="favorite_list_delete_title">დასაკრავი სიის წაშლა</string>
+    <string name="favorite_list_edit_stations">სადგურების რედაქტირება</string>
+    <string name="favorite_list_empty">ეს დასაკრავი სია ცარიელია</string>
+    <string name="favorite_list_manage">დასაკრავი სიების მართვა</string>
+    <string name="favorite_list_name_hint">დასაკრავი სიის სახელი</string>
+    <string name="favorite_list_none_yet">დასაკრავი სიები ჯერ არ არის. შექმენით ერთი თქვენი რჩეულების მოსაწესრიგებლად.</string>
+    <string name="favorite_list_rename">დასაკრავი სიის გადარქმევა</string>
+    <string name="action_reset">გადატვირთვა</string>
+    <string name="action_station_gain">სადგურის ხმა</string>
+    <string name="cover_art_disabled_hint">ალბომის ყდის ძიება გამორთულია. შეეხეთ აქ MusicBrainz-ით ან Apple Music-ით ჩასართავად.</string>
+    <string name="cover_art_enable_label">ალბომის ყდის ძიების ჩართვა</string>
+    <string name="cover_art_privacy_notice">კონფიდენციალურობა: ჩართვისას მიმდინარე სიმღერის მეტამონაცემები (შემსრულებელი, სათაური, ალბომი) იგზავნება არჩეულ გარე სერვისზე (MusicBrainz / Apple Music) ყდის ჩამოსატვირთად. გამორთვისას მონაცემები არ იგზავნება.</string>
+    <string name="cover_art_provider_off">გამორთული (მხოლოდ სადგურის ლოგო)</string>
+    <string name="eq_active_on_playback">პარამეტრები დაკვრის დაწყებისას ამოქმედდება</string>
+    <string name="eq_enable">ექვალაიზერის ჩართვა</string>
+    <string name="eq_not_supported">ექვალაიზერი ამ მოწყობილობაზე მხარდაჭერილი არ არის</string>
+    <string name="eq_station_override">მორგებული ექვალაიზერი ამ სადგურისთვის</string>
+    <string name="eq_using_global">გლობალური ექვალაიზერი აქტიურია</string>
+    <string name="fcast_connect">დაკავშირება</string>
+    <string name="fcast_connected_content_desc">დაკავშირებულია FCast მოწყობილობასთან</string>
+    <string name="fcast_connected_to">დაკავშირებულია (%1$s)</string>
+    <string name="fcast_connecting_to">უკავშირდება %1$s-ს…</string>
+    <string name="fcast_connection_failed">კავშირი ვერ მოხერხდა: %1$s</string>
+    <string name="fcast_dialog_title">FCast მოწყობილობები</string>
+    <string name="fcast_disconnect">გათიშვა</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ან host:46899</string>
+    <string name="fcast_manual_connect_label">დაკავშირება IP-ით ან ჰოსტის სახელით</string>
+    <string name="fcast_manual_invalid">შეიყვანეთ სწორი IP მისამართი ან ჰოსტის სახელი</string>
+    <string name="fcast_no_devices_found">თქვენს ქსელში FCast მიმღები ვერ მოიძებნა.</string>
+    <string name="fcast_searching">FCast მიმღებების ძიება…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android-ს ფონურ რეჟიმში დაკვრის გასაგრძელებლად მედია-შეტყობინება სჭირდება.</string>
+    <string name="settings_cast_backend">ტრანსლაციის პროტოკოლი (Casting)</string>
+    <string name="settings_cover_art_lookup">ალბომის ყდის ონლაინ ძიება</string>
+    <string name="settings_volume_normalization">ხმის ნორმალიზაცია</string>
+    <string name="settings_volume_normalization_desc">ავტომატურად გაათანაბრეთ ხმის დონე რადიოსადგურებს შორის</string>
+    <string name="station_gain_desc">დაარეგულირეთ ხმა ამ სადგურისთვის (მუშაობს ავტომატური ნორმალიზაციით ან მის გარეშე)</string>
+    <string name="fcast_volume">ხმა</string>
+    <string name="settings_android_auto_layout">Android Auto სადგურის ხედი</string>
+    <string name="tab_player_cover">ყდა</string>
+    <string name="track_search_group_commercial">კომერციული / ანგარიში ან გამოწერა</string>
+    <string name="track_search_group_free">უფასო / შესვლის გარეშე</string>
+    <string name="track_search_group_open">ღია / კატალოგის მონაცემთა ბაზები</string>
+    <string name="track_search_web">ვებძიება</string>
+    <string name="accessibility_playlist_export">%1$s-ის ექსპორტი</string>
+    <string name="action_replace">ჩანაცვლება</string>
+    <string name="favorite_list_export">დასაკრავი სიის ექსპორტი</string>
+    <string name="favorite_list_import">დასაკრავი სიის იმპორტი</string>
+    <string name="favorite_list_import_copy">იმპორტი ასლის სახით</string>
+    <string name="favorite_list_import_exists_message">დასაკრავი სია "%1$s" უკვე არსებობს. გსურთ მისი ჩანაცვლება ან ახალ ასლად იმპორტი?</string>
+    <string name="favorite_list_import_exists_title">დასაკრავი სია უკვე არსებობს</string>
+    <string name="favorite_list_import_target_message">ნაპოვნია %1$d სადგური. დაიმპორტდეს ყველა რჩეულში თუ ახალ დასაკრავ სიაში?</string>
+    <string name="favorite_list_imported_default_name">იმპორტირებული დასაკრავი სია</string>
+    <string name="notify_playlist_imported">იმპორტირდა "%1$s" (%2$d სადგური)</string>
+    <string name="action_shuffle_play">შემთხვევითი სადგურის ჩართვა</string>
+    <string name="radio_browser_unreachable">radio-browser.info ამჟამად მიუწვდომელია</string>
+    <string name="settings_show_scroll_buttons">გადახვევის ნავიგაციის ღილაკები</string>
+    <string name="settings_show_scroll_buttons_desc">აჩვენეთ ზევით და ქვევით სწრაფი გადახვევის ღილაკები ქვედა მარჯვენა ნავიგაციის ზოლში</string>
+    <string name="settings_show_shuffle_button">შერევის ღილაკი</string>
+    <string name="settings_show_shuffle_button_desc">აჩვენეთ შემთხვევითი სადგურის დაკვრის ღილაკი ქვედა მარჯვენა ნავიგაციის ზოლში</string>
+    <string name="accessibility_recording_status_open_details">ჩაწერის დეტალების ჩვენება</string>
+    <string name="action_schedule_recording">ჩაწერის დაგეგმვა</string>
+    <string name="dialog_replace_recording_remaining_info">მიმდინარე ჩანაწერი: %1$s</string>
+    <string name="recording_end_tomorrow">ხვალ, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">ხვალ (%1$s), %2$s</string>
+    <string name="recording_ends_at">მთავრდება %1$s-ზე</string>
+    <string name="recording_ends_at_remaining">მთავრდება %1$s-ზე (%2$s დარჩა)</string>
+    <string name="recording_failed">ჩაწერა ვერ მოხერხდა</string>
+    <string name="recording_failed_missed">დაგეგმილი დრო გამოტოვებულია</string>
+    <string name="recording_remaining">%1$s დარჩა</string>
+    <string name="recording_status_elapsed">გასულია: %1$s</string>
+    <string name="recording_status_ends_at">მთავრდება: %1$s</string>
+    <string name="recording_status_remaining">დარჩენილია: %1$s</string>
+    <string name="recording_status_size">ზომა: %1$s</string>
+    <string name="recording_status_unlimited_detail">ხელით გაჩერებამდე</string>
+    <string name="recording_switching_notification">დაგეგმილი ჩანაწერის მომზადება: %1$s</string>
+    <string name="schedule_recording_battery_message">ბატარეის ოპტიმიზაციამ შესაძლოა გააჩეროს დაგეგმილი ჩანაწერები ტელეფონის დაბლოკვისას. საიმედო ფონური ჩაწერისთვის ბატარეის პარამეტრებში RadiOtter დააყენეთ რეჟიმზე „შეუზღუდავი“.</string>
+    <string name="schedule_recording_battery_title">ფონური ბატარეის შეზღუდვა აქტიურია</string>
+    <string name="schedule_recording_cancelled">დაგეგმილი ჩაწერა გაუქმდა</string>
+    <string name="action_choose_station">სადგურის არჩევა</string>
+    <string name="label_duration_summary">ხანგრძლივობა: %1$s</string>
+    <string name="label_end_time">დასრულების დრო</string>
+    <string name="schedule_recording_error_duration_long">ჩაწერა არ შეიძლება აღემატებოდეს 24 საათს.</string>
+    <string name="schedule_recording_error_duration_short">ჩაწერის ხანგრძლივობა უნდა იყოს მინიმუმ 1 წუთი.</string>
+    <string name="schedule_recording_error_failed">ჩაწერის დაგეგმვა ვერ მოხერხდა.</string>
+    <string name="schedule_recording_error_no_station">გთხოვთ, ჯერ აირჩიოთ სადგური.</string>
+    <string name="schedule_recording_error_past_time">დაწყების დრო უნდა იყოს მომავალში.</string>
+    <string name="schedule_recording_next_day_note">მთავრდება მეორე დღეს (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">სადგური არ არის არჩეული</string>
+    <string name="schedule_recording_no_stations_available">რჩეული ან ბოლო სადგურები ხელმისაწვდომი არ არის. ჯერ ჩართეთ ან მონიშნეთ სადგური.</string>
+    <string name="schedule_recording_permission_message">ჩაწერის ზუსტ დაგეგმილ დროს დასაწყებად სისტემის პარამეტრებში დაუშვით ზუსტი სიგნალები RadiOtter-სთვის.</string>
+    <string name="schedule_recording_permission_title">საჭიროა ზუსტი განგაშის ნებართვა</string>
+    <string name="schedule_recording_saved">ჩაწერა დაიგეგმა: %1$s (%2$s)</string>
+    <string name="label_start_time">დაწყების დრო</string>
+    <string name="label_station">სადგური</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">საათის ციფერბლატზე გადართვა</string>
+    <string name="schedule_recording_time_picker_switch_to_input">კლავიატურით შეყვანაზე გადართვა</string>
+    <string name="schedule_recording_upcoming_title">დაგეგმილი ჩანაწერები</string>
+    <string name="accessibility_date_disabled_repeat">თარიღი გამორთულია, რადგან გამეორება აქტიურია</string>
+    <string name="action_add_alarm">მაღვიძარას დამატება</string>
+    <string name="action_alarm">მაღვიძარა</string>
+    <string name="label_duration">ხანგრძლივობა</string>
+    <string name="label_hours">საათი</string>
+    <string name="label_minutes">წუთი</string>
+    <string name="label_play_audio">აუდიოს დაკვრა</string>
+    <string name="label_start_date">დაწყების თარიღი</string>
+    <string name="alarm_fallback_tone_message">სადგურის დაკვრა ვერ მოხერხდა. მაღვიძარას ხმა ისმის.</string>
+    <string name="settings_skip_queue_after_restart">წინა/შემდეგი გადატვირთვის შემდეგ</string>
+    <string name="settings_skip_queue_history">დაკვრის ისტორია (კლასიკური)</string>
+    <string name="settings_skip_queue_source">სია, საიდანაც ჩაირთო სადგური</string>
+    <string name="action_audio_output">აუდიო გამომავალი</string>
+    <string name="action_exit_fullscreen">სრული ეკრანიდან გამოსვლა</string>
+    <string name="action_fullscreen_cover">სრული ეკრანის ყდა</string>
+    <string name="action_open_in_new_window">გახსნა ახალ ფანჯარაში</string>
+    <string name="audio_output_open_system_settings">Bluetooth-ისა და აუდიოს პარამეტრები</string>
+    <string name="drc_mode_gentle">დაბალანსებული</string>
+    <string name="drc_mode_gentle_desc">ზომიერი კომპრესია ყოველდღიური მოსმენისთვის</string>
+    <string name="drc_mode_night">ღამის რეჟიმი</string>
+    <string name="drc_mode_night_desc">ძლიერი კომპრესია უეცარი ხმამაღალი ნახტომების წინააღმდეგ</string>
+    <string name="drc_mode_off">გამორთული</string>
+    <string name="drc_mode_off_desc">სრული ორიგინალური დინამიური დიაპაზონი</string>
+    <string name="drc_not_supported">დინამიური დიაპაზონის კომპრესია არ არის მხარდაჭერილი ამ მოწყობილობაზე</string>
+    <string name="drc_station_use_global">გლობალური პარამეტრის გამოყენება</string>
+    <string name="drc_station_use_global_summary">გლობალური: %1$s</string>
+    <string name="settings_drc_desc">არბილებს ხმის უეცარ ნახტომებს (მაგ. ხმამაღალი რეკლამები წყნარ გადაცემებში)</string>
+    <string name="settings_drc_title">დინამიური დიაპაზონის კომპრესია</string>
+    <string name="label_high">მაღალი</string>
+    <string name="label_low">დაბალი</string>
+    <string name="label_medium">საშუალო</string>
+    <string name="label_sensitivity">მგრძნობელობა</string>
+    <string name="settings_shake_title">შენჯღრევის ჟესტი</string>
+    <string name="shake_action_next">შემდეგი სადგური</string>
+    <string name="shake_action_next_desc">გადასვლა მიმდინარე სიის შემდეგ სადგურზე</string>
+    <string name="shake_action_off">გამორთული</string>
+    <string name="shake_action_random">შემთხვევითი სადგური</string>
+    <string name="shake_action_random_desc">შემთხვევითი სადგურის ჩართვა (ასევე გამოსადეგია TalkBack-ით სწრაფი დათვალიერებისას)</string>
+    <string name="shake_haptic_feedback">ჰაპტიკური უკუკავშირი</string>
+    <string name="shake_haptic_feedback_desc">მოკლე ვიბრაცია შენჯღრევის ამოცნობისას</string>
+    <string name="shake_ignore_while_recording">იგნორირება ჩაწერისას</string>
+    <string name="shake_ignore_while_recording_desc">სადგურის შემთხვევითი შეცვლის თავიდან აცილება აქტიური ჩაწერისას</string>
+    <string name="shake_ignored_recording_active">შენჯღრევა იგნორირებულია ჩაწერისას</string>
+    <string name="shake_random_source_all_stations">ყველა სადგური</string>
+    <string name="shake_random_source_all_stations_desc">ყოველთვის შემთხვევით არჩევა სადგურების სრული მონაცემთა ბაზიდან</string>
+    <string name="shake_random_source_current_list">მიმდინარე სია</string>
+    <string name="shake_random_source_current_list_desc">არჩევა აქტიური რჩეულებიდან, დასაკრავი სიიდან, ფილტრიდან, ძიებიდან ან სრული ბაზიდან</string>
+    <string name="shake_scope_background_short">ფონი</string>
+    <string name="shake_section_action">მოქმედება</string>
+    <string name="shake_section_options">პარამეტრები</string>
+    <string name="shake_section_random_source">შემთხვევითი სადგურის წყარო</string>
+    <string name="shake_sensitivity_high_desc">რეაგირებს უფრო მსუბუქ შენჯღრევაზე</string>
+    <string name="shake_sensitivity_low_desc">საჭიროებს უფრო ძლიერ შენჯღრევას</string>
+    <string name="shake_sensitivity_medium_desc">დაბალანსებული შენჯღრევის ამოცნობა</string>
+    <string name="shake_work_in_background">ასევე ფონზე / გამორთულ ეკრანზე</string>
+    <string name="shake_work_in_background_desc">ფონზე აქტიურია მხოლოდ დაკვრის მიმდინარეობისას</string>
+</resources>

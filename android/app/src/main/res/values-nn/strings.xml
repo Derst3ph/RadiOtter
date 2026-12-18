@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="detail_name">Namn</string>
+  <string name="detail_tags">Merkelappar</string>
+  <string name="detail_country">Land</string>
+  <string name="detail_create_shortcut">Legg til på startskjermen</string>
+  <string name="detail_language">Språk</string>
+  <string name="detail_weblink">Vevlenkje</string>
+  <string name="detail_visit_website">@string/action_station_visit_website</string>
+  <string name="detail_play">Spel</string>
+  <string name="detail_pause">Pause</string>
+  <string name="detail_stop">Stopp</string>
+  <string name="detail_share">Del</string>
+  <string name="detail_play_in_AMARadio">Spel i RadiOtter</string>
+
+  <string name="action_links">Lenkjer</string>
+  <string name="action_homepage">Heimeside</string>
+  <string name="action_favorite">Favoritt</string>
+  <string name="action_starred_add">Legg til i favorittar</string>
+  <string name="action_starred_remove">Fjern frå favorittar</string>
+
+  <string name="action_station_visit_website">Besøk heimesida</string>
+  <string name="action_station_copy_stream_url">Kopier adressa til radiostraumen</string>
+  <string name="action_station_share">Del</string>
+
+  <string name="action_local">Lokale</string>
+  <string name="action_skip_to_next">Neste</string>
+  <string name="action_pause">Pause</string>
+  <string name="action_skip_to_previous">Førre</string>
+  <string name="action_resume">Hald fram</string>
+  <string name="action_stop">Stopp</string>
+  <string name="action_search">Søk</string>
+  <string name="action_delete">Slett</string>
+  <string name="action_delete_history">Slett spelelogg</string>
+  <string name="action_delete_favorites">Slett favorittar</string>
+  <string name="action_delete_stream_history">Tøm sporlogg</string>
+  <string name="action_ok">OK</string>
+  <string name="action_cancel">Avbryt</string>
+  <string name="action_top_click">Flest klikk</string>
+  <string name="action_toggle_view">Endre vising</string>
+  <string name="action_top_vote">Flest stemmer</string>
+  <string name="action_changed_lately">Nyleg endra</string>
+  <string name="action_currently_playing">Vert avspela</string>
+  <string name="action_tags">Merkelappar</string>
+  <string name="action_countries">Land/Regionar</string>
+  <string name="action_languages">Språk</string>
+  <string name="action_edit">Rediger</string>
+  <string name="action_copy_info">Kopier info</string>
+  <string name="action_rename_tab">Gje nytt namn til fana</string>
+  <string name="error_filter_name_required">Ver venleg og skriv inn eit namn for denne filterfana først</string>
+  <string name="confirm_delete_filter_tab">Er du sikker på at du vil sletta filteret \"%1$s\"?</string>
+  <string name="filter_empty_title">Bygg din eigen radiokanal-straum</string>
+  <string name="filter_empty_desc">Lag ei personleg vising ved å kombinera fleire kriterium. Du kan avgrensa søket ved hjelp av:</string>
+  <string name="filter_empty_filter_by">Filtrer etter</string>
+  <string name="filter_empty_filter_desc">Land, kanalnamn, merkelappar eller språk</string>
+  <string name="filter_empty_sort_by">Sorter etter</string>
+  <string name="filter_empty_sort_desc">Klikk, Alfabet, Røyster eller Siste endring</string>
+  <string name="filter_empty_hint">Skriv eit namn i feltet over for å lagra denne tilpassa visinga!</string>
+  <string name="error_station_load">Klarte ikkje kopla til radiokanalen</string>
+  <string name="error_list_update">Klarte ikkje kopla til Radio-Browser-tenaren</string>
+
+  <string name="error_no_connection">Inga internettilkopling tilgjengeleg.</string>
+  <string name="warning_volume_zero">Volumet er på null. Det kan henda du ikkje høyrer noko.</string>
+
+  <string name="share_action">Del kanallenkje med&#8230;</string>
+  <string name="nav_item_stations">Radiokanalar</string>
+  <string name="nav_item_starred">Favorittar</string>
+  <string name="nav_item_history">Spelelogg</string>
+  <string name="nav_item_settings">Innstillingar</string>
+
+  <string name="about_version">Versjon: %1$s</string>
+  <string name="detail_star">Merk som favoritt</string>
+  <string name="detail_unstar">Slett frå favorittar</string>
+  <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+  <string name="progress_loading">Lastar&#8230;</string>
+
+  <string name="sleep_timer" formatted="true">Nedteljing: %1$02d:%2$02d</string>
+  <string name="sleep_timer_title">Stopp avspeling etter valte minutt</string>
+  <string name="sleep_timer_apply">Bruk</string>
+  <string name="sleep_timer_clear">Tøm</string>
+  <string name="nav_item_add_sleep">Nedteljing</string>
+
+  <string name="nav_item_save_playlist">Eksporter favorittar som speleliste</string>
+  <string name="nav_item_load_playlist">Importer favorittar frå speleliste</string>
+  <string name="nav_item_save_history_playlist">Eksporter logg som speleliste</string>
+  <string name="confirm_overwrite_file">Skrive over fila?</string>
+  <string name="dialog_hint_file_name">Skriv inn filnamn</string>
+  <string name="error_empty_field">Dette feltet er påkravd</string>
+  <string name="error_invalid_file_name">Ugyldig filnamn</string>
+  <string name="label_button_cancel">Avbryt</string>
+  <string name="label_button_overwrite">Skriv over</string>
+  <string name="notify_load_playlist_nok">Kunne ikkje importera frå %1$s&#47;%2$s</string>
+  <string name="notify_load_playlist_now">Importerer frå %1$s&#47;%2$s, vent litt.</string>
+  <string name="notify_load_playlist_ok">Importert %1$d kanalar frå %2$s&#47;%3$s</string>
+  <string name="notify_save_playlist_nok">Kunne ikkje eksportera til %1$s&#47;%2$s</string>
+  <string name="notify_save_playlist_now">Eksporterer til %1$s&#47;%2$s, vent litt.</string>
+  <string name="notify_save_playlist_ok">Eksportering til %1$s&#47;%2$s vellykka</string>
+  <string name="notify_sync_list_deleted_entries">%1$d av %2$d lokale kanalar i lista merkt som ikkje eksisterande på tenaren</string>
+
+  <string name="searchpreference_clear_history">Tøm logg</string>
+  <string name="searchpreference_no_results">Ingen resultat</string>
+  <string name="searchpreference_search">Søk&#8230;</string>
+  <string name="settings_appearance">Pamne</string>
+  <string name="settings_theme_selection_title">Tema</string>
+  <string name="theme_light">Lyst</string>
+  <string name="theme_dark">Mørkt</string>
+  <string name="theme_system">Følg systemet</string>
+  <string name="settings_compact_style">Kompakt vising</string>
+  <string name="settings_compact_style_desc_off">Store ikon med radiokanaldetaljar</string>
+  <string name="settings_compact_style_desc_on">Små ikon utan radiokanaldetaljar</string>
+  <string name="settings_bottom_navigation">Navigering nedst</string>
+  <string name="settings_ui_scale">UI-skalering</string>
+  <string name="settings_language">Språk</string>
+  <string name="ui_scale_compact">Kompakt</string>
+  <string name="ui_scale_standard">Systemstandard</string>
+  <string name="ui_scale_large">Stor</string>
+  <string name="ui_scale_extra_large">Veldig stor</string>
+
+  <string name="settings_interaction">Samhandling</string>
+  <string name="settings_single_use_tags">Vis sjeldne merkelappar</string>
+  <string name="settings_single_use_tags_desc_off">Sjeldne merkelappar vert ikkje viste</string>
+  <string name="settings_single_use_tags_desc_on">Sjeldne merkelappar vert viste</string>
+
+  <string name="settings_show_broken">Uverksame radiokanalar</string>
+  <string name="settings_show_broken_on">Vis uverksame radiokanalar i lister</string>
+  <string name="settings_show_broken_off">Ikkje vis uverksame radiokanalar i lister</string>
+
+  <string name="settings_startup_behaviour">Oppførsel ved oppstart</string>
+  <string name="action_grid_view">Rutenettvising</string>
+  <string name="action_list_view">Listevising</string>
+
+  <string name="startup_action_title">Vis ved oppstart</string>
+  <string name="startup_action_title_desc">%s</string>
+  <string name="startup_show_all_stations">Vis alle radiokanalar</string>
+  <string name="startup_show_favorites">Vis favorittar</string>
+  <string name="startup_show_history">Vis logg</string>
+  <string name="startup_show_last_view">Siste vising</string>
+
+  <string name="settings_load_icons">Vis kanalbilete</string>
+  <string name="settings_load_icons_on">Kanalbilete vert lasta ned</string>
+  <string name="settings_load_icons_off">Kanalbilete vert ikkje lasta ned</string>
+
+  <string name="settings_auto_favorite">Lagra automatisk som favorittar</string>
+  <string name="settings_auto_favorite_on">Lagra automatisk radiokanalar som favorittar ved avspeling</string>
+  <string name="settings_auto_favorite_off">Lagra ikkje automatisk radiokanalar som favorittar ved avspeling</string>
+
+  <string name="settings_play">Avspeling</string>
+  <string name="settings_auto_play_on_startup">Auto-spel</string>
+  <string name="settings_auto_play_on_startup_on">Spel siste radiokanal ved oppstart</string>
+  <string name="settings_auto_play_on_startup_off">Ikkje spel siste radiokanal ved oppstart</string>
+  <string name="settings_auto_off_on_startup">Auto-stopp</string>
+  <string name="settings_auto_off_on_startup_on">Bruk auto-stopp timer med auto-spel</string>
+  <string name="settings_auto_off_on_startup_off">Ikkje bruk auto-stopp timer med auto-spel</string>
+  <string name="settings_auto_off_sleep_timer">Auto-stopp timer</string>
+  <string name="settings_auto_off_sleep_timer_desc">Stopp avspeling etter %1$s minutt</string>
+  <string name="settings_play_external">Bruk ekstern spelar</string>
+  <string name="settings_play_external_desc_on">Spel radiokanalar med ekstern spelar</string>
+  <string name="settings_play_external_desc_off">Spel radiokanalar med RadiOtter</string>
+  <string name="settings_equalizer">Equalizer</string>
+
+  <string name="settings_connectivity">Samband</string>
+  <string name="settings_connect_timeout">Tidsavbrot ved tilkopling</string>
+  <string name="settings_read_timeout">Tidsavbrot ved lesing</string>
+  <string name="settings_resume_timeout">Tidsavbrot ved framhald</string>
+  <string name="settings_retry_timeout">Tidsavbrot ved nytt forsøk</string>
+  <string name="settings_retry_delay">Pause for nytt forsøk på tilkopling</string>
+  <string name="settings_proxy">Proxy</string>
+  <string name="settings_proxy_login">Brukarnamn</string>
+  <string name="settings_proxy_password">Passord</string>
+  <string name="settings_proxy_action_test">Test</string>
+  <string name="settings_proxy_working">Kopla til %s</string>
+  <string name="settings_proxy_not_working">Kunne ikkje kopla til %1$s\n%2$s</string>
+  <string name="settings_proxy_invalid">Proxyinnstillingane er ugyldige</string>
+  <string name="ignore_proxy_settings_invalid">Ignorer ugyldige proxyinnstillingar</string>
+  <string name="settings_seconds_format">%d sekund</string>
+  <string name="settings_milliseconds_format">%d millisekund</string>
+
+  <string name="settings_pause_when_noisy">Pause når hovudtelefonar vert kopla frå</string>
+
+  <string name="settings_auto_resume_do_not_resume">Ikkje hald fram</string>
+
+  <string name="settings_auto_resume_on_wired_headset_connected">Hald fram ved kablet tilkopling</string>
+  <string name="settings_auto_resume_on_wired_headset_connected_on">Hald fram avspeling når kablet hovudtelefon vert kopla til</string>
+
+  <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Hald fram ved Bluetooth tilkopling</string>
+  <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Hald fram avspeling når Bluetooth A2DP-eining vert kopla til</string>
+
+  <string name="settings_auto_resume_on_any_connected">Hald fram ved eitkvart samband</string>
+
+  <string name="settings_warn_no_wifi">Åtvaring utan Wi-Fi</string>
+  <string name="settings_warn_no_wifi_on">Åtvar ved avspeling utan Wi-Fi-samband</string>
+  <string name="settings_warn_no_wifi_off">Ikkje åtvar når det manglar Wi-Fi-samband</string>
+
+  <string name="notify_pre_play">Koplar til</string>
+  <string name="notify_play">Spelar</string>
+  <string name="notify_paused">Pausa</string>
+  <string name="notify_metered_connection">Målt samband</string>
+
+  <string name="notify_starred">Radiokanalen er lagd til i favorittar</string>
+  <string name="notify_autostarred">Radiokanalen vart automatisk lagd til i favorittar</string>
+  <string name="notify_unstarred">Radiokanalen er fjerna frå favorittar</string>
+  <string name="notify_deleted_favorites">Favorittane er sletta</string>
+  <string name="notify_deleted_history">Loggen er tømd</string>
+
+  <string name="notify_open_link_failure">Fann ingen app for å opna lenkja</string>
+
+  <string name="notify_station_removed_from_list">1 fjerna</string>
+  <string name="action_station_removed_from_list_undo">ANGRA</string>
+
+  <string name="alert_delete_history">Vil du verkeleg tømma loggen?</string>
+  <string name="alert_delete_favorites">Vil du verkeleg sletta alle favorittane?</string>
+  <string name="yes">Ja</string>
+  <string name="no">Nei</string>
+
+  <string name="alert_select_player">Vel ein spelar</string>
+  <string name="alert_select_player_name">Namn</string>
+  <string name="hostname">Tenaradresse</string>
+  <string name="port">Nettverksport</string>
+
+  <string name="alert_press_back_to_exit">Trykk «Tilbake» ein gong til for å avslutta</string>
+
+  <string name="error_stream_url">Feil ved straum-URL</string>
+  <string name="error_caching_stream">Feil ved bufring av straum</string>
+  <string name="error_play_stream">Klarar ikkje spela av straum</string>
+  <string name="error_stream_reconnect_timeout">Klarar ikkje kopla til straum på nytt: tidsavbrot</string>
+  <string name="warning_no_network_trying_resume">Manglar nettverk. Prøver framhald når sambandet er attende.</string>
+  <string name="giving_up_resume">Gjev opp forsøket på å halda fram avspelinga</string>
+
+  <string name="error_grant_audiofocus">Førespurnad om lydfokus vart avvist av systemet</string>
+
+  <string name="error_no_equalizer_found">Fann ingen app for equalizer</string>
+
+  <string name="player_info_status">Status: </string>
+  <string name="player_info_status_stopped">stoppa</string>
+  <string name="player_info_status_playing">spelar</string>
+  <string name="player_info_transferred">Data overført: %1$s</string>
+
+  <string name="tab_player_art">Albumbilete</string>
+  <string name="tab_player_info">Info</string>
+  <string name="tab_player_history">Sporlogg</string>
+
+  <string name="station_detail_bitrate">%1$d kbps</string>
+  <string name="station_detail_broken">UVERKSAM</string>
+  <string name="station_detail_deleted_on_server">SLETTA</string>
+
+  <string name="station_details_clicks">%1$d klikk</string>
+  <string name="station_details_votes">%1$d røyster</string>
+
+  <string name="image_button_disable">Slå av</string>
+  <string name="image_button_delete">Slett</string>
+  <string name="image_button_more">Meir</string>
+  <string name="image_button_less">Mindre</string>
+  <string name="image_button_repeat">Gjenta</string>
+  <string name="image_button_dont_repeat">Ikkje gjenta</string>
+  <string name="icon_click_trend_decreasing">Minkande popularitet</string>
+  <string name="icon_click_trend_increasing">Aukande popularitet</string>
+  <string name="icon_click_trend_stable">Stabil popularitet</string>
+
+  <string name="app_name">RadiOtter</string>
+  <string name="ad_free_promise">100% reklamefri &amp; privat</string>
+
+  <string name="action_play_in_external">Spel av i ekstern spelar</string>
+  <string name="action_choose_external_player">Vel ekstern spelar</string>
+
+  <string name="settings_disable_battery_optimization">Bakgrunnsavspeling</string>
+  <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+  <string name="settings_other">Anna</string>
+  <string name="settings_rate_app">Vurder RadiOtter</string>
+  <string name="settings_rate_app_summary">Viss du liker appen, venlegst legg att ei melding i Play Store!</string>
+  <string name="settings_rate_app_github">Likar du RadiOtter?</string>
+  <string name="settings_rate_app_github_summary">Legg att ei stjerne på GitHub! Det hjelper andre med å oppdaga appen og støttar framtidig utvikling.</string>
+  <string name="settings_statistics">Statistikk</string>
+  <string name="settings_about">Om RadiOtter</string>
+
+  <string name="description_btn_skip_to_next">Hopp til neste</string>
+  <string name="description_btn_skip_to_previous">Hopp til førre</string>
+
+  <string-array name="weekdays">
+    <item>S</item>
+    <item>M</item>
+    <item>T</item>
+    <item>O</item>
+    <item>T</item>
+    <item>F</item>
+    <item>L</item>
+  </string-array>
+
+  <string name="notify_stream_url_copied">Radiostraum-URL kopiert</string>
+  <string name="notify_track_info_copied">Sporinfo kopiert</string>
+
+  <string-array name="actions_station_link">
+        <item>Besøk heimesida</item>
+        <item>Kopier radiostraum-URL</item>
+  </string-array>
+
+  <string name="alert_metered_connection_title">Målt samband oppdaga</string>
+  <string name="alert_metered_connection_message">Eit målt samband kan føra til ekstra kostnader, trykk \'OK\' for å halda fram.</string>
+  <string name="nav_item_statistics">Statistikk</string>
+  <string name="nav_item_about">Om</string>
+  <string name="refresh">Oppdater</string>
+  <string name="action_filter">Filter</string>
+    <string name="filter_country">Land</string>
+    <string name="filter_tag">Merkelapp</string>
+    <string name="filter_language">Språk</string>
+    <string name="filter_sort_by">Sorter etter</string>
+    <string name="filter_reverse">Omvendt rekkjefølgje</string>
+    <string name="filter_apply">Bruk filter</string>
+    <string name="sort_name">Namn</string>
+    <string name="sort_votes">Røyster</string>
+    <string name="sort_clicks">Klikk</string>
+    <string name="sort_lastchange">Siste endring</string>
+    <string name="filter_select_country">Vel land</string>
+    <string name="filter_select_language">Vel språk</string>
+    <string name="filter_type_tag">Skriv inn merkelapp&#8230;</string>
+    <string name="filter_tap_to_configure">Trykk for å konfigurera</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Stasjonslogo</string>
+    <string name="accessibility_favorite_selected">Favoritt, vald</string>
+    <string name="accessibility_favorite_not_selected">Favoritt, ikkje vald</string>
+    <string name="accessibility_category_icon">Kategoriikon</string>
+    <string name="accessibility_playing">Spelar no</string>
+    <string name="accessibility_menu">Opna meny</string>
+    <string name="accessibility_search_back">Lukk søk</string>
+    <string name="accessibility_filter_reverse">Omvendt sorteringsrekkjefølgje</string>
+    <string name="accessibility_clear_text">Slett tekst</string>
+    <string name="accessibility_back">Tilbake</string>
+    <string name="accessibility_configure">Konfigurer</string>
+    <string name="accessibility_close">Lukk</string>
+    <string name="accessibility_add_filter">Legg til filter</string>
+    <string name="accessibility_station_options">Stasjonsval</string>
+    <string name="not_applicable">n/a</string>
+    <string name="accessibility_station_description">Stasjon: %1$s, Språk: %2$s, Tagger: %3$s</string>
+
+    <string name="error_no_file_manager">Kunne ikkje finna ein filhandsamar i systemet. Sjå etter at ein filutforskar er installert og aktivert.</string>
+    <string name="error_no_browser">Kunne ikkje finna ein nettlesar. Installer ein nettlesar for å opna denne lenkja.</string>
+    <string name="error_no_homepage">Ingen heimeside tilgjengeleg for denne radiokanalen</string>
+    <string name="label_custom">Eigendefinert</string>
+    <string name="action_add_custom">Legg til eigendefinert radiokanal</string>
+    <string name="station_name">Radiokanalnamn</string>
+    <string name="stream_url">Straum-URL</string>
+    <string name="favicon_url">Kanallogo-URL (Favicon)</string>
+    <string name="select_image">Vel bilete</string>
+    <string name="error_invalid_url">Ver venleg og skriv inn ein gyldig URL</string>
+    <string name="action_save">Lagra</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Raske avspelarkontrollar</string>
+    <string name="widget_description_full">Radioavspelar og kanalliste</string>
+
+    <string name="settings_auto_db_update">Bakgrunnsdatasynkronisering</string>
+    <string name="settings_auto_db_update_desc">Automatisk oppdatering av stasjonsdatabase via Radio-Browser API (tilrådd).</string>
+    <string name="settings_station_click_counter">Stasjonsklikkteljar</string>
+    <string name="settings_station_click_counter_desc">Støtt Radio-Browser-statistikk ved å dela avspelingshendingar anonymt.</string>
+
+    <string name="settings_remove_notification_on_stop">Fjern varsel ved stopp</string>
+    <string name="settings_remove_notification_on_stop_desc">Fjern medievarselet automatisk når avspelinga vert stoppa</string>
+    <string name="settings_auto_resume_audio_focus">Hald fram etter tap av lydfokus</string>
+    <string name="settings_auto_resume_audio_focus_desc">Hald fram avspelinga automatisk etter telefonsamtalar, alarmar eller anna lydstopp</string>
+
+    <string name="settings_backup_restore">Tryggleikskopi og gjenoppretting</string>
+    <string name="settings_export_backup">Lag fullstendig tryggleikskopi (ZIP)</string>
+    <string name="settings_export_backup_desc">Lagrar alle favorittar, eigendefinerte kanalar og ikon i ei ZIP-fil</string>
+    <string name="settings_import_backup">Gjenopprett tryggleikskopi (ZIP)</string>
+    <string name="settings_import_backup_desc">Gjenopprettar favorittar og eigendefinerte kanalar frå ei ZIP-tryggleikskopifil</string>
+    <string name="backup_export_success">Tryggleikskopi lagra</string>
+    <string name="backup_export_error">Kunne ikkje lagra tryggleikskopi</string>
+    <string name="backup_import_success">Tryggleikskopi gjenoppretta</string>
+    <string name="backup_import_error">Kunne ikkje gjenoppretta tryggleikskopi</string>
+
+    <string name="database_summary_title">Lokal database</string>
+    <string name="database_total_stations">Radiokanalar totalt</string>
+    <string name="database_last_sync">Siste oppdatering</string>
+    <string name="database_update_now">Oppdater databasen no</string>
+    <string name="database_full_update">Oppdater databasen</string>
+    <string name="database_syncing">Synkroniserer…</string>
+    <string name="database_downloading">Lastar ned…</string>
+    <string name="database_stations_loaded">%1$s radiokanalar</string>
+    <string name="database_sync_channel_name">Synkronisering av radiokanal-database</string>
+    <string name="database_sync_success">Kanal-database oppdatert</string>
+    <string name="database_error_no_connection">Inga internettilkopling</string>
+    <string name="database_error_no_space">Ikkje nok diskplass</string>
+    <string name="database_error_failed">Oppdatering av databasen mislukkast</string>
+
+    <string name="settings_disable_battery_optimization_desc">For å halda fram avspelinga når skjermen er slått av, set batteribruken til \'Uavgrensa\'.</string>
+    <string name="battery_opt_open_settings">Opna innstillingar</string>
+    <string name="battery_opt_later">Seinare</string>
+
+    <string name="cast_network_title">Finn Cast-enheter</string>
+    <string name="cast_network_reason">Tillat lokal nettverkstilgang for å finne og koble til Cast-høyttalere og TV-er på Wi-Fi. Etter å ha gitt tilgang, trykk på Cast igjen for å velge en enhet.</string>
+    <string name="cast_network_denied">Lokal nettverkstilgang er deaktivert. Tillat enheter i nærheten i appinnstillingene, og trykk deretter på Cast igjen. Radioavspilling på denne telefonen er fortsatt tilgjengelig.</string>
+    <string name="cast_network_settings">Opna innstillingar</string>
+    <string name="cast_network_continue">Fortsett</string>
+
+    <string name="action_later">Seinere</string>
+
+    <string name="action_open_file_location">Opne filplassering</string>
+    <string name="action_record">Rekord</string>
+    <string name="tab_recordings">Opptak</string>
+    <string name="chapters">Kapitler</string>
+    <string name="error_cannot_open_file">Kan ikkje opna fila</string>
+    <string name="error_external_player_not_found">Ingen ekstern lydspillerapp funnet</string>
+    <string name="error_sharing">Feil under deling</string>
+
+    <string name="accessibility_reorder">Flytt radiokanal</string>
+    <string name="action_stop_recording">Stopp opptak</string>
+    <string name="filter_all">Alle</string>
+    <string name="filter_date">Dato</string>
+    <string name="filter_date_from">Frå</string>
+    <string name="filter_date_to">Til</string>
+    <string name="notify_recording_saved">Opptaket er lagra</string>
+    <string name="timer_infinite">Uavgrensa</string>
+    <string name="accessibility_maximize_player">Maksimer avspelar</string>
+    <string name="accessibility_minimize_player">Minimer avspelar</string>
+    <string name="accessibility_reorder_station">Endre rekkjefølgje på %1$s</string>
+    <string name="action_move_down">Flytt ned</string>
+    <string name="action_move_to_top">Flytt øvst</string>
+    <string name="action_move_up">Flytt opp</string>
+    <string name="action_pause_recording">Set opptak på pause</string>
+    <string name="action_play_recording">Spel av opptak</string>
+    <string name="dialog_move_to_position_title">Flytt "%1$s" til posisjon</string>
+    <string name="label_current_position">(noverande)</string>
+    <string name="accessibility_filter_date_from">Frå dato: %1$s</string>
+    <string name="accessibility_filter_date_to">Til dato: %1$s</string>
+    <string name="accessibility_filter_station">Stasjonsfilter: %1$s</string>
+    <string name="accessibility_playback_speed">Avspelingsfart %1$s</string>
+    <string name="accessibility_seek_slider">Avspelingsposisjon</string>
+    <string name="accessibility_time_position">%1$s av %2$s</string>
+    <string name="action_change_playback_speed">Endre avspelingsfart</string>
+    <string name="action_clear_date_filter">Tøm datofilter</string>
+    <string name="action_clear_station_filter">Tøm stasjonsfilter</string>
+    <string name="action_forward_15s">15 sekund framover</string>
+    <string name="action_reset_playback_speed">Tilbakestill avspelingsfart til 1x</string>
+    <string name="action_rewind_15s">15 sekund bakover</string>
+    <string name="action_scroll_to_top">Rull til toppen</string>
+    <string name="dialog_replace_recording_message">"%1$s" vert teke opp no. Vil du stoppe og lagre det pågåande opptaket og starte opptak av "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Opptak pågår</string>
+    <string name="filter_all_stations">Alle stasjonar</string>
+    <string name="filter_date_any">Kva dato som helst</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktiv, %1$s att</string>
+    <string name="accessibility_filter_playlist">Spelelistefilter: %1$s</string>
+    <string name="accessibility_playlist_delete">Slett %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Rediger stasjonar i %1$s</string>
+    <string name="accessibility_playlist_rename">Gje %1$s nytt namn</string>
+    <string name="action_clear_playlist_filter">Tøm spelelistefilter</string>
+    <string name="action_manage_station_playlists">Legg til i speleliste</string>
+    <string name="action_remove_from_playlist">Fjern frå "%1$s"</string>
+    <string name="action_scroll_to_bottom">Rull til botnen</string>
+    <string name="favorite_list_add_stations">Legg til favorittar</string>
+    <string name="favorite_list_all">Alle</string>
+    <string name="favorite_list_assign_title">Legg til i spelelister</string>
+    <string name="favorite_list_create">Ny speleliste</string>
+    <string name="favorite_list_delete_message">Slette "%1$s"? Stasjonane dine vert verande i Favorittar.</string>
+    <string name="favorite_list_delete_title">Slett speleliste</string>
+    <string name="favorite_list_edit_stations">Rediger stasjonar</string>
+    <string name="favorite_list_empty">Denne spelelista er tom</string>
+    <string name="favorite_list_manage">Administrer spelelister</string>
+    <string name="favorite_list_name_hint">Namn på speleliste</string>
+    <string name="favorite_list_none_yet">Ingen spelelister enno. Opprett ei for å organisere favorittane dine.</string>
+    <string name="favorite_list_rename">Gje spelelista nytt namn</string>
+    <string name="action_reset">Tilbakestill</string>
+    <string name="action_station_gain">Stasjonsvolum</string>
+    <string name="cover_art_disabled_hint">Oppslag av albumgrafikk er slått av. Trykk her for å aktivere med MusicBrainz eller Apple Music.</string>
+    <string name="cover_art_enable_label">Aktiver oppslag av albumgrafikk</string>
+    <string name="cover_art_privacy_notice">Personvern: Når aktivert vert gjeldande songmetadata (artist, tittel, album) sende til den valde eksterne tenesta (MusicBrainz / Apple Music) for å hente omslagsbilete. Når slått av vert ingen metadata sende.</string>
+    <string name="cover_art_provider_off">Av (berre stasjonslogo)</string>
+    <string name="eq_active_on_playback">Innstillingane trer i kraft når avspelinga startar</string>
+    <string name="eq_enable">Aktiver equalizer</string>
+    <string name="eq_not_supported">Equalizer vert ikkje støtta på denne eininga</string>
+    <string name="eq_station_override">Eigendefinert equalizer for denne stasjonen</string>
+    <string name="eq_using_global">Brukar global equalizer</string>
+    <string name="fcast_connect">Kople til</string>
+    <string name="fcast_connected_content_desc">Kopla til FCast-eining</string>
+    <string name="fcast_connected_to">Tilkopla (%1$s)</string>
+    <string name="fcast_connecting_to">Koplar til %1$s…</string>
+    <string name="fcast_connection_failed">Tilkopling mislukkast: %1$s</string>
+    <string name="fcast_dialog_title">FCast-einingar</string>
+    <string name="fcast_disconnect">Kople frå</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 eller host:46899</string>
+    <string name="fcast_manual_connect_label">Kople til med IP eller vertsnamn</string>
+    <string name="fcast_manual_invalid">Skriv inn ei gyldig IP-adresse eller eit gyldig vertsnamn</string>
+    <string name="fcast_no_devices_found">Ingen FCast-mottakarar funne på nettverket ditt.</string>
+    <string name="fcast_searching">Søkjer etter FCast-mottakarar…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android krev medievarsling for å halde fram avspelinga i bakgrunnen.</string>
+    <string name="settings_cast_backend">Casting-protokoll</string>
+    <string name="settings_cover_art_lookup">Online oppslag av albumgrafikk</string>
+    <string name="settings_volume_normalization">Volumnormalisering</string>
+    <string name="settings_volume_normalization_desc">Jamn ut lydstyrken automatisk mellom radiostasjonar</string>
+    <string name="station_gain_desc">Juster lydstyrken for denne stasjonen (fungerer med eller utan automatisk normalisering)</string>
+    <string name="fcast_volume">Volum</string>
+    <string name="settings_android_auto_layout">Android Auto-stasjonsvising</string>
+    <string name="tab_player_cover">Cover</string>
+    <string name="track_search_group_commercial">Kommersiell / Konto eller abonnement</string>
+    <string name="track_search_group_free">Gratis / Inga pålogging</string>
+    <string name="track_search_group_open">Opne / Katalogdatabasar</string>
+    <string name="track_search_web">Nettsøk</string>
+    <string name="accessibility_playlist_export">Eksporter %1$s</string>
+    <string name="action_replace">Byt ut</string>
+    <string name="favorite_list_export">Eksporter speleliste</string>
+    <string name="favorite_list_import">Importer speleliste</string>
+    <string name="favorite_list_import_copy">Importer som kopi</string>
+    <string name="favorite_list_import_exists_message">Spelelista "%1$s" finst allereie. Vil du byta ho ut eller importera ho som ein ny kopi?</string>
+    <string name="favorite_list_import_exists_title">Spelelista finst allereie</string>
+    <string name="favorite_list_import_target_message">Fann %1$d stasjonar. Importera til Alle favorittar eller som ei ny speleliste?</string>
+    <string name="favorite_list_imported_default_name">Importert speleliste</string>
+    <string name="notify_playlist_imported">Importerte "%1$s" (%2$d stasjonar)</string>
+    <string name="action_shuffle_play">Spel tilfeldig stasjon</string>
+    <string name="radio_browser_unreachable">radio-browser.info er for tida ikkje tilgjengeleg</string>
+    <string name="settings_show_scroll_buttons">Rullenavigasjonsknappar</string>
+    <string name="settings_show_scroll_buttons_desc">Vis knappar for rask rulling opp og ned nedst til høgre på navigasjonslinja</string>
+    <string name="settings_show_shuffle_button">Shuffle-knapp</string>
+    <string name="settings_show_shuffle_button_desc">Vis knapp for tilfeldig stasjonsavspeling nedst til høgre på navigasjonslinja</string>
+    <string name="accessibility_recording_status_open_details">Vis opptaksdetaljar</string>
+    <string name="action_schedule_recording">Planlegg opptak</string>
+    <string name="dialog_replace_recording_remaining_info">Gjeldande opptak: %1$s</string>
+    <string name="recording_end_tomorrow">I morgon, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">I morgon (%1$s), %2$s</string>
+    <string name="recording_ends_at">Sluttar kl. %1$s</string>
+    <string name="recording_ends_at_remaining">Sluttar kl. %1$s (%2$s att)</string>
+    <string name="recording_failed">Opptaket mislukkast</string>
+    <string name="recording_failed_missed">Planlagt tidspunkt vart passert</string>
+    <string name="recording_remaining">%1$s att</string>
+    <string name="recording_status_elapsed">Forløpt tid: %1$s</string>
+    <string name="recording_status_ends_at">Sluttar kl.: %1$s</string>
+    <string name="recording_status_remaining">Att: %1$s</string>
+    <string name="recording_status_size">Storleik: %1$s</string>
+    <string name="recording_status_unlimited_detail">Til det vert stoppa manuelt</string>
+    <string name="recording_switching_notification">Førebur planlagt opptak: %1$s</string>
+    <string name="schedule_recording_battery_message">Batterioptimalisering kan stoppa planlagde opptak medan telefonen er låst. Set RadiOtter til Ubegrensa i batteriinnstillingane for påliteleg bakgrunnsopptak.</string>
+    <string name="schedule_recording_battery_title">Bakgrunnsbatteriavgrensing aktiv</string>
+    <string name="schedule_recording_cancelled">Planlagt opptak avbrote</string>
+    <string name="action_choose_station">Vel stasjon</string>
+    <string name="label_duration_summary">Varigheit: %1$s</string>
+    <string name="label_end_time">Sluttidspunkt</string>
+    <string name="schedule_recording_error_duration_long">Opptaket kan ikkje vera lengre enn 24 timar.</string>
+    <string name="schedule_recording_error_duration_short">Opptaket må vera minst 1 minutt langt.</string>
+    <string name="schedule_recording_error_failed">Kunne ikkje planleggja opptak.</string>
+    <string name="schedule_recording_error_no_station">Vel ein stasjon først.</string>
+    <string name="schedule_recording_error_past_time">Starttidspunktet må vera i framtida.</string>
+    <string name="schedule_recording_next_day_note">Sluttar neste dag (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Ingen stasjon vald</string>
+    <string name="schedule_recording_no_stations_available">Ingen favorittstasjonar eller nylege stasjonar tilgjengelege. Spel av eller stjernemerk ein stasjon først.</string>
+    <string name="schedule_recording_permission_message">For å starta opptak på nøyaktig planlagt tidspunkt, tillat nøyaktige alarmar for RadiOtter i systeminnstillingane.</string>
+    <string name="schedule_recording_permission_title">Løyve for nøyaktige alarmar krevst</string>
+    <string name="schedule_recording_saved">Opptak planlagt: %1$s (%2$s)</string>
+    <string name="label_start_time">Starttidspunkt</string>
+    <string name="label_station">Stasjon</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Byt til klokkeskive</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Byt til tastaturinndata</string>
+    <string name="schedule_recording_upcoming_title">Planlagde opptak</string>
+    <string name="accessibility_date_disabled_repeat">Dato er deaktivert fordi gjentakelse er aktiv</string>
+    <string name="action_add_alarm">Legg til alarm</string>
+    <string name="action_alarm">Alarm</string>
+    <string name="label_duration">Varigheit</string>
+    <string name="label_hours">Timar</string>
+    <string name="label_minutes">Minutt</string>
+    <string name="label_play_audio">Spel av lyd</string>
+    <string name="label_start_date">Startdato</string>
+    <string name="alarm_fallback_tone_message">Kunne ikkje spela av stasjonen. Alarmtone vert spela av.</string>
+    <string name="settings_skip_queue_after_restart">Førre/neste etter omstart</string>
+    <string name="settings_skip_queue_history">Avspelingshistorikk (klassisk)</string>
+    <string name="settings_skip_queue_source">Liste stasjonen vart spela frå</string>
+    <string name="action_audio_output">Lydutgang</string>
+    <string name="action_exit_fullscreen">Avslutt fullskjerm</string>
+    <string name="action_fullscreen_cover">Fullskjermcover</string>
+    <string name="action_open_in_new_window">Opna i nytt vindauge</string>
+    <string name="audio_output_open_system_settings">Bluetooth- og lydinnstillingar</string>
+    <string name="drc_mode_gentle">Balansert</string>
+    <string name="drc_mode_gentle_desc">Moderat komprimering for dagleg lytting</string>
+    <string name="drc_mode_night">Nattmodus</string>
+    <string name="drc_mode_night_desc">Kraftig kompresjon mot plutselege høge hopp</string>
+    <string name="drc_mode_off">Av</string>
+    <string name="drc_mode_off_desc">Fullt originalt dynamisk område</string>
+    <string name="drc_not_supported">Dynamisk områdekomprimering vert ikkje støtta på denne eininga</string>
+    <string name="drc_station_use_global">Bruk global innstilling</string>
+    <string name="drc_station_use_global_summary">Globalt: %1$s</string>
+    <string name="settings_drc_desc">Jamnar ut plutselege volumhopp (t.d. høge reklamar under stille program)</string>
+    <string name="settings_drc_title">Dynamisk områdekomprimering</string>
+    <string name="label_high">Høg</string>
+    <string name="label_low">Låg</string>
+    <string name="label_medium">Middels</string>
+    <string name="label_sensitivity">Følsamheit</string>
+    <string name="settings_shake_title">Risterørsle</string>
+    <string name="shake_action_next">Neste stasjon</string>
+    <string name="shake_action_next_desc">Gå til neste stasjon i gjeldande liste</string>
+    <string name="shake_action_off">Av</string>
+    <string name="shake_action_random">Tilfeldig stasjon</string>
+    <string name="shake_action_random_desc">Spel av eit tilfeldig stasjon (også nyttig for rask navigering med TalkBack)</string>
+    <string name="shake_haptic_feedback">Haptisk tilbakemelding</string>
+    <string name="shake_haptic_feedback_desc">Kort vibrasjon når ei risting vert oppdaga</string>
+    <string name="shake_ignore_while_recording">Ignorer under opptak</string>
+    <string name="shake_ignore_while_recording_desc">Hindrar utilsikta stasjonsbyte under eit aktivt opptak</string>
+    <string name="shake_ignored_recording_active">Risting ignorert under opptak</string>
+    <string name="shake_random_source_all_stations">Alle stasjonar</string>
+    <string name="shake_random_source_all_stations_desc">Vel alltid tilfeldig frå heile stasjonsdatabasen</string>
+    <string name="shake_random_source_current_list">Gjeldande liste</string>
+    <string name="shake_random_source_current_list_desc">Vel frå aktive favorittar, speleliste, filter, søk eller full database</string>
+    <string name="shake_scope_background_short">Bakgrunn</string>
+    <string name="shake_section_action">Handling</string>
+    <string name="shake_section_options">Alternativ</string>
+    <string name="shake_section_random_source">Tilfeldig stasjonskjelde</string>
+    <string name="shake_sensitivity_high_desc">Reagerer på ei lettare risting</string>
+    <string name="shake_sensitivity_low_desc">Krev ei fastare risting</string>
+    <string name="shake_sensitivity_medium_desc">Balansert ristedeteksjon</string>
+    <string name="shake_work_in_background">Også i bakgrunnen / med skjermen av</string>
+    <string name="shake_work_in_background_desc">Berre aktiv i bakgrunnen medan avspeling pågår</string>
+</resources>

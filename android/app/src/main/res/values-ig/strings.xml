@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Aha</string>
+    <string name="detail_tags">Taggị</string>
+    <string name="detail_country">Ala</string>
+    <string name="detail_create_shortcut">Têmụ na ihuenyo mbụ</string>
+    <string name="detail_language">Asụsụ</string>
+    <string name="detail_weblink">Njikọ webụ</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Kpọọ</string>
+    <string name="detail_pause">Gụfụ obere oge</string>
+    <string name="detail_stop">Mụsịrị</string>
+    <string name="detail_share">Kekọrịta</string>
+    <string name="detail_play_in_AMARadio">Kpọọ na RadiOtter</string>
+
+    <string name="action_links">Njikọ</string>
+    <string name="action_homepage">Ihuenyo ụlọ</string>
+    <string name="action_favorite">Ihe ka mma</string>
+    <string name="action_starred_add">Têmụ na ihe kacha mma</string>
+    <string name="action_starred_remove">Wepụ na ihe kacha mma</string>
+
+    <string name="action_station_visit_website">Gaa na saịtị webụ</string>
+    <string name="action_station_copy_stream_url">Kopịrị URL iyi ụda</string>
+    <string name="action_station_share">Kekọrịta</string>
+
+    <string name="action_local">Nke ala a</string>
+    <string name="action_skip_to_next">Nke na-abịa</string>
+    <string name="action_pause">Gụfụ obere oge</string>
+    <string name="action_skip_to_previous">Nke gara aga</string>
+    <string name="action_resume">Gaa n\'ihu</string>
+    <string name="action_stop">Mụsịrị</string>
+    <string name="action_search">Chọọ</string>
+    <string name="action_delete">Chụda</string>
+    <string name="action_delete_history">Gbuo akụkọ ihe mere eme</string>
+    <string name="action_delete_favorites">Gbuo ihe kacha mma niile</string>
+    <string name="action_delete_stream_history">Gbuo akụkọ ihe mere eme nke egwu</string>
+    <string name="action_ok">Ihe dị mma</string>
+    <string name="action_cancel">Kagbuo</string>
+    <string name="action_top_click">Nke kachasị pịa</string>
+    <string name="action_toggle_view">Gbanwee eleghara</string>
+    <string name="action_top_vote">Nke kachasị nhọrọ</string>
+    <string name="action_changed_lately">Gbanwere n\'oge na-adịbeghị anya</string>
+    <string name="action_currently_playing">Na-akpọ ugbu a</string>
+    <string name="action_tags">Taggị</string>
+    <string name="action_countries">Mba/Ógbè</string>
+    <string name="action_languages">Asụsụ</string>
+    <string name="action_edit">Gbanwee</string>
+    <string name="action_copy_info">Kopịrị ozi</string>
+    <string name="action_rename_tab">Kpọgharịa aha taabụ</string>
+
+    <string name="error_filter_name_required">Biko buo ụzọ tinye aha maka taabụ nzacha a</string>
+    <string name="confirm_delete_filter_tab">Ị gbaala mbọ na ị chọrọ ihichapụ nzacha \"%1$s\"?</string>
+    <string name="filter_empty_title">Meepụta nri redio nke gị</string>
+    <string name="filter_empty_desc">Meepụta eleghara nke gị site na ijikọta ụkpụrụ dị iche iche. Ị nwere ike ime ka nchọpụta gị kpaa oke site na:</string>
+    <string name="filter_empty_filter_by">Zacha site na:</string>
+    <string name="filter_empty_filter_desc">Ala, Aha ụlọ redio, Taggị ma ọ bu Asụsụ</string>
+    <string name="filter_empty_sort_by">Sụgharia site na:</string>
+    <string name="filter_empty_sort_desc">Mpịa, Mkpụrụ edemede, Nhọrọ ma ọ bu Mgbanwe ikpeazụ</string>
+    <string name="filter_empty_hint">Pịnye aha n\'ụdị dị n\'elu ka ị chekwaa eleghara a!</string>
+
+    <string name="error_station_load">A pụghị ijikọ na ụlọ redio a</string>
+    <string name="error_list_update">A pụghị ijikọ na sava Radio-Browser</string>
+
+    <string name="error_no_connection">Enweghị njikọ ịntanetị dị</string>
+    <string name="warning_volume_zero">Ogo ụda dị na efu. Ị nwere ike ịghara ịnụ ihe ọ bụla.</string>
+
+    <string name="share_action">Kekọrịta njikọ ụlọ redio na…</string>
+
+    <string name="nav_item_stations">Ụlọ Redio</string>
+    <string name="nav_item_starred">Ihe kacha mma</string>
+    <string name="nav_item_history">Akụkọ</string>
+    <string name="nav_item_settings">Ntọala</string>
+
+    <string name="about_version">Ụdị: %1$s</string>
+    <string name="detail_star">Têmụ na ihe kacha mma</string>
+    <string name="detail_unstar">Wepụ na ihe kacha mma</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Na-ebunye…</string>
+
+    <string name="sleep_timer" formatted="true">Oge ụra: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Kwụsị ịkpọ egwu mgbe nkeji ahọpụtara gachara</string>
+    <string name="sleep_timer_apply">Jiri a</string>
+    <string name="sleep_timer_clear">Gbuo</string>
+    <string name="nav_item_add_sleep">Oge ụra</string>
+
+    <string name="nav_item_save_playlist">Sụgharia ihe kacha mma gaa na ndepụta egwu</string>
+    <string name="nav_item_load_playlist">Bute ihe kacha mma site na ndepụta egwu</string>
+    <string name="nav_item_save_history_playlist">Sụgharia akụkọ gaa na ndepụta egwu</string>
+    <string name="confirm_overwrite_file">Gbanwee faịlụ a?</string>
+    <string name="dialog_hint_file_name">Tinye aha faịlụ</string>
+    <string name="error_empty_field">Ebe a bụ ihe dị mkpa</string>
+    <string name="error_invalid_file_name">Aha faịlụ adịghị mma</string>
+    <string name="label_button_cancel">Kagbuo</string>
+    <string name="label_button_overwrite">Gbanwee</string>
+    <string name="notify_load_playlist_nok">Enweghị ike ibubata ndepụta egwu</string>
+    <string name="notify_load_playlist_now">Na-ebubata ndepụta egwu, biko chere…</string>
+    <string name="notify_load_playlist_ok">Ebubatara ụlọ redio %1$d</string>
+    <string name="notify_save_playlist_nok">Enweghị ike ibupụ ndepụta egwu</string>
+    <string name="notify_save_playlist_now">Na-ebupụ ndepụta egwu, biko chere…</string>
+    <string name="notify_save_playlist_ok">Ebupụrụ ndepụta egwu nke ọma</string>
+    <string name="notify_sync_list_deleted_entries">%1$d n\'ime %2$d ụlọ redio na ndepụta a adịghị na sava</string>
+
+    <string name="searchpreference_clear_history">Gbuo akụkọ</string>
+    <string name="searchpreference_no_results">Babu ihe a hụrụ</string>
+    <string name="searchpreference_search">Chọọ…</string>
+    <string name="settings_appearance">Ihuenyo</string>
+    <string name="settings_theme_selection_title">Agba</string>
+    <string name="theme_light">Acha ọcha</string>
+    <string name="theme_dark">Acha ojii</string>
+    <string name="theme_system">Soro sistemụ</string>
+    <string name="settings_compact_style">Ụdị obere</string>
+    <string name="settings_compact_style_desc_off">Nnukwu akara nwere ozi zuru ezu</string>
+    <string name="settings_compact_style_desc_on">Obere akara na-enweghị ozi zuru ezu</string>
+    <string name="settings_bottom_navigation">Nchịkọta ala</string>
+    <string name="settings_ui_scale">Oke ikike ihuenyo</string>
+    <string name="settings_language">Asụsụ</string>
+    <string name="ui_scale_compact">Obere</string>
+    <string name="ui_scale_standard">Nke sistemụ</string>
+    <string name="ui_scale_large">Nnukwu</string>
+    <string name="ui_scale_extra_large">Nke kachasị nnukwu</string>
+
+    <string name="settings_interaction">Mmekọrịta</string>
+    <string name="settings_single_use_tags">Nuna taggị na-adịghị n\'amamihe</string>
+    <string name="settings_single_use_tags_desc_off">Taggị na-adịghị n\'amamihe agaghị apụta</string>
+    <string name="settings_single_use_tags_desc_on">Taggị na-adịghị n\'amamihe ga-apụta</string>
+
+    <string name="settings_show_broken">Ụlọ redio na-adịghị arụ ọrụ</string>
+    <string name="settings_show_broken_on">Gosi ụlọ redio na-adịghị arụ ọrụ na ndepụta</string>
+    <string name="settings_show_broken_off">Egosila ụlọ redio na-adịghị arụ ọrụ na ndepụta</string>
+
+    <string name="settings_startup_behaviour">Ihe na-eme na mbido</string>
+    <string name="action_grid_view">Eleghara Grid</string>
+    <string name="action_list_view">Eleghara List</string>
+
+    <string name="startup_action_title">Ihe a ga-eme na mbido</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Nuna ụlọ redio niile</string>
+    <string name="startup_show_favorites">Nuna ihe kacha mma</string>
+    <string name="startup_show_history">Nuna akụkọ</string>
+    <string name="startup_show_last_view">Eleghara ikpeazụ</string>
+
+    <string name="settings_load_icons">Nuna akara ụlọ redio</string>
+    <string name="settings_load_icons_on">A ga-ebudata akara niile</string>
+    <string name="settings_load_icons_off">A gaghị ebudata akara niile</string>
+
+    <string name="settings_auto_favorite">Ihe kacha mma na-akpaghị aka</string>
+    <string name="settings_auto_favorite_on">Tinye ụlọ redio na ihe kacha mma mgbe na-akpọ egwu</string>
+    <string name="settings_auto_favorite_off">Musịrị itinye na ihe kacha mma mgbe na-akpọ egwu</string>
+
+    <string name="settings_play">Igwe akpọ egwu</string>
+    <string name="settings_auto_play_on_startup">Auto-play</string>
+    <string name="settings_auto_play_on_startup_on">Kpọọ ụlọ redio ikpeazụ mgbe amalitere</string>
+    <string name="settings_auto_play_on_startup_off">Musịrị kpọọ ụlọ redio ikpeazụ mgbe amalitere</string>
+    <string name="settings_auto_off_on_startup">Auto-stop</string>
+    <string name="settings_auto_off_on_startup_on">Jiri agogo auto-stop mee ihe na auto-play</string>
+    <string name="settings_auto_off_on_startup_off">Musịrị jiri agogo auto-stop mee ihe na auto-play</string>
+    <string name="settings_auto_off_sleep_timer">Agogo auto-stop</string>
+    <string name="settings_auto_off_sleep_timer_desc">Mụsịrị ịkpọ egwu mgbe minit %1$s gachara</string>
+    <string name="settings_play_external">Kpọọ igwe akpọ egwu nke mpụga</string>
+    <string name="settings_play_external_desc_on">Kpọọ ụlọ redio na igwe mpụga</string>
+    <string name="settings_play_external_desc_off">Kpọọ ụlọ redio na RadiOtter</string>
+    <string name="settings_equalizer">Equalizer</string>
+
+    <string name="settings_connectivity">Njikọ</string>
+    <string name="settings_connect_timeout">Oge njikọ agwụla</string>
+    <string name="settings_read_timeout">Oge igụ ụda agwụla</string>
+    <string name="settings_resume_timeout">Oge ịlaghachi agwụla</string>
+    <string name="settings_retry_timeout">Oge ịnwale mgbe e mesịrị agwụla</string>
+    <string name="settings_retry_delay">Nkwụsịtụ ijikọghachi</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Aha njirimara</string>
+    <string name="settings_proxy_password">Okwuntughe</string>
+    <string name="settings_proxy_action_test">Nwalee</string>
+    <string name="settings_proxy_working">Ejikọtara na %s nke ọma</string>
+    <string name="settings_proxy_not_working">A pụghị ijikọ na %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Nchịkọta proxy gị adịghị mma</string>
+    <string name="ignore_proxy_settings_invalid">A legharındara nchịkọta proxy na-adịghị mma</string>
+    <string name="settings_seconds_format">Sekọnd %d</string>
+    <string name="settings_milliseconds_format">Milisekọnd %d</string>
+
+    <string name="settings_pause_when_noisy">Kwụsị obere oge mgbe ewepụrụ ekweisi</string>
+
+    <string name="settings_auto_resume_do_not_resume">Musịrị gaa n\'ihu</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Gaa n\'ihu mgbe emebere njikọ igwe</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Gaa n\'ihu mgbe atinyere ihe ntị igwe</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Gaa n\'ihu mgbe emebere njikọ Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Gaa n\'ihu mgbe ejikọtara Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Gaa n\'ihu na njikọ ọ bụla</string>
+
+    <string name="settings_warn_no_wifi">Gargadi na rashin Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Dọọ aka ná ntị mgbe a na-akpọ egwu na-enweghị Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Musịrị dọọ aka ná ntị mgbe na-enweghị Wi-Fi</string>
+
+    <string name="notify_pre_play">Na-ejikọ</string>
+    <string name="notify_play">Na-akpọ egwu</string>
+    <string name="notify_paused">A gụfụrụ obere oge</string>
+    <string name="notify_metered_connection">Njikọ intanetị nwere oke (Metered)</string>
+
+    <string name="notify_starred">Atinyere ụlọ redio na ihe kacha mma</string>
+    <string name="notify_autostarred">Atinyere ụlọ redio na ihe kacha mma na-akpaghị aka</string>
+    <string name="notify_unstarred">A wepụrụ ụlọ redio na ihe kacha mma</string>
+    <string name="notify_deleted_favorites">Agbuola ihe kacha mma niile</string>
+    <string name="notify_deleted_history">Agbuola akụkọ</string>
+
+    <string name="notify_open_link_failure">Enweghị ngwa a hụrụ iji meghee njikọ a</string>
+
+    <string name="notify_station_removed_from_list">Awepụrụ 1</string>
+    <string name="action_station_removed_from_list_undo">MBUAHA</string>
+
+    <string name="alert_delete_history">Ị gbaala mbọ na ị chọrọ ihichapụ akụkọ?</string>
+    <string name="alert_delete_favorites">Ị gbaala mbọ na ị chọrọ ihichapụ ihe kacha mma niile?</string>
+    <string name="yes">Eee</string>
+    <string name="no">Rara</string>
+
+    <string name="alert_select_player">Biko họrọ igwe akpọ egwu</string>
+    <string name="alert_select_player_name">Aha</string>
+    <string name="hostname">Adreesị sava</string>
+    <string name="port">Ọdụ ụgbọ netwọkụ (Port)</string>
+
+    <string name="alert_press_back_to_exit">Pịa bọtịnụ azụ ọzọ ka ị pụọ</string>
+
+    <string name="error_stream_url">Nsogbu URL iyi ụda</string>
+    <string name="error_caching_stream">Nsogbu nchekwa iyi ụda</string>
+    <string name="error_play_stream">A pụghị ịkpọ iyi ụda a</string>
+    <string name="error_stream_reconnect_timeout">A pụghị ijikọghachi na iyi ụda: oge agwụla</string>
+    <string name="warning_no_network_trying_resume">Babu njikọ intanetị. Na-anwalega ịlaghachi mgbe njikọ lọghachiri.</string>
+    <string name="giving_up_resume">Asụghara mbọ ịlaghachi na mpọ egwu</string>
+
+    <string name="error_grant_audiofocus">Sistemụ a ajụla arịrịọ maka ikike fuaime</string>
+
+    <string name="error_no_equalizer_found">Enweghị ngwa equalizer a hụrụ</string>
+
+    <string name="player_info_status">Ọnọdụ:&#160;</string>
+    <string name="player_info_status_stopped">amụsịrị</string>
+    <string name="player_info_status_playing">na-akpọ egwu</string>
+    <string name="player_info_transferred">Ozi e zigara: %1$s</string>
+
+    <string name="tab_player_art">Ihe osise albọm</string>
+    <string name="tab_player_info">Ozi</string>
+    <string name="tab_player_history">Akụkọ egwu niile</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ANAGHỊ ARỤ ỌRỤ</string>
+    <string name="station_detail_deleted_on_server">AGBUOLA</string>
+
+    <string name="station_details_clicks">Mpia %1$d</string>
+    <string name="station_details_votes">Nhọrọ %1$d</string>
+
+    <string name="image_button_disable">Kashe</string>
+    <string name="image_button_delete">Gbuo</string>
+    <string name="image_button_more">Mfe karị</string>
+    <string name="image_button_less">Obere karị</string>
+    <string name="image_button_repeat">Maimaita</string>
+    <string name="image_button_dont_repeat">Musịrị maimaita</string>
+    <string name="icon_click_trend_decreasing">Mmasị na-ada l\'ala</string>
+    <string name="icon_click_trend_increasing">Mmasị na-arị elu</string>
+    <string name="icon_click_trend_stable">Mmasị dị jụụ</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% N\'efu site na Mgbasa ozi &amp; Nzuzo</string>
+
+    <string name="action_play_in_external">Kpọọ na igwe mpụga</string>
+    <string name="action_choose_external_player">Họrọ igwe mpụga</string>
+
+    <string name="settings_disable_battery_optimization">Ịkpọ egwu na nzuzo</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Ihe ndị ọzọ</string>
+    <string name="settings_rate_app">Nye RadiOtter ọkwa</string>
+    <string name="settings_rate_app_summary">Ọ bụrụ na ngwa a masịrị gị, biko hapụ eziokwu na Play Store!</string>
+    <string name="settings_rate_app_github">Gị nwere mmasị na RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Hapụ kpakpando na GitHub! Ọ na-enyere ndị ọzọ aka ịchọpụta ngwa a ma kwado mmepe n\'ọdịnihu.</string>
+    <string name="settings_statistics">Ndekọ ọnụ ọgụgụ</string>
+    <string name="settings_about">Gbasara RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Gaa na nke na-abịa</string>
+    <string name="description_btn_skip_to_previous">Gaa na nke gara aga</string>
+
+    <string-array name="weekdays">
+        <item>S</item>
+        <item>M</item>
+        <item>T</item>
+        <item>W</item>
+        <item>T</item>
+        <item>F</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Kopịrị URL iyi ụda nke ọma</string>
+    <string name="notify_track_info_copied">Kopịrị ozi egwu nke ọma</string>
+
+    <string-array name="actions_station_link">
+        <item>Gaa na saịtị webụ</item>
+        <item>Kopịrị URL iyi ụda</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">A hụrụ njikọ intanetị nwere oke</string>
+    <string name="alert_metered_connection_message">Njikọ nwere oke nwere ike iweta ego ọzọ, pịa \'OK\' ka ị gaa n\'ihu.</string>
+    <string name="nav_item_statistics">Ndekọ ọnụ ọgụgụ</string>
+    <string name="nav_item_about">Gbasara</string>
+    <string name="refresh">Nutawanye</string>
+    <string name="action_filter">Nzacha</string>
+    <string name="filter_country">Ala</string>
+    <string name="filter_tag">Taggị</string>
+    <string name="filter_language">Asụsụ</string>
+    <string name="filter_sort_by">Sụgharia site na</string>
+    <string name="filter_reverse">Maimaita ndepụta</string>
+    <string name="filter_apply">Jiri nzacha a</string>
+    <string name="sort_name">Aha</string>
+    <string name="sort_votes">Nhọrọ</string>
+    <string name="sort_clicks">Mpịa</string>
+    <string name="sort_lastchange">Mgbanwe ikpeazụ</string>
+    <string name="filter_select_country">Họrọ ala</string>
+    <string name="filter_select_language">Họrọ asụsụ</string>
+    <string name="filter_type_tag">Pịnye taggị…</string>
+    <string name="filter_tap_to_configure">Pịa ka ị hazie</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Akara ụlọ redio</string>
+    <string name="accessibility_favorite_selected">Ihe kacha mma, ahọpụtara</string>
+    <string name="accessibility_favorite_not_selected">Ihe kacha mma, ahọpụtaghị</string>
+    <string name="accessibility_category_icon">Akara rukuni</string>
+    <string name="accessibility_playing">Na-akpọ ugbu a</string>
+    <string name="accessibility_menu">Meghee menu</string>
+    <string name="accessibility_search_back">Mụsịrị nchọpụta</string>
+    <string name="accessibility_filter_reverse">Gbanwee usoro nhazi</string>
+    <string name="accessibility_clear_text">Gbuo rubutu</string>
+    <string name="accessibility_back">Koma baya</string>
+    <string name="accessibility_configure">Hazie</string>
+    <string name="accessibility_close">Mụsịrị</string>
+    <string name="accessibility_add_filter">Tinye nzacha</string>
+    <string name="accessibility_station_options">Zabin ụlọ redio</string>
+    <string name="not_applicable">Babu</string>
+    <string name="accessibility_station_description">Ụlọ redio: %1$s, Asụsụ: %2$s, Taggị: %3$s</string>
+
+    <string name="error_no_file_manager">A pụghị ihụ ngwa njikwa faịlụ. Biko hụ na atinyere explorer faịlụ.</string>
+    <string name="error_no_browser">A pụghị ihụ brabhsara webụ. Biko tinye brabhsara iji meghee njikọ a.</string>
+    <string name="error_no_homepage">Babu ihuenyo ụlọ maka ụlọ redio a</string>
+    <string name="label_custom">Nke gị</string>
+    <string name="action_add_custom">Tinye ụlọ redio nke gị</string>
+    <string name="station_name">Aha ụlọ redio</string>
+    <string name="stream_url">URL iyi ụda</string>
+    <string name="favicon_url">URL akara ụlọ redio (Favicon)</string>
+    <string name="select_image">Họrọ foto</string>
+    <string name="error_invalid_url">Biko tinye URL ziri ezi</string>
+    <string name="action_save">Chekwaa</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Mpempe aka kachasị ngwa ngwa</string>
+    <string name="widget_description_full">Igwe akpọ egwu na ndepụta ụlọ redio</string>
+
+    <string name="settings_auto_db_update">Mmekorịta data na azụ</string>
+    <string name="settings_auto_db_update_desc">Melite nchekwa data ụlọ redio ta atomatik site na Radio-Browser API (a na-atụ aro).</string>
+    <string name="settings_station_click_counter">Mita mpịa ụlọ redio</string>
+    <string name="settings_station_click_counter_desc">Nye nkwado na ndekọ ọnụ ọgụgụ Radio-Browser site na ịkekọrịta ihe omume mpọ egwu na-enweghị aha.</string>
+
+    <string name="settings_remove_notification_on_stop">Wepụ ozi mgbe amụsịrị</string>
+    <string name="settings_remove_notification_on_stop_desc">Wepụ ozi gbasara sauti mgbe amụsịrị ịkpọ egwu</string>
+    <string name="settings_auto_resume_audio_focus">Gaa n\'ihu mgbe emebere fuaime</string>
+    <string name="settings_auto_resume_audio_focus_desc">Gaa n\'ihu na mpọ egwu ta atomatik mgbe kọntaktị ekwentị, alarram ma ọ bụ nkwụsị fuaime ndị ọzọ gachara</string>
+
+    <string name="settings_backup_restore">Ajiya da maido da bayanai</string>
+    <string name="settings_export_backup">Mepụta nchekwa zuru ezu (ZIP)</string>
+    <string name="settings_export_backup_desc">Na-echekwa ihe kacha mma niile, ụlọ redio nke gị na akara n\'otu faịlụ ZIP</string>
+    <string name="settings_import_backup">Weghachi nchekwa (ZIP)</string>
+    <string name="settings_import_backup_desc">Na-eweghachi ihe kacha mma na ụlọ redio nke gị site na faịlụ nchekwa ZIP</string>
+    <string name="backup_export_success">Echekwala ndabere nke ọma</string>
+    <string name="backup_export_error">Enweghị ike ịchekwa ndabere</string>
+    <string name="backup_import_success">Eweghachila ndabere nke ọma</string>
+    <string name="backup_import_error">Enweghị ike iweghachi ndabere</string>
+
+    <string name="database_summary_title">Nchekwa data mpaghara</string>
+    <string name="database_total_stations">Ngụkọta ụlọ ọrụ redio</string>
+    <string name="database_last_sync">Mmekọrịta ikpeazụ</string>
+    <string name="database_update_now">Melite nchekwa data ugbu a</string>
+    <string name="database_full_update">Melite nchekwa data</string>
+    <string name="database_syncing">Na-emekọrịta…</string>
+    <string name="database_downloading">Na-ebudata…</string>
+    <string name="database_stations_loaded">Ụlọ ọrụ redio %1$s</string>
+    <string name="database_sync_channel_name">Mmekọrịta nchekwa data ụlọ ọrụ redio</string>
+    <string name="database_sync_success">Mmelite nchekwa data ụlọ ọrụ redio gwụchara nke ọma</string>
+    <string name="database_error_no_connection">Enweghị njikọ ịntanetị</string>
+    <string name="database_error_no_space">Ohere diski ezughị ezu</string>
+    <string name="database_error_failed">Mmelite nchekwa data dara</string>
+
+    <string name="settings_disable_battery_optimization_desc">Iji mee ka egwu na-aga n\'ihu mgbe ihuenyo gbanyụrụ, debe ojiji batrị na \'Unrestricted\'.</string>
+    <string name="battery_opt_open_settings">Mepee ntọala</string>
+    <string name="battery_opt_later">Emechaa</string>
+
+    <string name="cast_network_title">Chọta ngwaọrụ Cast</string>
+    <string name="cast_network_reason">Nye ohere netwọkụ mpaghara ka ịchọta na jikọọ na igwe okwu Cast na TV na Wi-Fi gị. Mgbe ikwe ka ịnweta, kpatụ Cast ọzọ ka ịhọrọ ngwaọrụ.</string>
+    <string name="cast_network_denied">Agbanyụrụ ịnweta netwọkụ mpaghara. Hapụ ngwaọrụ dị nso na ntọala ngwa, wee pịa Cast ọzọ. Ịkpọghachi redio na ekwentị a ka dị.</string>
+    <string name="cast_network_settings">Mepee ntọala</string>
+    <string name="cast_network_continue">Gaa n\'ihu</string>
+
+    <string name="action_later">Emechaa</string>
+
+    <string name="action_open_file_location">Mepee ebe faịlụ</string>
+    <string name="action_record">Dekọọ</string>
+    <string name="tab_recordings">Ndekọ</string>
+    <string name="chapters">Isi</string>
+    <string name="error_cannot_open_file">Enweghị ike imepe faịlụ</string>
+    <string name="error_external_player_not_found">Ọnweghị ngwa ọkpụkpọ ọdịyo dị na mpụga ahụrụ</string>
+    <string name="error_sharing">Ịkekọrịta mperi</string>
+
+    <string name="accessibility_reorder">Bugharịa ụlọ redio</string>
+    <string name="action_stop_recording">Kwụsị ịdekọ</string>
+    <string name="filter_all">Niile</string>
+    <string name="filter_date">Ụbọchị</string>
+    <string name="filter_date_from">Site na</string>
+    <string name="filter_date_to">Ruo</string>
+    <string name="notify_recording_saved">Echekwara ndekọ</string>
+    <string name="timer_infinite">Enweghị oke</string>
+    <string name="accessibility_maximize_player">Mee ka ọkpụkpọ buru ibu</string>
+    <string name="accessibility_minimize_player">Mee ka ọkpụkpọ dị ntakịrị</string>
+    <string name="accessibility_reorder_station">Hazigharịa %1$s</string>
+    <string name="action_move_down">Bugharịa ala</string>
+    <string name="action_move_to_top">Bugharịa n\'elu</string>
+    <string name="action_move_up">Bugharịa elu</string>
+    <string name="action_pause_recording">Kwụsịtụ ndekọ</string>
+    <string name="action_play_recording">Kpọọ ndekọ</string>
+    <string name="dialog_move_to_position_title">Bugharịa "%1$s" n\'ọkwa</string>
+    <string name="label_current_position">(ugbu a)</string>
+    <string name="accessibility_filter_date_from">Site na ụbọchị: %1$s</string>
+    <string name="accessibility_filter_date_to">Ruo ụbọchị: %1$s</string>
+    <string name="accessibility_filter_station">Nzacha ọdụ: %1$s</string>
+    <string name="accessibility_playback_speed">Ọsọ ọkpụkpọ %1$s</string>
+    <string name="accessibility_seek_slider">Ọnọdụ ọkpụkpọ</string>
+    <string name="accessibility_time_position">%1$s n\'ime %2$s</string>
+    <string name="action_change_playback_speed">Gbanwee ọsọ ọkpụkpọ</string>
+    <string name="action_clear_date_filter">Hichapụ nzacha ụbọchị</string>
+    <string name="action_clear_station_filter">Hichapụ nzacha ọdụ</string>
+    <string name="action_forward_15s">Gaa n\'ihu sekọnd 15</string>
+    <string name="action_reset_playback_speed">Tọgharịa ọsọ ọkpụkpọ ka ọ bụrụ 1x</string>
+    <string name="action_rewind_15s">Laghachi azụ sekọnd 15</string>
+    <string name="action_scroll_to_top">Pịgharịa gaa n\'elu</string>
+    <string name="dialog_replace_recording_message">A na-edekọ "%1$s" ugbu a. Ị chọrọ ịkwụsị ma chekwaa ndekọ dị ugbu a wee malite ịdekọ "%2$s"?</string>
+    <string name="dialog_replace_recording_title">Ndekọ na-aga n\'ihu</string>
+    <string name="filter_all_stations">Ọdụ niile</string>
+    <string name="filter_date_any">Ụbọchị ọ bụla</string>
+    <string name="accessibility_sleep_timer_active_remaining">Na-arụ ọrụ, %1$s fọdụrụ</string>
+    <string name="accessibility_filter_playlist">Nzacha ndepụta ọkpụkpọ: %1$s</string>
+    <string name="accessibility_playlist_delete">Hichapụ %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Dezie ọdụ na %1$s</string>
+    <string name="accessibility_playlist_rename">Gbanwee aha %1$s</string>
+    <string name="action_clear_playlist_filter">Hichapụ nzacha ndepụta ọkpụkpọ</string>
+    <string name="action_manage_station_playlists">Tinye na ndepụta ọkpụkpọ</string>
+    <string name="action_remove_from_playlist">Wepụ na "%1$s"</string>
+    <string name="action_scroll_to_bottom">Pịgharịa gaa n\'ala</string>
+    <string name="favorite_list_add_stations">Tinye ọkacha mmasị</string>
+    <string name="favorite_list_all">Niile</string>
+    <string name="favorite_list_assign_title">Tinye na ndepụta ọkpụkpọ</string>
+    <string name="favorite_list_create">Ndepụta ọkpụkpọ ọhụrụ</string>
+    <string name="favorite_list_delete_message">Hichapụ "%1$s"? Ọdụ gị ga-anọgide na Ọkacha mmasị.</string>
+    <string name="favorite_list_delete_title">Hichapụ ndepụta ọkpụkpọ</string>
+    <string name="favorite_list_edit_stations">Dezie ọdụ</string>
+    <string name="favorite_list_empty">Ndepụta ọkpụkpọ a tọgbọ chakoo</string>
+    <string name="favorite_list_manage">Jikwaa ndepụta ọkpụkpọ</string>
+    <string name="favorite_list_name_hint">Aha ndepụta ọkpụkpọ</string>
+    <string name="favorite_list_none_yet">Enwebeghị ndepụta ọkpụkpọ. Mepụta otu iji hazie ọkacha mmasị gị.</string>
+    <string name="favorite_list_rename">Gbanwee aha ndepụta ọkpụkpọ</string>
+    <string name="action_reset">Tọgharịa</string>
+    <string name="action_station_gain">Olu ọdụ</string>
+    <string name="cover_art_disabled_hint">Agbanyụrụ nchọ foto album. Pịa ebe a iji mee ka ọ rụọ ọrụ site na MusicBrainz ma ọ bụ Apple Music.</string>
+    <string name="cover_art_enable_label">Kwado nchọ foto album</string>
+    <string name="cover_art_privacy_notice">Nzuzo: Mgbe enyere ya aka, a na-eziga metadata egwu ugbu a (onye na-ese egwu, aha, album) na ọrụ mpụga ahọpụtara (MusicBrainz / Apple Music) iji nweta foto mkpuchi. Mgbe agbanyụrụ, ọ nweghị metadata a na-eziga.</string>
+    <string name="cover_art_provider_off">Gbanyụọ (naanị akara ọdụ)</string>
+    <string name="eq_active_on_playback">Ntọala ga-amalite mgbe egwu malitere</string>
+    <string name="eq_enable">Kwado Equalizer</string>
+    <string name="eq_not_supported">Akwadoghị Equalizer na ngwaọrụ a</string>
+    <string name="eq_station_override">Equalizer ahaziri maka ọdụ a</string>
+    <string name="eq_using_global">Na-eji Equalizer zuru ụwa ọnụ</string>
+    <string name="fcast_connect">Jikọọ</string>
+    <string name="fcast_connected_content_desc">Ejikọrọ na ngwaọrụ FCast</string>
+    <string name="fcast_connected_to">Ejikọrọ (%1$s)</string>
+    <string name="fcast_connecting_to">Na-ejikọ na %1$s…</string>
+    <string name="fcast_connection_failed">Njikọ dara: %1$s</string>
+    <string name="fcast_dialog_title">Ngwaọrụ FCast</string>
+    <string name="fcast_disconnect">Kwụpụ njikọ</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ma ọ bụ host:46899</string>
+    <string name="fcast_manual_connect_label">Jikọọ site na IP ma ọ bụ aha nnabata</string>
+    <string name="fcast_manual_invalid">Tinye adreesị IP ma ọ bụ aha nnabata ziri ezi</string>
+    <string name="fcast_no_devices_found">Ahụghị ndị nnata FCast ọ bụla na netwọk gị.</string>
+    <string name="fcast_searching">Na-achọ ndị nnata FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android chọrọ ọkwa mgbasa ozi ka ọ maliteghachi ịkpọ n\'azụ.</string>
+    <string name="settings_cast_backend">Usoro mgbasa ozi (Casting)</string>
+    <string name="settings_cover_art_lookup">Nchọ foto album n\'ịntanetị</string>
+    <string name="settings_volume_normalization">Nhazi olu</string>
+    <string name="settings_volume_normalization_desc">Hazie oke ụda na akpaghị aka n\'etiti ọdụ redio</string>
+    <string name="station_gain_desc">Gbanwee ụda maka ọdụ a (na-arụ ọrụ ma ọ bụ na-enweghị nhazi akpaaka)</string>
+    <string name="fcast_volume">Olu</string>
+    <string name="settings_android_auto_layout">Nlele ọdụ Android Auto</string>
+    <string name="tab_player_cover">Mkpuchi</string>
+    <string name="track_search_group_commercial">Azụmahịa / Akaụntụ ma ọ bụ ndenye aha</string>
+    <string name="track_search_group_free">N\'efu / Enweghị nbanye</string>
+    <string name="track_search_group_open">Meghere emeghe / Katọlọgụ ọdụ data</string>
+    <string name="track_search_web">Ọchụchọ webụ</string>
+    <string name="accessibility_playlist_export">Mbupụ %1$s</string>
+    <string name="action_replace">Dochie</string>
+    <string name="favorite_list_export">Mbupụ ndepụta ọkpụkpọ</string>
+    <string name="favorite_list_import">Bubata ndepụta ọkpụkpọ</string>
+    <string name="favorite_list_import_copy">Bubata dị ka oyiri</string>
+    <string name="favorite_list_import_exists_message">Ndepụta ọkpụkpọ "%1$s" adịlarị. Ị chọrọ idochi ya ma ọ bụ bubata ya dị ka oyiri ọhụrụ?</string>
+    <string name="favorite_list_import_exists_title">Ndepụta ọkpụkpọ adịlarị</string>
+    <string name="favorite_list_import_target_message">Achọtara ọdụ %1$d. Bubata n\'ime Ọdụ niile a masịrị ma ọ bụ dị ka ndepụta ọkpụkpọ ọhụrụ?</string>
+    <string name="favorite_list_imported_default_name">Ndepụta ọkpụkpọ e bubatara</string>
+    <string name="notify_playlist_imported">E bubatara "%1$s" (ọdụ %2$d)</string>
+    <string name="action_shuffle_play">Kpọọ ọdụ na-enweghị usoro</string>
+    <string name="radio_browser_unreachable">Enweghị ike iru radio-browser.info ugbu a</string>
+    <string name="settings_show_scroll_buttons">Bọtịnụ ngagharị nsoroụzọ</string>
+    <string name="settings_show_scroll_buttons_desc">Gosi bọtịnụ ngagharị ngwa ngwa gaa n\'elu na n\'ala na ogwe nsoroụzọ ala aka nri</string>
+    <string name="settings_show_shuffle_button">Bọtịnụ ịgwakọta</string>
+    <string name="settings_show_shuffle_button_desc">Gosi bọtịnụ ịkpọ ọdụ na-enweghị usoro na ogwe nsoroụzọ ala aka nri</string>
+    <string name="accessibility_recording_status_open_details">Gosi nkọwa ndekọ</string>
+    <string name="action_schedule_recording">Hazie ndekọ</string>
+    <string name="dialog_replace_recording_remaining_info">Ndekọ ugbu a: %1$s</string>
+    <string name="recording_end_tomorrow">Echi, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Echi (%1$s), %2$s</string>
+    <string name="recording_ends_at">Na-akwụsị na %1$s</string>
+    <string name="recording_ends_at_remaining">Na-akwụsị na %1$s (%2$s fọdụrụ)</string>
+    <string name="recording_failed">Ndekọ dara</string>
+    <string name="recording_failed_missed">Agbagharaghị oge a haziri</string>
+    <string name="recording_remaining">%1$s fọdụrụ</string>
+    <string name="recording_status_elapsed">Agafela: %1$s</string>
+    <string name="recording_status_ends_at">Na-akwụsị na: %1$s</string>
+    <string name="recording_status_remaining">Fọdụrụ: %1$s</string>
+    <string name="recording_status_size">Nha: %1$s</string>
+    <string name="recording_status_unlimited_detail">Ruo mgbe akwụsịrị ya n\'aka</string>
+    <string name="recording_switching_notification">Na-akwado ndekọ a haziri: %1$s</string>
+    <string name="schedule_recording_battery_message">Njikarị batrị nwere ike ịkwụsị ndekọ a haziri mgbe ekwentị kpọchiri. Debe RadiOtter ka ọ ghara inwe mmachi na ntọala batrị maka ndekọ ndabere a pụrụ ịdabere na ya.</string>
+    <string name="schedule_recording_battery_title">Mmachi batrị ndabere na-arụ ọrụ</string>
+    <string name="schedule_recording_cancelled">Akagbuola ndekọ a haziri</string>
+    <string name="action_choose_station">Họrọ ọdụ</string>
+    <string name="label_duration_summary">Ogologo oge: %1$s</string>
+    <string name="label_end_time">Oge ngwụcha</string>
+    <string name="schedule_recording_error_duration_long">Ndekọ enweghị ike karịa awa 24.</string>
+    <string name="schedule_recording_error_duration_short">Ndekọ ga-adị opekata mpe nkeji 1.</string>
+    <string name="schedule_recording_error_failed">Enweghị ike ịhazi ndekọ.</string>
+    <string name="schedule_recording_error_no_station">Biko họrọ ọdụ mbụ.</string>
+    <string name="schedule_recording_error_past_time">Oge mmalite ga-abụrịrị n\'ọdịnihu.</string>
+    <string name="schedule_recording_next_day_note">Na-akwụsị n\'echi ya (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Ahọpụtaghị ọdụ ọ bụla</string>
+    <string name="schedule_recording_no_stations_available">Enweghị ọdụ ọkacha mmasị ma ọ bụ nke na-adịbeghị anya. Kpọọ ma ọ bụ kpakpando ọdụ mbụ.</string>
+    <string name="schedule_recording_permission_message">Iji malite ndekọ n\'oge a haziri kpọmkwem, kwe ka mkpu ziri ezi maka RadiOtter na ntọala sistemụ.</string>
+    <string name="schedule_recording_permission_title">Achọrọ ikike mkpu ziri ezi</string>
+    <string name="schedule_recording_saved">Ahaziela ndekọ: %1$s (%2$s)</string>
+    <string name="label_start_time">Oge mmalite</string>
+    <string name="label_station">Ọdụ</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Gbanwee gaa na ọkpụkpọ elekere</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Gbanwee gaa na ntinye ahụigodo</string>
+    <string name="schedule_recording_upcoming_title">Ndekọ a haziri</string>
+    <string name="accessibility_date_disabled_repeat">Agbanyụrụ ụbọchị n\'ihi na ikwugharị na-arụ ọrụ</string>
+    <string name="action_add_alarm">Tinye mkpu</string>
+    <string name="action_alarm">Mkpu</string>
+    <string name="label_duration">Ogologo oge</string>
+    <string name="label_hours">Awa</string>
+    <string name="label_minutes">Nkeji</string>
+    <string name="label_play_audio">Kpọọ ọdịyo</string>
+    <string name="label_start_date">Ụbọchị mmalite</string>
+    <string name="alarm_fallback_tone_message">Enweghị ike ịkpọ ọdụ. Ụda mkpu na-akpọ.</string>
+    <string name="settings_skip_queue_after_restart">Nke gara aga/na-esote mgbe amalitegharịrị</string>
+    <string name="settings_skip_queue_history">Akụkọ ọkpụkpọ (ochie)</string>
+    <string name="settings_skip_queue_source">Ndepụta ebe a kpọrọ ọdụ site na ya</string>
+    <string name="action_audio_output">Mmepụta ọdịyo</string>
+    <string name="action_exit_fullscreen">Pụọ na ihuenyo zuru oke</string>
+    <string name="action_fullscreen_cover">Mkpuchi ihuenyo zuru oke</string>
+    <string name="action_open_in_new_window">Mepee na mpio ọhụrụ</string>
+    <string name="audio_output_open_system_settings">Ntọala Bluetooth na ọdịyo</string>
+    <string name="drc_mode_gentle">Kwesịrị ekwesị</string>
+    <string name="drc_mode_gentle_desc">Mkpakọ dị n\'etiti maka ige ntị kwa ụbọchị</string>
+    <string name="drc_mode_night">Ụdị abalị</string>
+    <string name="drc_mode_night_desc">Mkpakọ siri ike megide mmụba ụda na mberede</string>
+    <string name="drc_mode_off">Gbanyụrụ</string>
+    <string name="drc_mode_off_desc">Oke ike izizi zuru oke</string>
+    <string name="drc_not_supported">Akwadoghị mkpakọ oke dị ike na ngwaọrụ a</string>
+    <string name="drc_station_use_global">Jiri ntọala zuru ụwa ọnụ</string>
+    <string name="drc_station_use_global_summary">Zuru ụwa ọnụ: %1$s</string>
+    <string name="settings_drc_desc">Na-eme ka mmụba ụda na mberede dị nro (dịka mgbasa ozi na-ada ụda n\'oge mmemme dị jụụ)</string>
+    <string name="settings_drc_title">Mkpakọ oke dị ike</string>
+    <string name="label_high">Elu</string>
+    <string name="label_low">Dị ala</string>
+    <string name="label_medium">Ọkara</string>
+    <string name="label_sensitivity">Mmetụta</string>
+    <string name="settings_shake_title">Mmegharị ịma jijiji</string>
+    <string name="shake_action_next">Ọdụ na-esote</string>
+    <string name="shake_action_next_desc">Gaa n\'ọdụ na-esote na ndepụta dị ugbu a</string>
+    <string name="shake_action_off">Gbanyụọ</string>
+    <string name="shake_action_random">Ọdụ na-enweghị usoro</string>
+    <string name="shake_action_random_desc">Kpọọ ọdụ na-enweghị usoro (na-enyekwara aka iji TalkBack chọgharịa ngwa ngwa)</string>
+    <string name="shake_haptic_feedback">Nzaghachi haptic</string>
+    <string name="shake_haptic_feedback_desc">Obere ịma jijiji mgbe achọpụtara ịma jijiji</string>
+    <string name="shake_ignore_while_recording">Leghara anya mgbe a na-edekọ</string>
+    <string name="shake_ignore_while_recording_desc">Na-egbochi mgbanwe ọdụ na mberede n\'oge ndekọ na-arụ ọrụ</string>
+    <string name="shake_ignored_recording_active">Elegharala ịma jijiji anya mgbe a na-edekọ</string>
+    <string name="shake_random_source_all_stations">Ọdụ niile</string>
+    <string name="shake_random_source_all_stations_desc">Họrọ oge niile na-enweghị usoro site na nchekwa data ọdụ niile</string>
+    <string name="shake_random_source_current_list">Ndepụta dị ugbu a</string>
+    <string name="shake_random_source_current_list_desc">Họrọ site na ọkacha mmasị na-arụ ọrụ, ndepụta ọkpụkpọ, nzacha, ọchụchọ ma ọ bụ nchekwa data zuru oke</string>
+    <string name="shake_scope_background_short">N\'azụ</string>
+    <string name="shake_section_action">Omume</string>
+    <string name="shake_section_options">Nhọrọ</string>
+    <string name="shake_section_random_source">Isi iyi ọdụ na-enweghị usoro</string>
+    <string name="shake_sensitivity_high_desc">Na-aza ịma jijiji dị nro karị</string>
+    <string name="shake_sensitivity_low_desc">Chọrọ ịma jijiji siri ike karị</string>
+    <string name="shake_sensitivity_medium_desc">Nchọpụta ịma jijiji kwesịrị ekwesị</string>
+    <string name="shake_work_in_background">Nakwa n\'azụ / ihuenyo gbanyụrụ</string>
+    <string name="shake_work_in_background_desc">Na-arụ ọrụ n\'azụ naanị mgbe ọkpụkpọ na-aga n\'ihu</string>
+</resources>

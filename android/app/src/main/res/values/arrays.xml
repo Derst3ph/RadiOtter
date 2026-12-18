@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timeout_minutes" translatable="false" >
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>10</item>
+        <item>20</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+    </string-array>
+    <string-array name="timeout_minutes_values" translatable="false" >
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>10</item>
+        <item>20</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+    </string-array>
+
+    <string-array name="startup_action_entries">
+        <item>@string/startup_show_history</item>
+        <item>@string/startup_show_favorites</item>
+        <item>@string/startup_show_all_stations</item>
+        <item>@string/startup_show_last_view</item>
+    </string-array>
+    <string-array name="startup_action_entryvalues" translatable="false">
+        <item>history</item>
+        <item>favorites</item>
+        <item>stations</item>
+        <item>last</item>
+    </string-array>
+
+    <string-array name="theme_entries">
+        <item>@string/theme_light</item>
+        <item>@string/theme_dark</item>
+        <item>@string/theme_system</item>
+    </string-array>
+    <string-array name="theme_values" translatable="false">
+        <item>light</item>
+        <item>dark</item>
+        <item>system</item>
+    </string-array>
+
+    <string-array name="ui_scale_entries">
+        <item>@string/ui_scale_compact</item>
+        <item>@string/ui_scale_standard</item>
+        <item>@string/ui_scale_large</item>
+    </string-array>
+
+    <string-array name="ui_scale_values" translatable="false">
+        <item>compact</item>
+        <item>standard</item>
+        <item>large</item>
+    </string-array>
+
+    <string-array name="cover_art_provider_entries">
+        <item>@string/cover_art_provider_off</item>
+        <item>@string/cover_art_provider_musicbrainz</item>
+        <item>@string/cover_art_provider_itunes</item>
+        <item>@string/cover_art_provider_auto</item>
+    </string-array>
+
+    <string-array name="cover_art_provider_values" translatable="false">
+        <item>off</item>
+        <item>musicbrainz</item>
+        <item>itunes</item>
+        <item>auto</item>
+    </string-array>
+
+    <string-array name="language_entries">
+        <item>@string/theme_system</item>
+        <item>English</item>
+        <item>Deutsch</item>
+        <item>العربية</item>
+        <item>Català</item>
+        <item>Čeština</item>
+        <item>Dansk</item>
+        <item>Ελληνικά</item>
+        <item>Español</item>
+        <item>Euskara</item>
+        <item>Suomi</item>
+        <item>Français</item>
+        <item>Galego</item>
+        <item>Magyar</item>
+        <item>Indonesia</item>
+        <item>Italiano</item>
+        <item>日本語</item>
+        <item>Norsk bokmål</item>
+        <item>Nederlands</item>
+        <item>Norsk nynorsk</item>
+        <item>Polski</item>
+        <item>Português (Brasil)</item>
+        <item>Русский</item>
+        <item>Slovenčina</item>
+        <item>Türkçe</item>
+        <item>中文 (简体)</item>
+        <item>हिन्दी</item>
+        <item>Українська</item>
+        <item>Shqip</item>
+        <item>Română</item>
+        <item>Български</item>
+        <item>Hrvatski</item>
+        <item>Српски</item>
+        <item>Slovenščina</item>
+        <item>Македонски</item>
+        <item>Беларуская</item>
+        <item>Bosanski</item>
+        <item>Svenska</item>
+        <item>Eesti</item>
+        <item>Latviešu</item>
+        <item>Lietuvių</item>
+        <item>Íslenska</item>
+        <item>Malti</item>
+        <item>Gaeilge</item>
+        <item>Português (Portugal)</item>
+        <item>한국어</item>
+        <item>中文 (繁體 - 台灣)</item>
+        <item>中文 (繁體 - 香港)</item>
+        <item>Tiếng Việt</item>
+        <item>ไทย</item>
+        <item>Filipino</item>
+        <item>Bahasa Melayu</item>
+        <item>မြန်မာဘာသာ</item>
+        <item>ភាសាខ្មែរ</item>
+        <item>বাংলা</item>
+        <item>اردو</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+        <item>मराठी</item>
+        <item>ગુજરાતી</item>
+        <item>ಕನ್ನಡ</item>
+        <item>മലയാളം</item>
+        <item>සිංහල</item>
+        <item>नेपाली</item>
+        <item>עברית</item>
+        <item>فارسی</item>
+        <item>ქართული</item>
+        <item>Հայերեն</item>
+        <item>Azərbaycan dili</item>
+        <item>Қазақ тілі</item>
+        <item>Oʻzbek tili</item>
+        <item>Afrikaans</item>
+        <item>አማርኛ</item>
+        <item>Kiswahili</item>
+        <item>isiZulu</item>
+        <item>অসমীয়া</item>
+        <item>Hausa</item>
+        <item>Asụsụ Igbo</item>
+        <item>ייִדיש</item>
+        <item>Кыргызча</item>
+        <item>ພາສາລາວ</item>
+        <item>Монгол хэл</item>
+        <item>ଓଡ଼ିଆ</item>
+        <item>ਪੰਜਾਬੀ</item>
+        <item>پښتو</item>
+        <item>Rumantsch</item>
+        <item>isiXhosa</item>
+        <item>Yorùbá</item>
+    </string-array>
+
+    <string-array name="language_values" translatable="false">
+        <item>system</item>
+        <item>en</item>
+        <item>de</item>
+        <item>ar</item>
+        <item>ca</item>
+        <item>cs</item>
+        <item>da</item>
+        <item>el</item>
+        <item>es</item>
+        <item>eu</item>
+        <item>fi</item>
+        <item>fr</item>
+        <item>gl</item>
+        <item>hu</item>
+        <item>in</item>
+        <item>it</item>
+        <item>ja</item>
+        <item>nb</item>
+        <item>nl</item>
+        <item>nn</item>
+        <item>pl</item>
+        <item>pt-rBR</item>
+        <item>ru</item>
+        <item>sk</item>
+        <item>tr</item>
+        <item>zh-rCN</item>
+        <item>hi</item>
+        <item>uk</item>
+        <item>sq</item>
+        <item>ro</item>
+        <item>bg</item>
+        <item>hr</item>
+        <item>sr</item>
+        <item>sl</item>
+        <item>mk</item>
+        <item>be</item>
+        <item>bs</item>
+        <item>sv</item>
+        <item>et</item>
+        <item>lv</item>
+        <item>lt</item>
+        <item>is</item>
+        <item>mt</item>
+        <item>ga</item>
+        <item>pt</item>
+        <item>ko</item>
+        <item>zh-rTW</item>
+        <item>zh-rHK</item>
+        <item>vi</item>
+        <item>th</item>
+        <item>fil</item>
+        <item>ms</item>
+        <item>my</item>
+        <item>km</item>
+        <item>bn</item>
+        <item>ur</item>
+        <item>ta</item>
+        <item>te</item>
+        <item>mr</item>
+        <item>gu</item>
+        <item>kn</item>
+        <item>ml</item>
+        <item>si</item>
+        <item>ne</item>
+        <item>he</item>
+        <item>fa</item>
+        <item>ka</item>
+        <item>hy</item>
+        <item>az</item>
+        <item>kk</item>
+        <item>uz</item>
+        <item>af</item>
+        <item>am</item>
+        <item>sw</item>
+        <item>zu</item>
+        <item>as</item>
+        <item>ha</item>
+        <item>ig</item>
+        <item>yi</item>
+        <item>ky</item>
+        <item>lo</item>
+        <item>mn</item>
+        <item>or</item>
+        <item>pa</item>
+        <item>ps</item>
+        <item>rm</item>
+        <item>xh</item>
+        <item>yo</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Tên</string>
+    <string name="detail_tags">Thẻ</string>
+    <string name="detail_country">Quốc gia</string>
+    <string name="detail_create_shortcut">Thêm vào màn hình chính</string>
+    <string name="detail_language">Ngôn ngữ</string>
+    <string name="detail_weblink">Liên kết web</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Phát</string>
+    <string name="detail_pause">Tạm dừng</string>
+    <string name="detail_stop">Dừng</string>
+    <string name="detail_share">Chia sẻ</string>
+    <string name="detail_play_in_AMARadio">Phát trong RadiOtter</string>
+
+    <string name="action_links">Liên kết</string>
+    <string name="action_homepage">Trang chủ</string>
+    <string name="action_favorite">Yêu thích</string>
+    <string name="action_starred_add">Thêm vào yêu thích</string>
+    <string name="action_starred_remove">Xóa khỏi yêu thích</string>
+
+    <string name="action_station_visit_website">Truy cập trang web</string>
+    <string name="action_station_copy_stream_url">Sao chép URL luồng</string>
+    <string name="action_station_share">Chia sẻ</string>
+
+    <string name="action_local">Nội bộ</string>
+    <string name="action_skip_to_next">Tiếp theo</string>
+    <string name="action_pause">Tạm dừng</string>
+    <string name="action_skip_to_previous">Trước đó</string>
+    <string name="action_resume">Tiếp tục</string>
+    <string name="action_stop">Dừng</string>
+    <string name="action_search">Tìm kiếm</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_delete_history">Xóa lịch sử</string>
+    <string name="action_delete_favorites">Xóa tất cả yêu thích</string>
+    <string name="action_delete_stream_history">Xóa lịch sử bài hát</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_top_click">Lượt nghe nhiều</string>
+    <string name="action_toggle_view">Chế độ xem</string>
+    <string name="action_top_vote">Bình chọn nhiều</string>
+    <string name="action_changed_lately">Thay đổi gần đây</string>
+    <string name="action_currently_playing">Đang phát</string>
+    <string name="action_tags">Thẻ</string>
+    <string name="action_countries">Quốc gia/Vùng</string>
+    <string name="action_languages">Ngôn ngữ</string>
+    <string name="action_edit">Chỉnh sửa</string>
+    <string name="action_copy_info">Sao chép thông tin</string>
+    <string name="action_rename_tab">Đổi tên tab</string>
+    <string name="error_filter_name_required">Vui lòng nhập tên cho tab bộ lọc này</string>
+    <string name="confirm_delete_filter_tab">Bạn có chắc muốn xóa bộ lọc \"%1$s\" không?</string>
+    <string name="filter_empty_title">Xây dựng danh sách đài radio của riêng bạn</string>
+    <string name="filter_empty_desc">Tạo chế độ xem cá nhân bằng cách kết hợp nhiều tiêu chí. Bạn có thể thu hẹp tìm kiếm bằng:</string>
+    <string name="filter_empty_filter_by">Lọc theo</string>
+    <string name="filter_empty_filter_desc">Quốc gia, Tên đài radio, Thẻ hoặc Ngôn ngữ</string>
+    <string name="filter_empty_sort_by">Sắp xếp theo</string>
+    <string name="filter_empty_sort_desc">Lượt click, Chữ cái, Bình chọn hoặc Thay đổi cuối</string>
+    <string name="filter_empty_hint">Nhập tên vào ô trên để lưu chế độ xem này!</string>
+    <string name="error_station_load">Không thể kết nối đến đài radio</string>
+    <string name="error_list_update">Không thể kết nối đến máy chủ Radio-Browser</string>
+
+    <string name="error_no_connection">Không có kết nối internet.</string>
+    <string name="warning_volume_zero">Âm lượng đang ở mức 0. Bạn có thể không nghe thấy gì.</string>
+
+    <string name="share_action">Chia sẻ liên kết đài radio với…</string>
+
+    <string name="nav_item_stations">Đài radio</string>
+    <string name="nav_item_starred">Yêu thích</string>
+    <string name="nav_item_history">Lịch sử</string>
+    <string name="nav_item_settings">Cài đặt</string>
+
+    <string name="about_version">Phiên bản: %1$s</string>
+    <string name="detail_star">Thêm vào yêu thích</string>
+    <string name="detail_unstar">Xóa khỏi yêu thích</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Đang tải…</string>
+
+    <string name="sleep_timer" formatted="true">Hẹn giờ ngủ: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Dừng phát sau số phút đã chọn</string>
+    <string name="sleep_timer_apply">Áp dụng</string>
+    <string name="sleep_timer_clear">Xóa</string>
+    <string name="nav_item_add_sleep">Hẹn giờ ngủ</string>
+
+    <string name="nav_item_save_playlist">Xuất yêu thích thành danh sách phát</string>
+    <string name="nav_item_load_playlist">Nhập yêu thích từ danh sách phát</string>
+    <string name="nav_item_save_history_playlist">Xuất lịch sử thành danh sách phát</string>
+    <string name="confirm_overwrite_file">Ghi đè tệp?</string>
+    <string name="dialog_hint_file_name">Nhập tên tệp</string>
+    <string name="error_empty_field">Trường này là bắt buộc</string>
+    <string name="error_invalid_file_name">Tên tệp không hợp lệ</string>
+    <string name="label_button_cancel">Hủy</string>
+    <string name="label_button_overwrite">Ghi đè</string>
+    <string name="notify_load_playlist_nok">Không thể nhập từ %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">Đang nhập từ %1$s&#47;%2$s, vui lòng đợi.</string>
+    <string name="notify_load_playlist_ok">Đã nhập %1$d đài từ %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">Không thể xuất sang %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">Đang xuất sang %1$s&#47;%2$s, vui lòng đợi.</string>
+    <string name="notify_save_playlist_ok">Đã xuất sang %1$s&#47;%2$s thành công</string>
+    <string name="notify_sync_list_deleted_entries">%1$d trong số %2$d đài nội bộ trong danh sách được đánh dấu không tồn tại trên máy chủ</string>
+
+    <string name="searchpreference_clear_history">Xóa lịch sử</string>
+    <string name="searchpreference_no_results">Không có kết quả</string>
+    <string name="searchpreference_search">Tìm kiếm…</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_theme_selection_title">Chủ đề</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="theme_system">Theo hệ thống</string>
+    <string name="settings_compact_style">Chế độ thu gọn</string>
+    <string name="settings_compact_style_desc_off">Sử dụng biểu tượng lớn với thông tin chi tiết đài radio</string>
+    <string name="settings_compact_style_desc_on">Sử dụng biểu tượng nhỏ không có thông tin chi tiết đài radio</string>
+    <string name="settings_bottom_navigation">Thanh điều hướng dưới</string>
+    <string name="settings_ui_scale">Tỷ lệ giao diện</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="ui_scale_compact">Nhỏ</string>
+    <string name="ui_scale_standard">Tiêu chuẩn</string>
+    <string name="ui_scale_large">Lớn</string>
+    <string name="ui_scale_extra_large">Rất lớn</string>
+
+    <string name="settings_interaction">Tương tác</string>
+    <string name="settings_single_use_tags">Hiện thẻ hiếm dùng</string>
+    <string name="settings_single_use_tags_desc_off">Các thẻ hiếm khi được sử dụng sẽ không được hiển thị</string>
+    <string name="settings_single_use_tags_desc_on">Các thẻ hiếm khi được sử dụng sẽ được hiển thị</string>
+
+    <string name="settings_show_broken">Đài radio bị lỗi</string>
+    <string name="settings_show_broken_on">Hiện đài radio bị lỗi trong danh sách</string>
+    <string name="settings_show_broken_off">Không hiện đài radio bị lỗi trong danh sách</string>
+
+    <string name="settings_startup_behaviour">Hành vi khi khởi động</string>
+    <string name="action_grid_view">Xem dạng lưới</string>
+    <string name="action_list_view">Xem dạng danh sách</string>
+
+    <string name="startup_action_title">Hành động khi khởi động</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Hiện tất cả đài radio</string>
+    <string name="startup_show_favorites">Hiện yêu thích</string>
+    <string name="startup_show_history">Hiện lịch sử</string>
+    <string name="startup_show_last_view">Xem lần cuối</string>
+
+    <string name="settings_load_icons">Hiện biểu tượng đài radio</string>
+    <string name="settings_load_icons_on">Biểu tượng sẽ được tải xuống</string>
+    <string name="settings_load_icons_off">Biểu tượng sẽ không được tải xuống</string>
+
+    <string name="settings_auto_favorite">Tự động yêu thích</string>
+    <string name="settings_auto_favorite_on">Tự động thêm đài radio vào yêu thích khi phát</string>
+    <string name="settings_auto_favorite_off">Không tự động thêm đài radio vào yêu thích khi phát</string>
+
+    <string name="settings_play">Trình phát</string>
+    <string name="settings_auto_play_on_startup">Tự động phát</string>
+    <string name="settings_auto_play_on_startup_on">Phát đài radio cuối cùng khi khởi động</string>
+    <string name="settings_auto_play_on_startup_off">Không phát đài radio cuối cùng khi khởi động</string>
+    <string name="settings_auto_off_on_startup">Tự động dừng</string>
+    <string name="settings_auto_off_on_startup_on">Dùng hẹn giờ tự dừng với tự động phát</string>
+    <string name="settings_auto_off_on_startup_off">Không dùng hẹn giờ tự dừng với tự động phát</string>
+    <string name="settings_auto_off_sleep_timer">Hẹn giờ tự động dừng</string>
+    <string name="settings_auto_off_sleep_timer_desc">Dừng phát sau %1$s phút</string>
+    <string name="settings_play_external">Bật trình phát ngoài</string>
+    <string name="settings_play_external_desc_on">Phát đài radio bằng trình phát bên ngoài</string>
+    <string name="settings_play_external_desc_off">Phát đài radio bằng RadiOtter</string>
+    <string name="settings_equalizer">Bộ cân bằng</string>
+
+    <string name="settings_connectivity">Kết nối</string>
+    <string name="settings_connect_timeout">Thời gian chờ kết nối</string>
+    <string name="settings_read_timeout">Thời gian chờ đọc</string>
+    <string name="settings_resume_timeout">Thời gian chờ tiếp tục</string>
+    <string name="settings_retry_timeout">Thời gian chờ thử lại</string>
+    <string name="settings_retry_delay">Độ trễ kết nối lại</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Tên đăng nhập</string>
+    <string name="settings_proxy_password">Mật khẩu</string>
+    <string name="settings_proxy_action_test">Kiểm tra</string>
+    <string name="settings_proxy_working">Đã kết nối thành công đến %s</string>
+    <string name="settings_proxy_not_working">Lỗi kết nối đến %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Giá trị proxy bạn cung cấp không hợp lệ</string>
+    <string name="ignore_proxy_settings_invalid">Đã bỏ qua cài đặt proxy không hợp lệ</string>
+    <string name="settings_seconds_format">%d giây</string>
+    <string name="settings_milliseconds_format">%d mili giây</string>
+
+    <string name="settings_pause_when_noisy">Tạm dừng khi rút tai nghe</string>
+
+    <string name="settings_auto_resume_do_not_resume">Không tiếp tục</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Tiếp tục khi cắm dây</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Tiếp tục phát khi cắm tai nghe có dây</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Tiếp tục khi kết nối Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Tiếp tục phát khi kết nối thiết bị Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Tiếp tục khi có bất kỳ kết nối nào</string>
+
+    <string name="settings_warn_no_wifi">Cảnh báo khi không có Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Cảnh báo khi phát mà không có kết nối Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Không cảnh báo khi không có kết nối Wi-Fi</string>
+
+    <string name="notify_pre_play">Đang kết nối</string>
+    <string name="notify_play">Đang phát</string>
+    <string name="notify_paused">Đã tạm dừng</string>
+    <string name="notify_metered_connection">Kết nối có tính phí</string>
+
+    <string name="notify_starred">Đài radio đã được thêm vào yêu thích</string>
+    <string name="notify_autostarred">Đài radio đã được tự động thêm vào yêu thích</string>
+    <string name="notify_unstarred">Đài radio đã được xóa khỏi yêu thích</string>
+    <string name="notify_deleted_favorites">Yêu thích đã bị xóa</string>
+    <string name="notify_deleted_history">Lịch sử đã bị xóa</string>
+
+    <string name="notify_open_link_failure">Không tìm thấy ứng dụng để mở liên kết</string>
+
+    <string name="notify_station_removed_from_list">Đã xóa 1</string>
+    <string name="action_station_removed_from_list_undo">HOÀN TÁC</string>
+
+    <string name="alert_delete_history">Bạn có thực sự muốn xóa lịch sử không?</string>
+    <string name="alert_delete_favorites">Bạn có thực sự muốn xóa tất cả yêu thích không?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+
+    <string name="alert_select_player">Vui lòng chọn một trình phát</string>
+    <string name="alert_select_player_name">Tên</string>
+    <string name="hostname">Địa chỉ máy chủ</string>
+    <string name="port">Cổng mạng</string>
+
+    <string name="alert_press_back_to_exit">Nhấn quay lại lần nữa để thoát</string>
+
+    <string name="error_stream_url">Sự cố URL luồng</string>
+    <string name="error_caching_stream">Sự cố lưu đệm luồng</string>
+    <string name="error_play_stream">Không thể phát luồng</string>
+    <string name="error_stream_reconnect_timeout">Không thể kết nối lại luồng: quá thời gian</string>
+    <string name="warning_no_network_trying_resume">Không có kết nối mạng. Đang thử tiếp tục khi có mạng lại.</string>
+    <string name="giving_up_resume">Đã ngừng thử tiếp tục phát</string>
+
+    <string name="error_grant_audiofocus">Yêu cầu quyền âm thanh không được hệ thống chấp nhận</string>
+
+    <string name="error_no_equalizer_found">Không tìm thấy ứng dụng bộ cân bằng</string>
+
+    <string name="player_info_status">Trạng thái:&#160;</string>
+    <string name="player_info_status_stopped">đã dừng</string>
+    <string name="player_info_status_playing">đang phát</string>
+    <string name="player_info_transferred">Dữ liệu đã chuyển: %1$s</string>
+
+    <string name="tab_player_art">Ảnh album</string>
+    <string name="tab_player_info">Thông tin</string>
+    <string name="tab_player_history">Lịch sử bài hát</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">BỊ LỖI</string>
+    <string name="station_detail_deleted_on_server">ĐÃ XÓA</string>
+
+    <string name="station_details_clicks">%1$d lượt click</string>
+    <string name="station_details_votes">%1$d bình chọn</string>
+
+    <string name="image_button_disable">Vô hiệu hóa</string>
+    <string name="image_button_delete">Xóa</string>
+    <string name="image_button_more">Thêm</string>
+    <string name="image_button_less">Bớt</string>
+    <string name="image_button_repeat">Lặp lại</string>
+    <string name="image_button_dont_repeat">Không lặp lại</string>
+    <string name="icon_click_trend_decreasing">Phổ biến đang giảm</string>
+    <string name="icon_click_trend_increasing">Phổ biến đang tăng</string>
+    <string name="icon_click_trend_stable">Phổ biến ổn định</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% Không quảng cáo &amp; Riêng tư</string>
+
+    <string name="action_play_in_external">Phát bằng trình phát ngoài</string>
+    <string name="action_choose_external_player">Chọn trình phát bên ngoài</string>
+
+    <string name="settings_disable_battery_optimization">Phát trong nền</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Khác</string>
+    <string name="settings_rate_app">Đánh giá RadiOtter</string>
+    <string name="settings_rate_app_summary">Nếu bạn thích ứng dụng này, vui lòng để lại đánh giá trên Play Store!</string>
+    <string name="settings_rate_app_github">Bạn thích RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">Tặng một ngôi sao trên GitHub! Điều này giúp người khác khám phá ứng dụng và hỗ trợ phát triển sau này.</string>
+    <string name="settings_statistics">Thống kê</string>
+    <string name="settings_about">Về RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Chuyển tiếp</string>
+    <string name="description_btn_skip_to_previous">Quay lại</string>
+
+    <string-array name="weekdays">
+        <item>C</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Đã sao chép URL luồng thành công</string>
+    <string name="notify_track_info_copied">Đã sao chép thông tin bài hát thành công</string>
+
+    <string-array name="actions_station_link">
+        <item>Truy cập trang web</item>
+        <item>Sao chép URL luồng</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Phát hiện kết nối có tính phí</string>
+    <string name="alert_metered_connection_message">Kết nối có tính phí có thể phát sinh thêm chi phí, nhấn \'OK\' để tiếp tục.</string>
+    <string name="nav_item_statistics">Thống kê</string>
+    <string name="nav_item_about">Giới thiệu</string>
+    <string name="refresh">Làm mới</string>
+    <string name="action_filter">Bộ lọc</string>
+    <string name="filter_country">Quốc gia</string>
+    <string name="filter_tag">Thẻ</string>
+    <string name="filter_language">Ngôn ngữ</string>
+    <string name="filter_sort_by">Sắp xếp</string>
+    <string name="filter_reverse">Đảo ngược thứ tự</string>
+    <string name="filter_apply">Áp dụng bộ lọc</string>
+    <string name="sort_name">Tên</string>
+    <string name="sort_votes">Bình chọn</string>
+    <string name="sort_clicks">Lượt nghe</string>
+    <string name="sort_lastchange">Thay đổi cuối</string>
+    <string name="filter_select_country">Chọn Quốc gia</string>
+    <string name="filter_select_language">Chọn Ngôn ngữ</string>
+    <string name="filter_type_tag">Nhập thẻ…</string>
+    <string name="filter_tap_to_configure">Chạm để thiết lập</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Logo đài radio</string>
+    <string name="accessibility_favorite_selected">Yêu thích, đã chọn</string>
+    <string name="accessibility_favorite_not_selected">Yêu thích, chưa chọn</string>
+    <string name="accessibility_category_icon">Biểu tượng danh mục</string>
+    <string name="accessibility_playing">Đang phát</string>
+    <string name="accessibility_menu">Mở menu</string>
+    <string name="accessibility_search_back">Đóng tìm kiếm</string>
+    <string name="accessibility_filter_reverse">Đảo ngược thứ tự sắp xếp</string>
+    <string name="accessibility_clear_text">Xóa văn bản</string>
+    <string name="accessibility_back">Quay lại</string>
+    <string name="accessibility_configure">Cấu hình</string>
+    <string name="accessibility_close">Đóng</string>
+    <string name="accessibility_add_filter">Thêm bộ lọc</string>
+    <string name="accessibility_station_options">Tùy chọn đài radio</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">Đài: %1$s, Ngôn ngữ: %2$s, Thẻ: %3$s</string>
+
+    <string name="error_no_file_manager">Không thể tìm thấy trình quản lý tập tin hệ thống. Hãy đảm bảo rằng trình khám phá tệp đã được cài đặt và kích hoạt.</string>
+    <string name="error_no_browser">Không thể tìm thấy trình duyệt web. Vui lòng cài đặt trình duyệt để mở liên kết này.</string>
+    <string name="error_no_homepage">Không có trang chủ nào cho đài radio này</string>
+    <string name="label_custom">Tùy chỉnh</string>
+    <string name="action_add_custom">Thêm đài radio tùy chỉnh</string>
+    <string name="station_name">Tên đài radio</string>
+    <string name="stream_url">URL luồng</string>
+    <string name="favicon_url">URL logo đài (Favicon)</string>
+    <string name="select_image">Chọn hình ảnh</string>
+    <string name="error_invalid_url">Vui lòng nhập một URL hợp lệ</string>
+    <string name="action_save">Lưu</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Điều khiển trình phát nhanh</string>
+    <string name="widget_description_full">Trình phát và danh sách đài radio</string>
+
+    <string name="settings_auto_db_update">Đồng bộ hóa dữ liệu nền</string>
+    <string name="settings_auto_db_update_desc">Tự động cập nhật cơ sở dữ liệu đài radio thông qua API Radio-Browser (được khuyến nghị).</string>
+    <string name="settings_station_click_counter">Bộ đếm nhấp chuột đài radio</string>
+    <string name="settings_station_click_counter_desc">Hỗ trợ số liệu thống kê của Radio-Browser bằng cách chia sẻ ẩn danh các sự kiện phát.</string>
+
+    <string name="settings_remove_notification_on_stop">Xóa thông báo khi dừng phát</string>
+    <string name="settings_remove_notification_on_stop_desc">Tự động loại bỏ thông báo phương tiện khi dừng phát</string>
+    <string name="settings_auto_resume_audio_focus">Tiếp tục sau khi mất tiêu điểm âm thanh</string>
+    <string name="settings_auto_resume_audio_focus_desc">Tự động tiếp tục phát lại sau khi gọi điện thoại, báo thức hoặc dừng âm thanh khác</string>
+
+    <string name="settings_backup_restore">Sao lưu và khôi phục</string>
+    <string name="settings_export_backup">Tạo bản sao lưu đầy đủ (ZIP)</string>
+    <string name="settings_export_backup_desc">Lưu tất cả đài yêu thích, đài tùy chỉnh và biểu tượng vào tệp ZIP</string>
+    <string name="settings_import_backup">Khôi phục bản sao lưu (ZIP)</string>
+    <string name="settings_import_backup_desc">Khôi phục đài yêu thích và đài tùy chỉnh từ tệp sao lưu ZIP</string>
+    <string name="backup_export_success">Đã lưu bản sao lưu thành công</string>
+    <string name="backup_export_error">Lưu bản sao lưu thất bại</string>
+    <string name="backup_import_success">Đã khôi phục bản sao lưu thành công</string>
+    <string name="backup_import_error">Khôi phục bản sao lưu thất bại</string>
+
+    <string name="database_summary_title">Cơ sở dữ liệu cục bộ</string>
+    <string name="database_total_stations">Tổng số đài radio</string>
+    <string name="database_last_sync">Cập nhật lần cuối</string>
+    <string name="database_update_now">Cập nhật cơ sở dữ liệu ngay</string>
+    <string name="database_full_update">Cập nhật cơ sở dữ liệu</string>
+    <string name="database_syncing">Đang đồng bộ hóa…</string>
+    <string name="database_downloading">Đang tải xuống…</string>
+    <string name="database_stations_loaded">%1$s đài radio</string>
+    <string name="database_sync_channel_name">Đồng bộ hóa cơ sở dữ liệu đài radio</string>
+    <string name="database_sync_success">Đã cập nhật cơ sở dữ liệu đài radio thành công</string>
+    <string name="database_error_no_connection">Không có kết nối internet</string>
+    <string name="database_error_no_space">Không đủ dung lượng đĩa</string>
+    <string name="database_error_failed">Cập nhật cơ sở dữ liệu thất bại</string>
+
+    <string name="settings_disable_battery_optimization_desc">Để tiếp tục phát khi tắt màn hình, hãy đặt mức sử dụng pin thành \'Unrestricted\' (Không hạn chế).</string>
+    <string name="battery_opt_open_settings">Mở cài đặt</string>
+    <string name="battery_opt_later">Để sau</string>
+
+    <string name="cast_network_title">Tìm thiết bị truyền</string>
+    <string name="cast_network_reason">Cho phép truy cập mạng cục bộ để tìm và kết nối với loa Cast và TV trên Wi-Fi của bạn. Sau khi cho phép truy cập, nhấn lại vào Truyền để chọn thiết bị.</string>
+    <string name="cast_network_denied">Truy cập mạng cục bộ bị vô hiệu hóa. Cho phép các thiết bị lân cận trong cài đặt ứng dụng, sau đó nhấn lại vào Truyền. Tính năng phát lại radio trên điện thoại này vẫn khả dụng.</string>
+    <string name="cast_network_settings">Mở cài đặt</string>
+    <string name="cast_network_continue">Tiếp tục</string>
+
+    <string name="action_later">Sau đó</string>
+
+    <string name="action_open_file_location">Mở vị trí tệp</string>
+    <string name="action_record">Ghi</string>
+    <string name="tab_recordings">Bản ghi âm</string>
+    <string name="chapters">Chương</string>
+    <string name="error_cannot_open_file">Không thể mở tập tin</string>
+    <string name="error_external_player_not_found">Không tìm thấy ứng dụng trình phát âm thanh bên ngoài</string>
+    <string name="error_sharing">Lỗi chia sẻ</string>
+
+    <string name="accessibility_reorder">Di chuyển đài</string>
+    <string name="action_stop_recording">Dừng ghi</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_date">Ngày</string>
+    <string name="filter_date_from">Từ</string>
+    <string name="filter_date_to">Đến</string>
+    <string name="notify_recording_saved">Đã lưu bản ghi</string>
+    <string name="timer_infinite">Không giới hạn</string>
+    <string name="accessibility_maximize_player">Phóng to trình phát</string>
+    <string name="accessibility_minimize_player">Thu nhỏ trình phát</string>
+    <string name="accessibility_reorder_station">Sắp xếp lại %1$s</string>
+    <string name="action_move_down">Di chuyển xuống</string>
+    <string name="action_move_to_top">Di chuyển lên đầu</string>
+    <string name="action_move_up">Di chuyển lên</string>
+    <string name="action_pause_recording">Tạm dừng ghi</string>
+    <string name="action_play_recording">Phát bản ghi</string>
+    <string name="dialog_move_to_position_title">Di chuyển "%1$s" đến vị trí</string>
+    <string name="label_current_position">(hiện tại)</string>
+    <string name="accessibility_filter_date_from">Từ ngày: %1$s</string>
+    <string name="accessibility_filter_date_to">Đến ngày: %1$s</string>
+    <string name="accessibility_filter_station">Bộ lọc đài: %1$s</string>
+    <string name="accessibility_playback_speed">Tốc độ phát %1$s</string>
+    <string name="accessibility_seek_slider">Vị trí phát</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Thay đổi tốc độ phát</string>
+    <string name="action_clear_date_filter">Xóa bộ lọc ngày</string>
+    <string name="action_clear_station_filter">Xóa bộ lọc đài</string>
+    <string name="action_forward_15s">Tua tới 15 giây</string>
+    <string name="action_reset_playback_speed">Đặt lại tốc độ phát về 1x</string>
+    <string name="action_rewind_15s">Tua lại 15 giây</string>
+    <string name="action_scroll_to_top">Cuộn lên đầu</string>
+    <string name="dialog_replace_recording_message">"%1$s" hiện đang được ghi âm. Bạn có muốn dừng và lưu bản ghi hiện tại rồi bắt đầu ghi "%2$s" không?</string>
+    <string name="dialog_replace_recording_title">Đang ghi âm</string>
+    <string name="filter_all_stations">Tất cả các đài</string>
+    <string name="filter_date_any">Bất kỳ ngày nào</string>
+    <string name="accessibility_sleep_timer_active_remaining">Đang bật, còn lại %1$s</string>
+    <string name="accessibility_filter_playlist">Bộ lọc danh sách phát: %1$s</string>
+    <string name="accessibility_playlist_delete">Xóa %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Chỉnh sửa đài trong %1$s</string>
+    <string name="accessibility_playlist_rename">Đổi tên %1$s</string>
+    <string name="action_clear_playlist_filter">Xóa bộ lọc danh sách phát</string>
+    <string name="action_manage_station_playlists">Thêm vào danh sách phát</string>
+    <string name="action_remove_from_playlist">Xóa khỏi "%1$s"</string>
+    <string name="action_scroll_to_bottom">Cuộn xuống dưới cùng</string>
+    <string name="favorite_list_add_stations">Thêm mục yêu thích</string>
+    <string name="favorite_list_all">Tất cả</string>
+    <string name="favorite_list_assign_title">Thêm vào danh sách phát</string>
+    <string name="favorite_list_create">Danh sách phát mới</string>
+    <string name="favorite_list_delete_message">Xóa "%1$s"? Các đài của bạn sẽ vẫn nằm trong Mục yêu thích.</string>
+    <string name="favorite_list_delete_title">Xóa danh sách phát</string>
+    <string name="favorite_list_edit_stations">Chỉnh sửa đài</string>
+    <string name="favorite_list_empty">Danh sách phát này trống</string>
+    <string name="favorite_list_manage">Quản lý danh sách phát</string>
+    <string name="favorite_list_name_hint">Tên danh sách phát</string>
+    <string name="favorite_list_none_yet">Chưa có danh sách phát nào. Hãy tạo một danh sách để sắp xếp các mục yêu thích của bạn.</string>
+    <string name="favorite_list_rename">Đổi tên danh sách phát</string>
+    <string name="action_reset">Đặt lại</string>
+    <string name="action_station_gain">Âm lượng đài</string>
+    <string name="cover_art_disabled_hint">Tìm kiếm ảnh bìa album đang tắt. Nhấn vào đây để bật bằng MusicBrainz hoặc Apple Music.</string>
+    <string name="cover_art_enable_label">Bật tìm kiếm ảnh bìa album</string>
+    <string name="cover_art_privacy_notice">Quyền riêng tư: Khi bật, siêu dữ liệu bài hát hiện tại (nghệ sĩ, tiêu đề, album) được gửi tới dịch vụ bên ngoài đã chọn (MusicBrainz / Apple Music) để tải ảnh bìa. Khi tắt, không có dữ liệu nào được gửi.</string>
+    <string name="cover_art_provider_off">Tắt (chỉ logo đài)</string>
+    <string name="eq_active_on_playback">Cài đặt sẽ áp dụng khi bắt đầu phát</string>
+    <string name="eq_enable">Bật bộ chỉnh âm</string>
+    <string name="eq_not_supported">Thiết bị này không hỗ trợ bộ chỉnh âm</string>
+    <string name="eq_station_override">Bộ chỉnh âm tùy chỉnh cho đài này</string>
+    <string name="eq_using_global">Đang dùng bộ chỉnh âm chung</string>
+    <string name="fcast_connect">Kết nối</string>
+    <string name="fcast_connected_content_desc">Đã kết nối với thiết bị FCast</string>
+    <string name="fcast_connected_to">Đã kết nối (%1$s)</string>
+    <string name="fcast_connecting_to">Đang kết nối với %1$s…</string>
+    <string name="fcast_connection_failed">Kết nối thất bại: %1$s</string>
+    <string name="fcast_dialog_title">Thiết bị FCast</string>
+    <string name="fcast_disconnect">Ngắt kết nối</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 hoặc host:46899</string>
+    <string name="fcast_manual_connect_label">Kết nối bằng IP hoặc tên máy chủ</string>
+    <string name="fcast_manual_invalid">Nhập địa chỉ IP hoặc tên máy chủ hợp lệ</string>
+    <string name="fcast_no_devices_found">Không tìm thấy thiết bị nhận FCast nào trên mạng của bạn.</string>
+    <string name="fcast_searching">Đang tìm thiết bị nhận FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android yêu cầu thông báo đa phương tiện để tiếp tục phát trong nền.</string>
+    <string name="settings_cast_backend">Giao thức truyền phát (Casting)</string>
+    <string name="settings_cover_art_lookup">Tìm ảnh bìa album trực tuyến</string>
+    <string name="settings_volume_normalization">Chuẩn hóa âm lượng</string>
+    <string name="settings_volume_normalization_desc">Tự động cân bằng âm lượng giữa các đài phát thanh</string>
+    <string name="station_gain_desc">Điều chỉnh âm lượng cho đài này (hoạt động dù bật hay tắt chuẩn hóa tự động)</string>
+    <string name="fcast_volume">Âm lượng</string>
+    <string name="settings_android_auto_layout">Chế độ xem đài Android Auto</string>
+    <string name="tab_player_cover">Bìa</string>
+    <string name="track_search_group_commercial">Thương mại / Tài khoản hoặc đăng ký</string>
+    <string name="track_search_group_free">Miễn phí / Không cần đăng nhập</string>
+    <string name="track_search_group_open">Mở / Cơ sở dữ liệu danh mục</string>
+    <string name="track_search_web">Tìm kiếm web</string>
+    <string name="accessibility_playlist_export">Xuất %1$s</string>
+    <string name="action_replace">Thay thế</string>
+    <string name="favorite_list_export">Xuất danh sách phát</string>
+    <string name="favorite_list_import">Nhập danh sách phát</string>
+    <string name="favorite_list_import_copy">Nhập dưới dạng bản sao</string>
+    <string name="favorite_list_import_exists_message">Danh sách phát "%1$s" đã tồn tại. Bạn muốn thay thế hay nhập dưới dạng bản sao mới?</string>
+    <string name="favorite_list_import_exists_title">Danh sách phát đã tồn tại</string>
+    <string name="favorite_list_import_target_message">Đã tìm thấy %1$d đài. Nhập vào Tất cả mục yêu thích hay dưới dạng danh sách phát mới?</string>
+    <string name="favorite_list_imported_default_name">Danh sách phát đã nhập</string>
+    <string name="notify_playlist_imported">Đã nhập "%1$s" (%2$d đài)</string>
+    <string name="action_shuffle_play">Phát đài ngẫu nhiên</string>
+    <string name="radio_browser_unreachable">Hiện không thể kết nối tới radio-browser.info</string>
+    <string name="settings_show_scroll_buttons">Nút điều hướng cuộn</string>
+    <string name="settings_show_scroll_buttons_desc">Hiển thị nút cuộn nhanh lên trên và xuống dưới ở thanh điều hướng dưới cùng bên phải</string>
+    <string name="settings_show_shuffle_button">Nút phát ngẫu nhiên</string>
+    <string name="settings_show_shuffle_button_desc">Hiển thị nút phát đài ngẫu nhiên ở thanh điều hướng dưới cùng bên phải</string>
+    <string name="accessibility_recording_status_open_details">Xem chi tiết bản ghi</string>
+    <string name="action_schedule_recording">Lên lịch ghi</string>
+    <string name="dialog_replace_recording_remaining_info">Bản ghi hiện tại: %1$s</string>
+    <string name="recording_end_tomorrow">Ngày mai, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Ngày mai (%1$s), %2$s</string>
+    <string name="recording_ends_at">Kết thúc lúc %1$s</string>
+    <string name="recording_ends_at_remaining">Kết thúc lúc %1$s (còn %2$s)</string>
+    <string name="recording_failed">Ghi âm thất bại</string>
+    <string name="recording_failed_missed">Đã lỡ thời gian đã lên lịch</string>
+    <string name="recording_remaining">Còn %1$s</string>
+    <string name="recording_status_elapsed">Đã trôi qua: %1$s</string>
+    <string name="recording_status_ends_at">Kết thúc lúc: %1$s</string>
+    <string name="recording_status_remaining">Còn lại: %1$s</string>
+    <string name="recording_status_size">Kích thước: %1$s</string>
+    <string name="recording_status_unlimited_detail">Cho đến khi dừng thủ công</string>
+    <string name="recording_switching_notification">Đang chuẩn bị bản ghi theo lịch: %1$s</string>
+    <string name="schedule_recording_battery_message">Tối ưu hóa pin có thể dừng bản ghi theo lịch khi điện thoại bị khóa. Đặt RadiOtter thành Không giới hạn trong cài đặt pin để ghi nền đáng tin cậy.</string>
+    <string name="schedule_recording_battery_title">Hạn chế pin nền đang bật</string>
+    <string name="schedule_recording_cancelled">Đã hủy bản ghi theo lịch</string>
+    <string name="action_choose_station">Chọn đài</string>
+    <string name="label_duration_summary">Thời lượng: %1$s</string>
+    <string name="label_end_time">Thời gian kết thúc</string>
+    <string name="schedule_recording_error_duration_long">Bản ghi không thể vượt quá 24 giờ.</string>
+    <string name="schedule_recording_error_duration_short">Bản ghi phải dài ít nhất 1 phút.</string>
+    <string name="schedule_recording_error_failed">Không thể lên lịch ghi.</string>
+    <string name="schedule_recording_error_no_station">Vui lòng chọn một đài trước.</string>
+    <string name="schedule_recording_error_past_time">Thời gian bắt đầu phải ở trong tương lai.</string>
+    <string name="schedule_recording_next_day_note">Kết thúc vào ngày hôm sau (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Chưa chọn đài nào</string>
+    <string name="schedule_recording_no_stations_available">Không có đài yêu thích hoặc đài gần đây. Hãy phát hoặc gắn dấu sao cho một đài trước.</string>
+    <string name="schedule_recording_permission_message">Để bắt đầu ghi đúng thời gian đã lên lịch, hãy cho phép báo thức chính xác cho RadiOtter trong cài đặt hệ thống.</string>
+    <string name="schedule_recording_permission_title">Cần quyền báo thức chính xác</string>
+    <string name="schedule_recording_saved">Đã lên lịch ghi: %1$s (%2$s)</string>
+    <string name="label_start_time">Thời gian bắt đầu</string>
+    <string name="label_station">Đài</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Chuyển sang mặt đồng hồ</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Chuyển sang nhập bàn phím</string>
+    <string name="schedule_recording_upcoming_title">Bản ghi theo lịch</string>
+    <string name="accessibility_date_disabled_repeat">Ngày bị tắt vì chế độ lặp lại đang bật</string>
+    <string name="action_add_alarm">Thêm báo thức</string>
+    <string name="action_alarm">Báo thức</string>
+    <string name="label_duration">Thời lượng</string>
+    <string name="label_hours">Giờ</string>
+    <string name="label_minutes">Phút</string>
+    <string name="label_play_audio">Phát âm thanh</string>
+    <string name="label_start_date">Ngày bắt đầu</string>
+    <string name="alarm_fallback_tone_message">Không thể phát đài. Đang phát âm báo thức.</string>
+    <string name="settings_skip_queue_after_restart">Trước/tiếp theo sau khi khởi động lại</string>
+    <string name="settings_skip_queue_history">Lịch sử phát lại (cổ điển)</string>
+    <string name="settings_skip_queue_source">Danh sách đài được phát từ đó</string>
+    <string name="action_audio_output">Đầu ra âm thanh</string>
+    <string name="action_exit_fullscreen">Thoát toàn màn hình</string>
+    <string name="action_fullscreen_cover">Bìa toàn màn hình</string>
+    <string name="action_open_in_new_window">Mở trong cửa sổ mới</string>
+    <string name="audio_output_open_system_settings">Cài đặt Bluetooth và âm thanh</string>
+    <string name="drc_mode_gentle">Cân bằng</string>
+    <string name="drc_mode_gentle_desc">Nén vừa phải để nghe hằng ngày</string>
+    <string name="drc_mode_night">Chế độ ban đêm</string>
+    <string name="drc_mode_night_desc">Nén mạnh khi âm lượng tăng đột ngột</string>
+    <string name="drc_mode_off">Tắt</string>
+    <string name="drc_mode_off_desc">Dải động gốc đầy đủ</string>
+    <string name="drc_not_supported">Thiết bị này không hỗ trợ nén dải động</string>
+    <string name="drc_station_use_global">Dùng cài đặt chung</string>
+    <string name="drc_station_use_global_summary">Chung: %1$s</string>
+    <string name="settings_drc_desc">Làm dịu các mức tăng âm lượng đột ngột (ví dụ: quảng cáo lớn khi chương trình đang yên tĩnh)</string>
+    <string name="settings_drc_title">Nén dải động</string>
+    <string name="label_high">Cao</string>
+    <string name="label_low">Thấp</string>
+    <string name="label_medium">Trung bình</string>
+    <string name="label_sensitivity">Độ nhạy</string>
+    <string name="settings_shake_title">Cử chỉ lắc</string>
+    <string name="shake_action_next">Đài tiếp theo</string>
+    <string name="shake_action_next_desc">Chuyển sang đài tiếp theo trong danh sách hiện tại</string>
+    <string name="shake_action_off">Tắt</string>
+    <string name="shake_action_random">Đài ngẫu nhiên</string>
+    <string name="shake_action_random_desc">Phát một đài ngẫu nhiên (cũng hữu ích khi duyệt nhanh với TalkBack)</string>
+    <string name="shake_haptic_feedback">Phản hồi xúc giác</string>
+    <string name="shake_haptic_feedback_desc">Rung ngắn khi phát hiện lắc</string>
+    <string name="shake_ignore_while_recording">Bỏ qua khi đang ghi</string>
+    <string name="shake_ignore_while_recording_desc">Ngăn chuyển đài ngoài ý muốn khi đang ghi âm</string>
+    <string name="shake_ignored_recording_active">Đã bỏ qua thao tác lắc khi đang ghi</string>
+    <string name="shake_random_source_all_stations">Tất cả đài</string>
+    <string name="shake_random_source_all_stations_desc">Luôn chọn ngẫu nhiên từ toàn bộ cơ sở dữ liệu đài</string>
+    <string name="shake_random_source_current_list">Danh sách hiện tại</string>
+    <string name="shake_random_source_current_list_desc">Chọn từ mục yêu thích đang hoạt động, danh sách phát, bộ lọc, tìm kiếm hoặc toàn bộ cơ sở dữ liệu</string>
+    <string name="shake_scope_background_short">Nền</string>
+    <string name="shake_section_action">Hành động</string>
+    <string name="shake_section_options">Tùy chọn</string>
+    <string name="shake_section_random_source">Nguồn đài ngẫu nhiên</string>
+    <string name="shake_sensitivity_high_desc">Phản ứng với cú lắc nhẹ hơn</string>
+    <string name="shake_sensitivity_low_desc">Cần lắc mạnh hơn</string>
+    <string name="shake_sensitivity_medium_desc">Phát hiện lắc cân bằng</string>
+    <string name="shake_work_in_background">Cả khi chạy nền / tắt màn hình</string>
+    <string name="shake_work_in_background_desc">Chỉ hoạt động ở chế độ nền khi đang phát</string>
+</resources>

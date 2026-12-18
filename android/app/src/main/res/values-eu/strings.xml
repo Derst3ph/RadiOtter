@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Izena</string>
+    <string name="detail_tags">Etiketak</string>
+    <string name="detail_country">Estatua</string>
+    <string name="detail_create_shortcut">Gehitu hasierako pantailan</string>
+    <string name="detail_language">Hizkuntza</string>
+    <string name="detail_weblink">Web-esteka</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Erreproduzitu</string>
+    <string name="detail_pause">Pausatu</string>
+    <string name="detail_stop">Gelditu</string>
+    <string name="detail_share">Partekatu</string>
+    <string name="detail_play_in_AMARadio">Erreproduzitu RadiOtteren</string>
+
+    <string name="action_links">Estekak</string>
+    <string name="action_homepage">Hasierako orria</string>
+    <string name="action_favorite">Gogokoa</string>
+    <string name="action_starred_add">Gehitu gogokoetara</string>
+    <string name="action_starred_remove">Kendu gogokoetatik</string>
+
+    <string name="action_station_visit_website">Bisitatu webgunea</string>
+    <string name="action_station_copy_stream_url">Kopiatu igorpenaren URLa</string>
+    <string name="action_station_share">Partekatu</string>
+
+    <string name="action_local">Lokala</string>
+    <string name="action_skip_to_next">Hurrengoa</string>
+    <string name="action_pause">Pausatu</string>
+    <string name="action_skip_to_previous">Aurrekoa</string>
+    <string name="action_resume">Jarraitu</string>
+    <string name="action_stop">Gelditu</string>
+    <string name="action_search">Bilatu</string>
+    <string name="action_delete">Ezabatu</string>
+    <string name="action_delete_history">Ezabatu historiala</string>
+    <string name="action_delete_favorites">Ezabatu gogokoak</string>
+    <string name="action_delete_stream_history">Ezabatu pisten historiala</string>
+    <string name="action_ok">Ados</string>
+    <string name="action_cancel">Utzi</string>
+    <string name="action_top_click">Klik gehien</string>
+    <string name="action_toggle_view">Aldatu ikuspegia</string>
+    <string name="action_top_vote">Boto gehien</string>
+    <string name="action_changed_lately">Duela gutxi aldatua</string>
+    <string name="action_currently_playing">Igortzen</string>
+    <string name="action_tags">Etiketak</string>
+    <string name="action_countries">Estatuak/Eskualdeak</string>
+    <string name="action_languages">Hizkuntzak</string>
+    <string name="action_edit">Editatu</string>
+    <string name="action_copy_info">Kopiatu informazioa</string>
+    <string name="action_rename_tab">Aldatu fitxaren izena</string>
+    <string name="error_filter_name_required">Mesedez, idatzi iragazki fitxa honentzako izen bat lehenik</string>
+    <string name="confirm_delete_filter_tab">Ziur zaude \"%1$s\" iragazkia ezabatu nahi duzula?</string>
+    <string name="filter_empty_title">Eraiki zure irrati-etxeen jario pertsonalizatua</string>
+    <string name="filter_empty_desc">Sortu ikuspegi pertsonalizatua hainbat irizpide konbinatuz. Bilaketa findu dezakezu honako hauekin:</string>
+    <string name="filter_empty_filter_by">Iragazi honen arabera:</string>
+    <string name="filter_empty_filter_desc">Estatua, Irrati-etxearen izena, Etiketak edo Hizkuntza</string>
+    <string name="filter_empty_sort_by">Ordenatu honen arabera:</string>
+    <string name="filter_empty_sort_desc">Klikak, Alfabetoa, Botoak edo Azken aldaketa</string>
+    <string name="filter_empty_hint">Idatzi izen bat goiko eremuan ikuspegi pertsonalizatu hau gordetzeko!</string>
+    <string name="error_station_load">Ezin da irrati-etxearekin konektatu</string>
+    <string name="error_list_update">Ezin izan da Radio-Browser zerbitzariarekin konektatu</string>
+
+    <string name="error_no_connection">Ez dago Interneteko konexiorik erabilgarri</string>
+    <string name="warning_volume_zero">Bolumena zeroan dago. Baliteke ezer ez entzutea.</string>
+
+    <string name="share_action">Partekatu irrati-etxearen esteka honekin&#8230;</string>
+
+    <string name="nav_item_stations">Irrati-etxeak</string>
+    <string name="nav_item_starred">Gogokoak</string>
+    <string name="nav_item_history">Historiala</string>
+    <string name="nav_item_settings">Ezarpenak</string>
+
+    <string name="about_version">Bertsioa: %1$s</string>
+    <string name="detail_star">Gehitu gogokoetan</string>
+    <string name="detail_unstar">Kendu gogokoetatik</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Kargatzen&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">Lo egiteko tenporizadorea: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Gelditu erreprodukzioa hautatutako minutua eta gero</string>
+    <string name="sleep_timer_apply">Aplikatu</string>
+    <string name="sleep_timer_clear">Ezabatu</string>
+    <string name="nav_item_add_sleep">Lo egiteko tenporizadorea</string>
+
+    <string name="nav_item_save_playlist">Esportatu gogokoak erreprodukzio-zerrenda gisa</string>
+    <string name="nav_item_load_playlist">Inportatu gogokoak erreprodukzio-zerrendatik</string>
+    <string name="nav_item_save_history_playlist">Esportatu historiala erreprodukzio-zerrenda gisa</string>
+    <string name="confirm_overwrite_file">Fitxategia gainidatzi nahi duzu?</string>
+    <string name="dialog_hint_file_name">Zehaztu fitxategiaren izena</string>
+    <string name="error_empty_field">Eremu hau beharrezkoa da</string>
+    <string name="error_invalid_file_name">Fitxategi-izen baliogabea</string>
+    <string name="label_button_cancel">Utzi</string>
+    <string name="label_button_overwrite">Gainidatzi</string>
+    <string name="notify_load_playlist_nok">Ezin izan da erreprodukzio-zerrenda inportatu</string>
+    <string name="notify_load_playlist_now">Erreprodukzio-zerrenda inportatzen, mesedez itxaron…</string>
+    <string name="notify_load_playlist_ok">%1$d irrati-etxe inportatu dira</string>
+    <string name="notify_save_playlist_nok">Ezin izan da erreprodukzio-zerrenda esportatu</string>
+    <string name="notify_save_playlist_now">Erreprodukzio-zerrenda esportatzen, mesedez itxaron…</string>
+    <string name="notify_save_playlist_ok">Erreprodukzio-zerrenda ondo esportatu da</string>
+    <string name="notify_sync_list_deleted_entries">Zerrendako %2$d tokiko irrati-etxeetatik %1$d zerbitzarian ez daudela markatu da</string>
+
+    <string name="searchpreference_clear_history">Garbitu historiala</string>
+    <string name="searchpreference_no_results">Emaitzarik ez</string>
+    <string name="searchpreference_search">Bilatu…</string>
+    <string name="settings_appearance">Itxura</string>
+    <string name="settings_theme_selection_title">Gaia</string>
+    <string name="theme_light">Argia</string>
+    <string name="theme_dark">Iluna</string>
+    <string name="theme_system">Sistemari jarraitu</string>
+    <string name="settings_compact_style">Estilo trinkoa</string>
+    <string name="settings_compact_style_desc_off">Ikono handia irrati-etxearen xehetasunekin</string>
+    <string name="settings_compact_style_desc_on">Ikono txikia irrati-etxearen xehetasunik gabe</string>
+    <string name="settings_bottom_navigation">Nabigazioa beheko aldean</string>
+    <string name="settings_ui_scale">UI Eskalatzea</string>
+    <string name="settings_language">Hizkuntza</string>
+    <string name="ui_scale_compact">Trinkoa</string>
+    <string name="ui_scale_standard">Sistemaren estandarra</string>
+    <string name="ui_scale_large">Handia</string>
+    <string name="ui_scale_extra_large">Oso handia</string>
+
+    <string name="settings_interaction">Interakzioa</string>
+    <string name="settings_single_use_tags">Erakutsi gutxi erabilitako etiketak</string>
+    <string name="settings_single_use_tags_desc_off">Gutxi erabilitako etiketak ezkutatu egingo dira</string>
+    <string name="settings_single_use_tags_desc_on">Gutxi erabilitako etiketak erakutsi egingo dira</string>
+
+    <string name="settings_show_broken">Irrati-etxe hautsiak</string>
+    <string name="settings_show_broken_on">Erakutsi irrati-etxe hautsiak zerrendetan</string>
+    <string name="settings_show_broken_off">Ez erakutsi irrati-etxe hautsiak zerrendetan</string>
+
+    <string name="settings_startup_behaviour">Hasierako jokabidea</string>
+    <string name="action_grid_view">Sareta ikuspegia</string>
+    <string name="action_list_view">Zerrenda ikuspegia</string>
+
+    <string name="startup_action_title">Abiatu ekintza</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Erakutsi irrati-etxe guztiak</string>
+    <string name="startup_show_favorites">Erakutsi gogokoak</string>
+    <string name="startup_show_history">Erakutsi historiala</string>
+    <string name="startup_show_last_view">Erakutsi azkena</string>
+
+    <string name="settings_load_icons">Erakutsi irrati-etxeen ikonoak</string>
+    <string name="settings_load_icons_on">Ikonoak deskargatuko dira</string>
+    <string name="settings_load_icons_off">Ikonoak ez dira deskargatuko</string>
+
+    <string name="settings_auto_favorite">Auto-gogokoak</string>
+    <string name="settings_auto_favorite_on">Irrati-etxeak automatikoki gogokoetara gehitu erreproduzitzean</string>
+    <string name="settings_auto_favorite_off">Ez gehitu irrati-etxeak automatikoki gogokoetara erreproduzitzean</string>
+
+    <string name="settings_play">Erreproduzigailua</string>
+    <string name="settings_auto_play_on_startup">Auto-erreprodukzioa</string>
+    <string name="settings_auto_play_on_startup_on">Erreproduzitu azken irrati-etxea abioan</string>
+    <string name="settings_auto_play_on_startup_off">Ez erreproduzitu azken irrati-etxea abioan</string>
+    <string name="settings_auto_off_on_startup">Auto-gelditzea</string>
+    <string name="settings_auto_off_on_startup_on">Erabili auto-gelditze tenporizadorea auto-erreprodukzioarekin</string>
+    <string name="settings_auto_off_on_startup_off">Ez erabili auto-gelditze tenporizadorea auto-erreprodukzioarekin</string>
+    <string name="settings_auto_off_sleep_timer">Auto-gelditze tenporizadorea</string>
+    <string name="settings_auto_off_sleep_timer_desc">Gelditu erreprodukzioa %1$s minutu eta gero</string>
+    <string name="settings_play_external">Erabili kanpoko erreproduzigailua</string>
+    <string name="settings_play_external_desc_on">Erreproduzitu irrati-etxeak kanpoko erreproduzitzaile baten bidez</string>
+    <string name="settings_play_external_desc_off">Erreproduzitu irrati-etxeak RadiOtterrekin</string>
+    <string name="settings_equalizer">Ekualizadorea</string>
+
+    <string name="settings_connectivity">Konexioa</string>
+    <string name="settings_connect_timeout">Konexioaren itxaron-denbora</string>
+    <string name="settings_read_timeout">Irakurketaren itxaron-denbora</string>
+    <string name="settings_resume_timeout">Berrekiteko itxaron-denbora</string>
+    <string name="settings_retry_timeout">Berriro saiatzeko itxaron-denbora</string>
+    <string name="settings_retry_delay">Berriro konektatzeko atzerapena</string>
+    <string name="settings_proxy">Proxya</string>
+    <string name="settings_proxy_login">Erabiltzaile-izena</string>
+    <string name="settings_proxy_password">Pasahitza</string>
+    <string name="settings_proxy_action_test">Probatu</string>
+    <string name="settings_proxy_working">Behar bezala konektatu da %s(e)ra</string>
+    <string name="settings_proxy_not_working">Konexioak huts egin du %1$s(e)ra\n%2$s</string>
+    <string name="settings_proxy_invalid">Proxyaren balioak baliogabeak dira</string>
+    <string name="ignore_proxy_settings_invalid">Proxy-ezarpen baliogabeak alde batera utzi dira</string>
+    <string name="settings_seconds_format">%d segundo</string>
+    <string name="settings_milliseconds_format">%d milisegundo</string>
+
+    <string name="settings_pause_when_noisy">Pausatu aurikularrak deskonektatzean</string>
+
+    <string name="settings_auto_resume_do_not_resume">Ez jarraitu</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Jarraitu kabledun aurikularrekin</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Jarraitu erreprodukzioa kabledun aurikularrak konektatzean</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Jarraitu Bluetooth bidez</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Jarraitu erreprodukzioa Bluetooth A2DP gailua konektatzean</string>
+
+    <string name="settings_auto_resume_on_any_connected">Jarraitu edozein konexiorekin</string>
+
+    <string name="settings_warn_no_wifi">Abisua Wi-Firik gabe</string>
+    <string name="settings_warn_no_wifi_on">Abisatu Wi-Fi konexiorik gabe erreproduzitzean</string>
+    <string name="settings_warn_no_wifi_off">Ez abisatu Wi-Fi konexiorik ez badago</string>
+
+    <string name="notify_pre_play">Konektatzen</string>
+    <string name="notify_play">Erreproduzitzen</string>
+    <string name="notify_paused">Pausatua</string>
+    <string name="notify_metered_connection">Erabilpen neurtuko konexioa</string>
+
+    <string name="notify_starred">Irrati-etxea gogokoetara gehitu da</string>
+    <string name="notify_autostarred">Irrati-etxea automatikoki gogokoetara gehitu da</string>
+    <string name="notify_unstarred">Irrati-etxea gogokoetatik kendu da</string>
+    <string name="notify_deleted_favorites">Gogokoak ezabatu dira</string>
+    <string name="notify_deleted_history">Historiala ezabatu da</string>
+
+    <string name="notify_open_link_failure">Ez da esteka irekitzeko aplikaziorik topatu</string>
+
+    <string name="notify_station_removed_from_list">1 ezabatu da</string>
+    <string name="action_station_removed_from_list_undo">DESEGIN</string>
+
+    <string name="alert_delete_history">Ziur zaude historiala ezabatu nahi duzula?</string>
+    <string name="alert_delete_favorites">Ziur zaude gogoko guztiak ezabatu nahi dituzula?</string>
+    <string name="yes">Bai</string>
+    <string name="no">Ez</string>
+
+    <string name="alert_select_player">Mesedez, hautatu erreproduzigailu bat</string>
+    <string name="alert_select_player_name">Izena</string>
+    <string name="hostname">Zerbitzariaren helbidea</string>
+    <string name="port">Sareko ataka</string>
+
+    <string name="alert_press_back_to_exit">Sakatu atzera berriro ateratzeko</string>
+
+    <string name="error_stream_url">Igorpenaren URL arazoa</string>
+    <string name="error_caching_stream">Igorpenaren cache arazoa</string>
+    <string name="error_play_stream">Ezin da igorpena erreproduzitu</string>
+    <string name="error_stream_reconnect_timeout">Ezin izan da berriro konektatu igorpenera: itxaron-denbora agortu da</string>
+    <string name="warning_no_network_trying_resume">Konexiorik ez. Konexioa berreskuratzean berrekitzen saiatzen.</string>
+    <string name="giving_up_resume">Erreprodukzioa berrekiteko saiakera utzi da</string>
+
+    <string name="error_grant_audiofocus">Sistemak ez du audio-fokua eman</string>
+
+    <string name="error_no_equalizer_found">Ez da ekualizadore aplikaziorik aurkitu</string>
+
+    <string name="player_info_status">Egoera:&#160;</string>
+    <string name="player_info_status_stopped">geldirik</string>
+    <string name="player_info_status_playing">erreproduzitzen</string>
+    <string name="player_info_transferred">Datuak bidali dira: %1$s</string>
+
+    <string name="tab_player_art">Albumaren irudia</string>
+    <string name="tab_player_info">Info</string>
+    <string name="tab_player_history">Pisten historiala</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">HAUTSIA</string>
+    <string name="station_detail_deleted_on_server">EZABATUA</string>
+
+    <string name="station_details_clicks">%1$d klik</string>
+    <string name="station_details_votes">%1$d boto</string>
+
+    <string name="image_button_disable">Ezgaitu</string>
+    <string name="image_button_delete">Ezabatu</string>
+    <string name="image_button_more">Gehiago</string>
+    <string name="image_button_less">Gutxiago</string>
+    <string name="image_button_repeat">Errepikatu</string>
+    <string name="image_button_dont_repeat">Ez errepikatu</string>
+    <string name="icon_click_trend_decreasing">Ospea jaisten</string>
+    <string name="icon_click_trend_increasing">Ospea igotzen</string>
+    <string name="icon_click_trend_stable">Ospe egonkorra</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">%100 iragarkirik gabea eta pribatua</string>
+
+    <string name="action_play_in_external">Erreproduzitu kanpoko erreproduzigailuan</string>
+    <string name="action_choose_external_player">Aukeratu kanpoko erreproduzigailua</string>
+
+    <string name="settings_disable_battery_optimization">Atzeko planoko erreprodukzioa</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Bestelakoak</string>
+    <string name="settings_rate_app">Baloratu RadiOtter</string>
+    <string name="settings_rate_app_summary">Aplikazioa gustatzen bazaizu, utzi iritzi bat Play Store-n!</string>
+    <string name="settings_statistics">Estatistikak</string>
+    <string name="settings_about">RadiOtterri buruz</string>
+
+    <string name="description_btn_skip_to_next">Joan hurrengora</string>
+    <string name="description_btn_skip_to_previous">Joan aurrekora</string>
+
+    <string-array name="weekdays">
+        <item>Ig</item>
+        <item>Al</item>
+        <item>Ar</item>
+        <item>Az</item>
+        <item>Og</item>
+        <item>Or</item>
+        <item>Lr</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Igorpenaren URLa kopiatu da</string>
+    <string name="notify_track_info_copied">Pistaren informazioa kopiatu da</string>
+
+    <string-array name="actions_station_link">
+        <item>Bisitatu webgunea</item>
+        <item>Kopiatu igorpenaren URLa</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Erabilpen neurtuko konexioa detektatu da</string>
+    <string name="alert_metered_connection_message">Erabilpen neurtuko konexioak gastu gehigarriak sor ditzake, sakatu \'Ados\' jarraitzeko.</string>
+    <string name="nav_item_statistics">Estatistikak</string>
+    <string name="nav_item_about">Honi buruz</string>
+    <string name="refresh">Eguneratu</string>
+    <string name="action_filter">Iragazkia</string>
+    <string name="filter_country">Estatua</string>
+    <string name="filter_tag">Etiketa</string>
+    <string name="filter_language">Hizkuntza</string>
+    <string name="filter_sort_by">Ordenatu honen arabera</string>
+    <string name="filter_reverse">Alderantzizko ordena</string>
+    <string name="filter_apply">Aplikatu iragazkia</string>
+    <string name="sort_name">Izena</string>
+    <string name="sort_votes">Botoak</string>
+    <string name="sort_clicks">Klikak</string>
+    <string name="sort_lastchange">Azken aldaketa</string>
+    <string name="filter_select_country">Hautatu estatua</string>
+    <string name="filter_select_language">Hautatu hizkuntza</string>
+    <string name="filter_type_tag">Idatzi etiketa…</string>
+    <string name="filter_tap_to_configure">Sakatu konfiguratzeko</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Irratiaren logotipoa</string>
+    <string name="accessibility_favorite_selected">Gogokoa, hautatuta</string>
+    <string name="accessibility_favorite_not_selected">Gogokoa, hautatu gabe</string>
+    <string name="accessibility_category_icon">Kategoria-ikonoa</string>
+    <string name="accessibility_playing">Erreproduzitzen ari da</string>
+    <string name="accessibility_menu">Ireki menua</string>
+    <string name="accessibility_search_back">Itxi bilaketa</string>
+    <string name="accessibility_filter_reverse">Alderantzikatu sailkapen-ordena</string>
+    <string name="accessibility_clear_text">Garbitu testua</string>
+    <string name="accessibility_back">Atzera</string>
+    <string name="accessibility_configure">Konfiguratu</string>
+    <string name="accessibility_close">Itxi</string>
+    <string name="accessibility_add_filter">Gehitu iragazkia</string>
+    <string name="accessibility_station_options">Irratiaren aukerak</string>
+    <string name="not_applicable">e/g</string>
+    <string name="accessibility_station_description">Irratia: %1$s, Hizkuntza: %2$s, Etiketak: %3$s</string>
+
+    <string name="error_no_file_manager">Ezin izan da sistemako fitxategi-kudeatzailerik aurkitu. Mesedez, ziurtatu fitxategi-esploratzailea instalatuta eta gaituta dagoela.</string>
+    <string name="error_no_browser">Ezin izan da web arakatzailerik aurkitu. Mesedez, instalatu arakatzaile bat esteka hau irekitzeko.</string>
+    <string name="error_no_homepage">Ez dago hasierako orririk irrati-etxe honetarako</string>
+    <string name="label_custom">Pertsonalizatua</string>
+    <string name="action_add_custom">Gehitu irrati pertsonalizatua</string>
+    <string name="station_name">Irrati-etxearen izena</string>
+    <string name="stream_url">Igorpenaren URLa</string>
+    <string name="favicon_url">Irrati-etxearen ikonoaren URLa (Favicon)</string>
+    <string name="select_image">Hautatu Irudia</string>
+    <string name="error_invalid_url">Mesedez, sartu baliozko URL bat</string>
+    <string name="action_save">Gorde</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Erreproduzitzailearen kontrol azkarrak</string>
+    <string name="widget_description_full">Erreproduzitzailea eta irrati-etxeen zerrenda</string>
+
+    <string name="settings_auto_db_update">Atzeko planoko datuen sinkronizazioa</string>
+    <string name="settings_auto_db_update_desc">Eguneratu automatikoki irrati-etxeen datu-basea Radio-Browser API bidez (gomendatua).</string>
+    <string name="settings_station_click_counter">Irrati-etxearen klik-kontagailua</string>
+    <string name="settings_station_click_counter_desc">Lagundu Radio-Browser-en estatistikei erreprodukzio-gertaerak modu anonimoan partekatuz.</string>
+    <string name="settings_rate_app_github">RadiOtterz gozatzen?</string>
+    <string name="settings_rate_app_github_summary">Utzi izar bat GitHub-en! Besteei aplikazioa aurkitzen laguntzen die eta etorkizuneko garapena onartzen du.</string>
+
+    <string name="settings_remove_notification_on_stop">Kendu jakinarazpena gelditzean</string>
+    <string name="settings_remove_notification_on_stop_desc">Baztertu automatikoki multimedia-jakinarazpena erreprodukzioa gelditzen denean</string>
+    <string name="settings_auto_resume_audio_focus">Berrekizu audio fokua galdu ondoren</string>
+    <string name="settings_auto_resume_audio_focus_desc">Berrekin automatikoki erreprodukzioari telefono-deiak, alarmak edo beste audio batzuk gelditu ondoren</string>
+
+    <string name="settings_backup_restore">Babes-kopia eta lehengoratzea</string>
+    <string name="settings_export_backup">Sortu babes-kopia osoa (ZIP)</string>
+    <string name="settings_export_backup_desc">Gorde gogoko guztiak, irrati pertsonalizatuak eta ikonoak ZIP fitxategi batean</string>
+    <string name="settings_import_backup">Lehengoratu babes-kopia (ZIP)</string>
+    <string name="settings_import_backup_desc">Lehengoratu gogokoak eta irrati pertsonalizatuak ZIP fitxategi batetik</string>
+    <string name="backup_export_success">Babes-kopia ondo gorde da</string>
+    <string name="backup_export_error">Ezin izan da babes-kopia gorde</string>
+    <string name="backup_import_success">Babes-kopia ondo lehengoratu da</string>
+    <string name="backup_import_error">Ezin izan da babes-kopia lehengoratu</string>
+
+    <string name="database_summary_title">Tokiko datu-basea</string>
+    <string name="database_total_stations">Irrati-etxeak guztira</string>
+    <string name="database_last_sync">Azken eguneratzea</string>
+    <string name="database_update_now">Eguneratu datu-basea orain</string>
+    <string name="database_full_update">Eguneratu datu-basea</string>
+    <string name="database_syncing">Sinkronizatzen…</string>
+    <string name="database_downloading">Deskargatzen…</string>
+    <string name="database_stations_loaded">%1$s irrati-etxe</string>
+    <string name="database_sync_channel_name">Irrati-etxeen datu-basearen sinkronizazioa</string>
+    <string name="database_sync_success">Datu-basearen eguneratzea ondo osatu da</string>
+    <string name="database_error_no_connection">Ez dago Interneteko konexiorik</string>
+    <string name="database_error_no_space">Ez dago nahikoa lekurik diskoan</string>
+    <string name="database_error_failed">Datu-basearen eguneratzeak huts egin du</string>
+
+    <string name="settings_disable_battery_optimization_desc">Erreprodukzioa pantaila itzalita mantentzeko, ezarri bateriaren erabilera \'Mugarik gabe\' moduan.</string>
+    <string name="battery_opt_open_settings">Ireki ezarpenak</string>
+    <string name="battery_opt_later">Geroago</string>
+
+    <string name="cast_network_title">Bilatu Cast gailuak</string>
+    <string name="cast_network_reason">Eman tokiko sarerako sarbidea zure Wi-Fi-ko Cast bozgorailuak eta telebistak aurkitzeko eta konektatzeko. Sarbidea baimendu ondoren, sakatu Igorri berriro gailu bat aukeratzeko.</string>
+    <string name="cast_network_denied">Sare lokaleko sarbidea desgaituta dago. Baimendu Inguruko gailuak aplikazioaren ezarpenetan, eta, ondoren, sakatu Igorri berriro. Telefono honetan irrati-erreprodukzioak erabilgarri jarraitzen du.</string>
+    <string name="cast_network_settings">Ireki ezarpenak</string>
+    <string name="cast_network_continue">Jarraitu</string>
+
+    <string name="action_later">Geroago</string>
+
+    <string name="action_open_file_location">Ireki fitxategiaren kokapena</string>
+    <string name="action_record">Grabatu</string>
+    <string name="tab_recordings">Grabaketak</string>
+    <string name="chapters">Kapituluak</string>
+    <string name="error_cannot_open_file">Ezin da fitxategia ireki</string>
+    <string name="error_external_player_not_found">Ez da aurkitu kanpoko audio erreproduzitzailearen aplikaziorik</string>
+    <string name="error_sharing">Errore bat gertatu da partekatzean</string>
+
+    <string name="accessibility_reorder">Geltokia mugitu</string>
+    <string name="action_stop_recording">Gelditu grabazioa</string>
+    <string name="filter_all">Denak</string>
+    <string name="filter_date">Data</string>
+    <string name="filter_date_from">Noiztik</string>
+    <string name="filter_date_to">Noiz arte</string>
+    <string name="notify_recording_saved">Grabaketa gordeta</string>
+    <string name="timer_infinite">Mugagabea</string>
+    <string name="accessibility_maximize_player">Handitu erreproduzigailua</string>
+    <string name="accessibility_minimize_player">Txikitu erreproduzigailua</string>
+    <string name="accessibility_reorder_station">Berrantolatu %1$s</string>
+    <string name="action_move_down">Mugitu behera</string>
+    <string name="action_move_to_top">Mugitu goialdera</string>
+    <string name="action_move_up">Mugitu gora</string>
+    <string name="action_pause_recording">Pausatu grabazioa</string>
+    <string name="action_play_recording">Erreproduzitu grabazioa</string>
+    <string name="dialog_move_to_position_title">Mugitu "%1$s" posiziora</string>
+    <string name="label_current_position">(oraingoa)</string>
+    <string name="accessibility_filter_date_from">Hasiera-data: %1$s</string>
+    <string name="accessibility_filter_date_to">Amaiera-data: %1$s</string>
+    <string name="accessibility_filter_station">Irrati-iragazkia: %1$s</string>
+    <string name="accessibility_playback_speed">Erreprodukzio-abiadura %1$s</string>
+    <string name="accessibility_seek_slider">Erreprodukzio-posizioa</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Aldatu erreprodukzio-abiadura</string>
+    <string name="action_clear_date_filter">Garbitu data-iragazkia</string>
+    <string name="action_clear_station_filter">Garbitu irrati-iragazkia</string>
+    <string name="action_forward_15s">Aurreratu 15 segundo</string>
+    <string name="action_reset_playback_speed">Berrezarri erreprodukzio-abiadura 1x-era</string>
+    <string name="action_rewind_15s">Atzeratu 15 segundo</string>
+    <string name="action_scroll_to_top">Joan goialdera</string>
+    <string name="dialog_replace_recording_message">"%1$s" grabatzen ari da une honetan. Uneko grabazioa gelditu eta gorde nahi duzu, eta "%2$s" grabatzen hasi?</string>
+    <string name="dialog_replace_recording_title">Grabazioa abian</string>
+    <string name="filter_all_stations">Irrati guztiak</string>
+    <string name="filter_date_any">Edozein data</string>
+    <string name="accessibility_sleep_timer_active_remaining">Aktibo, %1$s geratzen da</string>
+    <string name="accessibility_filter_playlist">Erreprodukzio-zerrendaren iragazkia: %1$s</string>
+    <string name="accessibility_playlist_delete">Ezabatu %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Editatu irratiak hemen: %1$s</string>
+    <string name="accessibility_playlist_rename">Aldatu %1$s izena</string>
+    <string name="action_clear_playlist_filter">Garbitu erreprodukzio-zerrendaren iragazkia</string>
+    <string name="action_manage_station_playlists">Gehitu erreprodukzio-zerrendan</string>
+    <string name="action_remove_from_playlist">Kendu "%1$s" zerrendatik</string>
+    <string name="action_scroll_to_bottom">Joan behealdera</string>
+    <string name="favorite_list_add_stations">Gehitu gogokoak</string>
+    <string name="favorite_list_all">Denak</string>
+    <string name="favorite_list_assign_title">Gehitu erreprodukzio-zerrendetara</string>
+    <string name="favorite_list_create">Erreprodukzio-zerrenda berria</string>
+    <string name="favorite_list_delete_message">"%1$s" ezabatu? Zure irratiak Gogokoetan mantenduko dira.</string>
+    <string name="favorite_list_delete_title">Ezabatu erreprodukzio-zerrenda</string>
+    <string name="favorite_list_edit_stations">Editatu irratiak</string>
+    <string name="favorite_list_empty">Erreprodukzio-zerrenda hau hutsik dago</string>
+    <string name="favorite_list_manage">Kudeatu erreprodukzio-zerrendak</string>
+    <string name="favorite_list_name_hint">Erreprodukzio-zerrendaren izena</string>
+    <string name="favorite_list_none_yet">Oraindik ez dago erreprodukzio-zerrendarik. Sortu bat zure gogokoak antolatzeko.</string>
+    <string name="favorite_list_rename">Aldatu erreprodukzio-zerrendaren izena</string>
+    <string name="action_reset">Berrezarri</string>
+    <string name="action_station_gain">Irratiaren bolumena</string>
+    <string name="cover_art_disabled_hint">Albumaren azalen bilaketa desaktibatuta dago. Sakatu hemen MusicBrainz edo Apple Music bidez gaitzeko.</string>
+    <string name="cover_art_enable_label">Gaitu albumaren azalen bilaketa</string>
+    <string name="cover_art_privacy_notice">Pribatutasuna: gaituta dagoenean, uneko abestiaren metadatuak (artista, izenburua, albuma) hautatutako kanpoko zerbitzura bidaltzen dira (MusicBrainz / Apple Music) azaleko irudia lortzeko. Desaktibatuta dagoenean, ez da metadaturik bidaltzen.</string>
+    <string name="cover_art_provider_off">Desaktibatuta (irratiaren logotipoa soilik)</string>
+    <string name="eq_active_on_playback">Ezarpenak erreprodukzioa hasten denean aplikatuko dira</string>
+    <string name="eq_enable">Gaitu ekualizadorea</string>
+    <string name="eq_not_supported">Gailu honetan ekualizadorea ez da onartzen</string>
+    <string name="eq_station_override">Irrati honetarako ekualizadore pertsonalizatua</string>
+    <string name="eq_using_global">Ekualizadore globala erabiltzen</string>
+    <string name="fcast_connect">Konektatu</string>
+    <string name="fcast_connected_content_desc">FCast gailura konektatuta</string>
+    <string name="fcast_connected_to">Konektatuta (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s gailura konektatzen…</string>
+    <string name="fcast_connection_failed">Konexioak huts egin du: %1$s</string>
+    <string name="fcast_dialog_title">FCast gailuak</string>
+    <string name="fcast_disconnect">Deskonektatu</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 edo host:46899</string>
+    <string name="fcast_manual_connect_label">Konektatu IP edo ostalari-izenaz</string>
+    <string name="fcast_manual_invalid">Sartu baliozko IP helbidea edo ostalari-izena</string>
+    <string name="fcast_no_devices_found">Ez da FCast hargailurik aurkitu zure sarean.</string>
+    <string name="fcast_searching">FCast hargailuak bilatzen…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android-ek multimedia-jakinarazpena behar du atzeko planoan erreproduzitzen jarraitzeko.</string>
+    <string name="settings_cast_backend">Igorpen-protokoloa (Casting)</string>
+    <string name="settings_cover_art_lookup">Lineako album-azalen bilaketa</string>
+    <string name="settings_volume_normalization">Bolumenaren normalizazioa</string>
+    <string name="settings_volume_normalization_desc">Orekatu bolumena automatikoki irrati-kateen artean</string>
+    <string name="station_gain_desc">Doitu bolumena irrati honetarako (normalizazio automatikoarekin edo gabe funtzionatzen du)</string>
+    <string name="fcast_volume">Bolumena</string>
+    <string name="settings_android_auto_layout">Android Auto irrati-ikuspegia</string>
+    <string name="tab_player_cover">Azala</string>
+    <string name="track_search_group_commercial">Merkataritza / Kontua edo harpidetza</string>
+    <string name="track_search_group_free">Doan / Saioa hasi gabe</string>
+    <string name="track_search_group_open">Irekiko / Katalogo datu-baseak</string>
+    <string name="track_search_web">Web-bilaketa</string>
+    <string name="accessibility_playlist_export">Esportatu %1$s</string>
+    <string name="action_replace">Ordezkatu</string>
+    <string name="favorite_list_export">Esportatu erreprodukzio-zerrenda</string>
+    <string name="favorite_list_import">Inportatu erreprodukzio-zerrenda</string>
+    <string name="favorite_list_import_copy">Inportatu kopia gisa</string>
+    <string name="favorite_list_import_exists_message">"%1$s" erreprodukzio-zerrenda lehendik dago. Ordezkatu edo kopia berri gisa inportatu nahi duzu?</string>
+    <string name="favorite_list_import_exists_title">Erreprodukzio-zerrenda lehendik dago</string>
+    <string name="favorite_list_import_target_message">%1$d irrati aurkitu dira. Gogoko guztietan inportatu ala erreprodukzio-zerrenda berri gisa?</string>
+    <string name="favorite_list_imported_default_name">Inportatutako erreprodukzio-zerrenda</string>
+    <string name="notify_playlist_imported">"%1$s" inportatu da (%2$d irrati)</string>
+    <string name="action_shuffle_play">Erreproduzitu ausazko irratia</string>
+    <string name="radio_browser_unreachable">radio-browser.info ezin da eskuratu une honetan</string>
+    <string name="settings_show_scroll_buttons">Korritzeko nabigazio-botoiak</string>
+    <string name="settings_show_scroll_buttons_desc">Erakutsi gora eta behera azkar korritzeko botoiak beheko eskuineko nabigazio-barran</string>
+    <string name="settings_show_shuffle_button">Ausazko botoia</string>
+    <string name="settings_show_shuffle_button_desc">Erakutsi ausazko irratia erreproduzitzeko botoia beheko eskuineko nabigazio-barran</string>
+    <string name="accessibility_recording_status_open_details">Erakutsi grabazioaren xehetasunak</string>
+    <string name="action_schedule_recording">Programatu grabaketa</string>
+    <string name="dialog_replace_recording_remaining_info">Uneko grabazioa: %1$s</string>
+    <string name="recording_end_tomorrow">Bihar, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Bihar (%1$s), %2$s</string>
+    <string name="recording_ends_at">%1$s(e)tan amaitzen da</string>
+    <string name="recording_ends_at_remaining">%1$s(e)tan amaitzen da (%2$s geratzen da)</string>
+    <string name="recording_failed">Grabaketak huts egin du</string>
+    <string name="recording_failed_missed">Programatutako ordua galdu da</string>
+    <string name="recording_remaining">%1$s geratzen da</string>
+    <string name="recording_status_elapsed">Igarota: %1$s</string>
+    <string name="recording_status_ends_at">Amaiera: %1$s</string>
+    <string name="recording_status_remaining">Gainerakoa: %1$s</string>
+    <string name="recording_status_size">Tamaina: %1$s</string>
+    <string name="recording_status_unlimited_detail">Eskuz gelditu arte</string>
+    <string name="recording_switching_notification">Programatutako grabaketa prestatzen: %1$s</string>
+    <string name="schedule_recording_battery_message">Bateriaren optimizazioak programatutako grabazioak geldi ditzake telefonoa blokeatuta dagoenean. Ezarri RadiOtter Mugarik gabe gisa bateriaren ezarpenetan atzeko planoko grabaketa fidagarrirako.</string>
+    <string name="schedule_recording_battery_title">Atzeko planoko bateria-murrizketa aktibo</string>
+    <string name="schedule_recording_cancelled">Programatutako grabaketa bertan behera utzi da</string>
+    <string name="action_choose_station">Aukeratu irratia</string>
+    <string name="label_duration_summary">Iraupena: %1$s</string>
+    <string name="label_end_time">Amaiera-ordua</string>
+    <string name="schedule_recording_error_duration_long">Grabaketak ezin du 24 ordu baino gehiago iraun.</string>
+    <string name="schedule_recording_error_duration_short">Grabaketak minutu 1 iraun behar du gutxienez.</string>
+    <string name="schedule_recording_error_failed">Ezin izan da grabaketa programatu.</string>
+    <string name="schedule_recording_error_no_station">Hautatu irrati bat lehenik.</string>
+    <string name="schedule_recording_error_past_time">Hasiera-orduak etorkizunean egon behar du.</string>
+    <string name="schedule_recording_next_day_note">Hurrengo egunean amaitzen da (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Ez da irratirik hautatu</string>
+    <string name="schedule_recording_no_stations_available">Ez dago gogoko edo azken irratirik eskuragarri. Erreproduzitu edo izarratu irrati bat lehenik.</string>
+    <string name="schedule_recording_permission_message">Grabaketak programatutako ordu zehatzean hasteko, baimendu alarma zehatzak RadiOtterrako sistemaren ezarpenetan.</string>
+    <string name="schedule_recording_permission_title">Alarma zehatzen baimena behar da</string>
+    <string name="schedule_recording_saved">Grabaketa programatua: %1$s (%2$s)</string>
+    <string name="label_start_time">Hasiera-ordua</string>
+    <string name="label_station">Irratia</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Aldatu erloju-markaketara</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Aldatu teklatu-sarrerara</string>
+    <string name="schedule_recording_upcoming_title">Programatutako grabaketak</string>
+    <string name="accessibility_date_disabled_repeat">Data desgaituta dago errepikapena aktibo dagoelako</string>
+    <string name="action_add_alarm">Gehitu alarma</string>
+    <string name="action_alarm">Alarma</string>
+    <string name="label_duration">Iraupena</string>
+    <string name="label_hours">Orduak</string>
+    <string name="label_minutes">Minutuak</string>
+    <string name="label_play_audio">Erreproduzitu audioa</string>
+    <string name="label_start_date">Hasiera-data</string>
+    <string name="alarm_fallback_tone_message">Ezin izan da irratia erreproduzitu. Alarma-tonua jotzen ari da.</string>
+    <string name="settings_skip_queue_after_restart">Aurrekoa/hurrengoa berrabiarazi ondoren</string>
+    <string name="settings_skip_queue_history">Erreprodukzio-historia (klasikoa)</string>
+    <string name="settings_skip_queue_source">Irratia erreproduzitu zeneko zerrenda</string>
+    <string name="action_audio_output">Audio-irteera</string>
+    <string name="action_exit_fullscreen">Irten pantaila osotik</string>
+    <string name="action_fullscreen_cover">Pantaila osoko azala</string>
+    <string name="action_open_in_new_window">Ireki leiho berri batean</string>
+    <string name="audio_output_open_system_settings">Bluetooth eta audio ezarpenak</string>
+    <string name="drc_mode_gentle">Orekatua</string>
+    <string name="drc_mode_gentle_desc">Konpresio moderatua eguneroko entzuteko</string>
+    <string name="drc_mode_night">Gaueko modua</string>
+    <string name="drc_mode_night_desc">Konpresio indartsua bat-bateko jauzi ozenen aurka</string>
+    <string name="drc_mode_off">Desaktibatuta</string>
+    <string name="drc_mode_off_desc">Jatorrizko barruti dinamiko osoa</string>
+    <string name="drc_not_supported">Barruti dinamikoko konpresioa ez da onartzen gailu honetan</string>
+    <string name="drc_station_use_global">Erabili ezarpen globala</string>
+    <string name="drc_station_use_global_summary">Globala: %1$s</string>
+    <string name="settings_drc_desc">Leundu bat-bateko bolumen-jauziak (adibidez, iragarki ozenak saio lasaietan)</string>
+    <string name="settings_drc_title">Barruti dinamikoko konpresioa</string>
+    <string name="label_high">Altua</string>
+    <string name="label_low">Baxua</string>
+    <string name="label_medium">Ertaina</string>
+    <string name="label_sensitivity">Sentikortasuna</string>
+    <string name="settings_shake_title">Astindu keinua</string>
+    <string name="shake_action_next">Hurrengo irratia</string>
+    <string name="shake_action_next_desc">Joan uneko zerrendako hurrengo irratira</string>
+    <string name="shake_action_off">Desaktibatuta</string>
+    <string name="shake_action_random">Ausazko irratia</string>
+    <string name="shake_action_random_desc">Erreproduzitu ausazko irrati bat (TalkBack-ekin azkar arakatzeko ere lagungarria)</string>
+    <string name="shake_haptic_feedback">Erantzun haptikoa</string>
+    <string name="shake_haptic_feedback_desc">Bibrazio laburra astindu bat hautematean</string>
+    <string name="shake_ignore_while_recording">Ez ikusi egin grabatzean</string>
+    <string name="shake_ignore_while_recording_desc">Saihestu nahigabeko irrati-aldaketak grabaketa aktibo batean</string>
+    <string name="shake_ignored_recording_active">Astinduari ez ikusi egin zaio grabatzean</string>
+    <string name="shake_random_source_all_stations">Irrati guztiak</string>
+    <string name="shake_random_source_all_stations_desc">Aukeratu beti ausaz irrati-datu-base osotik</string>
+    <string name="shake_random_source_current_list">Uneko zerrenda</string>
+    <string name="shake_random_source_current_list_desc">Aukeratu gogoko aktibo, erreprodukzio-zerrenda, iragazki, bilaketa edo datu-base osotik</string>
+    <string name="shake_scope_background_short">Atzeko planoa</string>
+    <string name="shake_section_action">Ekintza</string>
+    <string name="shake_section_options">Aukerak</string>
+    <string name="shake_section_random_source">Ausazko irratiaren iturburua</string>
+    <string name="shake_sensitivity_high_desc">Astindu leunago bati erantzuten dio</string>
+    <string name="shake_sensitivity_low_desc">Astindu sendoagoa eskatzen du</string>
+    <string name="shake_sensitivity_medium_desc">Astinduen detekzio orekatua</string>
+    <string name="shake_work_in_background">Atzeko planoan / pantaila itzalita ere</string>
+    <string name="shake_work_in_background_desc">Atzeko planoan soilik aktibo erreprodukzioa martxan dagoenean</string>
+</resources>

@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">נאָמען</string>
+    <string name="detail_tags">טאַגס</string>
+    <string name="detail_country">לאַנד</string>
+    <string name="detail_create_shortcut">לייג צו צום היים סקרין</string>
+    <string name="detail_language">שפּראַך</string>
+    <string name="detail_weblink">וועב לינק</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">שפּילן</string>
+    <string name="detail_pause">פּאַוזע</string>
+    <string name="detail_stop">אָפּשטעלן</string>
+    <string name="detail_share">טיילן</string>
+    <string name="detail_play_in_AMARadio">שפּילן אין RadiOtter</string>
+
+    <string name="action_links">לינקס</string>
+    <string name="action_homepage">היים בלאַט</string>
+    <string name="action_favorite">פאַוואָריט</string>
+    <string name="action_starred_add">לייג צו צו פאַוואָריטן</string>
+    <string name="action_starred_remove">נעם אַראָפּ פון פאַוואָריטן</string>
+
+    <string name="action_station_visit_website">באַזוכט וועבזייטל</string>
+    <string name="action_station_copy_stream_url">קאָפּירן סטרים URL</string>
+    <string name="action_station_share">טיילן</string>
+
+    <string name="action_local">לאָקאַל</string>
+    <string name="action_skip_to_next">וואַייטער</string>
+    <string name="action_pause">פּאַוזע</string>
+    <string name="action_skip_to_previous">צוריק</string>
+    <string name="action_resume">פאָרזעצן</string>
+    <string name="action_stop">אָפּשטעלן</string>
+    <string name="action_search">זוכן</string>
+    <string name="action_delete">מעקן</string>
+    <string name="action_delete_history">מעקן היסטאָריע</string>
+    <string name="action_delete_favorites">מעקן אַלע פאַוואָריטן</string>
+    <string name="action_delete_stream_history">רייניקן לידער היסטאָריע</string>
+    <string name="action_ok">אָקיי</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_top_click">מערסט געקליקט</string>
+    <string name="action_toggle_view">טוישן אויסזען</string>
+    <string name="action_top_vote">מערסט געשטימט</string>
+    <string name="action_changed_lately">לעצטנס געביטן</string>
+    <string name="action_currently_playing">שפּילט איצט</string>
+    <string name="action_tags">טאַגס</string>
+    <string name="action_countries">לענדער/רעגיאָנען</string>
+    <string name="action_languages">שפּראַכן</string>
+    <string name="action_edit">פאַרריכטן</string>
+    <string name="action_copy_info">קאָפּירן אינפאָ</string>
+    <string name="action_rename_tab">טוישן נאָמען פון טאַב</string>
+
+    <string name="error_filter_name_required">ביטע שטעלט ערשט אַ נאָמען פֿאַר דעם פילטער טאַב</string>
+    <string name="confirm_delete_filter_tab">ביסטו זיכער אַז דו ווילסט מעקן דעם פילטער \"%1$s\"?</string>
+    <string name="filter_empty_title">בויעט אייער אייגענעם ראַדיאָ סטאנציע פיד</string>
+    <string name="filter_empty_desc">באַשאַפֿט אַן אייגענעם אויסזען דורך פאַרבינדן עטלעכע תנאים. איר קענט איינגענצן אייער זוכן לויט:</string>
+    <string name="filter_empty_filter_by">פילטער לויט:</string>
+    <string name="filter_empty_filter_desc">לאַנד, ראַדיאָ סטאנציע נאָמען, טאַגס אָדער שפּראַך</string>
+    <string name="filter_empty_sort_by">סאָרטירן לויט:</string>
+    <string name="filter_empty_sort_desc">קליקס, אַלפאַבעט, שטימען אָדער לעצטע ענדערונג</string>
+    <string name="filter_empty_hint">שרייבט אַ נאָמען אין דער פעלד אויבן צו ראַטעווען דעם אויסזען!</string>
+
+    <string name="error_station_load">קען זיך ניט פאַרבינדן צו דער ראַדיאָ סטאנציע</string>
+    <string name="error_list_update">קען זיך ניט פאַרבינדן צום Radio-Browser סערווער</string>
+
+    <string name="error_no_connection">קיין אינטערנעץ פארבינדונג איז ניט פאַראַן</string>
+    <string name="warning_volume_zero">קלאַנג איז אויף נול. איר וועט אפשר גאָרנישט הערן.</string>
+
+    <string name="share_action">טיילן ראַדיאָ סטאנציע לינק מיט…</string>
+
+    <string name="nav_item_stations">ראַדיאָ סטאנציעס</string>
+    <string name="nav_item_starred">פאַוואָריטן</string>
+    <string name="nav_item_history">היסטאָריע</string>
+    <string name="nav_item_settings">איבערשטעלונגען</string>
+
+    <string name="about_version">ווערסיע: %1$s</string>
+    <string name="detail_star">לייג צו צו פאַוואָריטן</string>
+    <string name="detail_unstar">נעם אַראָפּ פון פאַוואָריטן</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">לאָדנט…</string>
+
+    <string name="sleep_timer" formatted="true">שלאָף זייגער: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">אָפּשטעלן שפּילן נאָך דער אויסגעקליבענער מינוט</string>
+    <string name="sleep_timer_apply">אָנווענדן</string>
+    <string name="sleep_timer_clear">אָפּמעקן</string>
+    <string name="nav_item_add_sleep">שלאָף זייגער</string>
+
+    <string name="nav_item_save_playlist">עקספּאָרטירן פאַוואָריטן ווי אַ פלייליסט</string>
+    <string name="nav_item_load_playlist">אימפּאָרטירן פאַוואָריטן פון אַ פלייליסט</string>
+    <string name="nav_item_save_history_playlist">עקספּאָרטירן היסטאָריע ווי אַ פלייליסט</string>
+    <string name="confirm_overwrite_file">איבערשרייבן דעם פאַיל?</string>
+    <string name="dialog_hint_file_name">שרייבט דעם פאַיל נאָמען</string>
+    <string name="error_empty_field">דאָס פעלד איז נויטיק</string>
+    <string name="error_invalid_file_name">אומגילטיקער פאַיל נאָמען</string>
+    <string name="label_button_cancel">ביטול</string>
+    <string name="label_button_overwrite">איבערשרייבן</string>
+    <string name="notify_load_playlist_nok">קען ניט אימפּאָרטירן פּלייליסט</string>
+    <string name="notify_load_playlist_now">אימפּאָרטירט פּלייליסט, ביטע וואַרט…</string>
+    <string name="notify_load_playlist_ok">אימפּאָרטירט %1$d סטאנציעס</string>
+    <string name="notify_save_playlist_nok">קען ניט עקספּאָרטירן פּלייליסט</string>
+    <string name="notify_save_playlist_now">עקספּאָרטירט פּלייליסט, ביטע וואַרט…</string>
+    <string name="notify_save_playlist_ok">פּלייליסט עקספּאָרטירט מיט הצלחה</string>
+    <string name="notify_sync_list_deleted_entries">%1$d פון %2$d לאָקאַלע סטאנציעס אין דער ליסטע זענען ניט פאַראַן אויפֿן סערווער</string>
+
+    <string name="searchpreference_clear_history">רייניקן היסטאָריע</string>
+    <string name="searchpreference_no_results">קיין רעזולטאַטן ניט פאַראַן</string>
+    <string name="searchpreference_search">זוכן…</string>
+    <string name="settings_appearance">אויסזען</string>
+    <string name="settings_theme_selection_title">טעמע</string>
+    <string name="theme_light">ליכטיק</string>
+    <string name="theme_dark">פינצטער</string>
+    <string name="theme_system">פאָלגן סיסטעם</string>
+    <string name="settings_compact_style">קאָמפּאַקט מאָדע</string>
+    <string name="settings_compact_style_desc_off">גרויסער אייקאָן מיט סטאנציע פרטים</string>
+    <string name="settings_compact_style_desc_on">קליינער אייקאָן אָן פרטים</string>
+    <string name="settings_bottom_navigation">אונטן נאַוויגאַציע</string>
+    <string name="settings_ui_scale">אינטערפייס סקיילינג</string>
+    <string name="settings_language">שפּראַך</string>
+    <string name="ui_scale_compact">קאָמפּאַקט</string>
+    <string name="ui_scale_standard">סיסטעם סטאַנדאַרט</string>
+    <string name="ui_scale_large">גרויס</string>
+    <string name="ui_scale_extra_large">זייער גרויס</string>
+
+    <string name="settings_interaction">אינטעראַקציע</string>
+    <string name="settings_single_use_tags">ווייזן זעלטענע טאַגס</string>
+    <string name="settings_single_use_tags_desc_off">זעלטן גענוצטע טאַגס וועלן ניט געווייזט ווערן</string>
+    <string name="settings_single_use_tags_desc_on">זעלטן גענוצטע טאַגס וועלן געווייזט ווערן</string>
+
+    <string name="settings_show_broken">קאַליענע ראַדיאָ סטאנציעס</string>
+    <string name="settings_show_broken_on">ווייזן קאַליענע ראַדיאָ סטאנציעס אין ליסטעס</string>
+    <string name="settings_show_broken_off">ניט ווייזן קאַליענע ראַדיאָ סטאנציעס אין ליסטעס</string>
+
+    <string name="settings_startup_behaviour">הייבן אָן התנהגות</string>
+    <string name="action_grid_view">גריד אויסזען</string>
+    <string name="action_list_view">ליסטע אויסזען</string>
+
+    <string name="startup_action_title">אָנהייב אַקציע</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">ווייזן אַלע ראַדיאָ סטאנציעס</string>
+    <string name="startup_show_favorites">ווייזן פאַוואָריטן</string>
+    <string name="startup_show_history">ווייזן היסטאָריע</string>
+    <string name="startup_show_last_view">לעצטנס געזען</string>
+
+    <string name="settings_load_icons">ווייזן ראַדיאָ סטאנציע אייקאָנס</string>
+    <string name="settings_load_icons_on">אייקאָנס וועלן אראפגעלאדן ווערן</string>
+    <string name="settings_load_icons_off">אייקאָנס וועלן ניט אראפגעלאדן ווערן</string>
+
+    <string name="settings_auto_favorite">אויטאָמאַטישע פאַוואָריטן</string>
+    <string name="settings_auto_favorite_on">לייגן צו ראַדיאָ סטאנציעס אויטאָמאַטיש ביים שפּילן</string>
+    <string name="settings_auto_favorite_off">ניט לייגן צו ראַדיאָ סטאנציעס אויטאָמאַטיש ביים שפּילן</string>
+
+    <string name="settings_play">שפּילער</string>
+    <string name="settings_auto_play_on_startup">אויטאָמאַטיש שפּילן</string>
+    <string name="settings_auto_play_on_startup_on">שפּילן די לעצטע ראַדיאָ סטאנציע ביים אָנהייב</string>
+    <string name="settings_auto_play_on_startup_off">ניט שפּילן די לעצטע ראַדיאָ סטאנציע ביים אָנהייב</string>
+    <string name="settings_auto_off_on_startup">אויטאָמאַטיש אָפּשטעלן</string>
+    <string name="settings_auto_off_on_startup_on">נוצן אויטאָ-אָפּשטעל זייגער מיט אויטאָ-שפּילן</string>
+    <string name="settings_auto_off_on_startup_off">ניט נוצן אויטאָ-אָפּשטעל זייגער מיט אויטאָ-שפּילן</string>
+    <string name="settings_auto_off_sleep_timer">אויטאָ-אָפּשטעל זייגער</string>
+    <string name="settings_auto_off_sleep_timer_desc">אָפּשטעלן שפּילן נאָך %1$s מינוט</string>
+    <string name="settings_play_external">איבערגעבן פרעמדן שפּילער</string>
+    <string name="settings_play_external_desc_on">שפּילן ראַדיאָ סטאנציעס מיט אַ פרעמדן שפּילער</string>
+    <string name="settings_play_external_desc_off">שפּילן ראַדיאָ סטאנציעס מיט RadiOtter</string>
+    <string name="settings_equalizer">עקואַלייזער</string>
+
+    <string name="settings_connectivity">פאַרבינדונג</string>
+    <string name="settings_connect_timeout">פאַרבינדונג טיימאַוט</string>
+    <string name="settings_read_timeout">לייענען טיימאַוט</string>
+    <string name="settings_resume_timeout">פאָרזעצן טיימאַוט</string>
+    <string name="settings_retry_timeout">ווייטערדיקער ניסיון טיימאַוט</string>
+    <string name="settings_retry_delay">ווידער-פאַרבינדונג פאַרשפּעטיקונג</string>
+    <string name="settings_proxy">פּראָקסי</string>
+    <string name="settings_proxy_login">נוצער נאָמען</string>
+    <string name="settings_proxy_password">פּאַסוואָרט</string>
+    <string name="settings_proxy_action_test">פראָבירן</string>
+    <string name="settings_proxy_working">פאַרבונדן מיט הצלחה צו %s</string>
+    <string name="settings_proxy_not_working">פאַרבינדונג צו %1$s האָט זיך ניט איינגעגעבן\n%2$s</string>
+    <string name="settings_proxy_invalid">די פּראָקסי ווערטן זענען ניט גילטיק</string>
+    <string name="ignore_proxy_settings_invalid">איגנאָרירט אומגילטיקע פּראָקסי איבערשטעלונגען</string>
+    <string name="settings_seconds_format">%d סעקונדעס</string>
+    <string name="settings_milliseconds_format">%d מיליסעקונדעס</string>
+
+    <string name="settings_pause_when_noisy">פּאַוזע ווען קאָפּ-הערערס זענען אָפּגעשטעלט</string>
+
+    <string name="settings_auto_resume_do_not_resume">ניט פאָרזעצן</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">פאָרזעצן אויף קאַבלע פאַרבינדונג</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">פאָרזעצן שפּילן ווען קאַבלע קאָפּ-הערערס זענען אָנגעשטעלט</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">פאָרזעצן אויף Bluetooth פאַרבינדונג</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">פאָרזעצן שפּילן ווען Bluetooth A2DP מכשיר איז פאַרבונדן</string>
+
+    <string name="settings_auto_resume_on_any_connected">פאָרזעצן אויף יעדער פאַרבינדונג</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi וואַרנונג</string>
+    <string name="settings_warn_no_wifi_on">וואַרענען ביים שפּילן אָן Wi-Fi פאַרבינדונג</string>
+    <string name="settings_warn_no_wifi_off">קיין וואַרנונג ווען ניט אויף Wi-Fi</string>
+
+    <string name="notify_pre_play">פאַרבינדט זיך</string>
+    <string name="notify_play">שפּילט</string>
+    <string name="notify_paused">אין פּאַוזע</string>
+    <string name="notify_metered_connection">געמאָסטענע פאַרבינדונג</string>
+
+    <string name="notify_starred">ראַדיאָ סטאנציע צוגעלייגט צו פאַוואָריטן</string>
+    <string name="notify_autostarred">ראַדיאָ סטאנציע אויטאָמאַטיש צוגעלייגט צו פאַוואָריטן</string>
+    <string name="notify_unstarred">ראַדיאָ סטאנציע אָפּגענומען פון פאַוואָריטן</string>
+    <string name="notify_deleted_favorites">פאַוואָריטן זענען אָפּגעמעקט געוואָרן</string>
+    <string name="notify_deleted_history">היסטאָריע איז אָפּגעמעקט געוואָרן</string>
+
+    <string name="notify_open_link_failure">קיין אַפּליקאַציע ניט געפונען צו עפענען דעם לינק</string>
+
+    <string name="notify_station_removed_from_list">1 אָפּגעמעקט</string>
+    <string name="action_station_removed_from_list_undo">צוריקשטעלן</string>
+
+    <string name="alert_delete_history">ווילסטו באמת מעקן די היסטאָריע?</string>
+    <string name="alert_delete_favorites">ווילסטו באמת מעקן אַלע פאַוואָריטן?</string>
+    <string name="yes">יאָ</string>
+    <string name="no">ניין</string>
+
+    <string name="alert_select_player">ביטע קלייבט אויס אַ שפּילער</string>
+    <string name="alert_select_player_name">נאָמען</string>
+    <string name="hostname">סערווער אַדרעס</string>
+    <string name="port">נעצווערק פּאָרט</string>
+
+    <string name="alert_press_back_to_exit">דריקט צוריק נאכאמאל צו פארלאזן</string>
+
+    <string name="error_stream_url">סטרים URL פּראָבלעם</string>
+    <string name="error_caching_stream">סטרים קאַשינג פּראָבלעם</string>
+    <string name="error_play_stream">קען ניט שפּילן דעם סטרים</string>
+    <string name="error_stream_reconnect_timeout">קען זיך ניט ווידער פאַרבינדן צום סטרים: טיימאַוט</string>
+    <string name="warning_no_network_trying_resume">קיין נעצווערק פאַרבינדונג ניט פאַראַן. פּרוווט פאָרזעצן ווען די פאַרבינדונג קערט זיך צוריק.</string>
+    <string name="giving_up_resume">אָפּגעשטעלט דעם ניסיון צו פאָרזעצן שפּילן</string>
+
+    <string name="error_grant_audiofocus">אוידיאָ פאָקוס בקשה איז ניט באַשטעטיקט געוואָרן דורך דער סיסטעם</string>
+
+    <string name="error_no_equalizer_found">קיין עקואַלייזער אַפּ ניט געפונען</string>
+
+    <string name="player_info_status">סטאַטוס:&#160;</string>
+    <string name="player_info_status_stopped">אָפּגעשטעלט</string>
+    <string name="player_info_status_playing">שפּילט</string>
+    <string name="player_info_transferred">איבערגעגעבענע דאַטן: %1$s</string>
+
+    <string name="tab_player_art">אַלבום הילע</string>
+    <string name="tab_player_info">אינפאָ</string>
+    <string name="tab_player_history">לידער היסטאָריע</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">קאַליע</string>
+    <string name="station_detail_deleted_on_server">אָפּגעמעקט</string>
+
+    <string name="station_details_clicks">%1$d קליקס</string>
+    <string name="station_details_votes">%1$d שטימען</string>
+
+    <string name="image_button_disable">אָפּשטעלן</string>
+    <string name="image_button_delete">מעקן</string>
+    <string name="image_button_more">מער</string>
+    <string name="image_button_less">ווייניקער</string>
+    <string name="image_button_repeat">חזרן</string>
+    <string name="image_button_dont_repeat">ניט חזרן</string>
+    <string name="icon_click_trend_decreasing">פּאָפּולאַריטעט פאַלט</string>
+    <string name="icon_click_trend_increasing">פּאָפּולאַריטעט שטייגט</string>
+    <string name="icon_click_trend_stable">פּאָפּולאַריטעט סטאביל</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% פֿרײַ פֿון אַדס &amp; פּריוואַט</string>
+
+    <string name="action_play_in_external">שפּילן אין פרעמדן שפּילער</string>
+    <string name="action_choose_external_player">קלייבן פרעמדן שפּילער</string>
+
+    <string name="settings_disable_battery_optimization">הינטערגרונט שפּילן</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">אַנדערע</string>
+    <string name="settings_rate_app">שאַצן RadiOtter</string>
+    <string name="settings_rate_app_summary">אויב איר האָט ליב די אַפּ, ביטע לאָזט אַ רעוויאָוו אויפֿן Play Store!</string>
+    <string name="settings_rate_app_github">האָט איר פאַרגעניגן פון RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">לאָזט אַ שטערן אויף GitHub! דאָס העلפֿט אַנדערע צו געפֿינען די אַפּ און שטיצט צוקונפֿטיקע אַנטוויקלונג.</string>
+    <string name="settings_statistics">סטאַטיסטיק</string>
+    <string name="settings_about">וועגן RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">שפּרינגען צום וואַייטערדיקן</string>
+    <string name="description_btn_skip_to_previous">שפּרינגען צום צוריקדיקן</string>
+
+    <string-array name="weekdays">
+        <item>ז</item>
+        <item>מ</item>
+        <item>ד</item>
+        <item>מ</item>
+        <item>ד</item>
+        <item>פ</item>
+        <item>ש</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">סטרים URL קאָפּירט מיט הצלחה</string>
+    <string name="notify_track_info_copied">ליד אינפאָ קאָפּירט מיט הצלחה</string>
+
+    <string-array name="actions_station_link">
+        <item>באַזוכט וועבזייטל</item>
+        <item>קאָפּירן סטרים URL</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">געפונען געמאַסטענע פאַרבינדונג</string>
+    <string name="alert_metered_connection_message">געמאַסטענע פאַרבינדונג קען אָנקאָסטן נאָך געלט, דריקט \'OK\' צו פאָרזעצן.</string>
+    <string name="nav_item_statistics">סטאַטיסטיק</string>
+    <string name="nav_item_about">וועגן</string>
+    <string name="refresh">פאַרנײַען</string>
+    <string name="action_filter">פילטער</string>
+    <string name="filter_country">לאַנד</string>
+    <string name="filter_tag">טאַג</string>
+    <string name="filter_language">שפּראַך</string>
+    <string name="filter_sort_by">סאָרטירן לויט</string>
+    <string name="filter_reverse">אומגעקערטער סדר</string>
+    <string name="filter_apply">אָנווענדן פילטער</string>
+    <string name="sort_name">נאָמען</string>
+    <string name="sort_votes">שטימען</string>
+    <string name="sort_clicks">קליקס</string>
+    <string name="sort_lastchange">לעצטע ענדערונג</string>
+    <string name="filter_select_country">קלייבט אויס לאַנד</string>
+    <string name="filter_select_language">קלייבט אויס שפּראַך</string>
+    <string name="filter_type_tag">שרייבט טאַג…</string>
+    <string name="filter_tap_to_configure">דריקט צו איבערשטעלן</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">ראַדיאָ סטאנציע לאָגאָ</string>
+    <string name="accessibility_favorite_selected">פאַוואָריט, אויסגעקליבן</string>
+    <string name="accessibility_favorite_not_selected">פאַוואָריט, ניט אויסגעקליבן</string>
+    <string name="accessibility_category_icon">קאַטעגאָריע אייקאָן</string>
+    <string name="accessibility_playing">שפּילט איצט</string>
+    <string name="accessibility_menu">עפֿענען מענו</string>
+    <string name="accessibility_search_back">פאַרמאַכן זוכן</string>
+    <string name="accessibility_filter_reverse">איבערקערן סאָרטירן סדר</string>
+    <string name="accessibility_clear_text">רייניקן טעקסט</string>
+    <string name="accessibility_back">צוריק</string>
+    <string name="accessibility_configure">איבערשטעלן</string>
+    <string name="accessibility_close">פאַרמאַכן</string>
+    <string name="accessibility_add_filter">צולייגן פילטער</string>
+    <string name="accessibility_station_options">ראַדיאָ סטאנציע אויסוואַלן</string>
+    <string name="not_applicable">ניט פאַראַן</string>
+    <string name="accessibility_station_description">סטאנציע: %1$s, שפּראַך: %2$s, טאַגס: %3$s</string>
+
+    <string name="error_no_file_manager">קיין סיסטעם פאַיל מענעדזשער ניט געפונען. ביטע זיכערט אַז אַ פאַיל עקספּלאָרער איז אינסטאַלירט.</string>
+    <string name="error_no_browser">קיין וועב בראַוזער ניט געפונען. ביטע אינסטאַלירט אַ בראַוזער צו עפֿענען דעם לינק.</string>
+    <string name="error_no_homepage">קיין היים בלאַט ניט פאַראַן פֿאַר דער ראַדיאָ סטאנציע</string>
+    <string name="label_custom">אייגענע</string>
+    <string name="action_add_custom">צולייגן אייגענע ראַדיאָ סטאנציע</string>
+    <string name="station_name">ראַדיאָ סטאנציע נאָמען</string>
+    <string name="stream_url">סטרים URL</string>
+    <string name="favicon_url">ראַדיאָ סטאנציע לאָגאָ URL (Favicon)</string>
+    <string name="select_image">קלייבט אויס בילד</string>
+    <string name="error_invalid_url">ביטע שרייבט אַ גילטיקן URL</string>
+    <string name="action_save">ראַטעווען</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">גיכע שפּילער קאָנטראָלס</string>
+    <string name="widget_description_full">שפּילער און ראַדיאָ סטאנציעס ליסטע</string>
+
+    <string name="settings_auto_db_update">הינטערגרונט דאַטן סינכראָניזאַציע</string>
+    <string name="settings_auto_db_update_desc">אויטאָמאַטיש פאַרנײַען די ראַדיאָ סטאנציעס דאַטאַבאַזע דורך Radio-Browser API.</string>
+    <string name="settings_station_click_counter">ראַדיאָ סטאנציע קליק ציילער</string>
+    <string name="settings_station_click_counter_desc">שטיצט די Radio-Browser סטאַטיסטיק דורך אַנאָנים טיילן אָפּשפּילן געשעענישן.</string>
+
+    <string name="settings_remove_notification_on_stop">אָפּנעמען מעלדונג ביים אָפּשטעלן</string>
+    <string name="settings_remove_notification_on_stop_desc">אויטאָמאַטיש אָפּנעמען די מעדיע מעלדונג ווען דאָס שפּילן שטעלט זיך אָפּ</string>
+    <string name="settings_auto_resume_audio_focus">פאָרזעצן נאָך פאַרלירן אוידיאָ פאָקוס</string>
+    <string name="settings_auto_resume_audio_focus_desc">אויטאָמאַטיש פאָרזעצן שפּילן נאָך טעלעפאָן רופֿן אָדער אַנדערע אוידיאָ אָפּשטעלונגען</string>
+
+    <string name="settings_backup_restore">סייווינג און ווידערשטעלונג</string>
+    <string name="settings_export_backup">באַשאַפֿן פולע באַקאַפּ (ZIP)</string>
+    <string name="settings_export_backup_desc">ראַטעוועט אַלע פאַוואָריטן, אייגענע סטאנציעס און אייקאָנס אין איין ZIP פאַיל</string>
+    <string name="settings_import_backup">ווידערשטעלן באַקאַפּ (ZIP)</string>
+    <string name="settings_import_backup_desc">ווידערשטעלט פאַוואָריטן און אייגענע סטאנציעס פֿון אַ ZIP פאַיל</string>
+    <string name="backup_export_success">באַקאַפּ געהאָלפן מיט הצלחה</string>
+    <string name="backup_export_error">קען ניט ראַטעווען דעם באַקאַפּ</string>
+    <string name="backup_import_success">באַקאַפּ ווידערגעשטעלט מיט הצלחה</string>
+    <string name="backup_import_error">קען ניט ווידערשטעלן דעם באַקאַפּ</string>
+
+    <string name="database_summary_title">לאָקאַלע דאַטאַבאַזע</string>
+    <string name="database_total_stations">סך הכל ראַדיאָ סטאנציעס</string>
+    <string name="database_last_sync">לעצטע פאַרנײַונג</string>
+    <string name="database_update_now">פאַרנײַען דאַטאַבאַזע איצט</string>
+    <string name="database_full_update">פאַרנײַען דאַטאַבאַזע</string>
+    <string name="database_syncing">סינכראָניזירט…</string>
+    <string name="database_downloading">אראפלאדנט…</string>
+    <string name="database_stations_loaded">%1$s ראַדיאָ סטאנציעס</string>
+    <string name="database_sync_channel_name">ראַדיאָ סטאנציעס דאַטאַבאַזע סינכראָניזאַציע</string>
+    <string name="database_sync_success">ראַדיאָ סטאנציעס דאַטאַבאַזע פאַרנײַונג מיט הצלחה געענדיקט</string>
+    <string name="database_error_no_connection">קיין אינטערנעץ פארבינדונג ניט פאַראַן</string>
+    <string name="database_error_no_space">ניט דאָ גענוג פּלאַץ אויפֿן דיסק</string>
+    <string name="database_error_failed">דאַטאַבאַזע פאַרנײַונג האָט זיך ניט איינגעגעבן</string>
+
+    <string name="settings_disable_battery_optimization_desc">צו האַלטן שפּילן ווען דער סקרין איז אָפּגעשטעלט, שטעלט די באַטערי באַנוץ אויף \'Unrestricted\'.</string>
+    <string name="battery_opt_open_settings">עפֿענען איבערשטעלונגען</string>
+    <string name="battery_opt_later">שפּעטער</string>
+
+    <string name="cast_network_title">געפֿינען קאַסט דעוויסעס</string>
+    <string name="cast_network_reason">לאָזן היגע נעץ אַקסעס צו געפֿינען און פאַרבינדן צו קאַסט ספּיקערז און טווס אויף דיין Wi-Fi. נאָך אַלאַוינג אַקסעס, צאַפּן קאַסט ווידער צו קלייַבן אַ מיטל.</string>
+    <string name="cast_network_denied">לאקאלע נעץ אַקסעס איז פאַרקריפּלט. לאָזן נירביי דעוויסעס אין אַפּ סעטטינגס, און צאַפּן ווידער קאַסט. ראַדיאָ פּלייבאַק אויף דעם טעלעפאָן בלייבט בנימצא.</string>
+    <string name="cast_network_settings">עפֿענען סעטטינגס</string>
+    <string name="cast_network_continue">פאָרזעצן</string>
+
+    <string name="action_later">שפּעטער</string>
+
+    <string name="action_open_file_location">עפענען טעקע אָרט</string>
+    <string name="action_record">רעקאָרד</string>
+    <string name="tab_recordings">רעקאָרדינגס</string>
+    <string name="chapters">קאפיטלען</string>
+    <string name="error_cannot_open_file">קענען ניט עפענען טעקע</string>
+    <string name="error_external_player_not_found">קיין פונדרויסנדיק אַודיאָ שפּילער אַפּ געפֿונען</string>
+    <string name="error_sharing">טעות ייַנטיילונג</string>
+
+    <string name="accessibility_reorder">רוקן סטאַנציע</string>
+    <string name="action_stop_recording">שטעלן רעקאָרדירונג</string>
+    <string name="filter_all">אַלע</string>
+    <string name="filter_date">דאַטע</string>
+    <string name="filter_date_from">פֿון</string>
+    <string name="filter_date_to">ביז</string>
+    <string name="notify_recording_saved">רעקאָרדירונג געראַטעוועט</string>
+    <string name="timer_infinite">אומבאַגרענעצט</string>
+    <string name="accessibility_maximize_player">פֿאַרגרעסערן שפּילער</string>
+    <string name="accessibility_minimize_player">פֿאַרקלענערן שפּילער</string>
+    <string name="accessibility_reorder_station">איבערסאָרטירן %1$s</string>
+    <string name="action_move_down">רוקן אַראָפּ</string>
+    <string name="action_move_to_top">רוקן צום שפּיץ</string>
+    <string name="action_move_up">רוקן אַרויף</string>
+    <string name="action_pause_recording">פּויזירן רעקאָרדירונג</string>
+    <string name="action_play_recording">שפּילן רעקאָרדירונג</string>
+    <string name="dialog_move_to_position_title">רוקן "%1$s" צו פּאָזיציע</string>
+    <string name="label_current_position">(איצטיק)</string>
+    <string name="accessibility_filter_date_from">פֿון דאַטע: %1$s</string>
+    <string name="accessibility_filter_date_to">ביז דאַטע: %1$s</string>
+    <string name="accessibility_filter_station">סטאַנציע פֿילטער: %1$s</string>
+    <string name="accessibility_playback_speed">שפּיל-גיכקייט %1$s</string>
+    <string name="accessibility_seek_slider">שפּיל-פּאָזיציע</string>
+    <string name="accessibility_time_position">%1$s פֿון %2$s</string>
+    <string name="action_change_playback_speed">ענדערן שפּיל-גיכקייט</string>
+    <string name="action_clear_date_filter">אויסמעקן דאַטע פֿילטער</string>
+    <string name="action_clear_station_filter">אויסמעקן סטאַנציע פֿילטער</string>
+    <string name="action_forward_15s">פֿאָרויס 15 סעקונדעס</string>
+    <string name="action_reset_playback_speed">צוריקשטעלן שפּיל-גיכקייט צו 1x</string>
+    <string name="action_rewind_15s">צוריק 15 סעקונדעס</string>
+    <string name="action_scroll_to_top">סקראָלן צום שפּיץ</string>
+    <string name="dialog_replace_recording_message">"%1$s" ווערט איצט רעקאָרדירט. ווילט איר אָפּשטעלן און היטן די איצטיקע רעקאָרדירונג און אָנהייבן רעקאָרדירן "%2$s"?</string>
+    <string name="dialog_replace_recording_title">רעקאָרדירונג אין גאַנג</string>
+    <string name="filter_all_stations">אַלע סטאַנציעס</string>
+    <string name="filter_date_any">יעדע דאַטע</string>
+    <string name="accessibility_sleep_timer_active_remaining">אַקטיוו, %1$s פֿאַרבליבן</string>
+    <string name="accessibility_filter_playlist">פּלייליסט פֿילטער: %1$s</string>
+    <string name="accessibility_playlist_delete">אויסמעקן %1$s</string>
+    <string name="accessibility_playlist_edit_stations">רעדאַגירן סטאַנציעס אין %1$s</string>
+    <string name="accessibility_playlist_rename">ענדערן נאָמען פֿון %1$s</string>
+    <string name="action_clear_playlist_filter">אויסמעקן פּלייליסט פֿילטער</string>
+    <string name="action_manage_station_playlists">צוגעבן צו פּלייליסט</string>
+    <string name="action_remove_from_playlist">אַראָפּנעמען פֿון "%1$s"</string>
+    <string name="action_scroll_to_bottom">סקראָלן צום דנאָ</string>
+    <string name="favorite_list_add_stations">צוגעבן פֿאַוואָריטן</string>
+    <string name="favorite_list_all">אַלע</string>
+    <string name="favorite_list_assign_title">צוגעבן צו פּלייליסטן</string>
+    <string name="favorite_list_create">נײַע פּלייליסט</string>
+    <string name="favorite_list_delete_message">אויסמעקן "%1$s"? אײַערע סטאַנציעס וועלן בלײַבן אין פֿאַוואָריטן.</string>
+    <string name="favorite_list_delete_title">אויסמעקן פּלייליסט</string>
+    <string name="favorite_list_edit_stations">רעדאַגירן סטאַנציעס</string>
+    <string name="favorite_list_empty">די פּלייליסט איז ליידיק</string>
+    <string name="favorite_list_manage">פֿאַרוואַלטן פּלייליסטן</string>
+    <string name="favorite_list_name_hint">פּלייליסט נאָמען</string>
+    <string name="favorite_list_none_yet">נאָך נישטאָ קיין פּלייליסטן. שאַפֿט איינע צו אָרגאַניזירן אײַערע פֿאַוואָריטן.</string>
+    <string name="favorite_list_rename">ענדערן פּלייליסט נאָמען</string>
+    <string name="action_reset">צוריקשטעלן</string>
+    <string name="action_station_gain">סטאַנציע הילכיקייט</string>
+    <string name="cover_art_disabled_hint">אַלבום-בילד זוכן איז אויסגעלאָשן. קליקט דאָ צו אַקטיווירן עס מיט MusicBrainz אָדער Apple Music.</string>
+    <string name="cover_art_enable_label">אַקטיווירן אַלבום-בילד זוכן</string>
+    <string name="cover_art_privacy_notice">פּריוואַטקייט: ווען אַקטיווירט, ווערן די איצטיקע ליד-מעטאַדאַטן (קינסטלער, טיטל, אַלבום) געשיקט צו דער אויסגעקליבענער דרויסנדיקער דינסט (MusicBrainz / Apple Music) צו ברענגען דאָס דעקל-בילד. ווען אויסגעלאָשן, ווערן קיין דאַטן נישט געשיקט.</string>
+    <string name="cover_art_provider_off">אויסגעלאָשן (בלויז סטאַנציע-לאָגאָ)</string>
+    <string name="eq_active_on_playback">אײַנשטעלונגען וועלן אַרבעטן ווען דאָס שפּילן הייבט זיך אָן</string>
+    <string name="eq_enable">אַקטיווירן עקוואַלייזער</string>
+    <string name="eq_not_supported">עקוואַלייזער ווערט נישט געשטיצט אויף דעם מכשיר</string>
+    <string name="eq_station_override">פּערזענלעכער עקוואַלייזער פֿאַר דער סטאַנציע</string>
+    <string name="eq_using_global">גלאָבאַלער עקוואַלייזער אין באַנוץ</string>
+    <string name="fcast_connect">פֿאַרבינדן</string>
+    <string name="fcast_connected_content_desc">פֿאַרבונדן מיט FCast מכשיר</string>
+    <string name="fcast_connected_to">פֿאַרבונדן (%1$s)</string>
+    <string name="fcast_connecting_to">פֿאַרבינדט זיך מיט %1$s…</string>
+    <string name="fcast_connection_failed">פֿאַרבינדונג נישט געלונגען: %1$s</string>
+    <string name="fcast_dialog_title">FCast מכשירים</string>
+    <string name="fcast_disconnect">אָפּבינדן</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 אָדער host:46899</string>
+    <string name="fcast_manual_connect_label">פֿאַרבינדן דורך IP אָדער האָסט-נאָמען</string>
+    <string name="fcast_manual_invalid">גיט אַרײַן אַ גילטיקע IP אַדרעס אָדער האָסט-נאָמען</string>
+    <string name="fcast_no_devices_found">קיין FCast אָפּנעמער נישט געפֿונען אויף אײַער נעץ.</string>
+    <string name="fcast_searching">זוכט FCast אָפּנעמער…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android פֿאָדערט די מעדיאַ-מעלדונג כּדי ווײַטער צו שפּילן אין הינטערגרונט.</string>
+    <string name="settings_cast_backend">קאַסטינג פּראָטאָקאָל</string>
+    <string name="settings_cover_art_lookup">אָנליין אַלבום-בילד זוכן</string>
+    <string name="settings_volume_normalization">הילכיקייט-נאָרמאַליזאַציע</string>
+    <string name="settings_volume_normalization_desc">אויטאָמאַטיש אויסגלײַכן הילכיקייט צווישן ראַדיאָ-סטאַנציעס</string>
+    <string name="station_gain_desc">צופּאַסן הילכיקייט פֿאַר דער סטאַנציע (אַרבעט מיט אָדער אָן אויטאָמאַטישער נאָרמאַליזאַציע)</string>
+    <string name="fcast_volume">הילכיקייט</string>
+    <string name="settings_android_auto_layout">Android Auto סטאַנציע מיינונג</string>
+    <string name="tab_player_cover">דעקל</string>
+    <string name="track_search_group_commercial">געשעפטלעך / קאָנטע אָדער אַבאָנעמענט</string>
+    <string name="track_search_group_free">פֿרײַ / אָן לאָגין</string>
+    <string name="track_search_group_open">אָפֿענע / קאַטאַלאָג דאַטאַבאַסעס</string>
+    <string name="track_search_web">וועב-זוכן</string>
+    <string name="accessibility_playlist_export">עקספּאָרטירן %1$s</string>
+    <string name="action_replace">פֿאַרבײַטן</string>
+    <string name="favorite_list_export">עקספּאָרטירן פּלייליסט</string>
+    <string name="favorite_list_import">אימפּאָרטירן פּלייליסט</string>
+    <string name="favorite_list_import_copy">אימפּאָרטירן ווי אַ קאָפּיע</string>
+    <string name="favorite_list_import_exists_message">די פּלייליסט "%1$s" עקסיסטירט שוין. צי ווילט איר זי פֿאַרבײַטן אָדער אימפּאָרטירן ווי אַ נײַע קאָפּיע?</string>
+    <string name="favorite_list_import_exists_title">פּלייליסט עקסיסטירט שוין</string>
+    <string name="favorite_list_import_target_message">%1$d סטאַנציעס געפֿונען. אימפּאָרטירן אין אַלע פֿאַוואָריטן אָדער ווי אַ נײַע פּלייליסט?</string>
+    <string name="favorite_list_imported_default_name">אימפּאָרטירטע פּלייליסט</string>
+    <string name="notify_playlist_imported">"%1$s" אימפּאָרטירט (%2$d סטאַנציעס)</string>
+    <string name="action_shuffle_play">שפּילן צופֿעליקע סטאַנציע</string>
+    <string name="radio_browser_unreachable">radio-browser.info איז איצט נישט דערגרייכלעך</string>
+    <string name="settings_show_scroll_buttons">מעגילע נאַוויגאַציע קנעפּלעך</string>
+    <string name="settings_show_scroll_buttons_desc">ווײַזן קנעפּלעך פֿאַר שנעל סקראָלן אַרויף און אַראָפּ אין דער רעכטער אונטערשטער נאַוויגאַציע באַר</string>
+    <string name="settings_show_shuffle_button">מיש-קנעפּל</string>
+    <string name="settings_show_shuffle_button_desc">ווײַזן קנעפּל פֿאַר שפּילן אַ צופֿעליקע סטאַנציע אין דער רעכטער אונטערשטער נאַוויגאַציע באַר</string>
+    <string name="accessibility_recording_status_open_details">ווײַזן רעקאָרדינג-דעטאַלן</string>
+    <string name="action_schedule_recording">פּלאַנירן רעקאָרדינג</string>
+    <string name="dialog_replace_recording_remaining_info">איצטיקע רעקאָרדינג: %1$s</string>
+    <string name="recording_end_tomorrow">מאָרגן, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">מאָרגן (%1$s), %2$s</string>
+    <string name="recording_ends_at">ענדיקט זיך %1$s</string>
+    <string name="recording_ends_at_remaining">ענדיקט זיך %1$s (%2$s פֿאַרבליבן)</string>
+    <string name="recording_failed">רעקאָרדינג נישט געלונגען</string>
+    <string name="recording_failed_missed">געפּלאַנטע צײַט פֿאַרפּאַסט</string>
+    <string name="recording_remaining">%1$s פֿאַרבליבן</string>
+    <string name="recording_status_elapsed">פֿאַרגאַנגען: %1$s</string>
+    <string name="recording_status_ends_at">ענדיקט זיך: %1$s</string>
+    <string name="recording_status_remaining">פֿאַרבליבן: %1$s</string>
+    <string name="recording_status_size">גרייס: %1$s</string>
+    <string name="recording_status_unlimited_detail">ביז מען שטעלט עס אָפּ מאַנועל</string>
+    <string name="recording_switching_notification">גרייט צו געפּלאַנטע רעקאָרדינג: %1$s</string>
+    <string name="schedule_recording_battery_message">באַטעריע-אָפּטימיזאַציע קען אָפּשטעלן געפּלאַנטע רעקאָרדינגס ווען דער טעלעפֿאָן איז פֿאַרשפּאַרט. שטעלט RadiOtter אויף „אָן באַגרענעצונג“ אין די באַטעריע-אײַנשטעלונגען פֿאַר פֿאַרלעסלעכן הינטערגרונט-רעקאָרדינג.</string>
+    <string name="schedule_recording_battery_title">הינטערגרונט-באַטעריע באַגרענעצונג אַקטיוו</string>
+    <string name="schedule_recording_cancelled">געפּלאַנטע רעקאָרדינג אָפּגערופֿן</string>
+    <string name="action_choose_station">אויסקלײַבן סטאַנציע</string>
+    <string name="label_duration_summary">געדויער: %1$s</string>
+    <string name="label_end_time">סוף-צײַט</string>
+    <string name="schedule_recording_error_duration_long">רעקאָרדינג מעג נישט זײַן לענגער פֿון 24 שעה.</string>
+    <string name="schedule_recording_error_duration_short">רעקאָרדינג מוז דויערן לפּחות 1 מינוט.</string>
+    <string name="schedule_recording_error_failed">מען האָט נישט געקענט פּלאַנירן רעקאָרדינג.</string>
+    <string name="schedule_recording_error_no_station">ביטע קלייבט פֿריער אויס אַ סטאַנציע.</string>
+    <string name="schedule_recording_error_past_time">אָנהייב-צײַט מוז זײַן אין דער צוקונפֿט.</string>
+    <string name="schedule_recording_next_day_note">ענדיקט זיך דעם נעקסטן טאָג (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">קיין סטאַנציע נישט אויסגעקליבן</string>
+    <string name="schedule_recording_no_stations_available">קיין באַליבטע אָדער לעצטע סטאַנציעס זענען נישט פֿאַראַן. שפּילט אָדער באַשטערנט פֿריער אַ סטאַנציע.</string>
+    <string name="schedule_recording_permission_message">כּדי אָנצוהייבן רעקאָרדינגס אין דער פּינקטלעכער געפּלאַנטער צײַט, דערלויבט פּינקטלעכע אַלאַרמען פֿאַר RadiOtter אין די סיסטעם-אײַנשטעלונגען.</string>
+    <string name="schedule_recording_permission_title">פּינקטלעכע אַלאַרם-דערלויבעניש פֿאָדערט זיך</string>
+    <string name="schedule_recording_saved">רעקאָרדינג געפּלאַנט: %1$s (%2$s)</string>
+    <string name="label_start_time">אָנהייב-צײַט</string>
+    <string name="label_station">סטאַנציע</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">איבערגיין צום זייגער-ציפֿערבלעט</string>
+    <string name="schedule_recording_time_picker_switch_to_input">איבערגיין צו קלאַוויאַטור-אַרײַנגאַנג</string>
+    <string name="schedule_recording_upcoming_title">געפּלאַנטע רעקאָרדינגס</string>
+    <string name="accessibility_date_disabled_repeat">דאַטע איז פֿאַרקריפּלט ווײַל איבערחזרן איז אַקטיוו</string>
+    <string name="action_add_alarm">צוגעבן אַלאַרם</string>
+    <string name="action_alarm">אַלאַרם</string>
+    <string name="label_duration">געדויער</string>
+    <string name="label_hours">שעהן</string>
+    <string name="label_minutes">מינוטן</string>
+    <string name="label_play_audio">שפּילן אַודיאָ</string>
+    <string name="label_start_date">אָנהייב-דאַטע</string>
+    <string name="alarm_fallback_tone_message">נישט געקענט שפּילן די סטאַנציע. אַלאַרם-טאָן שפּילט.</string>
+    <string name="settings_skip_queue_after_restart">פֿריִערדיק/ווײַטער נאָך ריסטאַרט</string>
+    <string name="settings_skip_queue_history">שפּיל-היסטאָריע (קלאַסיש)</string>
+    <string name="settings_skip_queue_source">ליסטע פֿון וועלכער די סטאַנציע איז געשפּילט געוואָרן</string>
+    <string name="action_audio_output">אַודיאָ-אַרויסגאַנג</string>
+    <string name="action_exit_fullscreen">פֿאַרלאָזן פֿולשטענדיקן עקראַן</string>
+    <string name="action_fullscreen_cover">פֿולשטענדיקער עקראַן-דעקל</string>
+    <string name="action_open_in_new_window">עפֿענען אין אַ נײַעם פֿענצטער</string>
+    <string name="audio_output_open_system_settings">Bluetooth- און אַודיאָ-אײַנשטעלונגען</string>
+    <string name="drc_mode_gentle">באַלאַנסט</string>
+    <string name="drc_mode_gentle_desc">מעסיקע קאָמפּרעסיע פֿאַר טעגלעכן הערן</string>
+    <string name="drc_mode_night">נאַכט-מאָדוס</string>
+    <string name="drc_mode_night_desc">שטאַרקע קאָמפּרעסיע קעגן פּלוצעמדיקע הויכע שפּרונגען</string>
+    <string name="drc_mode_off">אויס</string>
+    <string name="drc_mode_off_desc">פֿולער אָריגינעלער דינאַמישער פֿאַרנעם</string>
+    <string name="drc_not_supported">דינאַמישער פֿאַרנעם-קאָמפּרעסיע ווערט נישט געשטיצט אויף דעם מכשיר</string>
+    <string name="drc_station_use_global">ניצן גלאָבאַלע אײַנשטעלונג</string>
+    <string name="drc_station_use_global_summary">גלאָבאַל: %1$s</string>
+    <string name="settings_drc_desc">גלײַכט אויס פּלוצעמדיקע הילכיקייט-שפּרונגען (למשל הויכע רעקלאַמעס בײַ שטילע פּראָגראַמען)</string>
+    <string name="settings_drc_title">דינאַמישער פֿאַרנעם-קאָמפּרעסיע</string>
+    <string name="label_high">הויך</string>
+    <string name="label_low">נידעריק</string>
+    <string name="label_medium">מיטל</string>
+    <string name="label_sensitivity">סענסיטיוויטי</string>
+    <string name="settings_shake_title">שאָקלען-געסט</string>
+    <string name="shake_action_next">נעקסטע סטאַנציע</string>
+    <string name="shake_action_next_desc">איבערהיפּן צו דער נעקסטער סטאַנציע אין דער איצטיקער ליסטע</string>
+    <string name="shake_action_off">אויס</string>
+    <string name="shake_action_random">צופֿעליקע סטאַנציע</string>
+    <string name="shake_action_random_desc">שפּילן אַ צופֿעליקע סטאַנציע (אויך נוצלעך פֿאַר גיך בלעטערן מיט TalkBack)</string>
+    <string name="shake_haptic_feedback">האַפּטישער פֿידבעק</string>
+    <string name="shake_haptic_feedback_desc">קורצע וויבראַציע ווען מע דערקענט אַ שאָקלען</string>
+    <string name="shake_ignore_while_recording">איגנאָרירן בײַם רעקאָרדירן</string>
+    <string name="shake_ignore_while_recording_desc">פֿאַרהיט צופֿעליקע סטאַנציע-ענדערונגען בײַ אַן אַקטיווער רעקאָרדינג</string>
+    <string name="shake_ignored_recording_active">שאָקלען איגנאָרירט בײַם רעקאָרדירן</string>
+    <string name="shake_random_source_all_stations">אַלע סטאַנציעס</string>
+    <string name="shake_random_source_all_stations_desc">שטענדיק אויסקלײַבן צופֿעליק פֿון דער גאַנצער סטאַנציע-דאַטנבאַזע</string>
+    <string name="shake_random_source_current_list">איצטיקע ליסטע</string>
+    <string name="shake_random_source_current_list_desc">אויסקלײַבן פֿון אַקטיווע באַליבטע, פּלייליסט, פֿילטער, זוכן אָדער פֿולער דאַטנבאַזע</string>
+    <string name="shake_scope_background_short">הינטערגרונט</string>
+    <string name="shake_section_action">אַקציע</string>
+    <string name="shake_section_options">אָפּציעס</string>
+    <string name="shake_section_random_source">מקור פֿון צופֿעליקער סטאַנציע</string>
+    <string name="shake_sensitivity_high_desc">רעאַגירט אויף אַ מילדערן שאָקלען</string>
+    <string name="shake_sensitivity_low_desc">פֿאָדערט אַ פֿעסטערן שאָקלען</string>
+    <string name="shake_sensitivity_medium_desc">באַלאַנסירטע שאָקל-דעטעקציע</string>
+    <string name="shake_work_in_background">אויך אין הינטערגרונט / עקראַן אויס</string>
+    <string name="shake_work_in_background_desc">אַקטיוו אין הינטערגרונט בלויז ווען עס שפּילט</string>
+</resources>

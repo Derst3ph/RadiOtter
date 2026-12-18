@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Όνομα</string>
+    <string name="detail_tags">Ετικέτες</string>
+    <string name="detail_country">Χώρα</string>
+    <string name="detail_create_shortcut">Προσθήκη στην αρχική οθόνη</string>
+    <string name="detail_language">Γλώσσα</string>
+    <string name="detail_weblink">Διαδικτυακός δεσμός</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Αναπαραγωγή</string>
+    <string name="detail_pause">Παύση</string>
+    <string name="detail_stop">Διακοπή</string>
+    <string name="detail_share">Κοινή Χρήση</string>
+    <string name="detail_play_in_AMARadio">Αναπαραγωγή στο RadiOtter</string>
+
+    <string name="action_links">Σύνδεσμοι</string>
+    <string name="action_homepage">Αρχική σελίδα</string>
+    <string name="action_favorite">Αγαπημένο</string>
+    <string name="action_starred_add">Προσθήκη στα αγαπημένα</string>
+    <string name="action_starred_remove">Αφαίρεση από τα αγαπημένα</string>
+
+    <string name="action_station_visit_website">Επίσκεψη στον Ιστότοπο</string>
+    <string name="action_station_copy_stream_url">Αντιγραφή της Διεύθυνσης URL της Ροής</string>
+    <string name="action_station_share">Κοινή Χρήση</string>
+
+    <string name="action_local">Τοπικοί</string>
+    <string name="action_skip_to_next">Επόμενο</string>
+    <string name="action_pause">Παύση</string>
+    <string name="action_skip_to_previous">Προηγούμενο</string>
+    <string name="action_resume">Συνέχιση</string>
+    <string name="action_stop">Διακοπή</string>
+    <string name="action_search">Αναζήτηση</string>
+    <string name="action_delete">Διαγραφή</string>
+    <string name="action_delete_history">Διαγραφή ιστορικού</string>
+    <string name="action_delete_favorites">Διαγραφή αγαπημένων</string>
+    <string name="action_delete_stream_history">Εκκαθάριση ιστορικού κομματιών</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Ακύρωση</string>
+    <string name="action_top_click">Περισσότερα Κλικ</string>
+    <string name="action_toggle_view">Εναλλαγή προβολής</string>
+    <string name="action_top_vote">Καλύτερη Βαθμολογία</string>
+    <string name="action_changed_lately">Πρόσφατα Αλλαγμένα</string>
+    <string name="action_currently_playing">Παίζουν</string>
+    <string name="action_tags">Ετικέτες</string>
+    <string name="action_countries">Χώρες/Περιοχές</string>
+    <string name="action_languages">Γλώσσες</string>
+    <string name="action_edit">Επεξεργασία</string>
+    <string name="action_copy_info">Αντιγραφή Πληροφοριών</string>
+    <string name="action_rename_tab">Μετονομασία καρτέλας</string>
+    <string name="error_filter_name_required">Παρακαλούμε εισαγάγετε πρώτα ένα όνομα για αυτήν την καρτέλα φίλτρου</string>
+    <string name="confirm_delete_filter_tab">Είστε σίγουροι ότι θέλετε να διαγράψετε το φίλτρο \"%1$s\";</string>
+    <string name="filter_empty_title">Δημιουργήστε τη δική σας ροή ραδιοφωνικών σταθμών</string>
+    <string name="filter_empty_desc">Δημιουργήστε μια εξατομικευμένη προβολή συνδυάζοντας πολλαπλά κριτήρια. Μπορείτε να περιορίσετε την αναζήτησή σας χρησιμοποιώντας:</string>
+    <string name="filter_empty_filter_by">Φιλτράρισμα κατά</string>
+    <string name="filter_empty_filter_desc">Χώρα, Όνομα ραδιοφωνικού σταθμού, Ετικέτες ή Γλώσσα</string>
+    <string name="filter_empty_sort_by">Ταξινόμηση κατά</string>
+    <string name="filter_empty_sort_desc">Κλικ, Αλφάβητο, Ψήφοι ή Τελευταία αλλαγή</string>
+    <string name="filter_empty_hint">Πληκτρολογήστε ένα όνομα στο παραπάνω πεδίο για να αποθηκεύσετε αυτήν την προσαρμοσμένη προβολή!</string>
+    <string name="error_station_load">Αδυναμία σύνδεσης στο ραδιοφωνικό σταθμό</string>
+    <string name="error_list_update">Αδυναμία σύνδεσης στον διακομιστή Radio-Browser</string>
+
+    <string name="error_no_connection">Δεν υπάρχει διαθέσιμη σύνδεση στο διαδίκτυο</string>
+    <string name="warning_volume_zero">Η ένταση είναι στο μηδέν. Μπορεί να μην ακούσετε τίποτα.</string>
+
+    <string name="share_action">Μοίρασμα συνδέσμου ραδιοφωνικού σταθμού με&#8230;</string>
+
+    <string name="nav_item_stations">Ραδιοφωνικοί σταθμοί</string>
+    <string name="nav_item_starred">Αγαπημένα</string>
+    <string name="nav_item_history">Ιστορικό</string>
+    <string name="nav_item_settings">Ρυθμίσεις</string>
+
+    <string name="about_version">Έκδοση: %1$s</string>
+    <string name="detail_star">Προσθήκη στα αγαπημένα</string>
+    <string name="detail_unstar">Αφαίρεση από τα αγαπημένα</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Φόρτωση&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">Χρονοδιακόπτης ύπνου: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Διακοπή αναπαραγωγής μετά το επιλεγμένο λεπτό</string>
+    <string name="sleep_timer_apply">Εφαρμογή</string>
+    <string name="sleep_timer_clear">Εκκαθάριση</string>
+    <string name="nav_item_add_sleep">Χρονοδιακόπτης ύπνου</string>
+
+    <string name="nav_item_save_playlist">Εξαγωγή αγαπημένων ως λίστα αναπαραγωγής</string>
+    <string name="nav_item_load_playlist">Εισαγωγή αγαπημένων από λίστα αναπαραγωγής</string>
+    <string name="nav_item_save_history_playlist">Εξαγωγή ιστορικού ως λίστα αναπαραγωγής</string>
+    <string name="confirm_overwrite_file">Αντικατάσταση του αρχείου;</string>
+    <string name="dialog_hint_file_name">Εισαγάγετε το όνομα του αρχείου</string>
+    <string name="error_empty_field">Αυτό το πεδίο είναι υποχρεωτικό</string>
+    <string name="error_invalid_file_name">Μη έγκυρο όνομα αρχείου</string>
+    <string name="label_button_cancel">Ακύρωση</string>
+    <string name="label_button_overwrite">Αντικατάσταση</string>
+    <string name="notify_load_playlist_nok">Αδυναμία εισαγωγής λίστας αναπαραγωγής</string>
+    <string name="notify_load_playlist_now">Εισαγωγή λίστας αναπαραγωγής, παρακαλώ περιμένετε…</string>
+    <string name="notify_load_playlist_ok">Εισήχθησαν %1$d σταθμοί</string>
+    <string name="notify_save_playlist_nok">Αδυναμία εξαγωγής λίστας αναπαραγωγής</string>
+    <string name="notify_save_playlist_now">Εξαγωγή λίστας αναπαραγωγής, παρακαλώ περιμένετε…</string>
+    <string name="notify_save_playlist_ok">Η λίστα αναπαραγωγής εξήχθη με επιτυχία</string>
+    <string name="notify_sync_list_deleted_entries">%1$d από %2$d τοπικούς σταθμούς στη λίστα σημειώθηκαν ως ανύπαρκτοι στον διακομιστή</string>
+
+    <string name="searchpreference_clear_history">Εκκαθάριση ιστορικού</string>
+    <string name="searchpreference_no_results">Δεν βρέθηκαν αποτελέσματα</string>
+    <string name="searchpreference_search">Αναζήτηση&#8230;</string>
+    <string name="settings_appearance">Εμφάνιση</string>
+    <string name="settings_theme_selection_title">Θέμα</string>
+    <string name="theme_light">Φωτεινό</string>
+    <string name="theme_dark">Σκοτεινό</string>
+    <string name="theme_system">Ακολούθηση συστήματος</string>
+    <string name="settings_compact_style">Συμπαγής λειτουργία</string>
+    <string name="settings_compact_style_desc_off">Μεγάλο εικονίδιο με λεπτομέρειες ραδιοφωνικού σταθμού</string>
+    <string name="settings_compact_style_desc_on">Μικρό εικονίδιο χωρίς λεπτομέρειες ραδιοφωνικού σταθμού</string>
+    <string name="settings_bottom_navigation">Πλοήγηση στο κάτω μέρος</string>
+    <string name="settings_ui_scale">Κλίμακα UI</string>
+    <string name="settings_language">Γλώσσα</string>
+    <string name="ui_scale_compact">Συμπαγής</string>
+    <string name="ui_scale_standard">Πρότυπο συστήματος</string>
+    <string name="ui_scale_large">Μεγάλο</string>
+    <string name="ui_scale_extra_large">Πολύ μεγάλο</string>
+
+    <string name="settings_interaction">Αλληλεπίδραση</string>
+    <string name="settings_single_use_tags">Εμφάνιση σπάνιων ετικετών</string>
+    <string name="settings_single_use_tags_desc_off">Σπάνια χρησιμοποιούμενες ετικέτες δεν θα εμφανίζονται</string>
+    <string name="settings_single_use_tags_desc_on">Σπάνια χρησιμοποιούμενες ετικέτες θα εμφανίζονται</string>
+
+    <string name="settings_show_broken">Μη λειτουργικοί ραδιοφωνικοί σταθμοί</string>
+    <string name="settings_show_broken_on">Εμφάνιση μη λειτουργικών ραδιοφωνικών σταθμών σε λίστες</string>
+    <string name="settings_show_broken_off">Απόκρυψη μη λειτουργικών ραδιοφωνικών σταθμών σε λίστες</string>
+
+    <string name="settings_startup_behaviour">Συμπεριφορά έναρξης</string>
+    <string name="action_grid_view">Προβολή πλέγματος</string>
+    <string name="action_list_view">Προβολή λίστας</string>
+
+    <string name="startup_action_title">Ενέργεια έναρξης</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Εμφάνιση όλων των ραδιοφωνικών σταθμών</string>
+    <string name="startup_show_favorites">Εμφάνιση αγαπημένων</string>
+    <string name="startup_show_history">Εμφάνιση ιστορικού</string>
+    <string name="startup_show_last_view">Τελευταία προβολή</string>
+
+    <string name="settings_load_icons">Εμφάνιση εικονιδίων ραδιοφωνικών σταθμών</string>
+    <string name="settings_load_icons_on">Θα γίνεται λήψη εικονιδίων</string>
+    <string name="settings_load_icons_off">Δεν θα γίνεται λήψη εικονιδίων</string>
+
+    <string name="settings_auto_favorite">Αυτόματα αγαπημένα</string>
+    <string name="settings_auto_favorite_on">Αυτόματη προσθήκη ραδιοφωνικών σταθμών στα αγαπημένα κατά την αναπαραγωγή</string>
+    <string name="settings_auto_favorite_off">Όχι αυτόματη προσθήκη ραδιοφωνικών σταθμών στα αγαπημένα κατά την αναπαραγωγή</string>
+
+    <string name="settings_play">Αναπαραγωγός</string>
+    <string name="settings_auto_play_on_startup">Αυτόματη αναπαραγωγή</string>
+    <string name="settings_auto_play_on_startup_on">Αναπαραγωγή τελευταίου ραδιοφωνικού σταθμού κατά την έναρξη</string>
+    <string name="settings_auto_play_on_startup_off">Όχι αναπαραγωγή τελευταίου ραδιοφωνικού σταθμού κατά την έναρξη</string>
+    <string name="settings_auto_off_on_startup">Αυτόματη διακοπή</string>
+    <string name="settings_auto_off_on_startup_on">Χρήση χρονοδιακόπτη αυτόματης διακοπής με την αυτόματη αναπαραγωγή</string>
+    <string name="settings_auto_off_on_startup_off">Όχι χρήση χρονοδιακόπτη αυτόματης διακοπής με την αυτόματη αναπαραγωγή</string>
+    <string name="settings_auto_off_sleep_timer">Χρονοδιακόπτης αυτόματης διακοπής</string>
+    <string name="settings_auto_off_sleep_timer_desc">Διακοπή αναπαραγωγής μετά από %1$s λεπτά</string>
+    <string name="settings_play_external">Ενεργοποίηση εξωτερικού αναπαραγωγού</string>
+    <string name="settings_play_external_desc_on">Αναπαραγωγή ραδιοφωνικών σταθμών με εξωτερικό αναπαραγωγό</string>
+    <string name="settings_play_external_desc_off">Αναπαραγωγή ραδιοφωνικών σταθμών με το RadiOtter</string>
+    <string name="settings_equalizer">Ισοσταθμιστής</string>
+
+    <string name="settings_connectivity">Συνδεσιμότητα</string>
+    <string name="settings_connect_timeout">Λήξη σύνδεσης</string>
+    <string name="settings_read_timeout">Λήξη ανάγνωσης</string>
+    <string name="settings_resume_timeout">Λήξη συνέχισης</string>
+    <string name="settings_retry_timeout">Λήξη επαναπροσπάθειας</string>
+    <string name="settings_retry_delay">Καθυστέρηση επανασύνδεσης</string>
+    <string name="settings_proxy">Proxy</string>
+    <string name="settings_proxy_login">Όνομα χρήστη</string>
+    <string name="settings_proxy_password">Κωδικός πρόσβασης</string>
+    <string name="settings_proxy_action_test">Δοκιμή</string>
+    <string name="settings_proxy_working">Επιτυχής σύνδεση στο %s</string>
+    <string name="settings_proxy_not_working">Αποτυχία σύνδεσης στο %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">Οι τιμές που δώσατε για το proxy δεν είναι έγκυρες</string>
+    <string name="ignore_proxy_settings_invalid">Αγνόηση μη έγκυρων ρυθμίσεων proxy</string>
+    <string name="settings_seconds_format">%d δευτερόλεπτα</string>
+    <string name="settings_milliseconds_format">%d χιλιοστά του δευτερολέπτου</string>
+
+    <string name="settings_pause_when_noisy">Παύση κατά την αποσύνδεση ακουστικών</string>
+
+    <string name="settings_auto_resume_do_not_resume">Όχι συνέχιση</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Συνέχιση σε ενσύρματη σύνδεση</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Συνέχιση αναπαραγωγής κατά τη σύνδεση ενσύρματων ακουστικών</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Συνέχιση σε σύνδεση Bluetooth</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Συνέχιση αναπαραγωγής κατά τη σύνδεση συσκευής Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">Συνέχιση σε οποιαδήποτε σύνδεση</string>
+
+    <string name="settings_warn_no_wifi">Προειδοποίηση απουσίας Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">Προειδοποίηση κατά την αναπαραγωγή χωρίς σύνδεση Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">Καμία προειδοποίηση κατά την αναπαραγωγή χωρίς σύνδεση Wi-Fi</string>
+
+    <string name="notify_pre_play">Σύνδεση</string>
+    <string name="notify_play">Αναπαραγωγή</string>
+    <string name="notify_paused">Παύση</string>
+    <string name="notify_metered_connection">Σύνδεση με χρέωση</string>
+
+    <string name="notify_starred">Ο ραδιοφωνικός σταθμός προστέθηκε στα αγαπημένα</string>
+    <string name="notify_autostarred">Ο ραδιοφωνικός σταθμός προστέθηκε αυτόματα στα αγαπημένα</string>
+    <string name="notify_unstarred">Ο ραδιοφωνικός σταθμός αφαιρέθηκε από τα αγαπημένα</string>
+    <string name="notify_deleted_favorites">Τα αγαπημένα διαγράφηκαν</string>
+    <string name="notify_deleted_history">Το ιστορικό διαγράφηκε</string>
+
+    <string name="notify_open_link_failure">Δεν βρέθηκε εφαρμογή για το άνοιγμα του συνδέσμου</string>
+
+    <string name="notify_station_removed_from_list">1 Αφαιρέθηκε</string>
+    <string name="action_station_removed_from_list_undo">ΑΝΑΙΡΕΣΗ</string>
+
+    <string name="alert_delete_history">Θέλετε πραγματικά να διαγράψετε το ιστορικό;</string>
+    <string name="alert_delete_favorites">Θέλετε πραγματικά να διαγράψετε όλα τα αγαπημένα;</string>
+    <string name="yes">Ναι</string>
+    <string name="no">Όχι</string>
+
+    <string name="alert_select_player">Παρακαλώ επιλέξτε έναν αναπαραγωγό</string>
+    <string name="alert_select_player_name">Όνομα</string>
+    <string name="hostname">Διεύθυνση διακομιστή</string>
+    <string name="port">Θύρα δικτύου</string>
+
+    <string name="alert_press_back_to_exit">Πιέστε πίσω άλλη μια φορά για έξοδο</string>
+
+    <string name="error_stream_url">Πρόβλημα URL ροής</string>
+    <string name="error_caching_stream">Πρόβλημα προσωρινής αποθήκευσης ροής</string>
+    <string name="error_play_stream">Αδυναμία αναπαραγωγής ροής</string>
+    <string name="error_stream_reconnect_timeout">Αδυναμία επανασύνδεσης στη ροή: λήξη χρόνου</string>
+    <string name="warning_no_network_trying_resume">Δεν υπάρχει σύνδεση δικτύου. Προσπάθεια συνέχισης όταν επανέλθει η σύνδεση.</string>
+    <string name="giving_up_resume">Εγκατάλειψη προσπάθειας συνέχισης αναπαραγωγής</string>
+
+    <string name="error_grant_audiofocus">Το αίτημα για εστίαση ήχου δεν παραχωρήθηκε από το σύστημα</string>
+
+    <string name="error_no_equalizer_found">Δεν βρέθηκε εφαρμογή ισοσταθμιστή</string>
+
+    <string name="player_info_status">Κατάσταση:&#160;</string>
+    <string name="player_info_status_stopped">σταματημένο</string>
+    <string name="player_info_status_playing">αναπαραγωγή</string>
+    <string name="player_info_transferred">Μεταφέρθηκαν δεδομένα: %1$s</string>
+
+    <string name="tab_player_art">Εξώφυλλο άλμπουμ</string>
+    <string name="tab_player_info">Πληροφορίες</string>
+    <string name="tab_player_history">Ιστορικό κομματιών</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">ΧΑΛΑΣΜΕΝΟ</string>
+    <string name="station_detail_deleted_on_server">ΔΙΑΓΡΑΦΗΚΕ</string>
+
+    <string name="station_details_clicks">%1$d κλικ</string>
+    <string name="station_details_votes">%1$d ψήφοι</string>
+
+    <string name="image_button_disable">Απενεργοποίηση</string>
+    <string name="image_button_delete">Διαγραφή</string>
+    <string name="image_button_more">Περισσότερα</string>
+    <string name="image_button_less">Λιγότερα</string>
+    <string name="image_button_repeat">Επανάληψη</string>
+    <string name="image_button_dont_repeat">Όχι επανάληψη</string>
+    <string name="icon_click_trend_decreasing">Η δημοτικότητα μειώνεται</string>
+    <string name="icon_click_trend_increasing">Η δημοτικότητα αυξάνεται</string>
+    <string name="icon_click_trend_stable">Σταθερή δημοτικότητα</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% χωρίς διαφημίσεις &amp; Ιδιωτικό</string>
+
+    <string name="action_play_in_external">Αναπαραγωγή σε εξωτερικό αναπαραγωγό</string>
+    <string name="action_choose_external_player">Επιλέξτε εξωτερικό αναπαραγωγό</string>
+
+    <string name="settings_disable_battery_optimization">Αναπαραγωγή στο παρασκήνιο</string>
+    <string name="settings_ignore_battery_optimization_summary_on">Η βελτιστοποίηση μπαταρίας αγνοείται, το RadiOtter θα πρέπει πάντα να μπορεί να ανακτά την εστίαση μετά από απώλεια.</string>
+    <string name="settings_ignore_battery_optimization_summary_off">Η βελτιστοποίηση μπαταρίας είναι ενεργοποιημένη, το RadiOtter ενδέχεται να μην μπορεί να ανακτήσει την εστίαση εάν βρίσκεται στο παρασκήνιο.</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Άλλα</string>
+    <string name="settings_rate_app">Αξιολογήστε το RadiOtter</string>
+    <string name="settings_rate_app_summary">Αν σας αρέσει η εφαρμογή, αφήστε μια κριτική στο Play Store!</string>
+    <string name="settings_statistics">Στατιστικά</string>
+    <string name="settings_about">Σχετικά με το RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">Μετάβαση στο επόμενο</string>
+    <string name="description_btn_skip_to_previous">Μετάβαση στο προηγούμενο</string>
+
+    <string-array name="weekdays">
+        <item>Κ</item>
+        <item>Δ</item>
+        <item>Τ</item>
+        <item>Τ</item>
+        <item>Π</item>
+        <item>Π</item>
+        <item>Σ</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Το URL της ροής αντιγράφηκε με επιτυχία</string>
+    <string name="notify_track_info_copied">Οι πληροφορίες του κομματιού αντιγράφηκαν με επιτυχία</string>
+
+    <string-array name="actions_station_link">
+        <item>Επίσκεψη στον ιστότοπο</item>
+        <item>Αντιγραφή URL ροής</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Ανιχνεύθηκε σύνδεση με χρέωση</string>
+    <string name="alert_metered_connection_message">Η σύνδεση με χρέωση ενδέχεται να επιφέρει πρόσθετες χρεώσεις, πιέστε \'OK\' για συνέχεια.</string>
+    <string name="nav_item_statistics">Στατιστικά</string>
+    <string name="nav_item_about">Σχετικά</string>
+    <string name="refresh">Ανανέωση</string>
+    <string name="action_filter">Φίλτρο</string>
+    <string name="filter_country">Χώρα</string>
+    <string name="filter_tag">Ετικέτα</string>
+    <string name="filter_language">Γλώσσα</string>
+    <string name="filter_sort_by">Ταξινόμηση κατά</string>
+    <string name="filter_reverse">Αντίστροφη σειρά</string>
+    <string name="filter_apply">Εφαρμογή Φίλτρου</string>
+    <string name="sort_name">Όνομα</string>
+    <string name="sort_votes">Ψήφοι</string>
+    <string name="sort_clicks">Κλικ</string>
+    <string name="sort_lastchange">Τελευταία Αλλαγή</string>
+    <string name="filter_select_country">Επιλέξτε Χώρα</string>
+    <string name="filter_select_language">Επιλέξτε Γλώσσα</string>
+    <string name="filter_type_tag">Πληκτρολογήστε ετικέτα&#8230;</string>
+    <string name="filter_tap_to_configure">Πατήστε για διαμόρφωση</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Λογότυπο ραδιοφωνικού σταθμού</string>
+    <string name="accessibility_favorite_selected">Αγαπημένο, επιλεγμένο</string>
+    <string name="accessibility_favorite_not_selected">Αγαπημένο, μη επιλεγμένο</string>
+    <string name="accessibility_category_icon">Εικονίδιο κατηγορίας</string>
+    <string name="accessibility_playing">Αναπαράγεται τώρα</string>
+    <string name="accessibility_menu">Άνοιγμα μενού</string>
+    <string name="accessibility_search_back">Κλείσιμο αναζήτησης</string>
+    <string name="accessibility_filter_reverse">Αντιστροφή σειράς ταξινόμησης</string>
+    <string name="accessibility_clear_text">Καθαρισμός κειμένου</string>
+    <string name="accessibility_back">Πίσω</string>
+    <string name="accessibility_configure">Διαμόρφωση</string>
+    <string name="accessibility_close">Κλείσιμο</string>
+    <string name="accessibility_add_filter">Προσθήκη φίλτρου</string>
+    <string name="accessibility_station_options">Επιλογές ραδιοφωνικού σταθμού</string>
+    <string name="not_applicable">Δ/Υ</string>
+    <string name="accessibility_station_description">Σταθμός: %1$s, Γλώσσα: %2$s, Ετικέτες: %3$s</string>
+
+    <string name="error_no_file_manager">Δεν ήταν δυνατή η εύρεση διαχειριστή αρχείων συστήματος. Βεβαιωθείτε ότι έχει εγκατασταθεί και ενεργοποιηθεί ένας εξερευνητής αρχείων.</string>
+    <string name="error_no_browser">Δεν ήταν δυνατή η εύρεση προγράμματος περιήγησης ιστού. Εγκαταστήστε ένα πρόγραμμα περιήγησης για να ανοίξετε αυτόν τον σύνδεσμο.</string>
+    <string name="error_no_homepage">Δεν υπάρχει διαθέσιμη αρχική σελίδα για αυτόν τον σταθμό</string>
+    <string name="label_custom">Προσαρμοσμένα</string>
+    <string name="action_add_custom">Προσθήκη προσαρμοσμένου ραδιοφωνικού σταθμού</string>
+    <string name="station_name">Όνομα ραδιοφωνικού σταθμού</string>
+    <string name="stream_url">URL ροής</string>
+    <string name="favicon_url">URL λογότυπου σταθμού (Favicon)</string>
+    <string name="select_image">Επιλέξτε Εικόνα</string>
+    <string name="error_invalid_url">Εισαγάγετε μια έγκυρη διεύθυνση URL</string>
+    <string name="action_save">Αποθήκευση</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Γρήγορα χειριστήρια αναπαραγωγής</string>
+    <string name="widget_description_full">Αναπαραγωγή και λίστα ραδιοφωνικών σταθμών</string>
+
+    <string name="settings_auto_db_update">Συγχρονισμός δεδομένων παρασκηνίου</string>
+    <string name="settings_auto_db_update_desc">Αυτόματη ενημέρωση βάσης δεδομένων σταθμών μέσω Radio-Browser API (συνιστάται).</string>
+    <string name="settings_station_click_counter">Μετρητής κλικ ραδιοφωνικού σταθμού</string>
+    <string name="settings_station_click_counter_desc">Υποστήριξη στατιστικών του Radio-Browser με ανώνυμη κοινή χρήση συμβάντων αναπαραγωγής.</string>
+    <string name="settings_rate_app_github">Απολαμβάνετε το RadiOtter;</string>
+    <string name="settings_rate_app_github_summary">Αφήστε ένα αστέρι στο GitHub! Βοηθά άλλους να ανακαλύψουν την εφαρμογή και υποστηρίζει μελλοντική ανάπτυξη.</string>
+
+    <string name="settings_remove_notification_on_stop">Κατάργηση ειδοποίησης κατά τη διακοπή</string>
+    <string name="settings_remove_notification_on_stop_desc">Αυτόματη απόρριψη της ειδοποίησης πολυμέσων όταν η αναπαραγωγή διακόπτεται</string>
+    <string name="settings_auto_resume_audio_focus">Συνέχιση μετά από απώλεια εστίασης ήχου</string>
+    <string name="settings_auto_resume_audio_focus_desc">Αυτόματη συνέχιση της αναπαραγωγής μετά από τηλεφωνικές κλήσεις, ξυπνητήρια ή άλλες στάσεις ήχου</string>
+
+    <string name="settings_backup_restore">Δημιουργία &amp; επαναφορά αντίγραφων ασφαλείας</string>
+    <string name="settings_export_backup">Δημιουργία πλήρους αντιγράφου ασφαλείας (ZIP)</string>
+    <string name="settings_export_backup_desc">Αποθηκεύει όλα τα αγαπημένα, τους προσαρμοσμένους σταθμούς και τα εικονίδια σε ένα αρχείο ZIP</string>
+    <string name="settings_import_backup">Επαναφορά αντιγράφου ασφαλείας (ZIP)</string>
+    <string name="settings_import_backup_desc">Επαναφέρει τα αγαπημένα και τους προσαρμοσμένους σταθμούς από ένα αρχείο ZIP</string>
+    <string name="backup_export_success">Το αντίγραφο ασφαλείας αποθηκεύτηκε με επιτυχία</string>
+    <string name="backup_export_error">Αποτυχία αποθήκευσης αντιγράφου ασφαλείας</string>
+    <string name="backup_import_success">Το αντίγραφο ασφαλείας επαναφέρθηκε με επιτυχία</string>
+    <string name="backup_import_error">Αποτυχία επαναφοράς αντιγράφου ασφαλείας</string>
+
+    <string name="database_summary_title">Τοπική βάση δεδομένων</string>
+    <string name="database_total_stations">Συνολικοί ραδιοφωνικοί σταθμοί</string>
+    <string name="database_last_sync">Τελευταίος συγχρονισμός</string>
+    <string name="database_update_now">Ενημέρωση βάσης δεδομένων τώρα</string>
+    <string name="database_full_update">Ενημέρωση βάσης δεδομένων</string>
+    <string name="database_syncing">Συγχρονισμός…</string>
+    <string name="database_downloading">Λήψη…</string>
+    <string name="database_stations_loaded">%1$s ραδιοφωνικοί σταθμοί</string>
+    <string name="database_sync_channel_name">Συγχρονισμός βάσης δεδομένων ραδιοφωνικών σταθμών</string>
+    <string name="database_sync_success">Η ενημέρωση της βάσης δεδομένων σταθμών ολοκληρώθηκε με επιτυχία</string>
+    <string name="database_error_no_connection">Δεν υπάρχει σύνδεση στο διαδίκτυο</string>
+    <string name="database_error_no_space">Δεν υπάρχει αρκετός ελεύθερος χώρος στο δίσκο</string>
+    <string name="database_error_failed">Αποτυχία ενημέρωσης βάσης δεδομένων</string>
+
+    <string name="settings_disable_battery_optimization_desc">Για να συνεχιστεί η αναπαραγωγή με την οθόνη απενεργοποιημένη, ορίστε τη χρήση μπαταρίας σε \'Χωρίς περιορισμούς\'.</string>
+    <string name="battery_opt_open_settings">Άνοιγμα ρυθμίσεων</string>
+    <string name="battery_opt_later">Αργότερα</string>
+
+    <string name="cast_network_title">Βρείτε συσκευές Cast</string>
+    <string name="cast_network_reason">Επιτρέψτε την πρόσβαση στο τοπικό δίκτυο για εύρεση και σύνδεση με ηχεία και τηλεοράσεις Cast στο Wi-Fi σας. Αφού επιτρέψετε την πρόσβαση, πατήστε ξανά Μετάδοση για να επιλέξετε μια συσκευή.</string>
+    <string name="cast_network_denied">Η πρόσβαση στο τοπικό δίκτυο είναι απενεργοποιημένη. Επιτρέψτε τις συσκευές Nearby στις ρυθμίσεις της εφαρμογής και, στη συνέχεια, πατήστε ξανά Μετάδοση. Η αναπαραγωγή ραδιοφώνου σε αυτό το τηλέφωνο παραμένει διαθέσιμη.</string>
+    <string name="cast_network_settings">Ανοίξτε τις ρυθμίσεις</string>
+    <string name="cast_network_continue">Συνέχεια</string>
+
+    <string name="action_later">Αργότερα</string>
+
+    <string name="action_open_file_location">Ανοίξτε τη θέση του αρχείου</string>
+    <string name="action_record">Εγγραφή</string>
+    <string name="tab_recordings">Ηχογραφήσεις</string>
+    <string name="chapters">Κεφάλαια</string>
+    <string name="error_cannot_open_file">Δεν είναι δυνατό το άνοιγμα του αρχείου</string>
+    <string name="error_external_player_not_found">Δεν βρέθηκε εφαρμογή εξωτερικής αναπαραγωγής ήχου</string>
+    <string name="error_sharing">Σφάλμα κοινοποίησης</string>
+
+    <string name="accessibility_reorder">Μετακίνηση σταθμού</string>
+    <string name="action_stop_recording">Διακοπή εγγραφής</string>
+    <string name="filter_all">Όλα</string>
+    <string name="filter_date">Ημερομηνία</string>
+    <string name="filter_date_from">Από</string>
+    <string name="filter_date_to">Έως</string>
+    <string name="notify_recording_saved">Η εγγραφή αποθηκεύτηκε</string>
+    <string name="timer_infinite">Απεριόριστο</string>
+    <string name="accessibility_maximize_player">Μεγιστοποίηση προγράμματος αναπαραγωγής</string>
+    <string name="accessibility_minimize_player">Ελαχιστοποίηση προγράμματος αναπαραγωγής</string>
+    <string name="accessibility_reorder_station">Αναδιάταξη %1$s</string>
+    <string name="action_move_down">Μετακίνηση προς τα κάτω</string>
+    <string name="action_move_to_top">Μετακίνηση στην κορυφή</string>
+    <string name="action_move_up">Μετακίνηση προς τα πάνω</string>
+    <string name="action_pause_recording">Παύση εγγραφής</string>
+    <string name="action_play_recording">Αναπαραγωγή εγγραφής</string>
+    <string name="dialog_move_to_position_title">Μετακίνηση "%1$s" στη θέση</string>
+    <string name="label_current_position">(τρέχουσα)</string>
+    <string name="accessibility_filter_date_from">Από ημερομηνία: %1$s</string>
+    <string name="accessibility_filter_date_to">Έως ημερομηνία: %1$s</string>
+    <string name="accessibility_filter_station">Φίλτρο σταθμού: %1$s</string>
+    <string name="accessibility_playback_speed">Ταχύτητα αναπαραγωγής %1$s</string>
+    <string name="accessibility_seek_slider">Θέση αναπαραγωγής</string>
+    <string name="accessibility_time_position">%1$s από %2$s</string>
+    <string name="action_change_playback_speed">Αλλαγή ταχύτητας αναπαραγωγής</string>
+    <string name="action_clear_date_filter">Εκκαθάριση φίλτρου ημερομηνίας</string>
+    <string name="action_clear_station_filter">Εκκαθάριση φίλτρου σταθμού</string>
+    <string name="action_forward_15s">15 δευτερόλεπτα μπροστά</string>
+    <string name="action_reset_playback_speed">Επαναφορά ταχύτητας αναπαραγωγής σε 1x</string>
+    <string name="action_rewind_15s">15 δευτερόλεπτα πίσω</string>
+    <string name="action_scroll_to_top">Κύλιση στην κορυφή</string>
+    <string name="dialog_replace_recording_message">Το "%1$s" εγγράφεται αυτήν τη στιγμή. Θέλετε να διακόψετε και να αποθηκεύσετε την τρέχουσα εγγραφή και να ξεκινήσετε την εγγραφή του "%2$s";</string>
+    <string name="dialog_replace_recording_title">Εγγραφή σε εξέλιξη</string>
+    <string name="filter_all_stations">Όλοι οι σταθμοί</string>
+    <string name="filter_date_any">Οποιαδήποτε ημερομηνία</string>
+    <string name="accessibility_sleep_timer_active_remaining">Ενεργό, απομένει %1$s</string>
+    <string name="accessibility_filter_playlist">Φίλτρο λίστας αναπαραγωγής: %1$s</string>
+    <string name="accessibility_playlist_delete">Διαγραφή %1$s</string>
+    <string name="accessibility_playlist_edit_stations">Επεξεργασία σταθμών στο %1$s</string>
+    <string name="accessibility_playlist_rename">Μετονομασία %1$s</string>
+    <string name="action_clear_playlist_filter">Εκκαθάριση φίλτρου λίστας αναπαραγωγής</string>
+    <string name="action_manage_station_playlists">Προσθήκη στη λίστα αναπαραγωγής</string>
+    <string name="action_remove_from_playlist">Αφαίρεση από "%1$s"</string>
+    <string name="action_scroll_to_bottom">Κύλιση στο κάτω μέρος</string>
+    <string name="favorite_list_add_stations">Προσθήκη αγαπημένων</string>
+    <string name="favorite_list_all">Όλα</string>
+    <string name="favorite_list_assign_title">Προσθήκη σε λίστες αναπαραγωγής</string>
+    <string name="favorite_list_create">Νέα λίστα αναπαραγωγής</string>
+    <string name="favorite_list_delete_message">Διαγραφή "%1$s"; Οι σταθμοί σας θα παραμείνουν στα Αγαπημένα.</string>
+    <string name="favorite_list_delete_title">Διαγραφή λίστας αναπαραγωγής</string>
+    <string name="favorite_list_edit_stations">Επεξεργασία σταθμών</string>
+    <string name="favorite_list_empty">Αυτή η λίστα αναπαραγωγής είναι κενή</string>
+    <string name="favorite_list_manage">Διαχείριση λιστών αναπαραγωγής</string>
+    <string name="favorite_list_name_hint">Όνομα λίστας αναπαραγωγής</string>
+    <string name="favorite_list_none_yet">Δεν υπάρχουν ακόμα λίστες αναπαραγωγής. Δημιουργήστε μία για να οργανώσετε τα αγαπημένα σας.</string>
+    <string name="favorite_list_rename">Μετονομασία λίστας αναπαραγωγής</string>
+    <string name="action_reset">Επαναφορά</string>
+    <string name="action_station_gain">Ένταση σταθμού</string>
+    <string name="cover_art_disabled_hint">Η αναζήτηση εξωφύλλων άλμπουμ είναι απενεργοποιημένη. Πατήστε εδώ για ενεργοποίηση μέσω MusicBrainz ή Apple Music.</string>
+    <string name="cover_art_enable_label">Ενεργοποίηση αναζήτησης εξωφύλλων άλμπουμ</string>
+    <string name="cover_art_privacy_notice">Απόρρητο: Όταν είναι ενεργοποιημένο, τα μεταδεδομένα του τρέχοντος τραγουδιού (καλλιτέχνης, τίτλος, άλμπουμ) αποστέλλονται στην επιλεγμένη εξωτερική υπηρεσία (MusicBrainz / Apple Music) για λήψη εξωφύλλου. Όταν είναι απενεργοποιημένο, δεν αποστέλλονται μεταδεδομένα.</string>
+    <string name="cover_art_provider_off">Ανενεργό (μόνο λογότυπο σταθμού)</string>
+    <string name="eq_active_on_playback">Οι ρυθμίσεις θα εφαρμοστούν με την έναρξη της αναπαραγωγής</string>
+    <string name="eq_enable">Ενεργοποίηση ισοσταθμιστή</string>
+    <string name="eq_not_supported">Ο ισοσταθμιστής δεν υποστηρίζεται σε αυτήν τη συσκευή</string>
+    <string name="eq_station_override">Προσαρμοσμένος ισοσταθμιστής για αυτόν τον σταθμό</string>
+    <string name="eq_using_global">Χρήση καθολικού ισοσταθμιστή</string>
+    <string name="fcast_connect">Σύνδεση</string>
+    <string name="fcast_connected_content_desc">Συνδέθηκε σε συσκευή FCast</string>
+    <string name="fcast_connected_to">Συνδεδεμένο (%1$s)</string>
+    <string name="fcast_connecting_to">Σύνδεση με %1$s…</string>
+    <string name="fcast_connection_failed">Η σύνδεση απέτυχε: %1$s</string>
+    <string name="fcast_dialog_title">Συσκευές FCast</string>
+    <string name="fcast_disconnect">Αποσύνδεση</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 ή host:46899</string>
+    <string name="fcast_manual_connect_label">Σύνδεση μέσω IP ή ονόματος κεντρικού υπολογιστή</string>
+    <string name="fcast_manual_invalid">Εισαγάγετε έγκυρη διεύθυνση IP ή όνομα κεντρικού υπολογιστή</string>
+    <string name="fcast_no_devices_found">Δεν βρέθηκαν δέκτες FCast στο δίκτυό σας.</string>
+    <string name="fcast_searching">Αναζήτηση δεκτών FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Το Android απαιτεί την ειδοποίηση πολυμέσων για συνέχιση της αναπαραγωγής στο παρασκήνιο.</string>
+    <string name="settings_cast_backend">Πρωτόκολλο μετάδοσης (Casting)</string>
+    <string name="settings_cover_art_lookup">Διαδικτυακή αναζήτηση εξωφύλλων άλμπουμ</string>
+    <string name="settings_volume_normalization">Κανονικοποίηση έντασης</string>
+    <string name="settings_volume_normalization_desc">Αυτόματη εξισορρόπηση της έντασης μεταξύ των ραδιοφωνικών σταθμών</string>
+    <string name="station_gain_desc">Προσαρμογή έντασης για αυτόν τον σταθμό (λειτουργεί με ή χωρίς αυτόματη κανονικοποίηση)</string>
+    <string name="fcast_volume">Ένταση</string>
+    <string name="settings_android_auto_layout">Προβολή σταθμού Android Auto</string>
+    <string name="tab_player_cover">Εξώφυλλο</string>
+    <string name="track_search_group_commercial">Εμπορική / Λογαριασμός ή συνδρομή</string>
+    <string name="track_search_group_free">Δωρεάν / Χωρίς σύνδεση</string>
+    <string name="track_search_group_open">Ανοιχτές / Βάσεις δεδομένων καταλόγου</string>
+    <string name="track_search_web">Αναζήτηση στο web</string>
+    <string name="accessibility_playlist_export">Εξαγωγή %1$s</string>
+    <string name="action_replace">Αντικατάσταση</string>
+    <string name="favorite_list_export">Εξαγωγή λίστας αναπαραγωγής</string>
+    <string name="favorite_list_import">Εισαγωγή λίστας αναπαραγωγής</string>
+    <string name="favorite_list_import_copy">Εισαγωγή ως αντίγραφο</string>
+    <string name="favorite_list_import_exists_message">Η λίστα αναπαραγωγής "%1$s" υπάρχει ήδη. Θέλετε να αντικατασταθεί ή να εισαχθεί ως νέο αντίγραφο;</string>
+    <string name="favorite_list_import_exists_title">Η λίστα αναπαραγωγής υπάρχει ήδη</string>
+    <string name="favorite_list_import_target_message">Βρέθηκαν %1$d σταθμοί. Εισαγωγή σε Όλα τα αγαπημένα ή ως νέα λίστα αναπαραγωγής;</string>
+    <string name="favorite_list_imported_default_name">Εισαγόμενη λίστα αναπαραγωγής</string>
+    <string name="notify_playlist_imported">Εισήχθη το "%1$s" (%2$d σταθμοί)</string>
+    <string name="action_shuffle_play">Αναπαραγωγή τυχαίου σταθμού</string>
+    <string name="radio_browser_unreachable">Το radio-browser.info δεν είναι προσβάσιμο αυτήν τη στιγμή</string>
+    <string name="settings_show_scroll_buttons">Κουμπιά πλοήγησης κύλισης</string>
+    <string name="settings_show_scroll_buttons_desc">Εμφάνιση κουμπιών γρήγορης κύλισης πάνω και κάτω στη γραμμή πλοήγησης κάτω δεξιά</string>
+    <string name="settings_show_shuffle_button">Κουμπί τυχαίας σειράς</string>
+    <string name="settings_show_shuffle_button_desc">Εμφάνιση κουμπιού αναπαραγωγής τυχαίου σταθμού στη γραμμή πλοήγησης κάτω δεξιά</string>
+    <string name="accessibility_recording_status_open_details">Εμφάνιση λεπτομερειών εγγραφής</string>
+    <string name="action_schedule_recording">Προγραμματισμός εγγραφής</string>
+    <string name="dialog_replace_recording_remaining_info">Τρέχουσα εγγραφή: %1$s</string>
+    <string name="recording_end_tomorrow">Αύριο, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Αύριο (%1$s), %2$s</string>
+    <string name="recording_ends_at">Λήγει στις %1$s</string>
+    <string name="recording_ends_at_remaining">Λήγει στις %1$s (απομένουν %2$s)</string>
+    <string name="recording_failed">Η εγγραφή απέτυχε</string>
+    <string name="recording_failed_missed">Χάθηκε η προγραμματισμένη ώρα</string>
+    <string name="recording_remaining">Απομένουν %1$s</string>
+    <string name="recording_status_elapsed">Πέρασαν: %1$s</string>
+    <string name="recording_status_ends_at">Λήγει στις: %1$s</string>
+    <string name="recording_status_remaining">Απομένουν: %1$s</string>
+    <string name="recording_status_size">Μέγεθος: %1$s</string>
+    <string name="recording_status_unlimited_detail">Έως ότου διακοπεί χειροκίνητα</string>
+    <string name="recording_switching_notification">Προετοιμασία προγραμματισμένης εγγραφής: %1$s</string>
+    <string name="schedule_recording_battery_message">Η βελτιστοποίηση μπαταρίας μπορεί να σταματήσει τις προγραμματισμένες εγγραφές όσο το τηλέφωνο είναι κλειδωμένο. Ορίστε το RadiOtter ως Χωρίς περιορισμούς στις ρυθμίσεις μπαταρίας για αξιόπιστη εγγραφή στο παρασκήνιο.</string>
+    <string name="schedule_recording_battery_title">Ενεργός περιορισμός μπαταρίας στο παρασκήνιο</string>
+    <string name="schedule_recording_cancelled">Η προγραμματισμένη εγγραφή ακυρώθηκε</string>
+    <string name="action_choose_station">Επιλογή σταθμού</string>
+    <string name="label_duration_summary">Διάρκεια: %1$s</string>
+    <string name="label_end_time">Ώρα λήξης</string>
+    <string name="schedule_recording_error_duration_long">Η εγγραφή δεν μπορεί να υπερβαίνει τις 24 ώρες.</string>
+    <string name="schedule_recording_error_duration_short">Η εγγραφή πρέπει να διαρκεί τουλάχιστον 1 λεπτό.</string>
+    <string name="schedule_recording_error_failed">Δεν ήταν δυνατός ο προγραμματισμός της εγγραφής.</string>
+    <string name="schedule_recording_error_no_station">Επιλέξτε πρώτα έναν σταθμό.</string>
+    <string name="schedule_recording_error_past_time">Η ώρα έναρξης πρέπει να είναι στο μέλλον.</string>
+    <string name="schedule_recording_next_day_note">Λήγει την επόμενη μέρα (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">Δεν έχει επιλεγεί σταθμός</string>
+    <string name="schedule_recording_no_stations_available">Δεν υπάρχουν διαθέσιμοι αγαπημένοι ή πρόσφατοι σταθμοί. Αναπαραγάγετε ή προσθέστε στα αγαπημένα έναν σταθμό πρώτα.</string>
+    <string name="schedule_recording_permission_message">Για να ξεκινούν οι εγγραφές την ακριβή προγραμματισμένη ώρα, επιτρέψτε τους ακριβείς συναγερμούς για το RadiOtter στις ρυθμίσεις συστήματος.</string>
+    <string name="schedule_recording_permission_title">Απαιτείται άδεια ακριβών συναγερμών</string>
+    <string name="schedule_recording_saved">Η εγγραφή προγραμματίστηκε: %1$s (%2$s)</string>
+    <string name="label_start_time">Ώρα έναρξης</string>
+    <string name="label_station">Σταθμός</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Μετάβαση σε επιλογέα ρολογιού</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Μετάβαση σε πληκτρολόγηση</string>
+    <string name="schedule_recording_upcoming_title">Προγραμματισμένες εγγραφές</string>
+    <string name="accessibility_date_disabled_repeat">Η ημερομηνία είναι απενεργοποιημένη επειδή η επανάληψη είναι ενεργή</string>
+    <string name="action_add_alarm">Προσθήκη ειδοποίησης</string>
+    <string name="action_alarm">Ειδοποίηση</string>
+    <string name="label_duration">Διάρκεια</string>
+    <string name="label_hours">Ώρες</string>
+    <string name="label_minutes">Λεπτά</string>
+    <string name="label_play_audio">Αναπαραγωγή ήχου</string>
+    <string name="label_start_date">Ημερομηνία έναρξης</string>
+    <string name="alarm_fallback_tone_message">Δεν ήταν δυνατή η αναπαραγωγή του σταθμού. Αναπαράγεται ο ήχος ειδοποίησης.</string>
+    <string name="settings_skip_queue_after_restart">Προηγούμενο/επόμενο μετά την επανεκκίνηση</string>
+    <string name="settings_skip_queue_history">Ιστορικό αναπαραγωγής (κλασικό)</string>
+    <string name="settings_skip_queue_source">Λίστα από την οποία αναπαράχθηκε ο σταθμός</string>
+    <string name="action_audio_output">Έξοδος ήχου</string>
+    <string name="action_exit_fullscreen">Έξοδος από πλήρη οθόνη</string>
+    <string name="action_fullscreen_cover">Εξώφυλλο πλήρους οθόνης</string>
+    <string name="action_open_in_new_window">Άνοιγμα σε νέο παράθυρο</string>
+    <string name="audio_output_open_system_settings">Ρυθμίσεις Bluetooth και ήχου</string>
+    <string name="drc_mode_gentle">Ισορροπημένο</string>
+    <string name="drc_mode_gentle_desc">Μέτρια συμπίεση για καθημερινή ακρόαση</string>
+    <string name="drc_mode_night">Νυχτερινή λειτουργία</string>
+    <string name="drc_mode_night_desc">Ισχυρή συμπίεση απέναντι σε ξαφνικά δυνατά άλματα</string>
+    <string name="drc_mode_off">Απενεργοποιημένο</string>
+    <string name="drc_mode_off_desc">Πλήρες αρχικό δυναμικό εύρος</string>
+    <string name="drc_not_supported">Η συμπίεση δυναμικού εύρους δεν υποστηρίζεται σε αυτήν τη συσκευή</string>
+    <string name="drc_station_use_global">Χρήση καθολικής ρύθμισης</string>
+    <string name="drc_station_use_global_summary">Καθολικά: %1$s</string>
+    <string name="settings_drc_desc">Εξομαλύνει τα ξαφνικά άλματα έντασης (π.χ. δυνατές διαφημίσεις κατά τη διάρκεια ήσυχων εκπομπών)</string>
+    <string name="settings_drc_title">Συμπίεση δυναμικού εύρους</string>
+    <string name="label_high">Υψηλή</string>
+    <string name="label_low">Χαμηλή</string>
+    <string name="label_medium">Μεσαία</string>
+    <string name="label_sensitivity">Ευαισθησία</string>
+    <string name="settings_shake_title">Κίνηση ανακίνησης</string>
+    <string name="shake_action_next">Επόμενος σταθμός</string>
+    <string name="shake_action_next_desc">Μετάβαση στον επόμενο σταθμό της τρέχουσας λίστας</string>
+    <string name="shake_action_off">Απενεργοποιημένο</string>
+    <string name="shake_action_random">Τυχαίος σταθμός</string>
+    <string name="shake_action_random_desc">Αναπαραγωγή τυχαίου σταθμού (χρήσιμο και για γρήγορη περιήγηση με TalkBack)</string>
+    <string name="shake_haptic_feedback">Απτική ανάδραση</string>
+    <string name="shake_haptic_feedback_desc">Σύντομη δόνηση όταν εντοπίζεται ανακίνηση</string>
+    <string name="shake_ignore_while_recording">Παράβλεψη κατά την εγγραφή</string>
+    <string name="shake_ignore_while_recording_desc">Αποτρέπει ακούσιες αλλαγές σταθμού κατά τη διάρκεια ενεργής εγγραφής</string>
+    <string name="shake_ignored_recording_active">Η ανακίνηση αγνοήθηκε κατά την εγγραφή</string>
+    <string name="shake_random_source_all_stations">Όλοι οι σταθμοί</string>
+    <string name="shake_random_source_all_stations_desc">Επιλογή πάντα τυχαία από ολόκληρη τη βάση δεδομένων σταθμών</string>
+    <string name="shake_random_source_current_list">Τρέχουσα λίστα</string>
+    <string name="shake_random_source_current_list_desc">Επιλογή από ενεργά αγαπημένα, λίστα αναπαραγωγής, φίλτρο, αναζήτηση ή πλήρη βάση δεδομένων</string>
+    <string name="shake_scope_background_short">Φόντο</string>
+    <string name="shake_section_action">Ενέργεια</string>
+    <string name="shake_section_options">Επιλογές</string>
+    <string name="shake_section_random_source">Πηγή τυχαίου σταθμού</string>
+    <string name="shake_sensitivity_high_desc">Ανταποκρίνεται σε πιο ελαφριά ανακίνηση</string>
+    <string name="shake_sensitivity_low_desc">Απαιτεί πιο δυνατή ανακίνηση</string>
+    <string name="shake_sensitivity_medium_desc">Ισορροπημένος εντοπισμός ανακίνησης</string>
+    <string name="shake_work_in_background">Επίσης στο φόντο / με σβηστή οθόνη</string>
+    <string name="shake_work_in_background_desc">Ενεργό στο φόντο μόνο όσο εκτελείται αναπαραγωγή</string>
+</resources>

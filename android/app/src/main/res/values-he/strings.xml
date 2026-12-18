@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">שם</string>
+    <string name="detail_tags">תגיות</string>
+    <string name="detail_country">מדינה</string>
+    <string name="detail_create_shortcut">הוספה למסך הבית</string>
+    <string name="detail_language">שפה</string>
+    <string name="detail_weblink">קישור אינטרנט</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">נגן</string>
+    <string name="detail_pause">השהה</string>
+    <string name="detail_stop">עצור</string>
+    <string name="detail_share">שתף</string>
+    <string name="detail_play_in_AMARadio">נגן ב-RadiOtter</string>
+
+    <string name="action_links">קישורים</string>
+    <string name="action_homepage">דף הבית</string>
+    <string name="action_favorite">מועדף</string>
+    <string name="action_starred_add">הוספה למועדפים</string>
+    <string name="action_starred_remove">הסרה מהמועדפים</string>
+
+    <string name="action_station_visit_website">ביקור באתר</string>
+    <string name="action_station_copy_stream_url">העתק כתובת זרם</string>
+    <string name="action_station_share">שתף</string>
+
+    <string name="action_local">מקומי</string>
+    <string name="action_skip_to_next">הבא</string>
+    <string name="action_pause">השהה</string>
+    <string name="action_skip_to_previous">הקודם</string>
+    <string name="action_resume">המשך</string>
+    <string name="action_stop">עצור</string>
+    <string name="action_search">חיפוש</string>
+    <string name="action_delete">מחק</string>
+    <string name="action_delete_history">מחיקת היסטוריה</string>
+    <string name="action_delete_favorites">מחיקת כל המועדפים</string>
+    <string name="action_delete_stream_history">ניקוי היסטוריית שירים</string>
+    <string name="action_ok">אישור</string>
+    <string name="action_cancel">ביטול</string>
+    <string name="action_top_click">הכי פופולריים</string>
+    <string name="action_toggle_view">החלפת תצוגה</string>
+    <string name="action_top_vote">הכי הרבה הצבעות</string>
+    <string name="action_changed_lately">שונו לאחרונה</string>
+    <string name="action_currently_playing">מנגן כעת</string>
+    <string name="action_tags">תגיות</string>
+    <string name="action_countries">מדינות/אזורים</string>
+    <string name="action_languages">שפות</string>
+    <string name="action_edit">ערוך</string>
+    <string name="action_copy_info">העתק מידע</string>
+    <string name="action_rename_tab">שינוי שם הלשונית</string>
+    <string name="error_filter_name_required">אנא הזן שם ללשונית סינון זו תחילה</string>
+    <string name="confirm_delete_filter_tab">האם אתה בטוח שברצונך למחוק את המסנן \"%1$s\"?</string>
+    <string name="filter_empty_title">בנה את עדכון תחנות הרדיו המותאם אישית שלך</string>
+    <string name="filter_empty_desc">צור תצוגה מותאמת אישית על ידי שילוב קריטריונים מרובים. ניתן לצמצם את החיפוש לפי:</string>
+    <string name="filter_empty_filter_by">סנן לפי:</string>
+    <string name="filter_empty_filter_desc">מדינה, שם תחנת רדיו, תגיות או שפה</string>
+    <string name="filter_empty_sort_by">מיין לפי:</string>
+    <string name="filter_empty_sort_desc">לחיצות, סדר אלפביתי, הצבעות או שינוי אחרון</string>
+    <string name="filter_empty_hint">הקלד שם בשדה למעלה כדי לשמור תצוגה זו!</string>
+    <string name="error_station_load">לא ניתן להתחבר לתחנת הרדיו</string>
+    <string name="error_list_update">לא ניתן להתחבר לשרת Radio-Browser</string>
+
+    <string name="error_no_connection">אין חיבור לאינטרנט זמין</string>
+    <string name="warning_volume_zero">עוצמת הקול היא אפס. יתכן שלא תשמע דבר.</string>
+
+    <string name="share_action">שתף קישור לתחנת הרדיו עם…</string>
+
+    <string name="nav_item_stations">תחנות רדיו</string>
+    <string name="nav_item_starred">מועדפים</string>
+    <string name="nav_item_history">היסטוריה</string>
+    <string name="nav_item_settings">הגדרות</string>
+
+    <string name="about_version">גרסה: %1$s</string>
+    <string name="detail_star">הוספה למועדפים</string>
+    <string name="detail_unstar">הסרה מהמועדפים</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">טוען…</string>
+
+    <string name="sleep_timer" formatted="true">טיימר שינה: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">הפסקת נגינה לאחר הזמן שנבחר</string>
+    <string name="sleep_timer_apply">החל</string>
+    <string name="sleep_timer_clear">ביטול</string>
+    <string name="nav_item_add_sleep">טיימר שינה</string>
+
+    <string name="nav_item_save_playlist">ייצוא מועדפים כרשימת השמעה</string>
+    <string name="nav_item_load_playlist">ייבוא מועדפים מרשימת השמעה</string>
+    <string name="nav_item_save_history_playlist">ייצוא היסטוריה כרשימת השמעה</string>
+    <string name="confirm_overwrite_file">האם לדרוס את הקובץ?</string>
+    <string name="dialog_hint_file_name">הזן שם קובץ</string>
+    <string name="error_empty_field">שדה זה הוא חובה</string>
+    <string name="error_invalid_file_name">שם קובץ לא תקין</string>
+    <string name="label_button_cancel">ביטול</string>
+    <string name="label_button_overwrite">דרוס</string>
+    <string name="notify_load_playlist_nok">ייבוא רשימת ההשמעה נכשל</string>
+    <string name="notify_load_playlist_now">מייבא רשימת השמעה, אנא המתן…</string>
+    <string name="notify_load_playlist_ok">יובאו %1$d תחנות</string>
+    <string name="notify_save_playlist_nok">ייצוא רשימת ההשמעה נכשל</string>
+    <string name="notify_save_playlist_now">מייצא רשימת השמעה, אנא המתן…</string>
+    <string name="notify_save_playlist_ok">רשימת ההשמעה יוצאה בהצלחה</string>
+    <string name="notify_sync_list_deleted_entries">%1$d מתוך %2$d תחנות מקומיות ברשימה סומנו כלא קיימות בשרת</string>
+
+    <string name="searchpreference_clear_history">ניקוי היסטוריה</string>
+    <string name="searchpreference_no_results">אין תוצאות</string>
+    <string name="searchpreference_search">חיפוש…</string>
+    <string name="settings_appearance">מראה</string>
+    <string name="settings_theme_selection_title">ערכת נושא</string>
+    <string name="theme_light">בהיר</string>
+    <string name="theme_dark">כהה</string>
+    <string name="theme_system">לפי המערכת</string>
+    <string name="settings_compact_style">מצב קומפקטי</string>
+    <string name="settings_compact_style_desc_off">אייקון גדול עם פרטי תחנת הרדיו</string>
+    <string name="settings_compact_style_desc_on">אייקון קטן ללא פרטי תחנת הרדיו</string>
+    <string name="settings_bottom_navigation">ניווט תחתון</string>
+    <string name="settings_ui_scale">קנה מידה של הממשק</string>
+    <string name="settings_language">שפה</string>
+    <string name="ui_scale_compact">קומפקטי</string>
+    <string name="ui_scale_standard">סטנדרט מערכת</string>
+    <string name="ui_scale_large">גדול</string>
+    <string name="ui_scale_extra_large">גדול מאוד</string>
+
+    <string name="settings_interaction">אינטראקציה</string>
+    <string name="settings_single_use_tags">הצגת תגיות נדירות</string>
+    <string name="settings_single_use_tags_desc_off">תגיות נדירות לא יוצגו</string>
+    <string name="settings_single_use_tags_desc_on">תגיות נדירות יוצגו</string>
+
+    <string name="settings_show_broken">תחנות רדיו לא פעילות</string>
+    <string name="settings_show_broken_on">הצגת תחנות רדיו לא פעילות ברשימות</string>
+    <string name="settings_show_broken_off">אל תציג תחנות רדיו לא פעילות ברשימות</string>
+
+    <string name="settings_startup_behaviour">התנהגות בהפעלה</string>
+    <string name="action_grid_view">תצוגת רשת</string>
+    <string name="action_list_view">תצוגת רשימה</string>
+
+    <string name="startup_action_title">פעולה בהפעלה</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">הצג את כל תחנות הרדיו</string>
+    <string name="startup_show_favorites">הצג מועדפים</string>
+    <string name="startup_show_history">הצג היסטוריה</string>
+    <string name="startup_show_last_view">תצוגה אחרונה</string>
+
+    <string name="settings_load_icons">הצג אייקונים של תחנות רדיו</string>
+    <string name="settings_load_icons_on">אייקונים יורדו</string>
+    <string name="settings_load_icons_off">אייקונים לא יורדו</string>
+
+    <string name="settings_auto_favorite">הוספה אוטומטית למועדפים</string>
+    <string name="settings_auto_favorite_on">הוספת תחנות רדיו למועדפים באופן אוטומטי בזמן נגינה</string>
+    <string name="settings_auto_favorite_off">אל תוסיף תחנות רדיו למועדפים באופן אוטומטי</string>
+
+    <string name="settings_play">נגן</string>
+    <string name="settings_auto_play_on_startup">נגינה אוטומטית</string>
+    <string name="settings_auto_play_on_startup_on">נגן תחנת רדיו אחרונה בהפעלה</string>
+    <string name="settings_auto_play_on_startup_off">אל תנגן תחנת רדיו אחרונה בהפעלה</string>
+    <string name="settings_auto_off_on_startup">עצירה אוטומטית</string>
+    <string name="settings_auto_off_on_startup_on">השתמש בטיימר עצירה עם נגינה אוטומטית</string>
+    <string name="settings_auto_off_on_startup_off">אל תשתמש בטיימר עצירה עם נגינה אוטומטית</string>
+    <string name="settings_auto_off_sleep_timer">טיימר עצירה אוטומטית</string>
+    <string name="settings_auto_off_sleep_timer_desc">עצור נגינה לאחר %1$s דקות</string>
+    <string name="settings_play_external">הפעל נגן חיצוני</string>
+    <string name="settings_play_external_desc_on">נגן תחנות רדיו עם נגן חיצוני</string>
+    <string name="settings_play_external_desc_off">נגן תחנות רדיו עם RadiOtter</string>
+    <string name="settings_equalizer">אקוולייזר</string>
+
+    <string name="settings_connectivity">קישוריות</string>
+    <string name="settings_connect_timeout">פסק זמן לחיבור</string>
+    <string name="settings_read_timeout">פסק זמן לקריאה</string>
+    <string name="settings_resume_timeout">פסק זמן להמשך</string>
+    <string name="settings_retry_timeout">פסק זמן לניסיון חוזר</string>
+    <string name="settings_retry_delay">עיכוב בחיבור חוזר</string>
+    <string name="settings_proxy">פרוקסי</string>
+    <string name="settings_proxy_login">שם משתמש</string>
+    <string name="settings_proxy_password">סיסמה</string>
+    <string name="settings_proxy_action_test">בדיקה</string>
+    <string name="settings_proxy_working">מחובר בהצלחה ל-%s</string>
+    <string name="settings_proxy_not_working">נכשל בחיבור ל-%1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">ערכי הפרוקסי שהזנת אינם תקינים</string>
+    <string name="ignore_proxy_settings_invalid">התעלמות מהגדרות פרוקסי לא תקינות</string>
+    <string name="settings_seconds_format">%d שניות</string>
+    <string name="settings_milliseconds_format">%d מילי-שניות</string>
+
+    <string name="settings_pause_when_noisy">השהה בניתוק אוזניות</string>
+
+    <string name="settings_auto_resume_do_not_resume">אל תחדש נגינה</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">חדש נגינה בחיבור חוטי</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">חידוש נגינה בחיבור אוזניות חוטיות</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">חדש נגינה בחיבור בלוטות\'</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">חידוש נגינה בחיבור מכשיר בלוטות\' A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">חדש נגינה בכל חיבור</string>
+
+    <string name="settings_warn_no_wifi">אזהרת אי-שימוש ב-Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">הזהר בעת נגינה ללא חיבור Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">ללא אזהרה כשאין חיבור Wi-Fi</string>
+
+    <string name="notify_pre_play">מתחבר</string>
+    <string name="notify_play">מנגן</string>
+    <string name="notify_paused">מושהה</string>
+    <string name="notify_metered_connection">חיבור מוגבל (Metered)</string>
+
+    <string name="notify_starred">תחנת הרדיו נוספה למועדפים</string>
+    <string name="notify_autostarred">תחנת הרדיו נוספה אוטומטית למועדפים</string>
+    <string name="notify_unstarred">תחנת הרדיו הוסרה מהמועדפים</string>
+    <string name="notify_deleted_favorites">המועדפים נמחקו</string>
+    <string name="notify_deleted_history">ההיסטוריה נמחקה</string>
+
+    <string name="notify_open_link_failure">לא נמצאה אפליקציה לפתיחת הקישור</string>
+
+    <string name="notify_station_removed_from_list">הוסרה תחנה אחת</string>
+    <string name="action_station_removed_from_list_undo">ביטול פעולה</string>
+
+    <string name="alert_delete_history">האם אתה באמת רוצה למחוק את ההיסטוריה?</string>
+    <string name="alert_delete_favorites">האם אתה באמת רוצה למחוק את כל המועדפים?</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+
+    <string name="alert_select_player">אנא בחר נגן</string>
+    <string name="alert_select_player_name">שם</string>
+    <string name="hostname">כתובת השרת</string>
+    <string name="port">פורט רשת</string>
+
+    <string name="alert_press_back_to_exit">לחץ שוב על \'חזור\' כדי לצאת</string>
+
+    <string name="error_stream_url">בעיה בכתובת הזרם (URL)</string>
+    <string name="error_caching_stream">בעיה במטמון הזרם</string>
+    <string name="error_play_stream">לא ניתן לנגן את הזרם</string>
+    <string name="error_stream_reconnect_timeout">לא ניתן להתחבר מחדש לזרם: פסק זמן</string>
+    <string name="warning_no_network_trying_resume">אין חיבור לרשת. מנסה לחדש כשהחיבור יחזור.</string>
+    <string name="giving_up_resume">מוותר על הניסיון לחדש את הנגינה</string>
+
+    <string name="error_grant_audiofocus">המערכת לא אישרה את הבקשה למיקוד אודיו</string>
+
+    <string name="error_no_equalizer_found">לא נמצאה אפליקציית אקוולייזר</string>
+
+    <string name="player_info_status">סטטוס:&#160;</string>
+    <string name="player_info_status_stopped">עצר</string>
+    <string name="player_info_status_playing">מנגן</string>
+    <string name="player_info_transferred">נתונים שהועברו: %1$s</string>
+
+    <string name="tab_player_art">עטיפת אלבום</string>
+    <string name="tab_player_info">מידע</string>
+    <string name="tab_player_history">היסטוריית שירים</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">לא תקין</string>
+    <string name="station_detail_deleted_on_server">נמחק</string>
+
+    <string name="station_details_clicks">%1$d לחיצות</string>
+    <string name="station_details_votes">%1$d הצבעות</string>
+
+    <string name="image_button_disable">השבת</string>
+    <string name="image_button_delete">מחק</string>
+    <string name="image_button_more">עוד</string>
+    <string name="image_button_less">פחות</string>
+    <string name="image_button_repeat">חזרה</string>
+    <string name="image_button_dont_repeat">ללא חזרה</string>
+    <string name="icon_click_trend_decreasing">פופולריות בירידה</string>
+    <string name="icon_click_trend_increasing">פופולריות בעליה</string>
+    <string name="icon_click_trend_stable">פופולריות יציבה</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% ללא פרסומות ופרטי</string>
+
+    <string name="action_play_in_external">נגן בנגן חיצוני</string>
+    <string name="action_choose_external_player">בחר נגן חיצוני</string>
+
+    <string name="settings_disable_battery_optimization">השמעה ברקע</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">אחר</string>
+    <string name="settings_rate_app">דרג את RadiOtter</string>
+    <string name="settings_rate_app_summary">אם אהבת את האפליקציה, אנא השאר ביקורת בחנות Play!</string>
+    <string name="settings_rate_app_github">נהנה מ-RadiOtter?</string>
+    <string name="settings_rate_app_github_summary">השאר כוכב ב-GitHub! זה עוזר לאחרים לגלות את האפליקציה ותומך בפיתוח עתידי.</string>
+    <string name="settings_statistics">סטטיסטיקה</string>
+    <string name="settings_about">אודות RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">דלג לבא</string>
+    <string name="description_btn_skip_to_previous">דלג לקודם</string>
+
+    <string-array name="weekdays">
+        <item>א\'</item>
+        <item>ב\'</item>
+        <item>ג\'</item>
+        <item>ד\'</item>
+        <item>ה\'</item>
+        <item>ו\'</item>
+        <item>ש\'</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">כתובת הזרם הועתקה בהצלחה</string>
+    <string name="notify_track_info_copied">מידע השיר הועתק בהצלחה</string>
+
+    <string-array name="actions_station_link">
+        <item>ביקור באתר</item>
+        <item>העתק כתובת זרם</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">זוהה חיבור מוגבל (Metered)</string>
+    <string name="alert_metered_connection_message">חיבור מוגבל עלול לגרור עלויות נוספות, לחץ על \'אישור\' להמשך.</string>
+    <string name="nav_item_statistics">סטטיסטיקה</string>
+    <string name="nav_item_about">אודות</string>
+    <string name="refresh">רענן</string>
+    <string name="action_filter">מסנן</string>
+    <string name="filter_country">מדינה</string>
+    <string name="filter_tag">תגית</string>
+    <string name="filter_language">שפה</string>
+    <string name="filter_sort_by">מיון לפי</string>
+    <string name="filter_reverse">סדר הפוך</string>
+    <string name="filter_apply">החל מסנן</string>
+    <string name="sort_name">שם</string>
+    <string name="sort_votes">הצבעות</string>
+    <string name="sort_clicks">לחיצות</string>
+    <string name="sort_lastchange">שינוי אחרון</string>
+    <string name="filter_select_country">בחירת מדינה</string>
+    <string name="filter_select_language">בחירת שפה</string>
+    <string name="filter_type_tag">הקלד תגית…</string>
+    <string name="filter_tap_to_configure">לחץ להגדרה</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">לוגו תחנת הרדיו</string>
+    <string name="accessibility_favorite_selected">מועדף, נבחר</string>
+    <string name="accessibility_favorite_not_selected">מועדף, לא נבחר</string>
+    <string name="accessibility_category_icon">סמל קטגוריה</string>
+    <string name="accessibility_playing">מנגן כעת</string>
+    <string name="accessibility_menu">פתח תפריט</string>
+    <string name="accessibility_search_back">סגור חיפוש</string>
+    <string name="accessibility_filter_reverse">הפוך סדר מיון</string>
+    <string name="accessibility_clear_text">נקה טקסט</string>
+    <string name="accessibility_back">חזרה</string>
+    <string name="accessibility_configure">הגדר</string>
+    <string name="accessibility_close">סגור</string>
+    <string name="accessibility_add_filter">הוסף מסנן</string>
+    <string name="accessibility_station_options">אפשרויות תחנת הרדיו</string>
+    <string name="not_applicable">לא רלוונטי</string>
+    <string name="accessibility_station_description">תחנה: %1$s, שפה: %2$s, תגיות: %3$s</string>
+
+    <string name="error_no_file_manager">לא הצליח למצוא מנהל קבצי מערכת. אנא ודא שסייר קבצים מותקן ומופעל.</string>
+    <string name="error_no_browser">לא הצליח למצוא דפדפן אינטרנט. אנא התקן דפדפן כדי לפתוח את הקישור הזה.</string>
+    <string name="error_no_homepage">אין דף בית זמין עבור תחנת רדיו זו</string>
+    <string name="label_custom">מותאם אישית</string>
+    <string name="action_add_custom">הוסף תחנת רדיו מותאמת אישית</string>
+    <string name="station_name">שם תחנת הרדיו</string>
+    <string name="stream_url">כתובת אתר של זרם</string>
+    <string name="favicon_url">כתובת לוגו התחנה (Favicon)</string>
+    <string name="select_image">בחר תמונה</string>
+    <string name="error_invalid_url">אנא הזן כתובת אתר חוקית</string>
+    <string name="action_save">שמור</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">בקרות נגן מהירות</string>
+    <string name="widget_description_full">נגן ורשימת תחנות רדיו</string>
+
+    <string name="settings_auto_db_update">סנכרון נתונים ברקע</string>
+    <string name="settings_auto_db_update_desc">עדכון אוטומטי של מסד נתונים של תחנות באמצעות Radio-Browser API (מומלץ).</string>
+    <string name="settings_station_click_counter">מונה קליקים בתחנת הרדיו</string>
+    <string name="settings_station_click_counter_desc">תמכו בסטטיסטיקות של Radio-Browser על ידי שיתוף אנונימי של אירועי השמעה.</string>
+
+    <string name="settings_remove_notification_on_stop">הסר הודעה בעת עצירה</string>
+    <string name="settings_remove_notification_on_stop_desc">סגור אוטומטית את הודעת המדיה כאשר ההשמעה נעצרת</string>
+    <string name="settings_auto_resume_audio_focus">המשך לאחר אובדן מיקוד השמע</string>
+    <string name="settings_auto_resume_audio_focus_desc">המשך הפעלה אוטומטית לאחר הפסקת שיחות טלפון, אזעקות או שמע אחר</string>
+
+    <string name="settings_backup_restore">גיבוי ושחזור</string>
+    <string name="settings_export_backup">צור גיבוי מלא (ZIP)</string>
+    <string name="settings_export_backup_desc">שומר את כל המועדפים, התחנות המותאמות אישית והסמלים בקובץ ZIP אחד</string>
+    <string name="settings_import_backup">שחזר גיבוי (ZIP)</string>
+    <string name="settings_import_backup_desc">משחזר מועדפים ותחנות מותאמות אישית מקובץ גיבוי ZIP</string>
+    <string name="backup_export_success">הגיבוי נשמר בהצלחה</string>
+    <string name="backup_export_error">שמירת הגיבוי נכשלה</string>
+    <string name="backup_import_success">הגיבוי שוחזר בהצלחה</string>
+    <string name="backup_import_error">שחזור הגיבוי נכשל</string>
+
+    <string name="database_summary_title">מסד נתונים מקומי</string>
+    <string name="database_total_stations">סה\"כ תחנות רדיו</string>
+    <string name="database_last_sync">עדכון אחרון</string>
+    <string name="database_update_now">עדכן את מסד הנתונים עכשיו</string>
+    <string name="database_full_update">עדכן את מסד הנתונים</string>
+    <string name="database_syncing">מסנכרן…</string>
+    <string name="database_downloading">מוריד…</string>
+    <string name="database_stations_loaded">%1$s תחנות רדיו</string>
+    <string name="database_sync_channel_name">סנכרון מסד נתוני תחנות הרדיו</string>
+    <string name="database_sync_success">עדכון מסד נתוני התחנות הושלם בהצלחה</string>
+    <string name="database_error_no_connection">אין חיבור לאינטרנט</string>
+    <string name="database_error_no_space">אין מספיק מקום פנוי בזיכרון</string>
+    <string name="database_error_failed">עדכון מסד הנתונים נכשל</string>
+
+    <string name="settings_disable_battery_optimization_desc">כדי להמשיך בהשמעה כשהמסך כבוי, הגדר את שימוש הסוללה ל-\'ללא הגבלה\'.</string>
+    <string name="battery_opt_open_settings">פתח הגדרות</string>
+    <string name="battery_opt_later">מאוחר יותר</string>
+
+    <string name="cast_network_title">מצא מכשירי Cast</string>
+    <string name="cast_network_reason">אפשר גישה לרשת מקומית כדי למצוא ולהתחבר לרמקולי Cast ולטלוויזיות ב-Wi-Fi שלך. לאחר מתן גישה, הקש שוב על העבר כדי לבחור מכשיר.</string>
+    <string name="cast_network_denied">הגישה לרשת המקומית מושבתת. אפשר מכשירים קרובים בהגדרות האפליקציה, ולאחר מכן הקש שוב על העבר. השמעת רדיו בטלפון זה נשארת זמינה.</string>
+    <string name="cast_network_settings">פתח את ההגדרות</string>
+    <string name="cast_network_continue">לְהַמשִׁיך</string>
+
+    <string name="action_later">מְאוּחָר יוֹתֵר</string>
+
+    <string name="action_open_file_location">פתח את מיקום הקובץ</string>
+    <string name="action_record">רְשׁוּמָה</string>
+    <string name="tab_recordings">הקלטות</string>
+    <string name="chapters">פרקים</string>
+    <string name="error_cannot_open_file">לא ניתן לפתוח קובץ</string>
+    <string name="error_external_player_not_found">לא נמצאה אפליקציית נגן שמע חיצוני</string>
+    <string name="error_sharing">שגיאה בשיתוף</string>
+
+    <string name="accessibility_reorder">העבר תחנה</string>
+    <string name="action_stop_recording">עצור הקלטה</string>
+    <string name="filter_all">הכל</string>
+    <string name="filter_date">תאריך</string>
+    <string name="filter_date_from">מ-</string>
+    <string name="filter_date_to">עד</string>
+    <string name="notify_recording_saved">ההקלטה נשמרה</string>
+    <string name="timer_infinite">ללא הגבלה</string>
+    <string name="accessibility_maximize_player">הגדל נגן</string>
+    <string name="accessibility_minimize_player">מזער נגן</string>
+    <string name="accessibility_reorder_station">שנה סדר של %1$s</string>
+    <string name="action_move_down">הזז למטה</string>
+    <string name="action_move_to_top">העבר לראש הרשימה</string>
+    <string name="action_move_up">הזז למעלה</string>
+    <string name="action_pause_recording">השהה הקלטה</string>
+    <string name="action_play_recording">הפעל הקלטה</string>
+    <string name="dialog_move_to_position_title">הזז את "%1$s" למיקום</string>
+    <string name="label_current_position">(נוכחי)</string>
+    <string name="accessibility_filter_date_from">מתאריך: %1$s</string>
+    <string name="accessibility_filter_date_to">עד תאריך: %1$s</string>
+    <string name="accessibility_filter_station">מסנן תחנות: %1$s</string>
+    <string name="accessibility_playback_speed">מהירות השמעה %1$s</string>
+    <string name="accessibility_seek_slider">מיקום השמעה</string>
+    <string name="accessibility_time_position">%1$s מתוך %2$s</string>
+    <string name="action_change_playback_speed">שנה מהירות השמעה</string>
+    <string name="action_clear_date_filter">נקה מסנן תאריכים</string>
+    <string name="action_clear_station_filter">נקה מסנן תחנות</string>
+    <string name="action_forward_15s">קדימה 15 שניות</string>
+    <string name="action_reset_playback_speed">אפס מהירות השמעה ל-1x</string>
+    <string name="action_rewind_15s">אחורה 15 שניות</string>
+    <string name="action_scroll_to_top">גלול לראש הרשימה</string>
+    <string name="dialog_replace_recording_message">"%1$s" מוקלט כעת. האם לעצור ולשמור את ההקלטה הנוכחית ולהתחיל להקליט את "%2$s"?</string>
+    <string name="dialog_replace_recording_title">ההקלטה מתבצעת</string>
+    <string name="filter_all_stations">כל התחנות</string>
+    <string name="filter_date_any">כל תאריך</string>
+    <string name="accessibility_sleep_timer_active_remaining">פעיל, נותרו %1$s</string>
+    <string name="accessibility_filter_playlist">מסנן רשימות השמעה: %1$s</string>
+    <string name="accessibility_playlist_delete">מחק את %1$s</string>
+    <string name="accessibility_playlist_edit_stations">ערוך תחנות ב-%1$s</string>
+    <string name="accessibility_playlist_rename">שנה את השם של %1$s</string>
+    <string name="action_clear_playlist_filter">נקה מסנן רשימות השמעה</string>
+    <string name="action_manage_station_playlists">הוסף לרשימת השמעה</string>
+    <string name="action_remove_from_playlist">הסר מ-"%1$s"</string>
+    <string name="action_scroll_to_bottom">גלול לתחתית הרשימה</string>
+    <string name="favorite_list_add_stations">הוסף מועדפים</string>
+    <string name="favorite_list_all">הכל</string>
+    <string name="favorite_list_assign_title">הוסף לרשימות השמעה</string>
+    <string name="favorite_list_create">רשימת השמעה חדשה</string>
+    <string name="favorite_list_delete_message">למחוק את "%1$s"? התחנות שלך יישארו במועדפים.</string>
+    <string name="favorite_list_delete_title">מחק רשימת השמעה</string>
+    <string name="favorite_list_edit_stations">ערוך תחנות</string>
+    <string name="favorite_list_empty">רשימת השמעה זו ריקה</string>
+    <string name="favorite_list_manage">נהל רשימות השמעה</string>
+    <string name="favorite_list_name_hint">שם רשימת ההשמעה</string>
+    <string name="favorite_list_none_yet">אין עדיין רשימות השמעה. צור רשימה כדי לארגן את המועדפים שלך.</string>
+    <string name="favorite_list_rename">שנה שם רשימת השמעה</string>
+    <string name="action_reset">איפוס</string>
+    <string name="action_station_gain">עוצמת קול לתחנה</string>
+    <string name="cover_art_disabled_hint">חיפוש עטיפות אלבום כבוי. הקש כאן כדי להפעיל אותו באמצעות MusicBrainz או Apple Music.</string>
+    <string name="cover_art_enable_label">הפעל חיפוש עטיפות אלבום</string>
+    <string name="cover_art_privacy_notice">פרטיות: כשהאפשרות מופעלת, מטא-נתוני השיר הנוכחי (אמן, כותר, אלבום) נשלחים לשירות החיצוני שנבחר (MusicBrainz / Apple Music) כדי לטעון עטיפה. כשכבוי, לא נשלחים נתונים.</string>
+    <string name="cover_art_provider_off">כבוי (לוגו תחנה בלבד)</string>
+    <string name="eq_active_on_playback">ההגדרות יחולו עם תחילת ההשמעה</string>
+    <string name="eq_enable">הפעל אקולייזר</string>
+    <string name="eq_not_supported">אקולייזר אינו נתמך במכשיר זה</string>
+    <string name="eq_station_override">אקולייזר מותאם אישית לתחנה זו</string>
+    <string name="eq_using_global">שימוש באקולייזר גלובלי</string>
+    <string name="fcast_connect">התחבר</string>
+    <string name="fcast_connected_content_desc">מחובר למכשיר FCast</string>
+    <string name="fcast_connected_to">מחובר (%1$s)</string>
+    <string name="fcast_connecting_to">מתחבר אל %1$s…</string>
+    <string name="fcast_connection_failed">החיבור נכשל: %1$s</string>
+    <string name="fcast_dialog_title">מכשירי FCast</string>
+    <string name="fcast_disconnect">התנתק</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 או host:46899</string>
+    <string name="fcast_manual_connect_label">התחבר באמצעות IP או שם מארח</string>
+    <string name="fcast_manual_invalid">הזן כתובת IP או שם מארח תקינים</string>
+    <string name="fcast_no_devices_found">לא נמצאו מקלטי FCast ברשת שלך.</string>
+    <string name="fcast_searching">מחפש מקלטי FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android דורש התראת מדיה כדי לחדש השמעה ברקע.</string>
+    <string name="settings_cast_backend">פרוטוקול שידור (Casting)</string>
+    <string name="settings_cover_art_lookup">חיפוש עטיפות אלבום מקוון</string>
+    <string name="settings_volume_normalization">נורמליזציית עוצמת קול</string>
+    <string name="settings_volume_normalization_desc">איזון עוצמת קול אוטומטי בין תחנות רדיו</string>
+    <string name="station_gain_desc">התאם עוצמת קול עבור תחנה זו (עובד עם או בלי נורמליזציה אוטומטית)</string>
+    <string name="fcast_volume">עוצמת קול</string>
+    <string name="settings_android_auto_layout">תצוגת תחנה ב-Android Auto</string>
+    <string name="tab_player_cover">עטיפה</string>
+    <string name="track_search_group_commercial">מסחרי / חשבון או מנוי</string>
+    <string name="track_search_group_free">חינם / ללא התחברות</string>
+    <string name="track_search_group_open">פתוחים / מסדי נתונים קטלוגיים</string>
+    <string name="track_search_web">חיפוש ברשת</string>
+    <string name="accessibility_playlist_export">ייצא את %1$s</string>
+    <string name="action_replace">החלף</string>
+    <string name="favorite_list_export">ייצא רשימת השמעה</string>
+    <string name="favorite_list_import">ייבא רשימת השמעה</string>
+    <string name="favorite_list_import_copy">ייבא כעותק</string>
+    <string name="favorite_list_import_exists_message">רשימת ההשמעה "%1$s" כבר קיימת. האם ברצונך להחליף אותה או לייבא אותה כעותק חדש?</string>
+    <string name="favorite_list_import_exists_title">רשימת השמעה כבר קיימת</string>
+    <string name="favorite_list_import_target_message">נמצאו %1$d תחנות. לייבא לכל המועדפים או כרשימת השמעה חדשה?</string>
+    <string name="favorite_list_imported_default_name">רשימת השמעה מיובאת</string>
+    <string name="notify_playlist_imported">"%1$s" יובאה (%2$d תחנות)</string>
+    <string name="action_shuffle_play">הפעל תחנה אקראית</string>
+    <string name="radio_browser_unreachable">לא ניתן להגיע אל radio-browser.info כרגע</string>
+    <string name="settings_show_scroll_buttons">לחצני ניווט לגלילה</string>
+    <string name="settings_show_scroll_buttons_desc">הצג לחצני גלילה מהירה למעלה ולמטה בסרגל הניווט התחתון הימני</string>
+    <string name="settings_show_shuffle_button">לחצן ערבוב</string>
+    <string name="settings_show_shuffle_button_desc">הצג לחצן להפעלת תחנה אקראית בסרגל הניווט התחתון הימני</string>
+    <string name="accessibility_recording_status_open_details">הצג פרטי הקלטה</string>
+    <string name="action_schedule_recording">תזמן הקלטה</string>
+    <string name="dialog_replace_recording_remaining_info">הקלטה נוכחית: %1$s</string>
+    <string name="recording_end_tomorrow">מחר, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">מחר (%1$s), %2$s</string>
+    <string name="recording_ends_at">מסתיים ב-%1$s</string>
+    <string name="recording_ends_at_remaining">מסתיים ב-%1$s (נותרו %2$s)</string>
+    <string name="recording_failed">ההקלטה נכשלה</string>
+    <string name="recording_failed_missed">הזמן המתוכנן פוספס</string>
+    <string name="recording_remaining">נותרו %1$s</string>
+    <string name="recording_status_elapsed">חלף: %1$s</string>
+    <string name="recording_status_ends_at">מסתיים ב: %1$s</string>
+    <string name="recording_status_remaining">נותר: %1$s</string>
+    <string name="recording_status_size">גודל: %1$s</string>
+    <string name="recording_status_unlimited_detail">עד לעצירה ידנית</string>
+    <string name="recording_switching_notification">מכין הקלטה מתוזמנת: %1$s</string>
+    <string name="schedule_recording_battery_message">מיטוב סוללה עלול לעצור הקלטות מתוזמנות כשהטלפון נעול. הגדר את RadiOtter כ-ללא הגבלה בהגדרות הסוללה להקלטת רקע אמינה.</string>
+    <string name="schedule_recording_battery_title">הגבלת סוללה ברקע פעילה</string>
+    <string name="schedule_recording_cancelled">ההקלטה המתוזמנת בוטלה</string>
+    <string name="action_choose_station">בחר תחנה</string>
+    <string name="label_duration_summary">משך: %1$s</string>
+    <string name="label_end_time">שעת סיום</string>
+    <string name="schedule_recording_error_duration_long">ההקלטה לא יכולה לעלות על 24 שעות.</string>
+    <string name="schedule_recording_error_duration_short">ההקלטה חייבת להיות באורך של דקה אחת לפחות.</string>
+    <string name="schedule_recording_error_failed">לא ניתן היה לתזמן הקלטה.</string>
+    <string name="schedule_recording_error_no_station">יש לבחור תחנה תחילה.</string>
+    <string name="schedule_recording_error_past_time">שעת ההתחלה חייבת להיות בעתיד.</string>
+    <string name="schedule_recording_next_day_note">מסתיים למחרת (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">לא נבחרה תחנה</string>
+    <string name="schedule_recording_no_stations_available">אין תחנות מועדפות או אחרונות זמינות. הפעל תחנה או סמן בכוכב תחילה.</string>
+    <string name="schedule_recording_permission_message">כדי להתחיל הקלטות בזמן המתוזמן המדויק, אפשר התראות מדויקות עבור RadiOtter בהגדרות המערכת.</string>
+    <string name="schedule_recording_permission_title">נדרשת הרשאת התראה מדויקת</string>
+    <string name="schedule_recording_saved">ההקלטה תוזמנה: %1$s (%2$s)</string>
+    <string name="label_start_time">שעת התחלה</string>
+    <string name="label_station">תחנה</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">עבור לחוגת השעון</string>
+    <string name="schedule_recording_time_picker_switch_to_input">עבור להקלדה במקלדת</string>
+    <string name="schedule_recording_upcoming_title">הקלטות מתוזמנות</string>
+    <string name="accessibility_date_disabled_repeat">התאריך מושבת מכיוון שהחזרה פעילה</string>
+    <string name="action_add_alarm">הוסף התראה</string>
+    <string name="action_alarm">התראה</string>
+    <string name="label_duration">משך</string>
+    <string name="label_hours">שעות</string>
+    <string name="label_minutes">דקות</string>
+    <string name="label_play_audio">הפעל שמע</string>
+    <string name="label_start_date">תאריך התחלה</string>
+    <string name="alarm_fallback_tone_message">לא ניתן היה להפעיל את התחנה. צליל התראה מתנגן.</string>
+    <string name="settings_skip_queue_after_restart">הקודם/הבא לאחר הפעלה מחדש</string>
+    <string name="settings_skip_queue_history">היסטוריית השמעה (קלאסית)</string>
+    <string name="settings_skip_queue_source">הרשימה שממנה הושמעה התחנה</string>
+    <string name="action_audio_output">פלט שמע</string>
+    <string name="action_exit_fullscreen">צא ממסך מלא</string>
+    <string name="action_fullscreen_cover">עטיפה במסך מלא</string>
+    <string name="action_open_in_new_window">פתח בחלון חדש</string>
+    <string name="audio_output_open_system_settings">הגדרות Bluetooth ושמע</string>
+    <string name="drc_mode_gentle">מאוזן</string>
+    <string name="drc_mode_gentle_desc">דחיסה מתונה להאזנה יומיומית</string>
+    <string name="drc_mode_night">מצב לילה</string>
+    <string name="drc_mode_night_desc">דחיסה חזקה מפני קפיצות עוצמה פתאומיות</string>
+    <string name="drc_mode_off">כבוי</string>
+    <string name="drc_mode_off_desc">טווח דינמי מקורי מלא</string>
+    <string name="drc_not_supported">דחיסת טווח דינמי אינה נתמכת במכשיר זה</string>
+    <string name="drc_station_use_global">השתמש בהגדרה גלובלית</string>
+    <string name="drc_station_use_global_summary">גלובלי: %1$s</string>
+    <string name="settings_drc_desc">מחליק קפיצות פתאומיות בעוצמת הקול (למשל פרסומות רועשות בתוכניות שקטות)</string>
+    <string name="settings_drc_title">דחיסת טווח דינמי</string>
+    <string name="label_high">גבוהה</string>
+    <string name="label_low">נמוכה</string>
+    <string name="label_medium">בינונית</string>
+    <string name="label_sensitivity">רגישות</string>
+    <string name="settings_shake_title">מחוות ניעור</string>
+    <string name="shake_action_next">התחנה הבאה</string>
+    <string name="shake_action_next_desc">דלג לתחנה הבאה ברשימה הנוכחית</string>
+    <string name="shake_action_off">כבוי</string>
+    <string name="shake_action_random">תחנה אקראית</string>
+    <string name="shake_action_random_desc">הפעל תחנה אקראית (מועיל גם לגלישה מהירה עם TalkBack)</string>
+    <string name="shake_haptic_feedback">משוב הפטי</string>
+    <string name="shake_haptic_feedback_desc">רטט קצר כאשר מזוהה ניעור</string>
+    <string name="shake_ignore_while_recording">התעלם בזמן הקלטה</string>
+    <string name="shake_ignore_while_recording_desc">מונע שינויי תחנה בשוגג במהלך הקלטה פעילה</string>
+    <string name="shake_ignored_recording_active">הניעור התעלם בזמן ההקלטה</string>
+    <string name="shake_random_source_all_stations">כל התחנות</string>
+    <string name="shake_random_source_all_stations_desc">בחר תמיד באקראי מכל מסד הנתונים של התחנות</string>
+    <string name="shake_random_source_current_list">הרשימה הנוכחית</string>
+    <string name="shake_random_source_current_list_desc">בחר מתוך מועדפים פעילים, רשימת השמעה, מסנן, חיפוש או מסד הנתונים המלא</string>
+    <string name="shake_scope_background_short">רקע</string>
+    <string name="shake_section_action">פעולה</string>
+    <string name="shake_section_options">אפשרויות</string>
+    <string name="shake_section_random_source">מקור תחנה אקראית</string>
+    <string name="shake_sensitivity_high_desc">מגיב לניעור עדין יותר</string>
+    <string name="shake_sensitivity_low_desc">דורש ניעור חזק יותר</string>
+    <string name="shake_sensitivity_medium_desc">זיהוי ניעור מאוזן</string>
+    <string name="shake_work_in_background">גם ברקע / כשהמסך כבוי</string>
+    <string name="shake_work_in_background_desc">פעיל ברקע רק בזמן שההשמעה פועלת</string>
+</resources>

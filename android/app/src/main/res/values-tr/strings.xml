@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">Ad</string>
+    <string name="detail_tags">Etiketler</string>
+    <string name="detail_country">Ülke</string>
+    <string name="detail_create_shortcut">Ana ekrana ekle</string>
+    <string name="detail_language">Dil</string>
+    <string name="detail_weblink">Web adresi</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">Oynat</string>
+    <string name="detail_pause">Duraklat</string>
+    <string name="detail_stop">Durdur</string>
+    <string name="detail_share">Paylaş</string>
+    <string name="detail_play_in_AMARadio">RadiOtter\'da oynat</string>
+
+    <string name="action_links">Bağlantılar</string>
+    <string name="action_homepage">Ana sayfa</string>
+    <string name="action_favorite">Favori</string>
+    <string name="action_starred_add">Favorilere ekle</string>
+    <string name="action_starred_remove">Favorilerden çıkar</string>
+
+    <string name="action_station_visit_website">Web sitesini ziyaret et</string>
+    <string name="action_station_copy_stream_url">Yayın URL\'sini kopyala</string>
+    <string name="action_station_share">Paylaş</string>
+
+    <string name="action_local">Yerel</string>
+    <string name="action_skip_to_next">Sonraki</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_skip_to_previous">Önceki</string>
+    <string name="action_resume">Devam et</string>
+    <string name="action_stop">Durdur</string>
+    <string name="action_search">Ara</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_delete_history">Geçmişi sil</string>
+    <string name="action_delete_favorites">Favorileri sil</string>
+    <string name="action_delete_stream_history">Parça geçmişini temizle</string>
+    <string name="action_ok">TAMAM</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_top_click">Çok Tıklanan</string>
+    <string name="action_toggle_view">Görünümü değiştir</string>
+    <string name="action_top_vote">Çok Oylanan</string>
+    <string name="action_changed_lately">Yakınlarda değişen</string>
+    <string name="action_currently_playing">Oynatılıyor</string>
+    <string name="action_tags">Etiketler</string>
+    <string name="action_countries">Ülkeler/Bölgeler</string>
+    <string name="action_languages">Diller</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_copy_info">Bilgiyi kopyala</string>
+    <string name="action_rename_tab">Sekmeyi yeniden adlandır</string>
+    <string name="error_filter_name_required">Lütfen önce bu filtre sekmesi için bir isim girin</string>
+    <string name="confirm_delete_filter_tab">\"%1$s\" filtresini silmek istediğinizden emin misiniz?</string>
+    <string name="filter_empty_title">Kendi özel radyo istasyonu akışınızı oluşturun</string>
+    <string name="filter_empty_desc">Birden fazla kriteri birleştirerek kişiselleştirilmiş bir görünüm oluşturun. Aramanızı şunlarla daraltabilirsiniz:</string>
+    <string name="filter_empty_filter_by">Filtreleme kriteri</string>
+    <string name="filter_empty_filter_desc">Ülke, Radyo İstasyonu Adı, Etiketler veya Dil</string>
+    <string name="filter_empty_sort_by">Sıralama ölçütü</string>
+    <string name="filter_empty_sort_desc">Tıklamalar, Alfabe, Oylar veya Son Değişiklik</string>
+    <string name="filter_empty_hint">Bu özel görünümü kaydetmek için yukarıdaki alana bir isim yazın!</string>
+    <string name="error_station_load">Radyo istasyonuna bağlanılamadı</string>
+    <string name="error_list_update">Radio-Browser sunucusuna bağlanılamadı</string>
+
+    <string name="error_no_connection">İnternet bağlantısı yok</string>
+    <string name="warning_volume_zero">Ses sıfırda. Hiçbir şey duyamayabilirsiniz.</string>
+
+    <string name="share_action">Radyo istasyonu bağlantısını paylaş&#8230;</string>
+
+    <string name="nav_item_stations">Radyo İstasyonları</string>
+    <string name="nav_item_starred">Favoriler</string>
+    <string name="nav_item_history">Geçmiş</string>
+    <string name="nav_item_settings">Ayarlar</string>
+
+    <string name="about_version">Sürüm: %1$s</string>
+    <string name="detail_star">Favorilere ekle</string>
+    <string name="detail_unstar">Favorilerden çıkar</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">Yükleniyor&#8230;</string>
+
+    <string name="sleep_timer" formatted="true">Uyku zamanlayıcısı: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">Seçilen dakikadan sonra oynatmayı durdur</string>
+    <string name="sleep_timer_apply">Uygula</string>
+    <string name="sleep_timer_clear">Temizle</string>
+    <string name="nav_item_add_sleep">Uyku zamanlayıcısı</string>
+
+    <string name="nav_item_save_playlist">Favorileri oynatma listesi olarak dışa aktar</string>
+    <string name="nav_item_load_playlist">Favorileri oynatma listesinden içe aktar</string>
+    <string name="nav_item_save_history_playlist">Geçmişi oynatma listesi olarak dışa aktar</string>
+    <string name="confirm_overwrite_file">Dosya üzerine yazılsın mı?</string>
+    <string name="dialog_hint_file_name">Dosya adını girin</string>
+    <string name="error_empty_field">Bu alan zorunludur</string>
+    <string name="error_invalid_file_name">Geçersiz dosya adı</string>
+    <string name="label_button_cancel">İptal</string>
+    <string name="label_button_overwrite">Üzerine Yaz</string>
+    <string name="notify_load_playlist_nok">Oynatma listesi içe aktarılamadı</string>
+    <string name="notify_load_playlist_now">Oynatma listesi içe aktarılıyor, lütfen bekleyin…</string>
+    <string name="notify_load_playlist_ok">%1$d istasyon içe aktarıldı</string>
+    <string name="notify_save_playlist_nok">Oynatma listesi dışa aktarılamadı</string>
+    <string name="notify_save_playlist_now">Oynatma listesi dışa aktarılıyor, lütfen bekleyin…</string>
+    <string name="notify_save_playlist_ok">Oynatma listesi başarıyla dışa aktarıldı</string>
+    <string name="notify_sync_list_deleted_entries">Listedeki %2$d yerel istasyondan %1$d tanesi sunucuda mevcut değil olarak işaretlendi</string>
+
+    <string name="searchpreference_clear_history">Geçmişi temizle</string>
+    <string name="searchpreference_no_results">Sonuç yok</string>
+    <string name="searchpreference_search">Ara&#8230;</string>
+    <string name="settings_appearance">Görünüm</string>
+    <string name="settings_theme_selection_title">Tema</string>
+    <string name="theme_light">Aydınlık</string>
+    <string name="theme_dark">Karanlık</string>
+    <string name="theme_system">Sistemi takip et</string>
+    <string name="settings_compact_style">Sıkışık düzen</string>
+    <string name="settings_compact_style_desc_off">Radyo istasyonu detaylarıyla birlikte büyük simge</string>
+    <string name="settings_compact_style_desc_on">Radyo istasyonu detayları olmadan küçük simge</string>
+    <string name="settings_bottom_navigation">Alt gezinme</string>
+    <string name="settings_ui_scale">UI Ölçeklendirme</string>
+    <string name="settings_language">Dil</string>
+    <string name="ui_scale_compact">Sıkışık</string>
+    <string name="ui_scale_standard">Sistem Standartı</string>
+    <string name="ui_scale_large">Büyük</string>
+    <string name="ui_scale_extra_large">Çok Büyük</string>
+
+    <string name="settings_interaction">Etkileşim</string>
+    <string name="settings_single_use_tags">Nadir etiketleri göster</string>
+    <string name="settings_single_use_tags_desc_off">Nadir kullanılan etiketler gösterilmeyecek</string>
+    <string name="settings_single_use_tags_desc_on">Nadir kullanılan etiketler gösterilecek</string>
+
+    <string name="settings_show_broken">Bozuk radyo istasyonları</string>
+    <string name="settings_show_broken_on">Bozuk radyo istasyonlarını listelerde göster</string>
+    <string name="settings_show_broken_off">Bozuk radyo istasyonlarını listelerde gizle</string>
+
+    <string name="settings_startup_behaviour">Başlangıç Davranışı</string>
+    <string name="action_grid_view">Izgara görünümü</string>
+    <string name="action_list_view">Liste görünümü</string>
+
+    <string name="startup_action_title">Başlangıç eylemi</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">Tüm radyo istasyonlarını göster</string>
+    <string name="startup_show_favorites">Favorileri göster</string>
+    <string name="startup_show_history">Geçmişi göster</string>
+    <string name="startup_show_last_view">Son görünüm</string>
+
+    <string name="settings_load_icons">Radyo istasyonu simgelerini göster</string>
+    <string name="settings_load_icons_on">Simgeler indirilecek</string>
+    <string name="settings_load_icons_off">Simgeler indirilmeyecek</string>
+
+    <string name="settings_auto_favorite">Otomatik favori</string>
+    <string name="settings_auto_favorite_on">Oynatılırken radyo istasyonunu otomatik olarak favorilere ekle</string>
+    <string name="settings_auto_favorite_off">Oynatılırken radyo istasyonunu otomatik olarak favorilere ekleme</string>
+
+    <string name="settings_play">Oynatıcı</string>
+    <string name="settings_auto_play_on_startup">Otomatik oynat</string>
+    <string name="settings_auto_play_on_startup_on">Başlangıçta son radyo istasyonunu oynat</string>
+    <string name="settings_auto_play_on_startup_off">Başlangıçta son radyo istasyonunu oynatma</string>
+    <string name="settings_auto_off_on_startup">Otomatik durdurma</string>
+    <string name="settings_auto_off_on_startup_on">Otomatik oynatma ile otomatik durdurma zamanlayıcısını kullan</string>
+    <string name="settings_auto_off_on_startup_off">Otomatik oynatma ile otomatik durdurma zamanlayıcısını kullanma</string>
+    <string name="settings_auto_off_sleep_timer">Otomatik durdurma zamanlayıcısı</string>
+    <string name="settings_auto_off_sleep_timer_desc">Oynatmayı %1$s dakika sonra durdur</string>
+    <string name="settings_play_external">Harici oynatıcı kullan</string>
+    <string name="settings_play_external_desc_on">Radyo istasyonlarını harici bir oynatıcı ile oynat</string>
+    <string name="settings_play_external_desc_off">Radyo istasyonlarını RadiOtter ile oynat</string>
+    <string name="settings_equalizer">Ekolayzır</string>
+
+    <string name="settings_connectivity">Bağlanılabilirlik</string>
+    <string name="settings_connect_timeout">Bağlantı zaman aşımı</string>
+    <string name="settings_read_timeout">Okuma zaman aşımı</string>
+    <string name="settings_resume_timeout">Devam etme zaman aşımı</string>
+    <string name="settings_retry_timeout">Yeniden deneme zaman aşımı</string>
+    <string name="settings_retry_delay">Yeniden bağlantı gecikmesi</string>
+    <string name="settings_proxy">Vekil Sunucu (Proxy)</string>
+    <string name="settings_proxy_login">Kullanıcı adı</string>
+    <string name="settings_proxy_password">Parola</string>
+    <string name="settings_proxy_action_test">Test</string>
+    <string name="settings_proxy_working">%s adresine başarıyla bağlandı</string>
+    <string name="settings_proxy_not_working">%1$s adresine bağlanılamadı\n%2$s</string>
+    <string name="settings_proxy_invalid">Vekil sunucu değerleri geçersiz</string>
+    <string name="ignore_proxy_settings_invalid">Geçersiz vekil sunucu ayarları yoksayıldı</string>
+    <string name="settings_seconds_format">%d saniye</string>
+    <string name="settings_milliseconds_format">%d milisaniye</string>
+
+    <string name="settings_pause_when_noisy">Kulaklık çıkarıldığında duraklat</string>
+
+    <string name="settings_auto_resume_do_not_resume">Devam etme</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">Kablolu bağlantıda devam et</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">Kablolu kulaklık takıldığında oynatmaya devam et</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">Bluetooth bağlantısında devam et</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">Bluetooth A2DP cihazı bağlandığında oynatmaya devam et</string>
+
+    <string name="settings_auto_resume_on_any_connected">Herhangi bir bağlantıda devam et</string>
+
+    <string name="settings_warn_no_wifi">Wi-Fi uyarısı</string>
+    <string name="settings_warn_no_wifi_on">Wi-Fi bağlantısı olmadan oynatırken uyar</string>
+    <string name="settings_warn_no_wifi_off">Wi-Fi bağlantısı olmadığında uyarma</string>
+
+    <string name="notify_pre_play">Bağlanılıyor</string>
+    <string name="notify_play">Oynatılıyor</string>
+    <string name="notify_paused">Duraklatıldı</string>
+    <string name="notify_metered_connection">Ücretli bağlantı</string>
+
+    <string name="notify_starred">Radyo istasyonu favorilere eklendi</string>
+    <string name="notify_autostarred">Radyo istasyonu otomatik olarak favorilere eklendi</string>
+    <string name="notify_unstarred">Radyo istasyonu favorilerden çıkarıldı</string>
+    <string name="notify_deleted_favorites">Favoriler silindi</string>
+    <string name="notify_deleted_history">Geçmiş temizlendi</string>
+
+    <string name="notify_open_link_failure">Bağlantıyı açmak için uygulama bulunamadı</string>
+
+    <string name="notify_station_removed_from_list">1 Kaldırıldı</string>
+    <string name="action_station_removed_from_list_undo">GERİ AL</string>
+
+    <string name="alert_delete_history">Geçmişi gerçekten silmek istiyor musunuz?</string>
+    <string name="alert_delete_favorites">Tüm favorileri gerçekten silmek istiyor musunuz?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+
+    <string name="alert_select_player">Lütfen bir oynatıcı seçin</string>
+    <string name="alert_select_player_name">Ad</string>
+    <string name="hostname">Sunucu adresi</string>
+    <string name="port">Ağ bağlantı noktası</string>
+
+    <string name="alert_press_back_to_exit">Çıkmak için geri tuşuna bir kez daha basın</string>
+
+    <string name="error_stream_url">Yayın URL sorunu</string>
+    <string name="error_caching_stream">Yayın önbelleğe alma sorunu</string>
+    <string name="error_play_stream">Yayın oynatılamıyor</string>
+    <string name="error_stream_reconnect_timeout">Yayına yeniden bağlanılamadı: zaman aşımı</string>
+    <string name="warning_no_network_trying_resume">Ağ bağlantısı yok. Bağlantı geldiğinde devam etmeye çalışılıyor.</string>
+    <string name="giving_up_resume">Oynatmaya devam etme girişimi bırakıldı</string>
+
+    <string name="error_grant_audiofocus">Ses odağı isteği sistem tarafından onaylanmadı</string>
+
+    <string name="error_no_equalizer_found">Ekolayzır uygulaması bulunamadı</string>
+
+    <string name="player_info_status">Durum:&#160;</string>
+    <string name="player_info_status_stopped">durduruldu</string>
+    <string name="player_info_status_playing">oynatılıyor</string>
+    <string name="player_info_transferred">Aktarılan veri: %1$s</string>
+
+    <string name="tab_player_art">Albüm kapağı</string>
+    <string name="tab_player_info">Bilgi</string>
+    <string name="tab_player_history">Parça geçmişi</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">BOZUK</string>
+    <string name="station_detail_deleted_on_server">SİLİNMİŞ</string>
+
+    <string name="station_details_clicks">%1$d tıklama</string>
+    <string name="station_details_votes">%1$d oy</string>
+
+    <string name="image_button_disable">Devre dışı bırak</string>
+    <string name="image_button_delete">Sil</string>
+    <string name="image_button_more">Daha fazla</string>
+    <string name="image_button_less">Daha az</string>
+    <string name="image_button_repeat">Tekrarla</string>
+    <string name="image_button_dont_repeat">Tekrarlama</string>
+    <string name="icon_click_trend_decreasing">Popülerlik azalıyor</string>
+    <string name="icon_click_trend_increasing">Popülerlik artıyor</string>
+    <string name="icon_click_trend_stable">Popülerlik kararlı</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">100% reklamsız ve gizli</string>
+
+    <string name="action_play_in_external">Harici oynatıcıda oynat</string>
+    <string name="action_choose_external_player">Harici oynatıcı seçin</string>
+
+    <string name="settings_disable_battery_optimization">Arka Planda Oynatma</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">Diğer</string>
+    <string name="settings_rate_app">RadiOtter\'yu Puanla</string>
+    <string name="settings_rate_app_summary">Uygulamayı beğendiyseniz, lütfen Play Store\'da bir yorum bırakın!</string>
+    <string name="settings_rate_app_github">RadiOtter\'yu beğeniyor musunuz?</string>
+    <string name="settings_rate_app_github_summary">GitHub\'a bir yıldız bırakın! Başkalarının uygulamayı keşfetmesine yardımcı olur ve gelecekteki gelişimi destekler.</string>
+    <string name="settings_statistics">İstatistikler</string>
+    <string name="settings_about">RadiOtter Hakkında</string>
+
+    <string name="description_btn_skip_to_next">Sonrakine atla</string>
+    <string name="description_btn_skip_to_previous">Öncekine atla</string>
+
+    <string-array name="weekdays">
+        <item>P</item>
+        <item>P</item>
+        <item>S</item>
+        <item>Ç</item>
+        <item>P</item>
+        <item>C</item>
+        <item>C</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">Yayın URL\'si başarıyla kopyalandı</string>
+    <string name="notify_track_info_copied">Parça bilgisi başarıyla kopyalandı</string>
+
+    <string-array name="actions_station_link">
+        <item>Web sitesini ziyaret et</item>
+        <item>Yayın URL\'sini kopyala</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">Ücretli bağlantı tespit edildi</string>
+    <string name="alert_metered_connection_message">Ücretli bağlantı ek ücretlere neden olabilir, devam etmek için \'TAMAM\'a basın.</string>
+    <string name="nav_item_statistics">İstatistikler</string>
+    <string name="nav_item_about">Hakkında</string>
+    <string name="refresh">Yenile</string>
+    <string name="action_filter">Filtre</string>
+    <string name="filter_country">Ülke</string>
+    <string name="filter_tag">Etiket</string>
+    <string name="filter_language">Dil</string>
+    <string name="filter_sort_by">Sırala</string>
+    <string name="filter_reverse">Ters sırala</string>
+    <string name="filter_apply">Filtreyi Uygula</string>
+    <string name="sort_name">Ad</string>
+    <string name="sort_votes">Oy</string>
+    <string name="sort_clicks">Tıklama</string>
+    <string name="sort_lastchange">Son değişiklik</string>
+    <string name="filter_select_country">Ülke Seçin</string>
+    <string name="filter_select_language">Dil Seçin</string>
+    <string name="filter_type_tag">Etiket yazın…</string>
+    <string name="filter_tap_to_configure">Yapılandırmak için dokunun</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">Radyo istasyonu logosu</string>
+    <string name="accessibility_favorite_selected">Favori, seçildi</string>
+    <string name="accessibility_favorite_not_selected">Favori, seçilmedi</string>
+    <string name="accessibility_category_icon">Kategori simgesi</string>
+    <string name="accessibility_playing">Şu an çalıyor</string>
+    <string name="accessibility_menu">Menüyü aç</string>
+    <string name="accessibility_search_back">Aramayı kapat</string>
+    <string name="accessibility_filter_reverse">Sıralama düzenini tersine çevir</string>
+    <string name="accessibility_clear_text">Metni temizle</string>
+    <string name="accessibility_back">Geri</string>
+    <string name="accessibility_configure">Yapılandır</string>
+    <string name="accessibility_close">Kapat</string>
+    <string name="accessibility_add_filter">Filtre ekle</string>
+    <string name="accessibility_station_options">Radyo istasyonu seçenekleri</string>
+    <string name="not_applicable">N/A</string>
+    <string name="accessibility_station_description">İstasyon: %1$s, Dil: %2$s, Etiketler: %3$s</string>
+
+    <string name="error_no_file_manager">Sistem dosya yöneticisi bulunamadı. Lütfen bir dosya gezgininin kurulu ve etkin olduğundan emin olun.</string>
+    <string name="error_no_browser">Bir web tarayıcısı bulunamadı. Bu bağlantıyı açmak için lütfen bir tarayıcı yükleyin.</string>
+    <string name="error_no_homepage">Bu radyo istasyonu için ana sayfa mevcut değil</string>
+    <string name="label_custom">Özel</string>
+    <string name="action_add_custom">Özel radyo istasyonu ekle</string>
+    <string name="station_name">Radyo istasyonu adı</string>
+    <string name="stream_url">Akış URL\'si</string>
+    <string name="favicon_url">İstasyon logosu URL\'si (Favicon)</string>
+    <string name="select_image">Resim Seç</string>
+    <string name="error_invalid_url">Lütfen geçerli bir URL girin</string>
+    <string name="action_save">Kaydet</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">Hızlı oynatıcı kontrolleri</string>
+    <string name="widget_description_full">Oynatıcı ve radyo istasyonu listesi</string>
+
+    <string name="settings_auto_db_update">Arka Plan Veri Senkronizasyonu</string>
+    <string name="settings_auto_db_update_desc">Radio-Browser API\'si aracılığıyla istasyon veritabanını otomatik olarak güncelleyin (önerilir).</string>
+    <string name="settings_station_click_counter">Radyo istasyonu tıklama sayacı</string>
+    <string name="settings_station_click_counter_desc">Oynatma etkinliklerini anonim olarak paylaşarak Radio-Browser istatistiklerini destekleyin.</string>
+
+    <string name="settings_remove_notification_on_stop">Durdurulduğunda bildirimi kaldır</string>
+    <string name="settings_remove_notification_on_stop_desc">Oynatma durdurulduğunda medya bildirimini otomatik olarak kaldır</string>
+    <string name="settings_auto_resume_audio_focus">Ses odağı kaybından sonra devam et</string>
+    <string name="settings_auto_resume_audio_focus_desc">Telefon çağrıları, alarmlar veya diğer ses kesintilerinden sonra oynatmayı otomatik olarak devam ettirin</string>
+
+    <string name="settings_backup_restore">Yedekleme ve Geri Yükleme</string>
+    <string name="settings_export_backup">Tam Yedek Oluştur (ZIP)</string>
+    <string name="settings_export_backup_desc">Tüm favorileri, özel istasyonları ve simgeleri bir ZIP dosyasına kaydeder</string>
+    <string name="settings_import_backup">Yedeği Geri Yükle (ZIP)</string>
+    <string name="settings_import_backup_desc">Favorileri ve özel istasyonları bir ZIP yedek dosyasından geri yükler</string>
+    <string name="backup_export_success">Yedek başarıyla kaydedildi</string>
+    <string name="backup_export_error">Yedek kaydedilemedi</string>
+    <string name="backup_import_success">Yedek başarıyla geri yüklendi</string>
+    <string name="backup_import_error">Yedek geri yüklenemedi</string>
+
+    <string name="database_summary_title">Yerel Veritabanı</string>
+    <string name="database_total_stations">Toplam Radyo İstasyonu</string>
+    <string name="database_last_sync">Son Güncelleme</string>
+    <string name="database_update_now">Veritabanını Şimdi Güncelle</string>
+    <string name="database_full_update">Veritabanını Güncelle</string>
+    <string name="database_syncing">Eşitleniyor…</string>
+    <string name="database_downloading">İndiriliyor…</string>
+    <string name="database_stations_loaded">%1$s radyo istasyonu</string>
+    <string name="database_sync_channel_name">Radyo İstasyonu Veritabanı Eşitlemesi</string>
+    <string name="database_sync_success">İstasyon veritabanı güncellemesi başarıyla tamamlandı</string>
+    <string name="database_error_no_connection">İnternet bağlantısı yok</string>
+    <string name="database_error_no_space">Yetersiz disk alanı</string>
+    <string name="database_error_failed">Veritabanı güncellemesi başarısız oldu</string>
+
+    <string name="settings_disable_battery_optimization_desc">Ekran kapalıyken oynatmaya devam etmek için pil kullanımını \'Kısıtlamasız\' olarak ayarlayın.</string>
+    <string name="battery_opt_open_settings">Ayarları Aç</string>
+    <string name="battery_opt_later">Daha Sonra</string>
+
+    <string name="cast_network_title">Cast cihazlarını bulun</string>
+    <string name="cast_network_reason">Yerel ağ erişiminin Wi-Fi\'nizdeki Cast hoparlörlerini ve TV\'lerini bulmasına ve bunlara bağlanmasına izin verin. Erişime izin verdikten sonra bir cihaz seçmek için Yayınla\'ya tekrar dokunun.</string>
+    <string name="cast_network_denied">Yerel ağ erişimi devre dışı bırakıldı. Uygulama ayarlarında Yakındaki cihazlara izin verin ve ardından tekrar Yayınla\'ya dokunun. Bu telefonda radyo çalma özelliği devam ediyor.</string>
+    <string name="cast_network_settings">Ayarları aç</string>
+    <string name="cast_network_continue">Devam et</string>
+
+    <string name="action_later">Daha sonra</string>
+
+    <string name="action_open_file_location">Dosya konumunu aç</string>
+    <string name="action_record">Kayıt</string>
+    <string name="tab_recordings">Kayıtlar</string>
+    <string name="chapters">Bölümler</string>
+    <string name="error_cannot_open_file">Dosya açılamıyor</string>
+    <string name="error_external_player_not_found">Harici ses oynatıcı uygulaması bulunamadı</string>
+    <string name="error_sharing">Paylaşım hatası</string>
+
+    <string name="accessibility_reorder">İstasyonu taşı</string>
+    <string name="action_stop_recording">Kaydı durdur</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_date">Tarih</string>
+    <string name="filter_date_from">Başlangıç</string>
+    <string name="filter_date_to">Bitiş</string>
+    <string name="notify_recording_saved">Kayıt kaydedildi</string>
+    <string name="timer_infinite">Sınırsız</string>
+    <string name="accessibility_maximize_player">Oynatıcıyı büyüt</string>
+    <string name="accessibility_minimize_player">Oynatıcıyı küçült</string>
+    <string name="accessibility_reorder_station">%1$s öğesini yeniden sırala</string>
+    <string name="action_move_down">Aşağı taşı</string>
+    <string name="action_move_to_top">En üste taşı</string>
+    <string name="action_move_up">Yukarı taşı</string>
+    <string name="action_pause_recording">Kaydı duraklat</string>
+    <string name="action_play_recording">Kaydı oynat</string>
+    <string name="dialog_move_to_position_title">"%1$s" öğesini konuma taşı</string>
+    <string name="label_current_position">(mevcut)</string>
+    <string name="accessibility_filter_date_from">Başlangıç tarihi: %1$s</string>
+    <string name="accessibility_filter_date_to">Bitiş tarihi: %1$s</string>
+    <string name="accessibility_filter_station">İstasyon filtresi: %1$s</string>
+    <string name="accessibility_playback_speed">Oynatma hızı %1$s</string>
+    <string name="accessibility_seek_slider">Oynatma konumu</string>
+    <string name="accessibility_time_position">%1$s / %2$s</string>
+    <string name="action_change_playback_speed">Oynatma hızını değiştir</string>
+    <string name="action_clear_date_filter">Tarih filtresini temizle</string>
+    <string name="action_clear_station_filter">İstasyon filtresini temizle</string>
+    <string name="action_forward_15s">15 saniye ileri sar</string>
+    <string name="action_reset_playback_speed">Oynatma hızını 1x olarak sıfırla</string>
+    <string name="action_rewind_15s">15 saniye geri sar</string>
+    <string name="action_scroll_to_top">En üste kaydır</string>
+    <string name="dialog_replace_recording_message">"%1$s" şu anda kaydediliyor. Mevcut kaydı durdurup kaydetmek ve "%2$s" kaydını başlatmak istiyor musunuz?</string>
+    <string name="dialog_replace_recording_title">Kayıt devam ediyor</string>
+    <string name="filter_all_stations">Tüm istasyonlar</string>
+    <string name="filter_date_any">Herhangi bir tarih</string>
+    <string name="accessibility_sleep_timer_active_remaining">Etkin, %1$s kaldı</string>
+    <string name="accessibility_filter_playlist">Oynatma listesi filtresi: %1$s</string>
+    <string name="accessibility_playlist_delete">%1$s listesini sil</string>
+    <string name="accessibility_playlist_edit_stations">%1$s içindeki istasyonları düzenle</string>
+    <string name="accessibility_playlist_rename">%1$s listesini yeniden adlandır</string>
+    <string name="action_clear_playlist_filter">Oynatma listesi filtresini temizle</string>
+    <string name="action_manage_station_playlists">Oynatma listesine ekle</string>
+    <string name="action_remove_from_playlist">"%1$s" listesinden kaldır</string>
+    <string name="action_scroll_to_bottom">En alta kaydır</string>
+    <string name="favorite_list_add_stations">Favori ekle</string>
+    <string name="favorite_list_all">Tümü</string>
+    <string name="favorite_list_assign_title">Oynatma listelerine ekle</string>
+    <string name="favorite_list_create">Yeni oynatma listesi</string>
+    <string name="favorite_list_delete_message">"%1$s" silinsin mi? İstasyonlarınız Favoriler\'de kalacaktır.</string>
+    <string name="favorite_list_delete_title">Oynatma listesini sil</string>
+    <string name="favorite_list_edit_stations">İstasyonları düzenle</string>
+    <string name="favorite_list_empty">Bu oynatma listesi boş</string>
+    <string name="favorite_list_manage">Oynatma listelerini yönet</string>
+    <string name="favorite_list_name_hint">Oynatma listesi adı</string>
+    <string name="favorite_list_none_yet">Henüz oynatma listesi yok. Favorilerinizi düzenlemek için bir tane oluşturun.</string>
+    <string name="favorite_list_rename">Oynatma listesini yeniden adlandır</string>
+    <string name="action_reset">Sıfırla</string>
+    <string name="action_station_gain">İstasyon ses seviyesi</string>
+    <string name="cover_art_disabled_hint">Albüm kapağı arama kapalı. MusicBrainz veya Apple Music ile etkinleştirmek için buraya dokunun.</string>
+    <string name="cover_art_enable_label">Albüm kapağı aramayı etkinleştir</string>
+    <string name="cover_art_privacy_notice">Gizlilik: Etkinleştirildiğinde, kapak resmini almak için geçerli şarkının meta verileri (sanatçı, başlık, albüm) seçilen harici hizmete (MusicBrainz / Apple Music) gönderilir. Kapalıyken veri gönderilmez.</string>
+    <string name="cover_art_provider_off">Kapalı (yalnızca istasyon logosu)</string>
+    <string name="eq_active_on_playback">Ayarlar oynatma başladığında uygulanacaktır</string>
+    <string name="eq_enable">Ekolayzırı etkinleştir</string>
+    <string name="eq_not_supported">Ekolayzır bu cihazda desteklenmiyor</string>
+    <string name="eq_station_override">Bu istasyon için özel ekolayzır</string>
+    <string name="eq_using_global">Genel ekolayzır kullanılıyor</string>
+    <string name="fcast_connect">Bağlan</string>
+    <string name="fcast_connected_content_desc">FCast cihazına bağlı</string>
+    <string name="fcast_connected_to">Bağlandı (%1$s)</string>
+    <string name="fcast_connecting_to">%1$s cihazına bağlanılıyor…</string>
+    <string name="fcast_connection_failed">Bağlantı başarısız: %1$s</string>
+    <string name="fcast_dialog_title">FCast cihazları</string>
+    <string name="fcast_disconnect">Bağlantıyı kes</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 veya host:46899</string>
+    <string name="fcast_manual_connect_label">IP veya ana bilgisayar adı ile bağlan</string>
+    <string name="fcast_manual_invalid">Geçerli bir IP adresi veya ana bilgisayar adı girin</string>
+    <string name="fcast_no_devices_found">Ağınızda FCast alıcısı bulunamadı.</string>
+    <string name="fcast_searching">FCast alıcıları aranıyor…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android, arka planda oynatmayı sürdürmek için medya bildirimini gerektirir.</string>
+    <string name="settings_cast_backend">Yayın protokolü (Casting)</string>
+    <string name="settings_cover_art_lookup">Çevrimiçi albüm kapağı arama</string>
+    <string name="settings_volume_normalization">Ses seviyesi normalleştirme</string>
+    <string name="settings_volume_normalization_desc">Radyo istasyonları arasındaki ses yüksekliğini otomatik olarak dengele</string>
+    <string name="station_gain_desc">Bu istasyon için ses yüksekliğini ayarla (otomatik normalleştirme ile veya olmadan çalışır)</string>
+    <string name="fcast_volume">Ses seviyesi</string>
+    <string name="settings_android_auto_layout">Android Auto istasyon görünümü</string>
+    <string name="tab_player_cover">Kapak</string>
+    <string name="track_search_group_commercial">Ticari / Hesap veya abonelik</string>
+    <string name="track_search_group_free">Ücretsiz / Girişsiz</string>
+    <string name="track_search_group_open">Açık / Katalog veritabanları</string>
+    <string name="track_search_web">Web araması</string>
+    <string name="accessibility_playlist_export">%1$s dışa aktar</string>
+    <string name="action_replace">Değiştir</string>
+    <string name="favorite_list_export">Oynatma listesini dışa aktar</string>
+    <string name="favorite_list_import">Oynatma listesini içe aktar</string>
+    <string name="favorite_list_import_copy">Kopya olarak içe aktar</string>
+    <string name="favorite_list_import_exists_message">"%1$s" oynatma listesi zaten var. Değiştirmek mi yoksa yeni bir kopya olarak içe aktarmak mı istiyorsunuz?</string>
+    <string name="favorite_list_import_exists_title">Oynatma listesi zaten var</string>
+    <string name="favorite_list_import_target_message">%1$d istasyon bulundu. Tüm favorilere mi yoksa yeni bir oynatma listesi olarak mı aktarılsın?</string>
+    <string name="favorite_list_imported_default_name">İçe aktarılan oynatma listesi</string>
+    <string name="notify_playlist_imported">"%1$s" içe aktarıldı (%2$d istasyon)</string>
+    <string name="action_shuffle_play">Rastgele istasyon çal</string>
+    <string name="radio_browser_unreachable">radio-browser.info şu anda erişilebilir değil</string>
+    <string name="settings_show_scroll_buttons">Kaydırma gezinme düğmeleri</string>
+    <string name="settings_show_scroll_buttons_desc">Sağ alt gezinme çubuğunda hızlı yukarı ve aşağı kaydırma düğmelerini göster</string>
+    <string name="settings_show_shuffle_button">Karıştır düğmesi</string>
+    <string name="settings_show_shuffle_button_desc">Sağ alt gezinme çubuğunda rastgele istasyon çalma düğmesini göster</string>
+    <string name="accessibility_recording_status_open_details">Kayıt ayrıntılarını göster</string>
+    <string name="action_schedule_recording">Kayıt zamanla</string>
+    <string name="dialog_replace_recording_remaining_info">Mevcut kayıt: %1$s</string>
+    <string name="recording_end_tomorrow">Yarın, %1$s</string>
+    <string name="recording_end_tomorrow_with_date">Yarın (%1$s), %2$s</string>
+    <string name="recording_ends_at">Saat %1$s\'de biter</string>
+    <string name="recording_ends_at_remaining">Saat %1$s\'de biter (%2$s kaldı)</string>
+    <string name="recording_failed">Kayıt başarısız oldu</string>
+    <string name="recording_failed_missed">Planlanan saat kaçırıldı</string>
+    <string name="recording_remaining">%1$s kaldı</string>
+    <string name="recording_status_elapsed">Geçen süre: %1$s</string>
+    <string name="recording_status_ends_at">Bitiş saati: %1$s</string>
+    <string name="recording_status_remaining">Kalan süre: %1$s</string>
+    <string name="recording_status_size">Boyut: %1$s</string>
+    <string name="recording_status_unlimited_detail">Manuel durdurulana kadar</string>
+    <string name="recording_switching_notification">Zamanlanmış kayıt hazırlanıyor: %1$s</string>
+    <string name="schedule_recording_battery_message">Pil optimizasyonu, telefon kilitliyken zamanlanmış kayıtları durdurabilir. Güvenilir arka plan kaydı için pil ayarlarında RadiOtter\'yu Kısıtlanmamış olarak ayarlayın.</string>
+    <string name="schedule_recording_battery_title">Arka plan pil kısıtlaması etkin</string>
+    <string name="schedule_recording_cancelled">Zamanlanmış kayıt iptal edildi</string>
+    <string name="action_choose_station">İstasyon seç</string>
+    <string name="label_duration_summary">Süre: %1$s</string>
+    <string name="label_end_time">Bitiş saati</string>
+    <string name="schedule_recording_error_duration_long">Kayıt süresi 24 saati geçemez.</string>
+    <string name="schedule_recording_error_duration_short">Kayıt en az 1 dakika uzunluğunda olmalıdır.</string>
+    <string name="schedule_recording_error_failed">Kayıt zamanlanamadı.</string>
+    <string name="schedule_recording_error_no_station">Lütfen önce bir istasyon seçin.</string>
+    <string name="schedule_recording_error_past_time">Başlangıç saati gelecekte olmalıdır.</string>
+    <string name="schedule_recording_next_day_note">Ertesi gün biter (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">İstasyon seçilmedi</string>
+    <string name="schedule_recording_no_stations_available">Favori veya son istasyon bulunmuyor. Önce bir istasyon çalın veya yıldızlayın.</string>
+    <string name="schedule_recording_permission_message">Kayıtları tam planlanan saatte başlatmak için sistem ayarlarında RadiOtter için tam alarmlara izin verin.</string>
+    <string name="schedule_recording_permission_title">Tam alarm izni gerekli</string>
+    <string name="schedule_recording_saved">Kayıt zamanlandı: %1$s (%2$s)</string>
+    <string name="label_start_time">Başlangıç saati</string>
+    <string name="label_station">İstasyon</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">Saat kadranına geç</string>
+    <string name="schedule_recording_time_picker_switch_to_input">Klavye girişine geç</string>
+    <string name="schedule_recording_upcoming_title">Zamanlanmış kayıtlar</string>
+    <string name="accessibility_date_disabled_repeat">Tekrarlama etkin olduğu için tarih devre dışı</string>
+    <string name="action_add_alarm">Alarm ekle</string>
+    <string name="action_alarm">Alarm</string>
+    <string name="label_duration">Süre</string>
+    <string name="label_hours">Saat</string>
+    <string name="label_minutes">Dakika</string>
+    <string name="label_play_audio">Sesi oynat</string>
+    <string name="label_start_date">Başlangıç tarihi</string>
+    <string name="alarm_fallback_tone_message">İstasyon oynatılamadı. Alarm sesi çalıyor.</string>
+    <string name="settings_skip_queue_after_restart">Yeniden başlatmanın ardından önceki/sonraki</string>
+    <string name="settings_skip_queue_history">Oynatma geçmişi (klasik)</string>
+    <string name="settings_skip_queue_source">İstasyonun çalındığı liste</string>
+    <string name="action_audio_output">Ses çıkışı</string>
+    <string name="action_exit_fullscreen">Tam ekrandan çık</string>
+    <string name="action_fullscreen_cover">Tam ekran kapak</string>
+    <string name="action_open_in_new_window">Yeni pencerede aç</string>
+    <string name="audio_output_open_system_settings">Bluetooth ve ses ayarları</string>
+    <string name="drc_mode_gentle">Dengeli</string>
+    <string name="drc_mode_gentle_desc">Günlük dinleme için orta düzey sıkıştırma</string>
+    <string name="drc_mode_night">Gece modu</string>
+    <string name="drc_mode_night_desc">Ani yüksek ses artışlarına karşı güçlü sıkıştırma</string>
+    <string name="drc_mode_off">Kapalı</string>
+    <string name="drc_mode_off_desc">Tam özgün dinamik aralık</string>
+    <string name="drc_not_supported">Dinamik aralık sıkıştırma bu cihazda desteklenmiyor</string>
+    <string name="drc_station_use_global">Genel ayarı kullan</string>
+    <string name="drc_station_use_global_summary">Genel: %1$s</string>
+    <string name="settings_drc_desc">Ani ses seviyesi artışlarını yumuşatır (örn. sessiz yayınlar sırasında yüksek sesli reklamlar)</string>
+    <string name="settings_drc_title">Dinamik aralık sıkıştırma</string>
+    <string name="label_high">Yüksek</string>
+    <string name="label_low">Düşük</string>
+    <string name="label_medium">Orta</string>
+    <string name="label_sensitivity">Hassasiyet</string>
+    <string name="settings_shake_title">Sallama hareketi</string>
+    <string name="shake_action_next">Sonraki istasyon</string>
+    <string name="shake_action_next_desc">Geçerli listedeki sonraki istasyona geç</string>
+    <string name="shake_action_off">Kapalı</string>
+    <string name="shake_action_random">Rastgele istasyon</string>
+    <string name="shake_action_random_desc">Rastgele bir istasyon çal (TalkBack ile hızlı gezinmede de yararlıdır)</string>
+    <string name="shake_haptic_feedback">Dokunsal geri bildirim</string>
+    <string name="shake_haptic_feedback_desc">Sarsıntı algılandığında kısa titreşim</string>
+    <string name="shake_ignore_while_recording">Kayıt sırasında yoksay</string>
+    <string name="shake_ignore_while_recording_desc">Etkin kayıt sırasında yanlışlıkla istasyon değişmesini önler</string>
+    <string name="shake_ignored_recording_active">Kayıt sırasında sallama yoksayıldı</string>
+    <string name="shake_random_source_all_stations">Tüm istasyonlar</string>
+    <string name="shake_random_source_all_stations_desc">Her zaman tüm istasyon veritabanından rastgele seç</string>
+    <string name="shake_random_source_current_list">Geçerli liste</string>
+    <string name="shake_random_source_current_list_desc">Etkin favoriler, çalma listesi, filtre, arama veya tam veritabanından seç</string>
+    <string name="shake_scope_background_short">Arka plan</string>
+    <string name="shake_section_action">İşlem</string>
+    <string name="shake_section_options">Seçenekler</string>
+    <string name="shake_section_random_source">Rastgele istasyon kaynağı</string>
+    <string name="shake_sensitivity_high_desc">Daha hafif sarsıntıya yanıt verir</string>
+    <string name="shake_sensitivity_low_desc">Daha sert sallama gerektirir</string>
+    <string name="shake_sensitivity_medium_desc">Dengeli sarsıntı algılama</string>
+    <string name="shake_work_in_background">Arka planda / ekran kapalıyken de</string>
+    <string name="shake_work_in_background_desc">Yalnızca oynatma sürerken arka planda etkin</string>
+</resources>

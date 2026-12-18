@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_name">ชื่อ</string>
+    <string name="detail_tags">แท็ก</string>
+    <string name="detail_country">ประเทศ</string>
+    <string name="detail_create_shortcut">เพิ่มในหน้าจอหลัก</string>
+    <string name="detail_language">ภาษา</string>
+    <string name="detail_weblink">ลิงก์เว็บ</string>
+    <string name="detail_visit_website">@string/action_station_visit_website</string>
+    <string name="detail_play">เล่น</string>
+    <string name="detail_pause">หยุดชั่วคราว</string>
+    <string name="detail_stop">หยุด</string>
+    <string name="detail_share">แชร์</string>
+    <string name="detail_play_in_AMARadio">เล่นใน RadiOtter</string>
+
+    <string name="action_links">ลิงก์</string>
+    <string name="action_homepage">หน้าแรก</string>
+    <string name="action_favorite">รายการโปรด</string>
+    <string name="action_starred_add">เพิ่มในรายการโปรด</string>
+    <string name="action_starred_remove">ลบออกจากรายการโปรด</string>
+
+    <string name="action_station_visit_website">ไปที่เว็บไซต์</string>
+    <string name="action_station_copy_stream_url">คัดลอก URL สตรีม</string>
+    <string name="action_station_share">แชร์</string>
+
+    <string name="action_local">ในเครื่อง</string>
+    <string name="action_skip_to_next">ถัดไป</string>
+    <string name="action_pause">หยุดชั่วคราว</string>
+    <string name="action_skip_to_previous">ก่อนหน้า</string>
+    <string name="action_resume">เล่นต่อ</string>
+    <string name="action_stop">หยุด</string>
+    <string name="action_search">ค้นหา</string>
+    <string name="action_delete">ลบ</string>
+    <string name="action_delete_history">ลบประวัติ</string>
+    <string name="action_delete_favorites">ลบรายการโปรดทั้งหมด</string>
+    <string name="action_delete_stream_history">ล้างประวัติเพลง</string>
+    <string name="action_ok">ตกลง</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_top_click">ยอดนิยม (คลิก)</string>
+    <string name="action_toggle_view">สลับมุมมอง</string>
+    <string name="action_top_vote">ยอดนิยม (โหวต)</string>
+    <string name="action_changed_lately">แก้ไขล่าสุด</string>
+    <string name="action_currently_playing">กำลังเล่น</string>
+    <string name="action_tags">แท็ก</string>
+    <string name="action_countries">ประเทศ/ภูมิภาค</string>
+    <string name="action_languages">ภาษา</string>
+    <string name="action_edit">แก้ไข</string>
+    <string name="action_copy_info">คัดลอกข้อมูล</string>
+    <string name="action_rename_tab">เปลี่ยนชื่อแท็บ</string>
+    <string name="error_filter_name_required">กรุณาตั้งชื่อแท็บตัวกรองนี้ก่อน</string>
+    <string name="confirm_delete_filter_tab">คุณแน่ใจหรือไม่ว่าต้องการลบตัวกรอง \"%1$s\"?</string>
+    <string name="filter_empty_title">สร้างฟีดสถานีวิทยุของคุณเอง</string>
+    <string name="filter_empty_desc">สร้างมุมมองส่วนตัวโดยรวมหลายเกณฑ์เข้าด้วยกัน คุณสามารถจำกัดการค้นหาให้แคบลงได้โดยใช้:</string>
+    <string name="filter_empty_filter_by">กรองโดย</string>
+    <string name="filter_empty_filter_desc">ประเทศ, ชื่อสถานีวิทยุ, แท็ก หรือภาษา</string>
+    <string name="filter_empty_sort_by">จัดเรียงโดย</string>
+    <string name="filter_empty_sort_desc">คลิก, ลำดับอักษร, โหวต หรือการเปลี่ยนแปลงล่าสุด</string>
+    <string name="filter_empty_hint">พิมพ์ชื่อในช่องด้านบนเพื่อบันทึกมุมมองนี้!</string>
+    <string name="error_station_load">ไม่สามารถเชื่อมต่อกับสถานีวิทยุได้</string>
+    <string name="error_list_update">ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ Radio-Browser ได้</string>
+
+    <string name="error_no_connection">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="warning_volume_zero">ระดับเสียงเป็นศูนย์ คุณอาจไม่ได้ยินเสียงใดๆ</string>
+
+    <string name="share_action">แชร์ลิงก์สถานีวิทยุไปยัง…</string>
+
+    <string name="nav_item_stations">สถานีวิทยุ</string>
+    <string name="nav_item_starred">รายการโปรด</string>
+    <string name="nav_item_history">ประวัติ</string>
+    <string name="nav_item_settings">ตั้งค่า</string>
+
+    <string name="about_version">เวอร์ชัน: %1$s</string>
+    <string name="detail_star">เพิ่มในรายการโปรด</string>
+    <string name="detail_unstar">ลบออกจากรายการโปรด</string>
+    <string name="detail_play_in_external_player">@string/action_play_in_external</string>
+    <string name="progress_loading">กำลังโหลด…</string>
+
+    <string name="sleep_timer" formatted="true">ตั้งเวลาปิด: %1$02d:%2$02d</string>
+    <string name="sleep_timer_title">หยุดเล่นหลังจากเวลาที่เลือก</string>
+    <string name="sleep_timer_apply">ใช้งาน</string>
+    <string name="sleep_timer_clear">ยกเลิก</string>
+    <string name="nav_item_add_sleep">ตั้งเวลาปิด</string>
+
+    <string name="nav_item_save_playlist">ส่งออกรายการโปรดเป็นเพลย์ลิสต์</string>
+    <string name="nav_item_load_playlist">นำเข้ารายการโปรดจากเพลย์ลิสต์</string>
+    <string name="nav_item_save_history_playlist">ส่งออกประวัติเป็นเพลย์ลิสต์</string>
+    <string name="confirm_overwrite_file">เขียนทับไฟล์หรือไม่?</string>
+    <string name="dialog_hint_file_name">ใส่ชื่อไฟล์</string>
+    <string name="error_empty_field">จำเป็นต้องกรอกข้อมูลในช่องนี้</string>
+    <string name="error_invalid_file_name">ชื่อไฟล์ไม่ถูกต้อง</string>
+    <string name="label_button_cancel">ยกเลิก</string>
+    <string name="label_button_overwrite">เขียนทับ</string>
+    <string name="notify_load_playlist_nok">ไม่สามารถนำเข้าจาก %1$s&#47;%2$s</string>
+    <string name="notify_load_playlist_now">กำลังนำเข้าจาก %1$s&#47;%2$s กรุณารอสักครู่</string>
+    <string name="notify_load_playlist_ok">นำเข้าสถานี %1$d สถานีจาก %2$s&#47;%3$s</string>
+    <string name="notify_save_playlist_nok">ไม่สามารถส่งออกไปยัง %1$s&#47;%2$s</string>
+    <string name="notify_save_playlist_now">กำลังส่งออกไปยัง %1$s&#47;%2$s กรุณารอสักครู่</string>
+    <string name="notify_save_playlist_ok">ส่งออกไปยัง %1$s&#47;%2$s สำเร็จ</string>
+    <string name="notify_sync_list_deleted_entries">%1$d จาก %2$d สถานีในเครื่องถูกระบุว่าไม่มีอยู่บนเซิร์ฟเวอร์</string>
+
+    <string name="searchpreference_clear_history">ล้างประวัติ</string>
+    <string name="searchpreference_no_results">ไม่พบผลลัพธ์</string>
+    <string name="searchpreference_search">ค้นหา…</string>
+    <string name="settings_appearance">รูปลักษณ์</string>
+    <string name="settings_theme_selection_title">ธีม</string>
+    <string name="theme_light">สว่าง</string>
+    <string name="theme_dark">มืด</string>
+    <string name="theme_system">ตามระบบ</string>
+    <string name="settings_compact_style">โหมดกะทัดรัด</string>
+    <string name="settings_compact_style_desc_off">แสดงไอคอนขนาดใหญ่พร้อมรายละเอียดสถานีวิทยุ</string>
+    <string name="settings_compact_style_desc_on">แสดงไอคอนขนาดเล็กโดยไม่มีรายละเอียดสถานีวิทยุ</string>
+    <string name="settings_bottom_navigation">แถบนำทางด้านล่าง</string>
+    <string name="settings_ui_scale">การปรับขนาด UI</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="ui_scale_compact">เล็ก</string>
+    <string name="ui_scale_standard">มาตรฐานระบบ</string>
+    <string name="ui_scale_large">ใหญ่</string>
+    <string name="ui_scale_extra_large">ใหญ่มาก</string>
+
+    <string name="settings_interaction">การโต้ตอบ</string>
+    <string name="settings_single_use_tags">แสดงแท็กที่ไม่ค่อยได้ใช้</string>
+    <string name="settings_single_use_tags_desc_off">แท็กที่ไม่ค่อยได้ใช้จะไม่แสดง</string>
+    <string name="settings_single_use_tags_desc_on">แท็กที่ไม่ค่อยได้ใช้จะแสดง</string>
+
+    <string name="settings_show_broken">สถานีวิทยุที่ขัดข้อง</string>
+    <string name="settings_show_broken_on">แสดงสถานีวิทยุที่ขัดข้องในรายการ</string>
+    <string name="settings_show_broken_off">ไม่แสดงสถานีวิทยุที่ขัดข้องในรายการ</string>
+
+    <string name="settings_startup_behaviour">พฤติกรรมการเริ่ม</string>
+    <string name="action_grid_view">มุมมองตาราง</string>
+    <string name="action_list_view">มุมมองรายการ</string>
+
+    <string name="startup_action_title">การทำงานเมื่อเริ่ม</string>
+    <string name="startup_action_title_desc">%s</string>
+    <string name="startup_show_all_stations">แสดงสถานีวิทยุทั้งหมด</string>
+    <string name="startup_show_favorites">แสดงรายการโปรด</string>
+    <string name="startup_show_history">แสดงประวัติ</string>
+    <string name="startup_show_last_view">มุมมองล่าสุด</string>
+
+    <string name="settings_load_icons">แสดงไอคอนสถานีวิทยุ</string>
+    <string name="settings_load_icons_on">จะดาวน์โหลดไอคอน</string>
+    <string name="settings_load_icons_off">จะไม่ดาวน์โหลดไอคอน</string>
+
+    <string name="settings_auto_favorite">เพิ่มรายการโปรดอัตโนมัติ</string>
+    <string name="settings_auto_favorite_on">เพิ่มสถานีวิทยุในรายการโปรดอัตโนมัติเมื่อเล่น</string>
+    <string name="settings_auto_favorite_off">ไม่เพิ่มสถานีวิทยุในรายการโปรดอัตโนมัติเมื่อเล่น</string>
+
+    <string name="settings_play">เครื่องเล่น</string>
+    <string name="settings_auto_play_on_startup">เล่นอัตโนมัติ</string>
+    <string name="settings_auto_play_on_startup_on">เล่นสถานีวิทยุล่าสุดเมื่อเปิดแอป</string>
+    <string name="settings_auto_play_on_startup_off">ไม่เล่นสถานีวิทยุล่าสุดเมื่อเปิดแอป</string>
+    <string name="settings_auto_off_on_startup">หยุดอัตโนมัติ</string>
+    <string name="settings_auto_off_on_startup_on">ใช้ตัวตั้งเวลาหยุดอัตโนมัติร่วมกับเล่นอัตโนมัติ</string>
+    <string name="settings_auto_off_on_startup_off">ไม่ใช้ตัวตั้งเวลาหยุดอัตโนมัติร่วมกับเล่นอัตโนมัติ</string>
+    <string name="settings_auto_off_sleep_timer">ตัวตั้งเวลาหยุดอัตโนมัติ</string>
+    <string name="settings_auto_off_sleep_timer_desc">หยุดเล่นหลังจาก %1$s นาที</string>
+    <string name="settings_play_external">ใช้เครื่องเล่นภายนอก</string>
+    <string name="settings_play_external_desc_on">เล่นสถานีวิทยุด้วยเครื่องเล่นภายนอก</string>
+    <string name="settings_play_external_desc_off">เล่นสถานีวิทยุด้วย RadiOtter</string>
+    <string name="settings_equalizer">อีควอไลเซอร์</string>
+
+    <string name="settings_connectivity">การเชื่อมต่อ</string>
+    <string name="settings_connect_timeout">เวลาหมดอายุการเชื่อมต่อ</string>
+    <string name="settings_read_timeout">เวลาหมดอายุการอ่าน</string>
+    <string name="settings_resume_timeout">เวลาหมดอายุการเล่นต่อ</string>
+    <string name="settings_retry_timeout">เวลาหมดอายุการลองใหม่</string>
+    <string name="settings_retry_delay">ความหน่วงการเชื่อมต่อใหม่</string>
+    <string name="settings_proxy">พร็อกซี</string>
+    <string name="settings_proxy_login">ชื่อผู้ใช้</string>
+    <string name="settings_proxy_password">รหัสผ่าน</string>
+    <string name="settings_proxy_action_test">ทดสอบ</string>
+    <string name="settings_proxy_working">เชื่อมต่อกับ %s สำเร็จ</string>
+    <string name="settings_proxy_not_working">ไม่สามารถเชื่อมต่อกับ %1$s\n%2$s</string>
+    <string name="settings_proxy_invalid">ค่าที่คุณระบุสำหรับพร็อกซีไม่ถูกต้อง</string>
+    <string name="ignore_proxy_settings_invalid">ข้ามการตั้งค่าพร็อกซีที่ไม่ถูกต้อง</string>
+    <string name="settings_seconds_format">%d วินาที</string>
+    <string name="settings_milliseconds_format">%d มิลลิวินาที</string>
+
+    <string name="settings_pause_when_noisy">หยุดเมื่อถอดหูฟัง</string>
+
+    <string name="settings_auto_resume_do_not_resume">ไม่ต้องเล่นต่อ</string>
+
+    <string name="settings_auto_resume_on_wired_headset_connected">เล่นต่อเมื่อเสียบหูฟัง</string>
+    <string name="settings_auto_resume_on_wired_headset_connected_on">เริ่มเล่นต่อเมื่อเสียบหูฟังแบบสาย</string>
+
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected">เล่นต่อเมื่อเชื่อมต่อบลูทูธ</string>
+    <string name="settings_auto_resume_on_bluetooth_a2dp_connected_on">เริ่มเล่นต่อเมื่อเชื่อมต่ออุปกรณ์ Bluetooth A2DP</string>
+
+    <string name="settings_auto_resume_on_any_connected">เล่นต่อเมื่อมีการเชื่อมต่อใดๆ</string>
+
+    <string name="settings_warn_no_wifi">คำเตือนเมื่อไม่มี Wi-Fi</string>
+    <string name="settings_warn_no_wifi_on">เตือนเมื่อเล่นโดยไม่มีการเชื่อมต่อ Wi-Fi</string>
+    <string name="settings_warn_no_wifi_off">ไม่มีการเตือนเมื่อไม่มีการเชื่อมต่อ Wi-Fi</string>
+
+    <string name="notify_pre_play">กำลังเชื่อมต่อ</string>
+    <string name="notify_play">กำลังเล่น</string>
+    <string name="notify_paused">หยุดชั่วคราว</string>
+    <string name="notify_metered_connection">การเชื่อมต่อแบบจำกัดปริมาณข้อมูล</string>
+
+    <string name="notify_starred">สถานีวิทยุถูกเพิ่มในรายการโปรดแล้ว</string>
+    <string name="notify_autostarred">สถานีวิทยุถูกเพิ่มในรายการโปรดโดยอัตโนมัติแล้ว</string>
+    <string name="notify_unstarred">สถานีวิทยุถูกลบออกจากรายการโปรดแล้ว</string>
+    <string name="notify_deleted_favorites">ลบรายการโปรดแล้ว</string>
+    <string name="notify_deleted_history">ลบประวัติแล้ว</string>
+
+    <string name="notify_open_link_failure">ไม่พบแอปพลิเคชันสำหรับเปิดลิงก์</string>
+
+    <string name="notify_station_removed_from_list">ลบออกแล้ว 1</string>
+    <string name="action_station_removed_from_list_undo">เลิกทำ</string>
+
+    <string name="alert_delete_history">คุณต้องการลบประวัติจริงหรือไม่?</string>
+    <string name="alert_delete_favorites">คุณต้องการลบรายการโปรดทั้งหมดจริงหรือไม่?</string>
+    <string name="yes">ใช่</string>
+    <string name="no">ไม่</string>
+
+    <string name="alert_select_player">กรุณาเลือกเครื่องเล่น</string>
+    <string name="alert_select_player_name">ชื่อ</string>
+    <string name="hostname">ที่อยู่เซิร์ฟเวอร์</string>
+    <string name="port">พอร์ตเครือข่าย</string>
+
+    <string name="alert_press_back_to_exit">กดกลับอีกครั้งเพื่อออก</string>
+
+    <string name="error_stream_url">ปัญหา URL สตรีม</string>
+    <string name="error_caching_stream">ปัญหาการแคชสตรีม</string>
+    <string name="error_play_stream">ไม่สามารถเล่นสตรีมได้</string>
+    <string name="error_stream_reconnect_timeout">ไม่สามารถเชื่อมต่อสตรีมใหม่ได้: หมดเวลา</string>
+    <string name="warning_no_network_trying_resume">ไม่มีการเชื่อมต่อเครือข่าย กำลังพยายามเล่นต่อเมื่อเชื่อมต่อได้</string>
+    <string name="giving_up_resume">ยกเลิกความพยายามในการเล่นต่อ</string>
+
+    <string name="error_grant_audiofocus">ระบบไม่อนุญาตการเข้าถึง Audio Focus</string>
+
+    <string name="error_no_equalizer_found">ไม่พบแอปอีควอไลเซอร์</string>
+
+    <string name="player_info_status">สถานะ:&#160;</string>
+    <string name="player_info_status_stopped">หยุด</string>
+    <string name="player_info_status_playing">กำลังเล่น</string>
+    <string name="player_info_transferred">ข้อมูลที่โอนถ่าย: %1$s</string>
+
+    <string name="tab_player_art">หน้าปกอัลบั้ม</string>
+    <string name="tab_player_info">ข้อมูล</string>
+    <string name="tab_player_history">ประวัติเพลง</string>
+
+    <string name="station_detail_bitrate">%1$1d kbps</string>
+    <string name="station_detail_broken">เสีย</string>
+    <string name="station_detail_deleted_on_server">ถูกลบ</string>
+
+    <string name="station_details_clicks">%1$d คลิก</string>
+    <string name="station_details_votes">%1$d โหวต</string>
+
+    <string name="image_button_disable">ปิดใช้งาน</string>
+    <string name="image_button_delete">ลบ</string>
+    <string name="image_button_more">เพิ่มเติม</string>
+    <string name="image_button_less">น้อยลง</string>
+    <string name="image_button_repeat">ทำซ้ำ</string>
+    <string name="image_button_dont_repeat">ไม่ทำซ้ำ</string>
+    <string name="icon_click_trend_decreasing">ความนิยมลดลง</string>
+    <string name="icon_click_trend_increasing">ความนิยมเพิ่มขึ้น</string>
+    <string name="icon_click_trend_stable">ความนิยมคงที่</string>
+
+    <string name="app_name">RadiOtter</string>
+    <string name="ad_free_promise">ไม่มีโฆษณา 100% &amp; เป็นส่วนตัว</string>
+
+    <string name="action_play_in_external">เล่นในเครื่องเล่นภายนอก</string>
+    <string name="action_choose_external_player">เลือกเครื่องเล่นภายนอก</string>
+
+    <string name="settings_disable_battery_optimization">การเล่นในเบื้องหลัง</string>
+    <string name="key_ignore_battery_optimization" translatable="false">ignore_battery_optimization</string>
+    <string name="settings_other">อื่นๆ</string>
+    <string name="settings_rate_app">ให้คะแนน RadiOtter</string>
+    <string name="settings_rate_app_summary">หากคุณชอบแอปนี้ โปรดให้คะแนนใน Play Store!</string>
+    <string name="settings_rate_app_github">เพลิดเพลินกับ RadiOtter ใช่ไหม?</string>
+    <string name="settings_rate_app_github_summary">ทิ้งดาวบน GitHub! ช่วยให้ผู้อื่นค้นพบแอปและสนับสนุนการพัฒนาในอนาคต</string>
+    <string name="settings_statistics">สถิติ</string>
+    <string name="settings_about">เกี่ยวกับ RadiOtter</string>
+
+    <string name="description_btn_skip_to_next">ข้ามไปถัดไป</string>
+    <string name="description_btn_skip_to_previous">ข้ามไปก่อนหน้า</string>
+
+    <string-array name="weekdays">
+        <item>อา</item>
+        <item>จ</item>
+        <item>อ</item>
+        <item>พ</item>
+        <item>พ</item>
+        <item>ศ</item>
+        <item>ส</item>
+    </string-array>
+
+    <string name="notify_stream_url_copied">คัดลอก URL สตรีมสำเร็จแล้ว</string>
+    <string name="notify_track_info_copied">คัดลอกข้อมูลเพลงสำเร็จแล้ว</string>
+
+    <string-array name="actions_station_link">
+        <item>ไปที่เว็บไซต์</item>
+        <item>คัดลอก URL สตรีม</item>
+    </string-array>
+
+    <string name="alert_metered_connection_title">ตรวจพบการเชื่อมต่อแบบจำกัดปริมาณข้อมูล</string>
+    <string name="alert_metered_connection_message">การเชื่อมต่อแบบจำกัดปริมาณข้อมูลอาจมีค่าใช้จ่ายเพิ่มเติม กด \'ตกลง\' เพื่อดำเนินการต่อ</string>
+    <string name="nav_item_statistics">สถิติ</string>
+    <string name="nav_item_about">เกี่ยวกับ</string>
+    <string name="refresh">รีเฟรช</string>
+    <string name="action_filter">ตัวกรอง</string>
+    <string name="filter_country">ประเทศ</string>
+    <string name="filter_tag">แท็ก</string>
+    <string name="filter_language">ภาษา</string>
+    <string name="filter_sort_by">จัดเรียงโดย</string>
+    <string name="filter_reverse">ย้อนลำดับ</string>
+    <string name="filter_apply">ใช้ตัวกรอง</string>
+    <string name="sort_name">ชื่อ</string>
+    <string name="sort_votes">คะแนนโหวต</string>
+    <string name="sort_clicks">จำนวนคลิก</string>
+    <string name="sort_lastchange">การเปลี่ยนแปลงล่าสุด</string>
+    <string name="filter_select_country">เลือกประเทศ</string>
+    <string name="filter_select_language">เลือกภาษา</string>
+    <string name="filter_type_tag">พิมพ์แท็ก…</string>
+    <string name="filter_tap_to_configure">แตะเพื่อตั้งค่า</string>
+
+    <string name="context_menu_share">@string/detail_share</string>
+    <string name="context_menu_visit_homepage">@string/action_station_visit_website</string>
+    <string name="context_menu_play_in_AMARadio">@string/detail_play_in_AMARadio</string>
+    <string name="context_menu_play_in_external_player">@string/action_play_in_external</string>
+    <string name="context_menu_create_shortcut">@string/detail_create_shortcut</string>
+    <string name="context_menu_delete">@string/action_delete</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_station_logo">โลโก้สถานีวิทยุ</string>
+    <string name="accessibility_favorite_selected">รายการโปรด, เลือกแล้ว</string>
+    <string name="accessibility_favorite_not_selected">รายการโปรด, ยังไม่ได้เลือก</string>
+    <string name="accessibility_category_icon">ไอคอนหมวดหมู่</string>
+    <string name="accessibility_playing">กำลังเล่น</string>
+    <string name="accessibility_menu">เปิดเมนู</string>
+    <string name="accessibility_search_back">ปิดการค้นหา</string>
+    <string name="accessibility_filter_reverse">สลับลำดับการจัดเรียง</string>
+    <string name="accessibility_clear_text">ล้างข้อความ</string>
+    <string name="accessibility_back">กลับ</string>
+    <string name="accessibility_configure">กำหนดค่า</string>
+    <string name="accessibility_close">ปิด</string>
+    <string name="accessibility_add_filter">เพิ่มตัวกรอง</string>
+    <string name="accessibility_station_options">ตัวเลือกสถานีวิทยุ</string>
+    <string name="not_applicable">ไม่มี</string>
+    <string name="accessibility_station_description">สถานี: %1$s, ภาษา: %2$s, แท็ก: %3$s</string>
+
+    <string name="error_no_file_manager">ไม่พบตัวจัดการไฟล์ระบบ โปรดตรวจสอบให้แน่ใจว่าได้ติดตั้งและเปิดใช้งาน File Explorer แล้ว</string>
+    <string name="error_no_browser">ไม่พบเว็บเบราว์เซอร์ กรุณาติดตั้งเบราว์เซอร์เพื่อเปิดลิงก์นี้</string>
+    <string name="error_no_homepage">ไม่มีหน้าแรกสำหรับสถานีวิทยุนี้</string>
+    <string name="label_custom">กำหนดเอง</string>
+    <string name="action_add_custom">เพิ่มสถานีวิทยุแบบกำหนดเอง</string>
+    <string name="station_name">ชื่อสถานีวิทยุ</string>
+    <string name="stream_url">URL สตรีม</string>
+    <string name="favicon_url">URL โลโก้สถานี (Favicon)</string>
+    <string name="select_image">เลือกรูปภาพ</string>
+    <string name="error_invalid_url">โปรดป้อน URL ที่ถูกต้อง</string>
+    <string name="action_save">บันทึก</string>
+    <string name="widget_name_small">RadiOtter Compact</string>
+    <string name="widget_name_full">RadiOtter Player</string>
+    <string name="widget_description_small">เครื่องมือควบคุมเครื่องเล่นแบบด่วน</string>
+    <string name="widget_description_full">เครื่องเล่นและรายการสถานีวิทยุ</string>
+
+    <string name="settings_auto_db_update">การซิงโครไนซ์ข้อมูลพื้นหลัง</string>
+    <string name="settings_auto_db_update_desc">อัปเดตฐานข้อมูลสถานีวิทยุอัตโนมัติผ่าน Radio-Browser API (แนะนำ)</string>
+    <string name="settings_station_click_counter">ตัวนับคลิกสถานีวิทยุ</string>
+    <string name="settings_station_click_counter_desc">สนับสนุนสถิติ Radio-Browser โดยการแชร์เหตุการณ์การเล่นโดยไม่ระบุชื่อ</string>
+
+    <string name="settings_remove_notification_on_stop">ลบการแจ้งเตือนเมื่อหยุดเล่น</string>
+    <string name="settings_remove_notification_on_stop_desc">ปิดการแจ้งเตือนสื่อโดยอัตโนมัติเมื่อการเล่นหยุดลง</string>
+    <string name="settings_auto_resume_audio_focus">ดำเนินการต่อหลังจากสูญเสียโฟกัสเสียง</string>
+    <string name="settings_auto_resume_audio_focus_desc">เล่นต่อโดยอัตโนมัติหลังการโทร การปลุก หรือเสียงอื่นๆ หยุดลง</string>
+
+    <string name="settings_backup_restore">สำรองและคืนค่าข้อมูล</string>
+    <string name="settings_export_backup">สร้างไฟล์สำรองข้อมูลฉบับเต็ม (ZIP)</string>
+    <string name="settings_export_backup_desc">บันทึกรายการโปรด สถานีที่กำหนดเอง และไอคอนทั้งหมดลงในไฟล์ ZIP</string>
+    <string name="settings_import_backup">คืนค่าข้อมูลจากไฟล์สำรอง (ZIP)</string>
+    <string name="settings_import_backup_desc">คืนค่ารายการโปรดและสถานีที่กำหนดเองจากไฟล์สำรอง ZIP</string>
+    <string name="backup_export_success">บันทึกสำรองข้อมูลสำเร็จ</string>
+    <string name="backup_export_error">ไม่สามารถบันทึกสำรองข้อมูลได้</string>
+    <string name="backup_import_success">คืนค่าสำรองข้อมูลสำเร็จ</string>
+    <string name="backup_import_error">ไม่สามารถคืนค่าสำรองข้อมูลได้</string>
+
+    <string name="database_summary_title">ฐานข้อมูลในเครื่อง</string>
+    <string name="database_total_stations">สถานีวิทยุทั้งหมด</string>
+    <string name="database_last_sync">อัปเดตล่าสุด</string>
+    <string name="database_update_now">อัปเดตฐานข้อมูลทันที</string>
+    <string name="database_full_update">อัปเดตฐานข้อมูล</string>
+    <string name="database_syncing">กำลังซิงค์…</string>
+    <string name="database_downloading">กำลังดาวน์โหลด…</string>
+    <string name="database_stations_loaded">%1$s สถานีวิทยุ</string>
+    <string name="database_sync_channel_name">ซิงค์ฐานข้อมูลสถานีวิทยุ</string>
+    <string name="database_sync_success">อัปเดตฐานข้อมูลสถานีวิทยุสำเร็จ</string>
+    <string name="database_error_no_connection">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="database_error_no_space">พื้นที่ในดิสก์ไม่เพียงพอ</string>
+    <string name="database_error_failed">อัปเดตฐานข้อมูลไม่สำเร็จ</string>
+
+    <string name="settings_disable_battery_optimization_desc">เพื่อเล่นเสียงต่อเนื่องเมื่อปิดหน้าจอ โปรดตั้งค่าการใช้แบตเตอรี่เป็น \'Unrestricted\'</string>
+    <string name="battery_opt_open_settings">เปิดการตั้งค่า</string>
+    <string name="battery_opt_later">ภายหลัง</string>
+
+    <string name="cast_network_title">ค้นหาอุปกรณ์แคสต์</string>
+    <string name="cast_network_reason">อนุญาตให้เข้าถึงเครือข่ายท้องถิ่นเพื่อค้นหาและเชื่อมต่อกับลำโพง Cast และทีวีบน Wi-Fi ของคุณ หลังจากอนุญาตการเข้าถึงแล้ว ให้แตะ Cast อีกครั้งเพื่อเลือกอุปกรณ์</string>
+    <string name="cast_network_denied">การเข้าถึงเครือข่ายท้องถิ่นถูกปิดใช้งาน อนุญาตอุปกรณ์ใกล้เคียงในการตั้งค่าแอพ จากนั้นแตะแคสต์อีกครั้ง การเล่นวิทยุบนโทรศัพท์เครื่องนี้ยังคงใช้งานได้</string>
+    <string name="cast_network_settings">เปิดการตั้งค่า</string>
+    <string name="cast_network_continue">ดำเนินการต่อ</string>
+
+    <string name="action_later">ภายหลัง</string>
+
+    <string name="action_open_file_location">เปิดตำแหน่งไฟล์</string>
+    <string name="action_record">บันทึก</string>
+    <string name="tab_recordings">การบันทึก</string>
+    <string name="chapters">บท</string>
+    <string name="error_cannot_open_file">ไม่สามารถเปิดไฟล์ได้</string>
+    <string name="error_external_player_not_found">ไม่พบแอปเครื่องเล่นเสียงภายนอก</string>
+    <string name="error_sharing">เกิดข้อผิดพลาดในการแชร์</string>
+
+    <string name="accessibility_reorder">ย้ายสถานี</string>
+    <string name="action_stop_recording">หยุดการบันทึก</string>
+    <string name="filter_all">ทั้งหมด</string>
+    <string name="filter_date">วันที่</string>
+    <string name="filter_date_from">จาก</string>
+    <string name="filter_date_to">ถึง</string>
+    <string name="notify_recording_saved">บันทึกเสียงแล้ว</string>
+    <string name="timer_infinite">ไม่จำกัด</string>
+    <string name="accessibility_maximize_player">ขยายเครื่องเล่น</string>
+    <string name="accessibility_minimize_player">ย่อเครื่องเล่น</string>
+    <string name="accessibility_reorder_station">จัดลำดับ %1$s ใหม่</string>
+    <string name="action_move_down">เลื่อนลง</string>
+    <string name="action_move_to_top">ย้ายไปบนสุด</string>
+    <string name="action_move_up">เลื่อนขึ้น</string>
+    <string name="action_pause_recording">หยุดการบันทึกชั่วคราว</string>
+    <string name="action_play_recording">เล่นการบันทึก</string>
+    <string name="dialog_move_to_position_title">ย้าย "%1$s" ไปยังตำแหน่ง</string>
+    <string name="label_current_position">(ปัจจุบัน)</string>
+    <string name="accessibility_filter_date_from">ตั้งแต่วันที่: %1$s</string>
+    <string name="accessibility_filter_date_to">ถึงวันที่: %1$s</string>
+    <string name="accessibility_filter_station">ตัวกรองสถานี: %1$s</string>
+    <string name="accessibility_playback_speed">ความเร็วในการเล่น %1$s</string>
+    <string name="accessibility_seek_slider">ตำแหน่งการเล่น</string>
+    <string name="accessibility_time_position">%1$s จาก %2$s</string>
+    <string name="action_change_playback_speed">เปลี่ยนความเร็วในการเล่น</string>
+    <string name="action_clear_date_filter">ล้างตัวกรองวันที่</string>
+    <string name="action_clear_station_filter">ล้างตัวกรองสถานี</string>
+    <string name="action_forward_15s">เดินหน้า 15 วินาที</string>
+    <string name="action_reset_playback_speed">รีเซ็ตความเร็วในการเล่นเป็น 1x</string>
+    <string name="action_rewind_15s">ย้อนกลับ 15 วินาที</string>
+    <string name="action_scroll_to_top">เลื่อนไปด้านบนสุด</string>
+    <string name="dialog_replace_recording_message">กำลังบันทึก "%1$s" อยู่ในขณะนี้ คุณต้องการหยุดและบันทึกไฟล์ปัจจุบัน แล้วเริ่มบันทึก "%2$s" หรือไม่?</string>
+    <string name="dialog_replace_recording_title">กำลังบันทึกเสียง</string>
+    <string name="filter_all_stations">ทุกสถานี</string>
+    <string name="filter_date_any">ทุกวันที่</string>
+    <string name="accessibility_sleep_timer_active_remaining">เปิดใช้งานอยู่ เหลือเวลา %1$s</string>
+    <string name="accessibility_filter_playlist">ตัวกรองเพลย์ลิสต์: %1$s</string>
+    <string name="accessibility_playlist_delete">ลบ %1$s</string>
+    <string name="accessibility_playlist_edit_stations">แก้ไขสถานีใน %1$s</string>
+    <string name="accessibility_playlist_rename">เปลี่ยนชื่อ %1$s</string>
+    <string name="action_clear_playlist_filter">ล้างตัวกรองเพลย์ลิสต์</string>
+    <string name="action_manage_station_playlists">เพิ่มลงในเพลย์ลิสต์</string>
+    <string name="action_remove_from_playlist">ลบออกจาก "%1$s"</string>
+    <string name="action_scroll_to_bottom">เลื่อนไปล่างสุด</string>
+    <string name="favorite_list_add_stations">เพิ่มรายการโปรด</string>
+    <string name="favorite_list_all">ทั้งหมด</string>
+    <string name="favorite_list_assign_title">เพิ่มลงในเพลย์ลิสต์</string>
+    <string name="favorite_list_create">เพลย์ลิสต์ใหม่</string>
+    <string name="favorite_list_delete_message">ลบ "%1$s" หรือไม่? สถานีของคุณจะยังคงอยู่ในรายการโปรด</string>
+    <string name="favorite_list_delete_title">ลบเพลย์ลิสต์</string>
+    <string name="favorite_list_edit_stations">แก้ไขสถานี</string>
+    <string name="favorite_list_empty">เพลย์ลิสต์นี้ว่างเปล่า</string>
+    <string name="favorite_list_manage">จัดการเพลย์ลิสต์</string>
+    <string name="favorite_list_name_hint">ชื่อเพลย์ลิสต์</string>
+    <string name="favorite_list_none_yet">ยังไม่มีเพลย์ลิสต์ สร้างเพลย์ลิสต์เพื่อจัดระเบียบรายการโปรดของคุณ</string>
+    <string name="favorite_list_rename">เปลี่ยนชื่อเพลย์ลิสต์</string>
+    <string name="action_reset">รีเซ็ต</string>
+    <string name="action_station_gain">ระดับเสียงสถานี</string>
+    <string name="cover_art_disabled_hint">การค้นหาปกอัลบั้มปิดอยู่ แตะที่นี่เพื่อเปิดใช้งานด้วย MusicBrainz หรือ Apple Music</string>
+    <string name="cover_art_enable_label">เปิดใช้งานการค้นหาปกอัลบั้ม</string>
+    <string name="cover_art_privacy_notice">ความเป็นส่วนตัว: เมื่อเปิดใช้งาน ข้อมูลเมตาของเพลงปัจจุบัน (ศิลปิน ชื่อเพลง อัลบั้ม) จะถูกส่งไปยังบริการภายนอกที่เลือก (MusicBrainz / Apple Music) เพื่อดึงภาพปก เมื่อปิดจะไม่มีการส่งข้อมูล</string>
+    <string name="cover_art_provider_off">ปิด (เฉพาะโลโก้สถานี)</string>
+    <string name="eq_active_on_playback">การตั้งค่าจะมีผลเมื่อเริ่มเล่น</string>
+    <string name="eq_enable">เปิดใช้งานอีควอไลเซอร์</string>
+    <string name="eq_not_supported">อุปกรณ์นี้ไม่รองรับอีควอไลเซอร์</string>
+    <string name="eq_station_override">อีควอไลเซอร์แบบกำหนดเองสำหรับสถานีนี้</string>
+    <string name="eq_using_global">กำลังใช้อีควอไลเซอร์ส่วนกลาง</string>
+    <string name="fcast_connect">เชื่อมต่อ</string>
+    <string name="fcast_connected_content_desc">เชื่อมต่อกับอุปกรณ์ FCast แล้ว</string>
+    <string name="fcast_connected_to">เชื่อมต่อแล้ว (%1$s)</string>
+    <string name="fcast_connecting_to">กำลังเชื่อมต่อกับ %1$s…</string>
+    <string name="fcast_connection_failed">การเชื่อมต่อล้มเหลว: %1$s</string>
+    <string name="fcast_dialog_title">อุปกรณ์ FCast</string>
+    <string name="fcast_disconnect">ตัดการเชื่อมต่อ</string>
+    <string name="fcast_manual_connect_hint">192.168.1.50 หรือ host:46899</string>
+    <string name="fcast_manual_connect_label">เชื่อมต่อด้วย IP หรือชื่อโฮสต์</string>
+    <string name="fcast_manual_invalid">ป้อนที่อยู่ IP หรือชื่อโฮสต์ที่ถูกต้อง</string>
+    <string name="fcast_no_devices_found">ไม่พบเครื่องรับ FCast บนเครือข่ายของคุณ</string>
+    <string name="fcast_searching">กำลังค้นหาเครื่องรับ FCast…</string>
+    <string name="settings_auto_resume_audio_focus_disabled_hint">Android ต้องการการแจ้งเตือนสื่อเพื่อเล่นต่อในพื้นหลัง</string>
+    <string name="settings_cast_backend">โปรโตคอลการแคสต์ (Casting)</string>
+    <string name="settings_cover_art_lookup">ค้นหาปกอัลบั้มออนไลน์</string>
+    <string name="settings_volume_normalization">การปรับระดับเสียงให้สม่ำเสมอ</string>
+    <string name="settings_volume_normalization_desc">ปรับสมดุลความดังระหว่างสถานีวิทยุโดยอัตโนมัติ</string>
+    <string name="station_gain_desc">ปรับความดังสำหรับสถานีนี้ (ใช้งานได้ทั้งแบบเปิดและปิดการปรับระดับเสียงอัตโนมัติ)</string>
+    <string name="fcast_volume">ระดับเสียง</string>
+    <string name="settings_android_auto_layout">มุมมองสถานี Android Auto</string>
+    <string name="tab_player_cover">ปก</string>
+    <string name="track_search_group_commercial">เชิงพาณิชย์ / บัญชีหรือการสมัครสมาชิก</string>
+    <string name="track_search_group_free">ฟรี / ไม่ต้องเข้าสู่ระบบ</string>
+    <string name="track_search_group_open">เปิด / ฐานข้อมูลแค็ตตาล็อก</string>
+    <string name="track_search_web">ค้นหาเว็บ</string>
+    <string name="accessibility_playlist_export">ส่งออก %1$s</string>
+    <string name="action_replace">แทนที่</string>
+    <string name="favorite_list_export">ส่งออกเพลย์ลิสต์</string>
+    <string name="favorite_list_import">นำเข้าเพลย์ลิสต์</string>
+    <string name="favorite_list_import_copy">นำเข้าเป็นสำเนา</string>
+    <string name="favorite_list_import_exists_message">มีเพลย์ลิสต์ "%1$s" อยู่แล้ว คุณต้องการแทนที่หรือนำเข้าเป็นสำเนาใหม่?</string>
+    <string name="favorite_list_import_exists_title">มีเพลย์ลิสต์อยู่แล้ว</string>
+    <string name="favorite_list_import_target_message">พบ %1$d สถานี นำเข้าสู่รายการโปรดทั้งหมดหรือเป็นเพลย์ลิสต์ใหม่?</string>
+    <string name="favorite_list_imported_default_name">เพลย์ลิสต์ที่นำเข้า</string>
+    <string name="notify_playlist_imported">นำเข้า "%1$s" แล้ว (%2$d สถานี)</string>
+    <string name="action_shuffle_play">เล่นสถานีแบบสุ่ม</string>
+    <string name="radio_browser_unreachable">ขณะนี้ไม่สามารถติดต่อ radio-browser.info ได้</string>
+    <string name="settings_show_scroll_buttons">ปุ่มนำทางแบบเลื่อน</string>
+    <string name="settings_show_scroll_buttons_desc">แสดงปุ่มเลื่อนขึ้นและเลื่อนลงอย่างรวดเร็วในแถบนำทางด้านล่างขวา</string>
+    <string name="settings_show_shuffle_button">ปุ่มสุ่ม</string>
+    <string name="settings_show_shuffle_button_desc">แสดงปุ่มเล่นสถานีแบบสุ่มในแถบนำทางด้านล่างขวา</string>
+    <string name="accessibility_recording_status_open_details">แสดงรายละเอียดการบันทึก</string>
+    <string name="action_schedule_recording">ตั้งเวลาบันทึก</string>
+    <string name="dialog_replace_recording_remaining_info">การบันทึกปัจจุบัน: %1$s</string>
+    <string name="recording_end_tomorrow">พรุ่งนี้ %1$s</string>
+    <string name="recording_end_tomorrow_with_date">พรุ่งนี้ (%1$s) %2$s</string>
+    <string name="recording_ends_at">สิ้นสุดเวลา %1$s</string>
+    <string name="recording_ends_at_remaining">สิ้นสุดเวลา %1$s (เหลืออีก %2$s)</string>
+    <string name="recording_failed">การบันทึกล้มเหลว</string>
+    <string name="recording_failed_missed">เลยเวลาที่ตั้งไว้แล้ว</string>
+    <string name="recording_remaining">เหลืออีก %1$s</string>
+    <string name="recording_status_elapsed">เวลาที่ผ่านไป: %1$s</string>
+    <string name="recording_status_ends_at">เวลาสิ้นสุด: %1$s</string>
+    <string name="recording_status_remaining">เวลาที่เหลือ: %1$s</string>
+    <string name="recording_status_size">ขนาด: %1$s</string>
+    <string name="recording_status_unlimited_detail">จนกว่าจะหยุดด้วยตนเอง</string>
+    <string name="recording_switching_notification">กำลังเตรียมการบันทึกที่ตั้งเวลาไว้: %1$s</string>
+    <string name="schedule_recording_battery_message">การปรับให้เหมาะสมของแบตเตอรี่อาจหยุดการบันทึกที่ตั้งเวลาไว้ขณะที่ล็อกหน้าจออยู่ ตั้งค่า RadiOtter เป็น ไม่จำกัด ในการตั้งค่าแบตเตอรี่เพื่อการบันทึกเบื้องหลังที่เสถียร</string>
+    <string name="schedule_recording_battery_title">การจำกัดแบตเตอรี่เบื้องหลังทำงานอยู่</string>
+    <string name="schedule_recording_cancelled">ยกเลิกการบันทึกที่ตั้งเวลาไว้แล้ว</string>
+    <string name="action_choose_station">เลือกสถานี</string>
+    <string name="label_duration_summary">ระยะเวลา: %1$s</string>
+    <string name="label_end_time">เวลาสิ้นสุด</string>
+    <string name="schedule_recording_error_duration_long">ระยะเวลาบันทึกต้องไม่เกิน 24 ชั่วโมง</string>
+    <string name="schedule_recording_error_duration_short">ระยะเวลาบันทึกต้องอย่างน้อย 1 นาที</string>
+    <string name="schedule_recording_error_failed">ไม่สามารถตั้งเวลาบันทึกได้</string>
+    <string name="schedule_recording_error_no_station">โปรดเลือกสถานีก่อน</string>
+    <string name="schedule_recording_error_past_time">เวลาเริ่มต้นต้องเป็นเวลาในอนาคต</string>
+    <string name="schedule_recording_next_day_note">สิ้นสุดในวันถัดไป (%1$s)</string>
+    <string name="schedule_recording_no_station_selected">ไม่ได้เลือกสถานี</string>
+    <string name="schedule_recording_no_stations_available">ไม่มีสถานีโปรดหรือสถานีล่าสุด เล่นหรือติดดาวสถานีไว้ก่อน</string>
+    <string name="schedule_recording_permission_message">หากต้องการเริ่มบันทึกตามเวลาที่ตั้งไว้ ให้อนุญาตการปลุกที่แม่นยำสำหรับ RadiOtter ในการตั้งค่าระบบ</string>
+    <string name="schedule_recording_permission_title">ต้องได้รับอนุญาตการปลุกที่แม่นยำ</string>
+    <string name="schedule_recording_saved">ตั้งเวลาบันทึกแล้ว: %1$s (%2$s)</string>
+    <string name="label_start_time">เวลาเริ่มต้น</string>
+    <string name="label_station">สถานี</string>
+    <string name="schedule_recording_time_picker_switch_to_clock">สลับเป็นหน้าปัดนาฬิกา</string>
+    <string name="schedule_recording_time_picker_switch_to_input">สลับเป็นการป้อนด้วยแป้นพิมพ์</string>
+    <string name="schedule_recording_upcoming_title">รายการบันทึกที่ตั้งเวลาไว้</string>
+    <string name="accessibility_date_disabled_repeat">ปิดใช้งานวันที่เนื่องจากเปิดใช้งานการทำซ้ำอยู่</string>
+    <string name="action_add_alarm">เพิ่มการแจ้งเตือน</string>
+    <string name="action_alarm">การแจ้งเตือน</string>
+    <string name="label_duration">ระยะเวลา</string>
+    <string name="label_hours">ชั่วโมง</string>
+    <string name="label_minutes">นาที</string>
+    <string name="label_play_audio">เล่นเสียง</string>
+    <string name="label_start_date">วันที่เริ่มต้น</string>
+    <string name="alarm_fallback_tone_message">ไม่สามารถเล่นสถานีได้ กำลังเล่นเสียงปลุก</string>
+    <string name="settings_skip_queue_after_restart">ก่อนหน้า/ถัดไปหลังจากรีสตาร์ท</string>
+    <string name="settings_skip_queue_history">ประวัติการเล่น (คลาสสิก)</string>
+    <string name="settings_skip_queue_source">รายการที่เล่นสถานีจาก</string>
+    <string name="action_audio_output">เอาต์พุตเสียง</string>
+    <string name="action_exit_fullscreen">ออกจากโหมดเต็มหน้าจอ</string>
+    <string name="action_fullscreen_cover">ปกเต็มหน้าจอ</string>
+    <string name="action_open_in_new_window">เปิดในหน้าต่างใหม่</string>
+    <string name="audio_output_open_system_settings">การตั้งค่า Bluetooth และเสียง</string>
+    <string name="drc_mode_gentle">สมดุล</string>
+    <string name="drc_mode_gentle_desc">การบีบอัดระดับปานกลางสำหรับการฟังทุกวัน</string>
+    <string name="drc_mode_night">โหมดกลางคืน</string>
+    <string name="drc_mode_night_desc">การบีบอัดระดับสูงสำหรับระดับเสียงที่พุ่งขึ้นกะทันหัน</string>
+    <string name="drc_mode_off">ปิด</string>
+    <string name="drc_mode_off_desc">ช่วงไดนามิกดั้งเดิมแบบเต็ม</string>
+    <string name="drc_not_supported">อุปกรณ์นี้ไม่รองรับการบีบอัดช่วงไดนามิก</string>
+    <string name="drc_station_use_global">ใช้การตั้งค่าส่วนกลาง</string>
+    <string name="drc_station_use_global_summary">ส่วนกลาง: %1$s</string>
+    <string name="settings_drc_desc">ทำให้ระดับเสียงที่พุ่งขึ้นกะทันหันนุ่มนวลขึ้น (เช่น โฆษณาเสียงดังระหว่างรายการที่เงียบ)</string>
+    <string name="settings_drc_title">การบีบอัดช่วงไดนามิก</string>
+    <string name="label_high">สูง</string>
+    <string name="label_low">ต่ำ</string>
+    <string name="label_medium">ปานกลาง</string>
+    <string name="label_sensitivity">ความไว</string>
+    <string name="settings_shake_title">ท่าทางเขย่า</string>
+    <string name="shake_action_next">สถานีถัดไป</string>
+    <string name="shake_action_next_desc">ข้ามไปยังสถานีถัดไปในรายการปัจจุบัน</string>
+    <string name="shake_action_off">ปิด</string>
+    <string name="shake_action_random">สถานีสุ่ม</string>
+    <string name="shake_action_random_desc">เล่นสถานีแบบสุ่ม (ช่วยในการเลื่อนดูอย่างรวดเร็วร่วมกับ TalkBack ด้วย)</string>
+    <string name="shake_haptic_feedback">การตอบสนองแบบสัมผัส</string>
+    <string name="shake_haptic_feedback_desc">สั่นสั้นๆ เมื่อตรวจพบการเขย่า</string>
+    <string name="shake_ignore_while_recording">ละเว้นขณะบันทึก</string>
+    <string name="shake_ignore_while_recording_desc">ป้องกันการเปลี่ยนสถานีโดยไม่ตั้งใจระหว่างที่กำลังบันทึกอยู่</string>
+    <string name="shake_ignored_recording_active">ละเว้นการเขย่าเนื่องจากกำลังบันทึกอยู่</string>
+    <string name="shake_random_source_all_stations">ทุกสถานี</string>
+    <string name="shake_random_source_all_stations_desc">สุ่มเลือกจากฐานข้อมูลสถานีทั้งหมดเสมอ</string>
+    <string name="shake_random_source_current_list">รายการปัจจุบัน</string>
+    <string name="shake_random_source_current_list_desc">เลือกจากรายการโปรด เพลย์ลิสต์ ตัวกรอง การค้นหา หรือฐานข้อมูลทั้งหมด</string>
+    <string name="shake_scope_background_short">พื้นหลัง</string>
+    <string name="shake_section_action">การดำเนินการ</string>
+    <string name="shake_section_options">ตัวเลือก</string>
+    <string name="shake_section_random_source">แหล่งที่มาของสถานีสุ่ม</string>
+    <string name="shake_sensitivity_high_desc">ตอบสนองต่อการเขย่าที่เบากว่า</string>
+    <string name="shake_sensitivity_low_desc">ต้องเขย่าแรงขึ้น</string>
+    <string name="shake_sensitivity_medium_desc">การตรวจจับการเขย่าที่สมดุล</string>
+    <string name="shake_work_in_background">ในพื้นหลัง / ปิดหน้าจอด้วย</string>
+    <string name="shake_work_in_background_desc">ทำงานในพื้นหลังเฉพาะตอนที่กำลังเล่นอยู่เท่านั้น</string>
+</resources>
