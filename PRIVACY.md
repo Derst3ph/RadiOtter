@@ -1,14 +1,14 @@
-# Datenschutz
+# Privacy
 
-RadiOtter hat keine Konten, keine Werbung, keine Analyse- oder Absturzberichte und keinen eigenen Server.
-Favoriten und Einstellungen bleiben auf deinem Gerät.
+RadiOtter has no accounts, no ads, no analytics or crash reports and no server of its own.
+Favourites and settings stay on your device.
 
-Für die Funktion verbindet sich die App direkt mit fremden Diensten. Diese sehen dabei deine IP-Adresse:
+To work, the app connects directly to third-party services. These see your IP address:
 
-- **radio-browser.info** – Senderliste, Suche (dein Suchbegriff) und Zählung eines Senderaufrufs beim Abspielen
-- **den Radiosendern** – beim Abspielen des Streams
-- **Websites der Sender und DuckDuckGo** – zum Laden der Senderlogos
-- **Apple iTunes, MusicBrainz, Cover Art Archive** (Android) – Suche nach dem Titelbild zum laufenden Titel
+- **radio-browser.info** – station list, search (your search term) and counting a station click on playback
+- **the radio stations** – when playing their stream
+- **station websites and DuckDuckGo** – to load station logos
+- **Apple iTunes, MusicBrainz, Cover Art Archive** (Android) – to find cover art for the current track
 
-Eigene Musikdateien werden nur auf dem Gerät gelesen und nicht hochgeladen.
-Für die Verarbeitung bei diesen Diensten gelten deren Datenschutzbestimmungen.
+Your own music files are only read on the device and never uploaded.
+The privacy policies of these services apply to their processing.

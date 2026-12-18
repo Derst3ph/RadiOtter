@@ -1,17 +1,17 @@
-# RadiOtter – Herkunft und Änderungen
+# RadiOtter – origin and changes
 
-RadiOtter (Android) basiert auf **AMARadio** (https://github.com/ounben/AMARadio), einer Weiterentwicklung von
-**RadioDroid** (https://github.com/segler-alex/RadioDroid). Die Urheberrechte am ursprünglichen Code liegen bei
-den jeweiligen Autorinnen und Autoren. Lizenz: GNU GPL Version 3, siehe `LICENSE`.
+RadiOtter (Android) is based on **AMARadio** (https://github.com/ounben/AMARadio), a further development of
+**RadioDroid** (https://github.com/segler-alex/RadioDroid). Copyright in the original code remains with
+its respective authors. License: GNU GPL version 3, see `LICENSE`.
 
-## Änderungen gegenüber AMARadio (Dezember 2026)
+## Changes compared to AMARadio (December 2026)
 
-- Neuer Name, neues Logo, App-Symbol, Intro und Startton; eigene Anwendungskennung
-- Neue, reduzierte Oberfläche mit heller und dunkler Darstellung
-- Genre-Filter, eigene Musikdateien, Senderlogos auch in Android Auto
-- Senderdaten direkt von radio-browser.info statt über einen eigenen Spiegel
-- Nur noch die freie Ausgabe ohne Google-Play-Bibliotheken
+- New name, logo, app icon, intro and start sound; own application ID
+- New, reduced user interface with light and dark theme
+- Genre filter, local music files, station logos in Android Auto
+- Station data directly from radio-browser.info instead of a separate mirror
+- Only the free edition, without Google Play libraries
 
-Die PC-Version im Ordner `pc/` wurde neu geschrieben und steht unter derselben Lizenz.
+The desktop version in `pc/` was written from scratch and is published under the same license.
 
-Verwendete Bibliotheken: `android/NOTICES.md`.
+Libraries used: `android/NOTICES.md`.

@@ -1,65 +1,65 @@
 # RadiOtter
 
-Ein schlichtes Internetradio ohne Werbung und ohne Konto, für Android (mit Android Auto) und für den PC.
-
-*A simple internet radio without ads or accounts, for Android (incl. Android Auto) and desktop browsers.*
+A simple internet radio without ads or accounts, for Android (including Android Auto) and desktop browsers.
 
 <img src="design/RadiOtter-Logo-Hell.png" alt="RadiOtter" width="420">
 
-## Was es kann
+## Features
 
-- Sender suchen, nach Genre filtern und als Favoriten merken
-- Eigene Musikdateien abspielen
-- Helle und dunkle Oberfläche
+- Search stations, filter them by genre and save favourites
+- Play your own music files
+- Light and dark theme
 
-## Herkunft
+The desktop version is currently in German only. The Android app still has some German texts.
 
-Die Android-App ist eine veränderte Version von [AMARadio](https://github.com/ounben/AMARadio)
-(Stand: Commit c529ee5d), das selbst auf [RadioDroid](https://github.com/segler-alex/RadioDroid) aufbaut.
-RadiOtter ist kein offizielles Angebot dieser Projekte. Die wichtigsten Änderungen stehen in [NOTICE.md](NOTICE.md).
+## Origin
 
-Die Senderdaten kommen von [radio-browser.info](https://www.radio-browser.info/), einem von der Community gepflegten
-Verzeichnis. Sendernamen und Senderlogos gehören den jeweiligen Anbietern.
+The Android app is a modified version of [AMARadio](https://github.com/ounben/AMARadio)
+(as of commit c529ee5d), which in turn builds on [RadioDroid](https://github.com/segler-alex/RadioDroid).
+RadiOtter is not an official product of either project. The main changes are listed in [NOTICE.md](NOTICE.md).
 
-## Android bauen
+Station data comes from [radio-browser.info](https://www.radio-browser.info/), a community-maintained directory.
+Station names and logos belong to their respective broadcasters.
 
-Benötigt: JDK 25 und das Android SDK.
+## Building the Android app
+
+You need JDK 25 and the Android SDK.
 
 ```
 cd android
 ./gradlew assembleFossDebug testFossDebugUnitTest
 ```
 
-Für eine eigene Release-Version braucht es einen eigenen Schlüssel:
+A release build of your own needs your own signing key:
 
 ```
 keytool -genkeypair -v -keystore radiotter.jks -alias radiotter -keyalg RSA -keysize 4096 -validity 10000
 ```
 
-Danach `android/keystore.properties` mit `storeFile`, `storePassword`, `keyAlias` und `keyPassword` anlegen
-und `./gradlew assembleFossRelease` ausführen. Schlüssel und Passwörter gehören nicht ins Repository.
+Then create `android/keystore.properties` with `storeFile`, `storePassword`, `keyAlias` and `keyPassword`,
+and run `./gradlew assembleFossRelease`. Never commit keys or passwords.
 
 ## Android Auto
 
-Selbst installierte Apps zeigt Android Auto erst an, wenn du sie freigibst:
+Android Auto only shows apps you installed yourself after you allow them:
 
-1. In den Einstellungen deines Handys **Android Auto** öffnen.
-2. Ganz unten mehrmals auf **Version** tippen, bis die Entwicklereinstellungen freigeschaltet sind.
-3. Oben rechts im Menü (⋮) die **Entwicklereinstellungen** öffnen und **Unbekannte Quellen** einschalten.
-4. Das Handy neu mit dem Auto verbinden.
+1. Open **Android Auto** in your phone's settings.
+2. Tap **Version** at the bottom several times until developer settings are unlocked.
+3. Open the menu (⋮) at the top right, choose **Developer settings** and enable **Unknown sources**.
+4. Reconnect your phone to the car.
 
-Je nach Android-Version können die Bezeichnungen leicht abweichen.
+The exact labels may differ slightly between Android versions.
 
-## PC
+## Desktop
 
-`pc/index.html` in Edge oder Chrome öffnen. Es ist nichts zu installieren.
+Open `pc/index.html` in Edge or Chrome. There is nothing to install.
 
-## Hinweise
+## Notes
 
-Ein Freizeitprojekt: Es gibt keinen Anspruch auf Support, Fehlerbehebung oder neue Funktionen.
+This is a hobby project: there is no guarantee of support, bug fixes or new features.
 
-## Lizenz
+## License
 
-[GPL-3.0](LICENSE). Die Software wird ohne jede Gewährleistung bereitgestellt.
-Die Schrift im Logo ist [Work Sans](design/schrift/WorkSans-OFL.txt) (SIL Open Font License).
-[Datenschutz](PRIVACY.md)
+[GPL-3.0](LICENSE). The software comes without any warranty.
+The logo font is [Work Sans](design/schrift/WorkSans-OFL.txt) (SIL Open Font License).
+[Privacy](PRIVACY.md)
