@@ -90,6 +90,21 @@ class SearchViewModel(application: Application) : AndroidViewModel(application) 
         return locale.getDisplayLanguage(Locale.ENGLISH).lowercase(Locale.ROOT)
     }
 
+    /** Broadcasters spell their channels differently: "Sunshine Live", "Sunshine-Live", "SunshineLive". */
+    private suspend fun liveNameSearch(query: String): List<DataRadioStation> = withContext(Dispatchers.IO) {
+        val words = query.split(Regex("[\\s_-]+")).filter { it.isNotBlank() }
+        val spellings = listOf(query, words.joinToString(" "), words.joinToString("-"), words.joinToString(""))
+        spellings.distinct().filter { it.length >= 2 }.flatMap { name ->
+            val params = mapOf(
+                "name" to name, "order" to "clickcount", "reverse" to "true",
+                "limit" to "500", "hidebroken" to "true"
+            )
+            DataRadioStation.DecodeJson(
+                Utils.downloadFeedRelative(app.httpClient, app, "json/stations/search", true, params)
+            ).orEmpty()
+        }
+    }
+
     /** First the ten most played stations in the listener's language, then the rest. */
     private suspend fun genreSearch(genre: Genre, query: String): List<DataRadioStation> = withContext(Dispatchers.IO) {
         // A genre alone lists the own country; together with a name, all countries.
@@ -150,8 +165,8 @@ class SearchViewModel(application: Application) : AndroidViewModel(application) 
 
                 val queryWords = cleanedQuery.split(Regex("\\s+")).filter { it.isNotBlank() }
 
-                // Names are searched in the stored list. Genres ask the directory like the PC app does,
-                // because the stored click counts are not the current ones.
+                // Names show the stored list at once and are then completed from the directory, which
+                // has newer stations. Genres only ask the directory, like the PC app does.
                 val localResults = if (genre != null) emptyList() else withContext(Dispatchers.IO) {
                     val dao = AMARadioDatabase.getDatabase(app).stationDao()
                     if (queryWords.size > 1) {
@@ -174,6 +189,19 @@ class SearchViewModel(application: Application) : AndroidViewModel(application) 
                 }
 
                 _uiState.update { it.copy(results = prioritized, isSearching = false) }
+
+                if (genre == null) {
+                    val live = liveNameSearch(cleanedQuery)
+                    if (live.isNotEmpty()) {
+                        val all = withContext(Dispatchers.Default) {
+                            (live + prioritized).distinctBy { it.StationUuid }
+                                .sortedWith(compareByDescending<DataRadioStation> { station ->
+                                    SearchUtils.calculateMultiWordScore(station.Name, queryWords)
+                                }.thenByDescending { it.ClickCount })
+                        }
+                        _uiState.update { it.copy(results = all) }
+                    }
+                }
             } catch (e: CancellationException) {
                 throw e
             } catch (t: Throwable) {

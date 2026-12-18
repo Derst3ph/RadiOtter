@@ -397,7 +397,14 @@ showGenres();
 // A genre alone lists German stations; together with a name, all countries.
 async function find(query) {
   const rest = "order=clickcount&reverse=true&limit=100&hidebroken=true";
-  if (!genre) return api(`byname/${encodeURIComponent(query)}?${rest}`);
+  if (!genre) {
+    // Broadcasters spell their channels differently: "Sunshine Live", "Sunshine-Live", "SunshineLive".
+    const words = query.split(/[\s_-]+/).filter(Boolean);
+    const spellings = [...new Set([query, words.join(" "), words.join("-"), words.join("")])].filter(n => n.length >= 2);
+    const lists = await Promise.all((spellings.length ? spellings : [query]).map(n =>
+      api(`byname/${encodeURIComponent(n)}?${rest.replace("limit=100", "limit=500")}`)));
+    return [...new Map(lists.flat().map(s => [s.id, s])).values()].sort((a, b) => b.clicks - a.clicks);
+  }
   const where = query ? `name=${encodeURIComponent(query)}` : "countrycode=DE";
   const name = query ? `name=${encodeURIComponent(query)}&` : "";
   const language = new Intl.DisplayNames("en", { type: "language" }).of(navigator.language.split("-")[0]).toLowerCase();
