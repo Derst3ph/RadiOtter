@@ -2,7 +2,10 @@
 
 A simple internet radio without ads or accounts, for Android (including Android Auto) and desktop browsers.
 
-<img src="design/RadiOtter-Logo-Hell.png" alt="RadiOtter" width="420">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="design/RadiOtter-Logo-Dunkel.png">
+  <img src="design/RadiOtter-Logo-Hell.png" alt="RadiOtter" width="420">
+</picture>
 
 ## Features
 
