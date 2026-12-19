@@ -11,7 +11,7 @@ interface StationDao {
     @Query("SELECT * FROM Station WHERE CountryCode = :code AND LastCheckOK = 1 ORDER BY clickcount DESC")
     fun getStationsByCountry(code: String): Flow<List<StationEntity>>
 
-    @Query("SELECT Name, Homepage, Favicon FROM Station WHERE Favicon LIKE 'http%' ORDER BY clickcount DESC")
+    @Query("SELECT Name, Homepage, Favicon, clickcount FROM Station WHERE Favicon LIKE 'http%' ORDER BY clickcount DESC")
     fun getStationsWithLogo(): List<LogoRow>
 
     @Query("SELECT * FROM Station WHERE StationUuid = :uuid LIMIT 1")
@@ -146,5 +146,6 @@ interface StationDao {
 data class LogoRow(
     @androidx.room.ColumnInfo(name = "Name") val name: String?,
     @androidx.room.ColumnInfo(name = "Homepage") val homepage: String?,
-    @androidx.room.ColumnInfo(name = "Favicon") val favicon: String?
+    @androidx.room.ColumnInfo(name = "Favicon") val favicon: String?,
+    @androidx.room.ColumnInfo(name = "clickcount") val clickCount: Int = 0
 )

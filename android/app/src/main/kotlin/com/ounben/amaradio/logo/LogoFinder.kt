@@ -41,7 +41,7 @@ object LogoFinder {
     @Synchronized
     private fun index(context: Context): LogoIndex = index ?: LogoIndex().also { built ->
         AMARadioDatabase.getDatabase(context).stationDao().getStationsWithLogo().forEach {
-            built.add(it.name, it.homepage, it.favicon)
+            built.add(it.name, it.homepage, it.favicon, it.clickCount)
         }
         index = built
     }

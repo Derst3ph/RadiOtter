@@ -42,6 +42,9 @@ li.on{border-color:#6d5bff;background:rgba(109,91,255,.22)}
 #big{width:min(100%,45vh);height:auto;aspect-ratio:1;border-radius:26px;font-size:64px}
 #title{font-size:24px;font-weight:700;overflow-wrap:anywhere}
 #sub{color:var(--sub);min-height:1.4em}
+#song{margin-top:6px;font-size:18px;font-weight:600;color:#8b7dff;overflow-wrap:anywhere}
+#song[hidden]{display:none}
+#app.now #song{font-size:22px}
 #controls{display:flex;align-items:center;gap:22px}
 #controls svg{width:32px;height:32px}
 #play{width:84px;height:84px}
@@ -65,11 +68,31 @@ li.on{border-color:#6d5bff;background:rgba(109,91,255,.22)}
 @media(prefers-reduced-motion:reduce){#state i{animation:none}}
 #big{cursor:pointer}
 /* The page "Jetzt läuft": only the player, as large as the window allows. */
+#full{display:none}
+#mini{border-radius:22px;padding:9px 14px;font-weight:600;flex:none}
+#mini[hidden]{display:none}
+/* Small player in a small window. The doubled ids outrank the other pages. */
+body.mini #left{display:none}
+body.mini #app{display:block;padding:8px;height:100%}
+body.mini #player#player{height:100%;flex-direction:row;flex-wrap:wrap;justify-content:center;align-content:center;gap:8px 12px;padding:10px;border-radius:18px;overflow:hidden}
+body.mini #big#big{display:grid;width:64px;height:64px;font-size:22px;border-radius:14px;flex:none}
+body.mini #info{flex:1;min-width:0;text-align:left}
+body.mini #title#title{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.mini #song#song{font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.mini #sub#sub{display:block;font-size:12px;min-height:0}
+body.mini #state,body.mini #player #fav{display:none}
+body.mini #volume#volume{display:block;width:80%}
+body.mini #player#player{position:relative}
+body.mini #full:not([hidden]){display:block;position:absolute;top:6px;right:8px;border-radius:12px;padding:2px 10px;font-size:12px}
+body.mini #controls{width:100%;justify-content:center;gap:26px}
+body.mini #play{width:48px;height:48px}
+body.mini #controls .round{flex:none}
+body.mini #controls svg{width:26px;height:26px}
 #app.now{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:18px}
 #app.now #list,#app.now #genres{display:none}
 #app.now #player{gap:clamp(8px,1.8vh,20px);padding:18px;justify-content:safe center;overflow:auto}
 #app.now #player>*{flex-shrink:0}
-#app.now #big{display:grid;width:min(100%,480px,max(110px,calc(100vh - 530px)));font-size:64px;cursor:default}
+#app.now #big{display:grid;width:min(100%,480px,max(110px,calc(100vh - 570px)));font-size:64px;cursor:default}
 #app.now #title{font-size:34px}
 #app.now #sub{display:block}
 #app.now #volume{display:block;max-width:420px}
@@ -87,6 +110,7 @@ li.on{border-color:#6d5bff;background:rgba(109,91,255,.22)}
     <header>
       <h1><img id="brand" src="logo-hell.png" alt="RadiOtter"></h1>
       <input id="search" class="glass" type="search" autocomplete="off" spellcheck="false" placeholder="Sender suchen" aria-label="Sender suchen">
+      <button class="glass" id="mini" title="Kleiner Player unten rechts, immer im Vordergrund" hidden>Mini</button>
       <button class="glass" id="theme"></button>
     </header>
     <nav class="glass">
@@ -99,9 +123,10 @@ li.on{border-color:#6d5bff;background:rgba(109,91,255,.22)}
     <ul id="list"></ul>
   </div>
   <main id="player" class="glass">
+    <button class="glass" id="full">Groß</button>
     <div id="state" hidden><i></i><i></i><i></i><span></span></div>
     <div class="cover" id="big">♪</div>
-    <div><div id="title">Wähle einen Sender</div><div id="sub"></div></div>
+    <div id="info"><div id="title">Wähle einen Sender</div><div id="song" hidden></div><div id="sub"></div></div>
     <button class="glass" id="fav" hidden></button>
     <div id="controls">
       <button class="round" id="prev" aria-label="Zurück"></button>
@@ -297,16 +322,41 @@ function showPlayer() {
   $("state").lastElementChild.textContent = playing ? "Läuft gerade" : "Pausiert";
   $("play").innerHTML = icon(playing ? "pause" : "play");
   if ("mediaSession" in navigator) {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: current.name, artist: "RadiOtter" });
+    const song = $("song").textContent;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: song || current.name, artist: song ? current.name : "RadiOtter" });
     navigator.mediaSession.playbackState = playing ? "playing" : "paused";
   }
 }
+
+// The song title comes from the helper that RadiOtter.ps1 starts; without it none is shown.
+const helper = location.hash.match(/^#helper=(\d+)\.([0-9a-f]+)$/);
+function showSong(title) {
+  if ($("song").textContent === title) return;
+  $("song").textContent = title;
+  $("song").hidden = !title;
+  showPlayer();
+}
+async function updateSong() {
+  const station = current;
+  if (!helper) return;
+  // Without a station it still asks, so that the helper knows the app is open.
+  const url = station && !station.local && !audio.paused ? station.url : "";
+  try {
+    const response = await fetch(`http://127.0.0.1:${helper[1]}/title?k=${helper[2]}&url=${encodeURIComponent(url)}`,
+      { signal: AbortSignal.timeout(15000) });
+    const { title } = await response.json();
+    if (url && current === station) showSong(title);
+  } catch { /* try again next time */ }
+}
+setInterval(updateSong, 4000);
 
 let objectUrl = null;
 async function play(station) {
   intro.pause();
   current = station;
   $("sub").textContent = "";
+  $("song").textContent = "";
+  $("song").hidden = true;
   if (objectUrl) URL.revokeObjectURL(objectUrl);
   objectUrl = null;
   if (station.local) {
@@ -333,7 +383,7 @@ function skip(step) {
   play(queue[(index + step + queue.length) % queue.length]);
 }
 
-audio.onplaying = () => { $("sub").textContent = ""; showPlayer(); };
+audio.onplaying = () => { $("sub").textContent = ""; showPlayer(); updateSong(); };
 audio.onpause = showPlayer;
 audio.onwaiting = () => { $("sub").textContent = "Verbinde …"; };
 audio.onerror = () => { $("sub").textContent = "Dieser Sender lässt sich gerade nicht abspielen."; showPlayer(); };
@@ -469,6 +519,29 @@ function search() {
     render();
   }, 350);
 }
+
+// Small window: show only the player.
+const small = matchMedia("(max-width:520px), (max-height:430px)");
+small.onchange = () => {
+  document.body.classList.toggle("mini", small.matches);
+  // Made large by hand: no longer on top of everything.
+  if (!small.matches && pinned) { pinned = false; windowMode("unpin"); }
+};
+document.body.classList.toggle("mini", small.matches);
+
+// "Mini" asks the helper to shrink this window into the bottom right corner and keep it on top.
+let pinned = false;
+const windowMode = mode => fetch(`http://127.0.0.1:${helper[1]}/window?k=${helper[2]}&mode=${mode}`).catch(() => {});
+$("mini").hidden = $("full").hidden = !helper;
+$("mini").onclick = async () => {
+  // A title of its own for a moment, so that the helper finds exactly this window.
+  document.title = `RadiOtter ${helper[1]}`;
+  await new Promise(done => setTimeout(done, 300));
+  pinned = true;
+  await windowMode("on");
+  document.title = "RadiOtter";
+};
+$("full").onclick = () => { pinned = false; windowMode("off"); };
 
 const intro = $("intro");
 function closeIntro() {

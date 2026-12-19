@@ -15,7 +15,7 @@ class LogoIndex {
     private val brandSites = HashMap<String, HashMap<String, Int>>()
     private val domainHomepage = HashMap<String, String>()
 
-    fun add(name: String?, homepage: String?, logoUrl: String?) {
+    fun add(name: String?, homepage: String?, logoUrl: String?, clicks: Int = 0) {
         if (logoUrl.isNullOrBlank() || !logoUrl.startsWith("http")) return
         val favicon = standardThumbnail(logoUrl)
         val words = words(name)
@@ -28,12 +28,20 @@ class LogoIndex {
                 val known = brandDomains.putIfAbsent(brand, domain)
                 // Two unrelated broadcasters share this name: never guess between them.
                 if (known != null && known != domain) ambiguousBrands.add(brand)
-                brandSites.getOrPut(brand) { HashMap() }.merge(domain, 1, Int::plus)
+                // Weighted by popularity: a small namesake abroad must not outvote the well-known station.
+                brandSites.getOrPut(brand) { HashMap() }.merge(domain, clicks.coerceAtLeast(1), Int::plus)
                 domainHomepage.putIfAbsent(domain, homepage.orEmpty().trim())
             }
             byDomainAndWord.putIfAbsent("$domain|${words[0]}", favicon)
         }
         if (brand != null) byBrand.putIfAbsent(brand, favicon)
+        // "Radio Schlagerparadies" is also listed as just "Schlagerparadies".
+        val single = words.getOrNull(1)?.takeIf { words[0] == "radio" && it.length >= 8 }
+        if (single != null && domain != null) {
+            byDomainAndWord.putIfAbsent("$domain|$single", favicon)
+            brandSites.getOrPut(single) { HashMap() }.merge(domain, clicks.coerceAtLeast(1), Int::plus)
+            domainHomepage.putIfAbsent(domain, homepage.orEmpty().trim())
+        }
     }
 
     fun find(name: String?, homepage: String?): String? {
@@ -50,7 +58,8 @@ class LogoIndex {
 
     /** A website for an entry that has none: the one nearly all its namesakes point to. */
     fun homepageFor(name: String?): String? {
-        val sites = brandSites[brand(words(name))] ?: return null
+        val words = words(name)
+        val sites = brandSites[brand(words) ?: words.singleOrNull()] ?: return null
         val best = sites.maxByOrNull { it.value } ?: return null
         return if (best.value * 5 >= sites.values.sum() * 4) domainHomepage[best.key] else null
     }

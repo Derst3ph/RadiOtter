@@ -57,6 +57,16 @@ The exact labels may differ slightly between Android versions.
 
 Open `pc/index.html` in Edge or Chrome. There is nothing to install.
 
+To also see the title of the song that is playing (Windows), start the app with `pc/RadiOtter.ps1` instead:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File pc\RadiOtter.ps1
+```
+
+It opens the app in Chrome (or Edge) and runs a small helper on your computer that reads the title from the radio stream, which a web page is not allowed to do.
+
+Started this way, the app also has a **Mini** button: the window shrinks into the bottom right corner and stays on top. **Groß** maximises it again.
+
 ## Notes
 
 This is a hobby project: there is no guarantee of support, bug fixes or new features.

@@ -44,16 +44,29 @@ object SiteIcon {
         }.maxByOrNull { it.second }?.first
     }
 
+    /** Follows redirects itself: Java does not follow those from http to https. */
+    private fun open(page: String): HttpURLConnection {
+        var address = URL(page)
+        var hops = 0
+        while (true) {
+            val connection = address.openConnection() as HttpURLConnection
+            connection.connectTimeout = TIMEOUT_MS
+            connection.readTimeout = TIMEOUT_MS
+            connection.setRequestProperty("User-Agent", "Mozilla/5.0")
+            val next = connection.getHeaderField("Location")
+            if (next == null || connection.responseCode !in 300..399 || ++hops > 5) return connection
+            connection.disconnect()
+            address = URL(address, next)
+        }
+    }
+
     /** Blocking: do not call on the main thread. */
     fun find(homepage: String?): String? {
         val page = homepage?.trim().orEmpty()
         if (!page.startsWith("http://") && !page.startsWith("https://")) return null
         return cache.getOrPut(page) {
             try {
-                val connection = URL(page).openConnection() as HttpURLConnection
-                connection.connectTimeout = TIMEOUT_MS
-                connection.readTimeout = TIMEOUT_MS
-                connection.setRequestProperty("User-Agent", "Mozilla/5.0")
+                val connection = open(page)
                 try {
                     val html = connection.inputStream.bufferedReader().use { reader ->
                         val buffer = CharArray(MAX_PAGE_CHARS)
