@@ -1,0 +1,15 @@
+﻿RadiOtter für Windows
+=====================
+
+1. ZIP-Datei entpacken (Rechtsklick > "Alle extrahieren").
+2. Doppelklick auf "RadiOtter starten".
+   Fragt Windows nach, ob die Datei wirklich geöffnet werden soll:
+   "Ausführen" bzw. "Weitere Informationen" > "Trotzdem ausführen".
+
+Benötigt Google Chrome oder Microsoft Edge und eine Internetverbindung.
+Der Ordner muss erhalten bleiben, die App wird nicht installiert.
+
+"Mini" macht daraus einen kleinen Player unten rechts, "Groß" die volle Ansicht.
+
+Freie Software (GPL-3.0), ohne Gewähr. Quellcode:
+https://github.com/Derst3ph/RadiOtter

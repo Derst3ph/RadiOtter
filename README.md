@@ -55,7 +55,9 @@ The exact labels may differ slightly between Android versions.
 
 ## Desktop
 
-Open `pc/index.html` in Edge or Chrome. There is nothing to install.
+Windows: download `RadiOtter-PC-*.zip` from the [latest release](https://github.com/Derst3ph/RadiOtter/releases/latest), unpack it and double-click **RadiOtter starten**.
+
+Otherwise: open `pc/index.html` in Edge or Chrome. There is nothing to install.
 
 To also see the title of the song that is playing (Windows), start the app with `pc/RadiOtter.ps1` instead:
 
