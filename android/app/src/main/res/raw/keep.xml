@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@raw/countries,@raw/radio_browser_country_cache,@raw/radio_browser_tag_cache,@raw/radio_browser_language_cache" />
+    tools:keep="@raw/countries,@raw/radio_browser_country_cache,@raw/radio_browser_tag_cache,@raw/radio_browser_language_cache,@drawable/ic_radio_white_24dp,@drawable/ic_star_white_24,@drawable/ic_playlist_white_24dp,@drawable/ic_list_white_24dp,@drawable/ic_restore_white_24" />
